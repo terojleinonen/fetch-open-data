@@ -5,8 +5,8 @@ characters, screen adaptations, places, timeline, and source evidence.
 
 ## Requirements
 
-- Node.js `>=22.13.0`
-- pnpm `11.12.0`
+- Node.js `>=22.13.0 <23`
+- pnpm `11.28.13`
 
 ## Local development
 
