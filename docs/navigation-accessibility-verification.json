@@ -1,0 +1,1444 @@
+{
+  "checkedAt": "2026-11-13T19:50:58.579Z",
+  "matrix": [
+    {
+      "controls": [
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 12,
+          "name": "Browse",
+          "right": 95.2890625,
+          "width": 83.2890625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 49.5,
+          "left": 106.8828125,
+          "name": "Stephen King Universe, home",
+          "right": 213.109375,
+          "width": 106.2265625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 216,
+          "name": "Search the library",
+          "right": 260,
+          "width": 44
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 264,
+          "name": "Light theme",
+          "right": 308,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/",
+      "targetsPass": true,
+      "theme": "noir",
+      "width": 320
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 12,
+          "name": "Browse",
+          "right": 95.2890625,
+          "width": 83.2890625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 49.5,
+          "left": 106.8828125,
+          "name": "Stephen King Universe, home",
+          "right": 213.109375,
+          "width": 106.2265625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 216,
+          "name": "Search the library",
+          "right": 260,
+          "width": 44
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 264,
+          "name": "Light theme",
+          "right": 308,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/works",
+      "targetsPass": true,
+      "theme": "noir",
+      "width": 320
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 49.5,
+          "left": 16,
+          "name": "STEPHEN KINGM U L T I V E",
+          "right": 164.8203125,
+          "width": 148.8203125
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 16,
+          "name": "World map",
+          "right": 109.0546875,
+          "width": 93.0546875
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 199.9609375,
+          "name": "Connections",
+          "right": 304,
+          "width": 104.0390625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 16,
+          "name": "Timeline",
+          "right": 93.6484375,
+          "width": 77.6484375
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 155.2734375,
+          "name": "Sources & certainty",
+          "right": 304,
+          "width": 148.7265625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 260,
+          "name": "Light theme",
+          "right": 304,
+          "width": 44
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 202.03125,
+          "name": "The library ↗",
+          "right": 304,
+          "width": 101.96875
+        }
+      ],
+      "overflow": false,
+      "path": "/multiverse/world/territories",
+      "targetsPass": true,
+      "theme": "noir",
+      "width": 320
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 16,
+          "name": "Browse",
+          "right": 99.2890625,
+          "width": 83.2890625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 49.5,
+          "left": 141.8828125,
+          "name": "Stephen King Universe, home",
+          "right": 248.109375,
+          "width": 106.2265625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 282,
+          "name": "Search the library",
+          "right": 326,
+          "width": 44
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 330,
+          "name": "Light theme",
+          "right": 374,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/",
+      "targetsPass": true,
+      "theme": "noir",
+      "width": 390
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 16,
+          "name": "Browse",
+          "right": 99.2890625,
+          "width": 83.2890625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 49.5,
+          "left": 141.8828125,
+          "name": "Stephen King Universe, home",
+          "right": 248.109375,
+          "width": 106.2265625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 282,
+          "name": "Search the library",
+          "right": 326,
+          "width": 44
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 330,
+          "name": "Light theme",
+          "right": 374,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/works",
+      "targetsPass": true,
+      "theme": "noir",
+      "width": 390
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 49.5,
+          "left": 19.5,
+          "name": "STEPHEN KINGM U L T I V E",
+          "right": 168.3203125,
+          "width": 148.8203125
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 19.5,
+          "name": "World map",
+          "right": 112.5546875,
+          "width": 93.0546875
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 150.6875,
+          "name": "Connections",
+          "right": 254.7265625,
+          "width": 104.0390625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 292.8515625,
+          "name": "Timeline",
+          "right": 370.5,
+          "width": 77.6484375
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 19.5,
+          "name": "Sources & certainty",
+          "right": 168.2265625,
+          "width": 148.7265625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 180.3203125,
+          "name": "Light theme",
+          "right": 224.3203125,
+          "width": 44
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 268.53125,
+          "name": "The library ↗",
+          "right": 370.5,
+          "width": 101.96875
+        }
+      ],
+      "overflow": false,
+      "path": "/multiverse/world/territories",
+      "targetsPass": true,
+      "theme": "noir",
+      "width": 390
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 16,
+          "name": "Browse",
+          "right": 90.53125,
+          "width": 74.53125
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 49.5,
+          "left": 271.8828125,
+          "name": "Stephen King Universe, home",
+          "right": 378.109375,
+          "width": 106.2265625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 542,
+          "name": "Search the library",
+          "right": 586,
+          "width": 44
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 590,
+          "name": "Light theme",
+          "right": 634,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/",
+      "targetsPass": true,
+      "theme": "noir",
+      "width": 650
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 16,
+          "name": "Browse",
+          "right": 90.53125,
+          "width": 74.53125
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 49.5,
+          "left": 271.8828125,
+          "name": "Stephen King Universe, home",
+          "right": 378.109375,
+          "width": 106.2265625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 542,
+          "name": "Search the library",
+          "right": 586,
+          "width": 44
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 590,
+          "name": "Light theme",
+          "right": 634,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/works",
+      "targetsPass": true,
+      "theme": "noir",
+      "width": 650
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 49.5,
+          "left": 32.5,
+          "name": "STEPHEN KINGM U L T I V E",
+          "right": 181.3203125,
+          "width": 148.8203125
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 32.5,
+          "name": "World map",
+          "right": 125.5546875,
+          "width": 93.0546875
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 179.3984375,
+          "name": "Connections",
+          "right": 283.4375,
+          "width": 104.0390625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 337.28125,
+          "name": "Timeline",
+          "right": 414.9296875,
+          "width": 77.6484375
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 468.7734375,
+          "name": "Sources & certainty",
+          "right": 617.5,
+          "width": 148.7265625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 193.3203125,
+          "name": "Light theme",
+          "right": 237.3203125,
+          "width": 44
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 515.53125,
+          "name": "The library ↗",
+          "right": 617.5,
+          "width": 101.96875
+        }
+      ],
+      "overflow": false,
+      "path": "/multiverse/world/territories",
+      "targetsPass": true,
+      "theme": "noir",
+      "width": 650
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 57.59375,
+          "name": "Browse",
+          "right": 154.8828125,
+          "width": 97.2890625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 51,
+          "left": 571.640625,
+          "name": "Stephen King Universe, home",
+          "right": 708.359375,
+          "width": 136.71875
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 1126.40625,
+          "name": "Search the library",
+          "right": 1170.40625,
+          "width": 44
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 1178.40625,
+          "name": "Light theme",
+          "right": 1222.40625,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/",
+      "targetsPass": true,
+      "theme": "noir",
+      "width": 1280
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 57.59375,
+          "name": "Browse",
+          "right": 154.8828125,
+          "width": 97.2890625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 51,
+          "left": 571.640625,
+          "name": "Stephen King Universe, home",
+          "right": 708.359375,
+          "width": 136.71875
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 1126.40625,
+          "name": "Search the library",
+          "right": 1170.40625,
+          "width": 44
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 1178.40625,
+          "name": "Light theme",
+          "right": 1222.40625,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/works",
+      "targetsPass": true,
+      "theme": "noir",
+      "width": 1280
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 52.5,
+          "left": 57.59375,
+          "name": "STEPHEN KINGM U L T I V E",
+          "right": 210.3125,
+          "width": 152.71875
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 349.8671875,
+          "name": "World map",
+          "right": 442.921875,
+          "width": 93.0546875
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 450.921875,
+          "name": "Connections",
+          "right": 554.9609375,
+          "width": 104.0390625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 562.9609375,
+          "name": "Timeline",
+          "right": 640.609375,
+          "width": 77.6484375
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 648.609375,
+          "name": "Sources & certainty",
+          "right": 797.3359375,
+          "width": 148.7265625
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 936.8828125,
+          "name": "Light theme",
+          "right": 980.8828125,
+          "width": 44
+        },
+        {
+          "bg": "rgba(13, 23, 32, 0.94)",
+          "color": "rgb(237, 243, 245)",
+          "height": 44,
+          "left": 1120.4375,
+          "name": "The library ↗",
+          "right": 1222.40625,
+          "width": 101.96875
+        }
+      ],
+      "overflow": false,
+      "path": "/multiverse/world/territories",
+      "targetsPass": true,
+      "theme": "noir",
+      "width": 1280
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 12,
+          "name": "Browse",
+          "right": 95.2890625,
+          "width": 83.2890625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 49.5,
+          "left": 106.8828125,
+          "name": "Stephen King Universe, home",
+          "right": 213.109375,
+          "width": 106.2265625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 216,
+          "name": "Search the library",
+          "right": 260,
+          "width": 44
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 264,
+          "name": "Light theme",
+          "right": 308,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/",
+      "targetsPass": true,
+      "theme": "ivory",
+      "width": 320
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 12,
+          "name": "Browse",
+          "right": 95.2890625,
+          "width": 83.2890625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 49.5,
+          "left": 106.8828125,
+          "name": "Stephen King Universe, home",
+          "right": 213.109375,
+          "width": 106.2265625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 216,
+          "name": "Search the library",
+          "right": 260,
+          "width": 44
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 264,
+          "name": "Light theme",
+          "right": 308,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/works",
+      "targetsPass": true,
+      "theme": "ivory",
+      "width": 320
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 49.5,
+          "left": 16,
+          "name": "STEPHEN KINGM U L T I V E",
+          "right": 164.8203125,
+          "width": 148.8203125
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 16,
+          "name": "World map",
+          "right": 109.0546875,
+          "width": 93.0546875
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 199.9609375,
+          "name": "Connections",
+          "right": 304,
+          "width": 104.0390625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 16,
+          "name": "Timeline",
+          "right": 93.6484375,
+          "width": 77.6484375
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 155.2734375,
+          "name": "Sources & certainty",
+          "right": 304,
+          "width": 148.7265625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 260,
+          "name": "Light theme",
+          "right": 304,
+          "width": 44
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 202.03125,
+          "name": "The library ↗",
+          "right": 304,
+          "width": 101.96875
+        }
+      ],
+      "overflow": false,
+      "path": "/multiverse/world/territories",
+      "targetsPass": true,
+      "theme": "ivory",
+      "width": 320
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 16,
+          "name": "Browse",
+          "right": 99.2890625,
+          "width": 83.2890625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 49.5,
+          "left": 141.8828125,
+          "name": "Stephen King Universe, home",
+          "right": 248.109375,
+          "width": 106.2265625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 282,
+          "name": "Search the library",
+          "right": 326,
+          "width": 44
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 330,
+          "name": "Light theme",
+          "right": 374,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/",
+      "targetsPass": true,
+      "theme": "ivory",
+      "width": 390
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 16,
+          "name": "Browse",
+          "right": 99.2890625,
+          "width": 83.2890625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 49.5,
+          "left": 141.8828125,
+          "name": "Stephen King Universe, home",
+          "right": 248.109375,
+          "width": 106.2265625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 282,
+          "name": "Search the library",
+          "right": 326,
+          "width": 44
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 330,
+          "name": "Light theme",
+          "right": 374,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/works",
+      "targetsPass": true,
+      "theme": "ivory",
+      "width": 390
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 49.5,
+          "left": 19.5,
+          "name": "STEPHEN KINGM U L T I V E",
+          "right": 168.3203125,
+          "width": 148.8203125
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 19.5,
+          "name": "World map",
+          "right": 112.5546875,
+          "width": 93.0546875
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 150.6875,
+          "name": "Connections",
+          "right": 254.7265625,
+          "width": 104.0390625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 292.8515625,
+          "name": "Timeline",
+          "right": 370.5,
+          "width": 77.6484375
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 19.5,
+          "name": "Sources & certainty",
+          "right": 168.2265625,
+          "width": 148.7265625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 180.3203125,
+          "name": "Light theme",
+          "right": 224.3203125,
+          "width": 44
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 268.53125,
+          "name": "The library ↗",
+          "right": 370.5,
+          "width": 101.96875
+        }
+      ],
+      "overflow": false,
+      "path": "/multiverse/world/territories",
+      "targetsPass": true,
+      "theme": "ivory",
+      "width": 390
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 16,
+          "name": "Browse",
+          "right": 90.53125,
+          "width": 74.53125
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 49.5,
+          "left": 271.8828125,
+          "name": "Stephen King Universe, home",
+          "right": 378.109375,
+          "width": 106.2265625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 542,
+          "name": "Search the library",
+          "right": 586,
+          "width": 44
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 590,
+          "name": "Light theme",
+          "right": 634,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/",
+      "targetsPass": true,
+      "theme": "ivory",
+      "width": 650
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 16,
+          "name": "Browse",
+          "right": 90.53125,
+          "width": 74.53125
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 49.5,
+          "left": 271.8828125,
+          "name": "Stephen King Universe, home",
+          "right": 378.109375,
+          "width": 106.2265625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 542,
+          "name": "Search the library",
+          "right": 586,
+          "width": 44
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 590,
+          "name": "Light theme",
+          "right": 634,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/works",
+      "targetsPass": true,
+      "theme": "ivory",
+      "width": 650
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 49.5,
+          "left": 32.5,
+          "name": "STEPHEN KINGM U L T I V E",
+          "right": 181.3203125,
+          "width": 148.8203125
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 32.5,
+          "name": "World map",
+          "right": 125.5546875,
+          "width": 93.0546875
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 179.3984375,
+          "name": "Connections",
+          "right": 283.4375,
+          "width": 104.0390625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 337.28125,
+          "name": "Timeline",
+          "right": 414.9296875,
+          "width": 77.6484375
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 468.7734375,
+          "name": "Sources & certainty",
+          "right": 617.5,
+          "width": 148.7265625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 193.3203125,
+          "name": "Light theme",
+          "right": 237.3203125,
+          "width": 44
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 515.53125,
+          "name": "The library ↗",
+          "right": 617.5,
+          "width": 101.96875
+        }
+      ],
+      "overflow": false,
+      "path": "/multiverse/world/territories",
+      "targetsPass": true,
+      "theme": "ivory",
+      "width": 650
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 57.59375,
+          "name": "Browse",
+          "right": 154.8828125,
+          "width": 97.2890625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 51,
+          "left": 571.640625,
+          "name": "Stephen King Universe, home",
+          "right": 708.359375,
+          "width": 136.71875
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 1126.40625,
+          "name": "Search the library",
+          "right": 1170.40625,
+          "width": 44
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 1178.40625,
+          "name": "Light theme",
+          "right": 1222.40625,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/",
+      "targetsPass": true,
+      "theme": "ivory",
+      "width": 1280
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 57.59375,
+          "name": "Browse",
+          "right": 154.8828125,
+          "width": 97.2890625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 51,
+          "left": 571.640625,
+          "name": "Stephen King Universe, home",
+          "right": 708.359375,
+          "width": 136.71875
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 1126.40625,
+          "name": "Search the library",
+          "right": 1170.40625,
+          "width": 44
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 1178.40625,
+          "name": "Light theme",
+          "right": 1222.40625,
+          "width": 44
+        }
+      ],
+      "overflow": false,
+      "path": "/works",
+      "targetsPass": true,
+      "theme": "ivory",
+      "width": 1280
+    },
+    {
+      "controls": [
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 52.5,
+          "left": 57.59375,
+          "name": "STEPHEN KINGM U L T I V E",
+          "right": 210.3125,
+          "width": 152.71875
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 349.8671875,
+          "name": "World map",
+          "right": 442.921875,
+          "width": 93.0546875
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 450.921875,
+          "name": "Connections",
+          "right": 554.9609375,
+          "width": 104.0390625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 562.9609375,
+          "name": "Timeline",
+          "right": 640.609375,
+          "width": 77.6484375
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 648.609375,
+          "name": "Sources & certainty",
+          "right": 797.3359375,
+          "width": 148.7265625
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 936.8828125,
+          "name": "Light theme",
+          "right": 980.8828125,
+          "width": 44
+        },
+        {
+          "bg": "rgba(255, 250, 240, 0.94)",
+          "color": "rgb(48, 38, 30)",
+          "height": 44,
+          "left": 1120.4375,
+          "name": "The library ↗",
+          "right": 1222.40625,
+          "width": 101.96875
+        }
+      ],
+      "overflow": false,
+      "path": "/multiverse/world/territories",
+      "targetsPass": true,
+      "theme": "ivory",
+      "width": 1280
+    }
+  ],
+  "keyboard": [
+    {
+      "case": "20 forward Tab presses",
+      "pass": true
+    },
+    {
+      "case": "20 reverse Tab presses",
+      "pass": true
+    },
+    {
+      "case": "Escape and restore",
+      "closed": true,
+      "focus": "☰Browse",
+      "unlocked": true
+    },
+    {
+      "case": "Empty search result",
+      "overflow": false,
+      "results": 0,
+      "status": "0 results"
+    },
+    {
+      "case": "Escape from populated search",
+      "closed": true,
+      "focus": "Search the library",
+      "unlocked": true
+    },
+    {
+      "case": "Skip navigation",
+      "focus": "primary-content",
+      "hash": "#primary-content",
+      "targetExists": true
+    },
+    {
+      "case": "Atlas skip link",
+      "focus": "mv-content"
+    },
+    {
+      "case": "Search result",
+      "first": "/works/misery",
+      "status": "2 results"
+    },
+    {
+      "case": "Keyboard result navigation",
+      "dialogClosed": true,
+      "path": "/works/misery",
+      "unlocked": true
+    }
+  ],
+  "mobileFocus": [
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    },
+    {
+      "inside": true,
+      "visible": true
+    }
+  ],
+  "themeToggle": {
+    "before": {
+      "name": "Light theme",
+      "pressed": "true"
+    },
+    "after": {
+      "name": "Light theme",
+      "pressed": "false",
+      "theme": "noir"
+    }
+  },
+  "contrastWorstCase": {
+    "noir": 13.88,
+    "ivory": 12.43
+  },
+  "limits": [
+    "No VoiceOver or NVDA user test",
+    "Actual browser zoom and text-only resizing unverified; 320 CSS-pixel reflow checked",
+    "Forced colors checked in source only"
+  ]
+}

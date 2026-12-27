@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-17",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:wilfred-james",
+        "kind": "character",
+        "label": "Wilfred James",
+        "slug": "wilfred-james"
+      },
+      {
+        "id": "character:arlette-james",
+        "kind": "character",
+        "label": "Arlette James",
+        "slug": "arlette-james"
+      },
+      {
+        "id": "character:henry-james-1922",
+        "kind": "character",
+        "label": "Henry James (1922)",
+        "slug": "henry-james-1922"
+      },
+      {
+        "id": "character:shannon-cotterie",
+        "kind": "character",
+        "label": "Shannon Cotterie",
+        "slug": "shannon-cotterie"
+      },
+      {
+        "id": "character:harlan-cotterie",
+        "kind": "character",
+        "label": "Harlan Cotterie",
+        "slug": "harlan-cotterie"
+      },
+      {
+        "id": "character:tess-big-driver",
+        "kind": "character",
+        "label": "Tess (Big Driver)",
+        "slug": "tess-big-driver"
+      },
+      {
+        "id": "character:ramona-norville",
+        "kind": "character",
+        "label": "Ramona Norville",
+        "slug": "ramona-norville"
+      },
+      {
+        "id": "character:betsy-big-driver",
+        "kind": "character",
+        "label": "Betsy (Big Driver)",
+        "slug": "betsy-big-driver"
+      },
+      {
+        "id": "character:big-driver",
+        "kind": "character",
+        "label": "Big Driver",
+        "slug": "big-driver"
+      },
+      {
+        "id": "character:little-driver",
+        "kind": "character",
+        "label": "Little Driver",
+        "slug": "little-driver"
+      },
+      {
+        "id": "character:streeter-fair-extension",
+        "kind": "character",
+        "label": "Streeter (Fair Extension)",
+        "slug": "streeter-fair-extension"
+      },
+      {
+        "id": "character:george-elvid",
+        "kind": "character",
+        "label": "George Elvid",
+        "slug": "george-elvid"
+      },
+      {
+        "id": "character:tom-goodhugh",
+        "kind": "character",
+        "label": "Tom Goodhugh",
+        "slug": "tom-goodhugh"
+      },
+      {
+        "id": "character:darcy-anderson",
+        "kind": "character",
+        "label": "Darcy Anderson",
+        "slug": "darcy-anderson"
+      },
+      {
+        "id": "character:bob-anderson",
+        "kind": "character",
+        "label": "Bob Anderson",
+        "slug": "bob-anderson"
+      },
+      {
+        "id": "character:holt-ramsey",
+        "kind": "character",
+        "label": "Holt Ramsey",
+        "slug": "holt-ramsey"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:wilfred-james",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:arlette-james",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:henry-james-1922",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:shannon-cotterie",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:harlan-cotterie",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tess-big-driver",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ramona-norville",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:betsy-big-driver",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:big-driver",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:little-driver",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:streeter-fair-extension",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-elvid",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:tom-goodhugh",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:darcy-anderson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bob-anderson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:holt-ramsey",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast37:1922:wilfred-james",
+        "subject_id": "character:wilfred-james",
+        "predicate": "appearance",
+        "object_id": "work:short-story:1922",
+        "context_work_id": "work:short-story:1922",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast37:1922:arlette-james",
+        "subject_id": "character:arlette-james",
+        "predicate": "appearance",
+        "object_id": "work:short-story:1922",
+        "context_work_id": "work:short-story:1922",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast37:1922:henry-james-1922",
+        "subject_id": "character:henry-james-1922",
+        "predicate": "appearance",
+        "object_id": "work:short-story:1922",
+        "context_work_id": "work:short-story:1922",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast37:1922:shannon-cotterie",
+        "subject_id": "character:shannon-cotterie",
+        "predicate": "appearance",
+        "object_id": "work:short-story:1922",
+        "context_work_id": "work:short-story:1922",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast37:1922:harlan-cotterie",
+        "subject_id": "character:harlan-cotterie",
+        "predicate": "appearance",
+        "object_id": "work:short-story:1922",
+        "context_work_id": "work:short-story:1922",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast37:big-driver:tess-big-driver",
+        "subject_id": "character:tess-big-driver",
+        "predicate": "appearance",
+        "object_id": "work:short-story:big-driver",
+        "context_work_id": "work:short-story:big-driver",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast37:big-driver:ramona-norville",
+        "subject_id": "character:ramona-norville",
+        "predicate": "appearance",
+        "object_id": "work:short-story:big-driver",
+        "context_work_id": "work:short-story:big-driver",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast37:big-driver:betsy-big-driver",
+        "subject_id": "character:betsy-big-driver",
+        "predicate": "appearance",
+        "object_id": "work:short-story:big-driver",
+        "context_work_id": "work:short-story:big-driver",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast37:big-driver:big-driver",
+        "subject_id": "character:big-driver",
+        "predicate": "appearance",
+        "object_id": "work:short-story:big-driver",
+        "context_work_id": "work:short-story:big-driver",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast37:big-driver:little-driver",
+        "subject_id": "character:little-driver",
+        "predicate": "appearance",
+        "object_id": "work:short-story:big-driver",
+        "context_work_id": "work:short-story:big-driver",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast37:fair-extension:streeter-fair-extension",
+        "subject_id": "character:streeter-fair-extension",
+        "predicate": "appearance",
+        "object_id": "work:short-story:fair-extension",
+        "context_work_id": "work:short-story:fair-extension",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast37:fair-extension:george-elvid",
+        "subject_id": "character:george-elvid",
+        "predicate": "appearance",
+        "object_id": "work:short-story:fair-extension",
+        "context_work_id": "work:short-story:fair-extension",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast37:fair-extension:tom-goodhugh",
+        "subject_id": "character:tom-goodhugh",
+        "predicate": "appearance",
+        "object_id": "work:short-story:fair-extension",
+        "context_work_id": "work:short-story:fair-extension",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast37:a-good-marriage:darcy-anderson",
+        "subject_id": "character:darcy-anderson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:a-good-marriage",
+        "context_work_id": "work:short-story:a-good-marriage",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast37:a-good-marriage:bob-anderson",
+        "subject_id": "character:bob-anderson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:a-good-marriage",
+        "context_work_id": "work:short-story:a-good-marriage",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast37:a-good-marriage:holt-ramsey",
+        "subject_id": "character:holt-ramsey",
+        "predicate": "appearance",
+        "object_id": "work:short-story:a-good-marriage",
+        "context_work_id": "work:short-story:a-good-marriage",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast37:1922:wilfred-james",
+        "source_id": "source:cast37:full-dark-publisher",
+        "locator": "Excerpt opening: Wilfred Leland James",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast37:1922:arlette-james",
+        "source_id": "source:cast37:full-dark-publisher",
+        "locator": "Excerpt opening: Arlette Christina Winters James",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast37:1922:henry-james-1922",
+        "source_id": "source:cast37:full-dark-publisher",
+        "locator": "Excerpt opening: Henry Freeman James",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast37:1922:shannon-cotterie",
+        "source_id": "source:cast37:full-dark-publisher",
+        "locator": "Excerpt: Shannon Cotterie",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast37:1922:harlan-cotterie",
+        "source_id": "source:cast37:full-dark-publisher",
+        "locator": "Excerpt: Harlan Cotterie, nearest neighbor",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast37:big-driver:tess-big-driver",
+        "source_id": "source:short:8f3e714cde220064d60b8cf8",
+        "locator": "Synopsis: Tess",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast37:big-driver:ramona-norville",
+        "source_id": "source:cast37:big-driver",
+        "locator": "Literary synopsis: Ramona Norville",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast37:big-driver:betsy-big-driver",
+        "source_id": "source:cast37:big-driver",
+        "locator": "Literary synopsis: Betsy",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast37:big-driver:big-driver",
+        "source_id": "source:cast37:big-driver",
+        "locator": "Literary synopsis: Big Driver",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast37:big-driver:little-driver",
+        "source_id": "source:cast37:big-driver",
+        "locator": "Literary synopsis: Little Driver",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast37:fair-extension:streeter-fair-extension",
+        "source_id": "source:short:14809439925372d1b80c3846",
+        "locator": "Synopsis: Streeter; given name withheld because official Harry conflicts with secondary Dave",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast37:fair-extension:george-elvid",
+        "source_id": "source:cast37:fair-extension",
+        "locator": "Literary synopsis: George Elvid",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast37:fair-extension:tom-goodhugh",
+        "source_id": "source:cast37:fair-extension",
+        "locator": "Literary synopsis: Tom Goodhugh",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast37:a-good-marriage:darcy-anderson",
+        "source_id": "source:short:14a75d61054432e7d86fb0a2",
+        "locator": "Synopsis: Darcy Anderson",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast37:a-good-marriage:bob-anderson",
+        "source_id": "source:cast37:good-marriage",
+        "locator": "Literary plot and Background: Bob Anderson",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast37:a-good-marriage:holt-ramsey",
+        "source_id": "source:cast37:good-marriage",
+        "locator": "Literary plot: retired detective Holt Ramsey",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast37:1922:wilfred-james",
+        "character_id": "character:wilfred-james",
+        "work_id": "work:short-story:1922",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast37:1922:arlette-james",
+        "character_id": "character:arlette-james",
+        "work_id": "work:short-story:1922",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast37:1922:henry-james-1922",
+        "character_id": "character:henry-james-1922",
+        "work_id": "work:short-story:1922",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast37:1922:shannon-cotterie",
+        "character_id": "character:shannon-cotterie",
+        "work_id": "work:short-story:1922",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast37:1922:harlan-cotterie",
+        "character_id": "character:harlan-cotterie",
+        "work_id": "work:short-story:1922",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast37:big-driver:tess-big-driver",
+        "character_id": "character:tess-big-driver",
+        "work_id": "work:short-story:big-driver",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast37:big-driver:ramona-norville",
+        "character_id": "character:ramona-norville",
+        "work_id": "work:short-story:big-driver",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast37:big-driver:betsy-big-driver",
+        "character_id": "character:betsy-big-driver",
+        "work_id": "work:short-story:big-driver",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast37:big-driver:big-driver",
+        "character_id": "character:big-driver",
+        "work_id": "work:short-story:big-driver",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast37:big-driver:little-driver",
+        "character_id": "character:little-driver",
+        "work_id": "work:short-story:big-driver",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast37:fair-extension:streeter-fair-extension",
+        "character_id": "character:streeter-fair-extension",
+        "work_id": "work:short-story:fair-extension",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast37:fair-extension:george-elvid",
+        "character_id": "character:george-elvid",
+        "work_id": "work:short-story:fair-extension",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast37:fair-extension:tom-goodhugh",
+        "character_id": "character:tom-goodhugh",
+        "work_id": "work:short-story:fair-extension",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast37:a-good-marriage:darcy-anderson",
+        "character_id": "character:darcy-anderson",
+        "work_id": "work:short-story:a-good-marriage",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast37:a-good-marriage:bob-anderson",
+        "character_id": "character:bob-anderson",
+        "work_id": "work:short-story:a-good-marriage",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast37:a-good-marriage:holt-ramsey",
+        "character_id": "character:holt-ramsey",
+        "work_id": "work:short-story:a-good-marriage",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. No screen names, physical traits, identities behind nicknames, or outcomes imported. Streeter’s conflicting given names are withheld pending edition review. Real inspirations are not cast members.",
+        "reviewed_on": "2026-11-17"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast37:full-dark-publisher",
+        "url": "https://www.simonandschuster.com/books/Full-Dark-No-Stars/Stephen-King/9781501197949",
+        "title": "Simon & Schuster — Full Dark, No Stars, authorized 1922 excerpt",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast37:big-driver",
+        "url": "https://en.wikipedia.org/wiki/Big_Driver",
+        "title": "Wikipedia — Big Driver, literary synopsis",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast37:fair-extension",
+        "url": "https://en.wikipedia.org/wiki/Fair_Extension",
+        "title": "Wikipedia — Fair Extension, literary synopsis",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast37:good-marriage",
+        "url": "https://en.wikipedia.org/wiki/A_Good_Marriage",
+        "title": "Wikipedia — A Good Marriage, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ],
+    "research_task": [
+      {
+        "id": "research:cast37:streeter-given-name",
+        "entity_id": "character:streeter-fair-extension",
+        "source_id": "source:short:14809439925372d1b80c3846",
+        "reason": "character-name-conflict",
+        "detail": "Official synopsis names Harry Streeter; the literary secondary synopsis names Dave Streeter. Display retains Streeter only until a published edition is checked. Do not merge with other Streeters or create two people."
+      }
+    ]
+  }
+}

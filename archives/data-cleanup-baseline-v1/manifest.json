@@ -1,0 +1,190 @@
+{
+  "createdAt": "2026-11-13T20:49:58.298898+00:00",
+  "purpose": "Immutable pre-cleanup source snapshot. Source records and code-derived content are preserved for migration comparison and recovery.",
+  "files": [
+    {
+      "path": "data/stand-cast.json",
+      "bytes": 49936,
+      "sha256": "558db2f4d15555aceb6f7295ebc613578fd1e1c9f4b7fc6cc5d902942b0eb3c8"
+    },
+    {
+      "path": "data/it-cast.json",
+      "bytes": 15890,
+      "sha256": "81b858c6baf5a8e7466e7a02a6e72f34939cf2f28156808370c89229321dc4e5"
+    },
+    {
+      "path": "data/sources.json",
+      "bytes": 3053,
+      "sha256": "de943c0ce189fc0bac6e45683258e5607e8960616f9d811c3e698d45baea4212"
+    },
+    {
+      "path": "data/character-art-batch-02-audit.json",
+      "bytes": 7081,
+      "sha256": "26c3574b1cdac47ac2b2a6874ec99cfcfb3df1b35165619350b78699e7310e3e"
+    },
+    {
+      "path": "data/descriptions.json",
+      "bytes": 18372,
+      "sha256": "fbf364a7b6687414d8aa4b2e3687c96c80dcd38a3cdb4aa44c50e66ab8036160"
+    },
+    {
+      "path": "data/character-portrait-audit.json",
+      "bytes": 13996,
+      "sha256": "249d580a813f1f394b12419992bea0275c2c688ad06d5d2a5cb8181a9fbca0fb"
+    },
+    {
+      "path": "data/adaptations.json",
+      "bytes": 71218,
+      "sha256": "3338b9f0c566415d3cc7c40f203d027fa9c2728d37c18b1d2b13077308de726d"
+    },
+    {
+      "path": "data/work-id-aliases.json",
+      "bytes": 219,
+      "sha256": "e31def2b5de067f203a750d111f62d58c910a7ddb14eb43d2ab60fac29f10d65"
+    },
+    {
+      "path": "data/character-names.json",
+      "bytes": 41308,
+      "sha256": "fd8e88eddf8f1f13f2e865d08d82921c44af84fb41f17d8f5a103e1da44f9bd1"
+    },
+    {
+      "path": "data/character-appearances.json",
+      "bytes": 69352,
+      "sha256": "451f7f6a729e2fc23455ef7a4f0da23348ac9632d4e6c949f27d91aac5900981"
+    },
+    {
+      "path": "data/characters.json",
+      "bytes": 156913,
+      "sha256": "8b395728d58d7c470d27233388f8a0c1d990677729aa87bf6e24056d90895ed2"
+    },
+    {
+      "path": "data/screen-details.json",
+      "bytes": 274302,
+      "sha256": "655b5169a28f9bdfde547369034febe387cfa67c326b6c9ee6ca3fba2002a7b8"
+    },
+    {
+      "path": "data/book-editorial.json",
+      "bytes": 163219,
+      "sha256": "fce2adb0ec09e37988faf35a82f0dc0345a601ac14c391e82767ccd20b12e99f"
+    },
+    {
+      "path": "data/editions.json",
+      "bytes": 90748,
+      "sha256": "16ecb0cf776eef3fbe7acf81a1f43542f8257a3005c6ad051abaf15454ec07a8"
+    },
+    {
+      "path": "data/character-portrait-prompts.json",
+      "bytes": 6486,
+      "sha256": "ca2a4295c101906730c69197e6f1ecfbacfde0aa12a352b78dcf786978a2f774"
+    },
+    {
+      "path": "data/works.json",
+      "bytes": 357813,
+      "sha256": "ba3058a240205804f766833d478d9d56517ef4a5317a07b1b75ed25250fcf393"
+    },
+    {
+      "path": "data/character-community-research.json",
+      "bytes": 233555,
+      "sha256": "dc1036d544eb96f045f15a780b25051b3dc5676dfbdf36578c47be54d62d0db7"
+    },
+    {
+      "path": "data/character-art-batch-02-prompts.json",
+      "bytes": 15683,
+      "sha256": "981ea8e481629d3d23db48e6f959e82cad922083129b64e87a9d4748f007a952",
+      "originalSha256": "3dbbaffd66d141f7dc52529e5d7a3e6ea93c2b4fcd7fc71becf5885674cfff6b",
+      "redaction": "Local image source directories removed for publication"
+    },
+    {
+      "path": "data/character-claims.json",
+      "bytes": 206835,
+      "sha256": "d0762ba7cb150f55e2b4fe95d5cd57e66a935e0e9badbad450fd0196512c8270"
+    },
+    {
+      "path": "data/character-visual-research.json",
+      "bytes": 87859,
+      "sha256": "4c0bb7dab7f0c9fec417668f2089400faef1757e84593b289f8496dd7a1f6d21"
+    },
+    {
+      "path": "data/hero-image-audit.json",
+      "bytes": 10407,
+      "sha256": "6dc4b176935fa794300b9741f8b296ab078176c6083ec3089ff4f86549026ce1"
+    },
+    {
+      "path": "data/character-roles.json",
+      "bytes": 42498,
+      "sha256": "6ae053a4ed786c052d5967745ef5212ccff0ea2a8efa2fd4f6a0ff35cc5e8912"
+    },
+    {
+      "path": "data/hero-prompts.json",
+      "bytes": 9922,
+      "sha256": "58e9d97f38a9c599f09bce5580085e26cf707e3da60a9091c2a874e3264b7558"
+    },
+    {
+      "path": "data/institute-cast.json",
+      "bytes": 10464,
+      "sha256": "b9e39bdbacb21c107eb94700a137885e1eabafed1e0e23d51eb6b75178bd4bcb"
+    },
+    {
+      "path": "data/collection-membership.json",
+      "bytes": 20258,
+      "sha256": "84290acd3a4acad04f045da455b9ff62c7f322dd9d765cef8f57506a3870b7d4"
+    },
+    {
+      "path": "data/manifest.json",
+      "bytes": 865,
+      "sha256": "d025b7da9d7d2aacb62fedfa1c93761ee18f14818a2c659f822997a88622917c"
+    },
+    {
+      "path": "data/awards.json",
+      "bytes": 2501,
+      "sha256": "a65761d6e0973bb9be8c8fa7a0d4e6f9277e47f78371bd37e38dc25223e7b073"
+    },
+    {
+      "path": "data/character-art-batch-01-prompts.json",
+      "bytes": 6502,
+      "sha256": "107b7ab1bfe5fe81b0eee354e4631b8d3ed449d6e250c193c06da62336e38b75",
+      "originalSha256": "3dd547d99360741faa3205fce94e5e72647cb96ad8eac356cd097c5266a96354",
+      "redaction": "Local image source directories removed for publication"
+    },
+    {
+      "path": "data/antagonist-status.json",
+      "bytes": 68514,
+      "sha256": "825492e597af58c84e765470ab206eea5f7f6054487137fcac0619056ab3b245"
+    },
+    {
+      "path": "data/catalogue-coverage.json",
+      "bytes": 38991,
+      "sha256": "42bdfcfd68a3724726bbbf1062814463ca3dd4d4f5c1acfec6fc8786f53875b9"
+    },
+    {
+      "path": "data/research-index.json",
+      "bytes": 327028,
+      "sha256": "4c33f5144c13e2a18cf3f2498122b9e5256364cac9219768c5554c4b5c0d51b8"
+    },
+    {
+      "path": "data/character-art-batch-01-audit.json",
+      "bytes": 3616,
+      "sha256": "f0518425c5f0eb75e5d6fccc5dc0ff40a240b4720bd368ea1c9778c1ac26f0c6"
+    },
+    {
+      "path": "lib/data.ts",
+      "bytes": 12511,
+      "sha256": "056ac6be2163a9b8cf3f18d5145f759388ec3170b804cf68ce7c42ca56919e9a"
+    },
+    {
+      "path": "lib/places.ts",
+      "bytes": 9882,
+      "sha256": "d8afc1088e0e170fd72a7ae744d772b84e70fdfa63de40480b74d595e0d90ced"
+    },
+    {
+      "path": "lib/text-dossiers.ts",
+      "bytes": 8810,
+      "sha256": "dfc0b759f87401577af4c7c627830d462e7f8134d698bbe16007e5c6dfca9aee"
+    },
+    {
+      "path": "lib/book-editorial.ts",
+      "bytes": 1024,
+      "sha256": "238ff6c41ae4cb66a95cc364bc79283cc11004e8e6c42ff628aa784bb03b558d"
+    }
+  ]
+}

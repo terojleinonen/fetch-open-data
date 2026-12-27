@@ -1,0 +1,3707 @@
+{
+  "scope": "Reviewed novels, collections and selected individual stories. First English-language prose publication is identified by medium: book, collection, anthology, periodical or e-book. Later collected and revised versions remain separate. Other short-story appearances, translations, edition specifications, ISBNs and pagination remain outside scope unless explicitly reviewed.",
+  "reviewedOn": "2026-11-07",
+  "records": {
+    "entity:474dad31704eff3b96a725b5": {
+      "title": "11/22/63",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2011,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/11-22-63.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "A doorway into 1958 gives teacher Jake Epping an opportunity to prevent President Kennedy's assassination. Living in the past brings relationships and obligations that complicate a mission whose consequences reach far beyond one day in Dallas.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/11-22-63.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:eac7b5ca7c3d38aa1f4e572b": {
+      "title": "Bag of Bones",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1998,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/bag-of-bones.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "After losing his wife, novelist Mike Noonan retreats to their lakeside home in Maine. A dispute over a young child's future draws him into local hostility, while disturbances in the house suggest that grief is only part of what has followed him there.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/bag-of-bones.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:ec8ae25cb37297ebaa18a98b": {
+      "title": "Billy Summers",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2021,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/billy-summers.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Billy Summers earns his living as an assassin, choosing targets he believes deserve to die. Hoping to retire, he accepts another assignment, but the arrangements raise questions about whether he can trust the people paying him.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "Simon & Schuster — publisher introduction",
+            "url": "https://www.simonandschuster.com/books/Billy-Summers/Stephen-King/9781982173616",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:dfc74cf2cce61063f95cd262": {
+      "title": "Black House",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2001,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/black-house.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "A series of child murders disrupts Jack Sawyer's retirement from police work in Wisconsin. Investigating means confronting memories of a childhood journey into another world, memories he has spent much of his adult life avoiding.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/black-house.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:bb985166e62749c9183d907b": {
+      "title": "Blaze",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2007,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/blaze.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Clayton Blaisdell Jr. attempts a kidnapping shaped by the plans of his dead criminal partner. As he cares for the baby he has taken, memories of his own childhood complicate a scheme he is poorly equipped to control.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/blaze.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:ff4a17faeb9e2ea7202ee802": {
+      "title": "Carrie",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1974,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/carrie.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "School offers Carrie White little refuge from the harsh religious discipline she faces at home. As her classmates' cruelty intensifies, she discovers an ability to move objects without touching them, introducing a dangerous new force into an already isolated life.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/carrie.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:f0f6cd515c7afd43e39f419c": {
+      "title": "Cell",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2006,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/cell.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "A mysterious event turns people using mobile phones into violent attackers. Stranded in Boston, artist Clay Riddell joins other survivors and sets out toward Maine, hoping to discover what has happened to his family.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/cell.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:6734f2aa1ec9d51c1cf693c7": {
+      "title": "Christine",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1983,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/christine.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Restoring an old Plymouth gives teenager Arnie Cunningham a new confidence and an increasingly consuming obsession. His friends begin to suspect that the changes in Arnie and the threats surrounding them originate with the car itself.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/christine.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:26aba612488889cc99914659": {
+      "title": "Cujo",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1981,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/cujo.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "A visit to a remote garage leaves Donna Trenton and her son Tad trapped in their failing car. Outside waits a rabid dog; inside, the summer heat makes the wait for help increasingly dangerous.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/cujo.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:4fa5338eac3c8eb485c84041": {
+      "title": "Cycle of the Werewolf",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1983,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "The official work page explicitly identifies a 1983 Land of Enchantment book publication; its 1985 release heading describes the later Signet edition.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/cycle-of-the-werewolf.html",
+            "supports": "publication-year"
+          },
+          {
+            "name": "StephenKing.com — first-edition guide",
+            "url": "https://stephenking.com/other/identifying_first_editions.pdf",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Violent deaths follow the passing months in Tarker's Mills, where a werewolf is hunting the residents. Young Marty Coslaw begins to see a pattern that the town's adults have yet to understand.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/cycle-of-the-werewolf.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:996f7ea1497bb6c495a15456": {
+      "title": "Desperation",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1996,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/desperation.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Travelers crossing Nevada find themselves detained in an isolated mining town by a terrifying police officer. As the strangers try to understand their captivity, evidence of a much older danger emerges around them.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/desperation.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:3748c07e9fd6e70d855e7047": {
+      "title": "Doctor Sleep",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2013,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/doctor-sleep.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Dan Torrance has reached adulthood carrying the effects of his childhood at the Overlook Hotel. While rebuilding his life, he encounters a girl with powerful psychic gifts whose abilities have attracted a group of dangerous travelers.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/doctor-sleep.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:67f6cbfc9d32f0b89532297f": {
+      "title": "Dolores Claiborne",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1992,
+        "precision": "year",
+        "status": "review-needed",
+        "scope": "First English-language book publication",
+        "note": "1992 is retained provisionally. The official work page and first-edition guide give 1993, while contemporary release information gives 1992. A printed edition year and an actual release year can differ; this discrepancy has not been conclusively reconciled.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/dolores-claiborne.html",
+            "supports": "publication-year"
+          },
+          {
+            "name": "Kirkus — contemporary release record (1992)",
+            "url": "https://www.kirkusreviews.com/book-reviews/stephen-king/dolores-claiborne/",
+            "supports": "conflicting-publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Questioned about her employer's death, Maine housekeeper Dolores Claiborne tells her own account of their relationship. Her story reaches back through years of work and family violence to another death that still demands an explanation.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/dolores-claiborne.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:3e6fdce4a0d66357a04096d8": {
+      "title": "Dreamcatcher",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2001,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/dreamcatcher.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Four friends gather for a hunting trip in Maine, bringing with them a bond formed during childhood. A stranger's arrival at their camp draws them into a crisis involving an unfamiliar organism and a military response.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/dreamcatcher.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:14a52b9bfb178a8f2532b472": {
+      "title": "Duma Key",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2008,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/duma-key.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Following a devastating accident and the end of his marriage, Edgar Freemantle moves to the Florida coast. Painting becomes central to his recovery, but his new work seems to possess effects that extend beyond the canvas.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/duma-key.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:04924cd6b0868f3247e33dd2": {
+      "title": "End of Watch",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2016,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/end-of-watch.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Bill Hodges and Holly Gibney investigate deaths that suggest an old case may not be finished. Their inquiries lead back toward the Mercedes killer and a threat that challenges the explanations they once trusted.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/end-of-watch.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:2aab2e47cf8f43bac037bb51": {
+      "title": "Finders Keepers",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2015,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/finders-keepers.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Pete Saubers discovers money and unpublished manuscripts hidden years earlier by an imprisoned admirer of their author. When the man responsible returns to claim them, Pete's discovery becomes a danger that draws Bill Hodges into the case.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/finders-keepers.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:fd575488b8a3cab3a867de08": {
+      "title": "Firestarter",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1980,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/firestarter.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Charlie McGee can start fires with her mind, a legacy of the government experiment in which her parents participated. Her father tries to keep her safe as the organization behind the experiment pursues them.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/firestarter.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:82665f19c44e3a426305b0a7": {
+      "title": "From a Buick 8",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2002,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/from-a-buick-8.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "After his father's death, Ned Wilcox spends time with the Pennsylvania state troopers who knew him. Their stories introduce him to a strange car kept at the station, and to the unexplained events associated with it.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/from-a-buick-8.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:e9ac75ead8ed1fbd3b578d30": {
+      "title": "Gerald's Game",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1992,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/geralds-game.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "A secluded getaway becomes a struggle for survival when Jessie Burlingame's husband dies while she is handcuffed to a bed. Unable to summon help, she must contend with physical danger and memories she has long tried to suppress.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/geralds-game.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:8f9180b5d314e6c8ea96ec15": {
+      "title": "Insomnia",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1994,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/insomnia.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Widower Ralph Roberts finds himself sleeping less and noticing things other people cannot see in Derry. With Lois Chasse, he begins to investigate visions that suggest their ordinary lives have become entangled in a larger struggle.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/insomnia.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:d4ad48e35f3cd14d4b64f643": {
+      "title": "It",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1986,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/it.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "A new wave of deaths brings childhood friends back to Derry to confront a danger they first encountered years earlier. Their adult investigation unfolds alongside the story of the summer when they learned what was preying on the town's children.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/it.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:d966fcd3523247e798dfff44": {
+      "title": "Joyland",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2013,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/joyland.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Devin Jones takes a summer job at an amusement park while recovering from a failed romance. Stories of a murder connected to one of the rides draw him toward an investigation, even as new friendships begin to change his life.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/joyland.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:c0b9a12ebe0446a0468032d5": {
+      "title": "Later",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2021,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/later.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Jamie Conklin grows up with an unusual ability that his mother wants him to conceal. When a police detective involves him in a dangerous investigation, he discovers that knowledge unavailable to other people can carry a considerable personal cost.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/later.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:96233227dee9da01e2b8a534": {
+      "title": "Lisey's Story",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2006,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/liseys-story.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Two years after her novelist husband's death, Lisey Landon begins sorting through his papers. A threatening demand for the unpublished material forces her to revisit troubling memories of their marriage and the secrets Scott left behind.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/liseys-story.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:eeca473c4868f6207fdd1c97": {
+      "title": "Misery",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1987,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/misery.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Writer Paul Sheldon survives a car accident only to become dependent on the woman who rescues him. Annie Wilkes's devotion to his fictional heroine turns his recovery into captivity, with a new manuscript becoming the condition of his survival.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/misery.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:a4dc69348f5e0a93561e038e": {
+      "title": "Mr. Mercedes",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2014,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/mr-mercedes.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "A driver attacks a crowd waiting at a job fair and escapes in the ensuing chaos. The search for the person responsible becomes a contest in which understanding the killer matters as much as identifying him.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/mr-mercedes.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:ca3c2a40dcb7956f8702e494": {
+      "title": "Needful Things",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1991,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/needful-things.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "A new shop in Castle Rock offers residents objects they intensely desire, at prices that include favors for its proprietor. As those favors set neighbors against one another, Sheriff Alan Pangborn begins questioning what the shopkeeper really wants.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/needful-things.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:0dffd3a90a4bdbffa5633a46": {
+      "title": "Pet Sematary",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1983,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/pet-sematary.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Louis Creed and his family move to a Maine home near a busy road and a children's pet cemetery. A neighbor introduces Louis to another burial place nearby, bringing the family's experience of loss into unsettling territory.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/pet-sematary.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:d0bec9aaa8c85d8e7cb04b0a": {
+      "title": "Rage",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1977,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Original Richard Bachman book, not the later Bachman Books compilation. The individual work record and first-edition guide support this year.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/rage.html",
+            "supports": "publication-year"
+          },
+          {
+            "name": "StephenKing.com — first-edition guide",
+            "url": "https://stephenking.com/other/identifying_first_editions.pdf",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "After killing a teacher, student Charlie Decker holds his classmates hostage. During the standoff, accounts of his own life and confrontations among the students turn the classroom into a disturbing examination of anger, power, and humiliation.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/rage.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:d188df69a0d33363b0c6539c": {
+      "title": "Revival",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2014,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/revival.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Musician Jamie Morton repeatedly crosses paths with Charles Jacobs, a minister whose life was transformed by tragedy. Across decades, their connection draws Jamie toward Jacobs's experiments and his increasingly consuming questions about death.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/revival.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:a40484f1999d0407132a5a0d": {
+      "title": "Roadwork",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1981,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Original Richard Bachman book, not the later Bachman Books compilation. The individual work record and first-edition guide support this year.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/roadwork.html",
+            "supports": "publication-year"
+          },
+          {
+            "name": "StephenKing.com — first-edition guide",
+            "url": "https://stephenking.com/other/identifying_first_editions.pdf",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "A highway project threatens both Barton Dawes's home and his workplace. Unable to accept the changes, he begins resisting the plans in ways that strain his marriage and push him toward an increasingly isolated confrontation.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/roadwork.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:d9280b62e6b58291b3f217f5": {
+      "title": "Rose Madder",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1995,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/rose-madder.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Rosie Daniels leaves an abusive husband and begins building a different life in another city. Her new independence remains threatened by Norman's pursuit, aided by his position as a police officer.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/rose-madder.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:1672dac0f86aecdf77e5199c": {
+      "title": "Salem's Lot",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1975,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/salems-lot.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Ben Mears returns to the Maine town of his childhood, intending to write about a house that has long disturbed him. As residents fall victim to vampires, he seeks allies willing to recognize and resist the threat.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/salems-lot.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:cfdcf1914c0ca733fdc8f5c6": {
+      "title": "Sleeping Beauties",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2017,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/sleeping-beauties.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Women develop strange coverings when they fall asleep, and disturbing them brings violent consequences. In a town centered on a women's prison, the apparent immunity of a mysterious newcomer raises urgent questions as the community divides over what to do.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/sleeping-beauties.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:6a6b5d17cacf696e7567c53c": {
+      "title": "The Colorado Kid",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2005,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/colorado-kid.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "An intern at a small Maine newspaper asks its veteran journalists about unexplained cases. They answer with the story of an unidentified dead man, inviting her to consider how much a mystery can reveal without providing a satisfying solution.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/colorado-kid.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:6e02d1fa61455aaeefe3bc39": {
+      "title": "The Dark Half",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1989,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/dark-half.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Novelist Thad Beaumont publicly retires the pen name under which he wrote violent fiction. When killings implicate Thad, the personality he thought he had invented appears unwilling to remain a fictional creation.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/dark-half.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:bc5d8aba9880322715c840c8": {
+      "title": "The Dark Tower II: The Drawing of the Three",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1987,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/dark-tower-the-drawing-of-the-three.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Roland discovers doorways on a beach that connect his world with lives in New York. Entering those lives becomes part of assembling the companions he needs for his continuing search for the Tower.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/dark-tower-the-drawing-of-the-three.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:e7f36b93215b6bb5b32b0bbb": {
+      "title": "The Dark Tower III: The Waste Lands",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1991,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/dark-tower-the-waste-lands.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Roland and his companions follow the Beam toward the Tower through a landscape of damaged cities and surviving machines. Their journey leads into Lud, where the dangers of the old world remain very much alive.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/dark-tower-the-waste-lands.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:2b153b7e6e224a9c36299ad5": {
+      "title": "The Dark Tower IV: Wizard and Glass",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1997,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/dark-tower-wizard-and-glass.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "During the journey toward the Tower, Roland tells his companions about his youth and Susan Delgado. That account brings a formative love and the dangerous politics of his earlier world into the present quest.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/dark-tower-wizard-and-glass.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:40f7e88663c2f960e7e00cbd": {
+      "title": "The Dark Tower V: Wolves of the Calla",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2003,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/dark-tower-wolves-of-the-calla.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Residents of Calla Bryn Sturgis ask Roland's group to protect their children from riders who return at intervals to take them. The request creates a difficult obligation while threats to the Tower continue elsewhere.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/dark-tower-wolves-of-the-calla.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:6f99b507ca7ef0f6e1b5b2d8": {
+      "title": "The Dark Tower VI: Song of Susannah",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2004,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/dark-tower-song-of-susannah.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Susannah's pregnancy and the influence of Mia divide the group's journey across different places and years. Roland and his companions pursue urgent tasks on separate paths as the consequences of those divisions grow.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/dark-tower-song-of-susannah.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:5967a6baaac6098775c92a44": {
+      "title": "The Dark Tower VII: The Dark Tower",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2004,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/darktower/book/the_dark_tower_vii.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Separated across worlds and years, Roland's companions face the dangers that stand between them and the Tower. The last volume of the main sequence brings their scattered journeys toward the destination that has shaped Roland's life.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/darktower/book/the_dark_tower_vii.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:62f3a76e0b2c3a35377a1892": {
+      "title": "The Dark Tower: The Gunslinger",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1982,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Original book publication in 1982. Its component stories appeared in magazines from 1978 to 1981; the revised book followed in 2003. Magazine appearances are not this book date.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/dark-tower-the-gunslinger.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Roland, a gunslinger traveling through a damaged world, follows a mysterious adversary across the desert. His pursuit forms the opening stage of a much longer search for the Dark Tower.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — official series introduction",
+            "url": "https://stephenking.com/darktower/book/",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:f08c9fa9c5a549df26e404aa": {
+      "title": "The Dark Tower: The Wind Through the Keyhole",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2012,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/dark-tower-the-wind-through-the-keyhole.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "A storm interrupts Roland's journey and gives him an occasion to tell his companions a story from his youth. Within that memory lies another tale, turning their temporary shelter into a meeting place for several layers of storytelling.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/dark-tower-the-wind-through-the-keyhole.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:305df4a70bae219f6b575ebd": {
+      "title": "The Dead Zone",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1979,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/dead-zone.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Johnny Smith wakes from a long coma with an ability to glimpse other people's lives through touch. An encounter with a politician gives that unwanted gift a new urgency, forcing him to consider his responsibility for what he foresees.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/dead-zone.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:002e51e4bff4b913b7f1b52d": {
+      "title": "The Eyes of the Dragon",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1984,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Philtrum Press limited book publication in 1984 preceded the Viking trade publication in 1987. This record uses the earlier book year.",
+        "sources": [
+          {
+            "name": "StephenKing.com — original limited publication",
+            "url": "https://stephenking.com/works/limited/eyes-of-the-dragon.html",
+            "supports": "publication-year"
+          },
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/eyes-of-the-dragon.html",
+            "supports": "later-trade-publication"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "In the kingdom of Delain, Prince Peter is imprisoned after being accused of murdering his father. While his brother takes the throne, Peter must reckon with the sorcerer whose influence reaches through the royal household.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/eyes-of-the-dragon.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:c2dab3225355085c58ab9ca5": {
+      "title": "The Girl Who Loved Tom Gordon",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1999,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/girl-who-loved-tom-gordon.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Nine-year-old Trisha McFarland becomes separated from her family during a woodland hike. With a portable radio and her admiration for a baseball player as sources of comfort, she tries to survive while fearing something may be following her.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/girl-who-loved-tom-gordon.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:f102c68c58c16ff01197f8bd": {
+      "title": "The Green Mile",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1996,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book serialization",
+        "note": "First issued in six paperback installments during 1996. The linked Complete Serial Novel hardcover appeared in 2000 and must not be mistaken for the first installment.",
+        "sources": [
+          {
+            "name": "StephenKing.com — first installment",
+            "url": "https://stephenking.com/works/novel/green-mile-the-two-dead-girls.html",
+            "supports": "publication-year"
+          },
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/green-mile-the-complete-serial-novel.html",
+            "supports": "later-complete-hardcover"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Prison officer Paul Edgecomb recalls the arrival of John Coffey on a death row. Coffey's behavior and an extraordinary ability complicate the officers' understanding of the man entrusted to their custody.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/green-mile-the-complete-serial-novel.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:d87e4cf89fc9ab995b2199d0": {
+      "title": "The Institute",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2019,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/institute.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Abducted child Luke Ellis wakes in a facility holding other young people with unusual mental abilities. As he learns how its staff exploit those abilities, his friendships with the other captives become essential to finding a way out.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/institute.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:9161ba0b6c7b4c3fc685bcc1": {
+      "title": "The Long Walk",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1979,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Original Richard Bachman book, not the later Bachman Books compilation. The individual work record and first-edition guide support this year.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/long-walk.html",
+            "supports": "publication-year"
+          },
+          {
+            "name": "StephenKing.com — first-edition guide",
+            "url": "https://stephenking.com/other/identifying_first_editions.pdf",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "One hundred boys enter a walking competition controlled by an authoritarian American state. The promised reward is immense, but falling below the required pace carries a lethal penalty, testing friendship as well as endurance.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/long-walk.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:4c91c9954f2d6c0fb69811bd": {
+      "title": "The Outsider",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2018,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/outsider.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Evidence appears to connect a respected local man to a child's murder, yet an alibi makes the accusation difficult to explain. Detective Ralph Anderson's investigation confronts the possibility that apparently solid facts cannot all fit the same ordinary account.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/outsider.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:492354e750edaf618ba53c88": {
+      "title": "The Regulators",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1996,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/regulators.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Armed attackers abruptly turn a quiet Ohio street into a place of terror. As the neighborhood itself begins to change, its residents struggle to understand a danger that seems to follow a distorted child's vision of the world.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/regulators.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:43333d41545188a3e7642160": {
+      "title": "The Running Man",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1982,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Original Richard Bachman book, not the later Bachman Books compilation. The individual work record and first-edition guide support this year.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/running-man.html",
+            "supports": "publication-year"
+          },
+          {
+            "name": "StephenKing.com — first-edition guide",
+            "url": "https://stephenking.com/other/identifying_first_editions.pdf",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Ben Richards enters a televised survival contest to obtain money for his sick daughter. Staying alive requires evading professional pursuers in a society where the watching public can profit by reporting his whereabouts.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/running-man.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:e5545015bc81065c5a27a217": {
+      "title": "The Shining",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1977,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/shining.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Jack Torrance brings his wife Wendy and son Danny to an isolated hotel for his winter caretaker job. Danny's psychic sensitivity exposes him to the Overlook's dangerous past, while isolation intensifies the pressures within the family.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/shining.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:1100a512833a0a8b4c72a25f": {
+      "title": "The Stand",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1978,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/stand.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "A catastrophic epidemic leaves scattered survivors to build lives in a nearly empty America. Drawn toward competing communities, they face choices about leadership and allegiance as a wider conflict gathers around them.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/stand.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:63332c185d1d6d31a15e26a8": {
+      "title": "The Stand Uncut",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1990,
+        "precision": "year",
+        "status": "review-needed",
+        "scope": "Expanded version — first publication under review",
+        "note": "The individual novel and limited-edition records give 1990; the comprehensive list labels the limited edition December 1989. This conflict remains unresolved. 1990 is retained as the trade publication year, not certified as the earliest release. The original Stand was published in 1978.",
+        "sources": [
+          {
+            "name": "StephenKing.com — expanded trade publication",
+            "url": "https://stephenking.com/works/novel/stand-the-complete-uncut-edition.html",
+            "supports": "publication-year"
+          },
+          {
+            "name": "StephenKing.com — limited edition (1990)",
+            "url": "https://stephenking.com/works/limited/stand-the-complete-and-uncut-edition.html",
+            "supports": "publication-year"
+          },
+          {
+            "name": "StephenKing.com — comprehensive list (1989)",
+            "url": "https://stephenking.com/works/all/",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "After an epidemic devastates humanity, survivors are drawn toward rival communities and an approaching confrontation. This expanded version of The Stand restores material absent from the original book and revisits its account of a society beginning again.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — expanded novel introduction",
+            "url": "https://stephenking.com/works/novel/stand-the-complete-uncut-edition.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:c085abd4a3b578da27ea33a2": {
+      "title": "The Talisman",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1984,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/talisman.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Jack Sawyer sets out across America in search of something that might save his dying mother. His route also passes through the Territories, another world where the lives and fates of people he knows have unsettling counterparts.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/talisman.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:0b6894e0260ebc8da8d96602": {
+      "title": "The Tommyknockers",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1987,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/tommyknockers.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Bobbi Anderson discovers an object buried near her home in Haven and becomes determined to uncover it. As the excavation progresses, unusual inventions and disturbing changes spread among the town's residents.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/tommyknockers.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:fe729f4bb84070c8be44e63d": {
+      "title": "Thinner",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1984,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/thinner.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Lawyer Billy Halleck escapes serious punishment after a fatal driving incident. When he subsequently begins losing weight at an alarming rate, he searches for the person he believes has placed a curse on him.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/thinner.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:8c9f4a6a904988ac1785eac8": {
+      "title": "Under the Dome",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2009,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/under-the-dome.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "An invisible barrier suddenly seals Chester's Mill off from the surrounding world. As supplies and time become concerns, residents trying to protect the town come into conflict with a local politician determined to consolidate his power.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/under-the-dome.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "editorial:5ccda61706f133d45600fa32": {
+      "title": "The Bazaar of Bad Dreams",
+      "form": "collection",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2015,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language collection publication",
+        "note": "Publication year of this collection, not the first appearance of every included story. Earlier magazine or individual book appearances remain separate.",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection record",
+            "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "These stories explore guilt, mortality and the unsettling possibilities hidden in ordinary lives. King's accompanying notes discuss their origins, while the fiction ranges from unusual abilities to encounters that make familiar places feel suddenly unsafe.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+            "supports": "collection-overview"
+          }
+        ]
+      }
+    },
+    "editorial:7f18030d35e671885d911e5a": {
+      "title": "Different Seasons",
+      "form": "collection",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1982,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language collection publication",
+        "note": "Publication year of this collection, not the first appearance of every included story. Earlier magazine or individual book appearances remain separate.",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection record",
+            "url": "https://stephenking.com/works/collection/different-seasons.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Four longer stories approach imprisonment, corrupted adolescence, a childhood expedition and a woman's determination to give birth. Their seasonal arrangement brings together distinct lives shaped by confinement, friendship and the consequences of choices made under pressure.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/different-seasons.html",
+            "supports": "collection-overview"
+          }
+        ]
+      }
+    },
+    "editorial:bf21ef8e0dd8d5657fed00dd": {
+      "title": "Everything's Eventual (Collection)",
+      "form": "collection",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2002,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language collection publication",
+        "note": "Publication year of this collection, not the first appearance of every included story. Earlier magazine or individual book appearances remain separate.",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection record",
+            "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Fourteen stories turn journeys, workplaces and private encounters into sources of unease. Among them are a hitchhiker trying to reach his mother, a writer investigating a hotel room and a restaurant meeting that takes an alarming turn.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+            "supports": "collection-overview"
+          }
+        ]
+      }
+    },
+    "editorial:ea67b029f857b8a9a6fd52de": {
+      "title": "Four Past Midnight",
+      "form": "collection",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1990,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language collection publication",
+        "note": "Publication year of this collection, not the first appearance of every included story. Earlier magazine or individual book appearances remain separate.",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection record",
+            "url": "https://stephenking.com/works/collection/four-past-midnight.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Four novellas place travelers, writers and small-town residents in situations where ordinary explanations fail. A disrupted flight, an accusation of plagiarism, a troubling library visit and a camera's impossible pictures offer separate approaches to fear.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/four-past-midnight.html",
+            "supports": "collection-overview"
+          }
+        ]
+      }
+    },
+    "editorial:03e243cfa7da268032e80747": {
+      "title": "Full Dark, No Stars",
+      "form": "collection",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2010,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language collection publication",
+        "note": "Publication year of this collection, not the first appearance of every included story. Earlier magazine or individual book appearances remain separate.",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection record",
+            "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Four stories explore the damage caused by revenge, resentment and secrets within familiar relationships. Their protagonists face situations that expose disturbing motives and test the accounts they give themselves of the people they believe they are.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+            "supports": "collection-overview"
+          }
+        ]
+      }
+    },
+    "editorial:951e68078e7e3b1e9b1c2702": {
+      "title": "Hearts in Atlantis (Collection)",
+      "form": "collection",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1999,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language collection publication",
+        "note": "Publication year of this collection, not the first appearance of every included story. Earlier magazine or individual book appearances remain separate.",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection record",
+            "url": "https://stephenking.com/works/collection/hearts-in-atlantis.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Five connected narratives follow lives marked by childhood friendships, the Vietnam War and memories that persist into adulthood. The book moves between a boy's unsettling neighborhood, college life and the difficult aftermath of a generation's experiences.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/hearts-in-atlantis.html",
+            "supports": "collection-overview"
+          }
+        ]
+      }
+    },
+    "editorial:c7d5d66c173c4b644629c319": {
+      "title": "If It Bleeds (Collection)",
+      "form": "collection",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2020,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language collection publication",
+        "note": "Publication year of this collection, not the first appearance of every included story. Earlier magazine or individual book appearances remain separate.",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection record",
+            "url": "https://stephenking.com/works/collection/if-it-bleeds.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Four novellas bring together an unusual friendship, a life presented from unexpected directions, a writer's bargain and a Holly Gibney investigation. Each begins with a recognizable human concern before allowing something stranger to enter the picture.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/if-it-bleeds.html",
+            "supports": "collection-overview"
+          },
+          {
+            "name": "StephenKing.com — Mr. Harrigan's Phone",
+            "url": "https://stephenking.com/works/novella/mr-harrigans-phone.html",
+            "supports": "included-story-premise"
+          },
+          {
+            "name": "StephenKing.com — The Life of Chuck",
+            "url": "https://stephenking.com/works/novella/life-of-chuck.html",
+            "supports": "included-story-premise"
+          },
+          {
+            "name": "StephenKing.com — Rat",
+            "url": "https://stephenking.com/works/novella/rat.html",
+            "supports": "included-story-premise"
+          },
+          {
+            "name": "StephenKing.com — If It Bleeds",
+            "url": "https://stephenking.com/works/novella/if-it-bleeds.html",
+            "supports": "included-story-premise"
+          }
+        ]
+      }
+    },
+    "editorial:ac96eea32b43b69a3303c3fa": {
+      "title": "Just After Sunset",
+      "form": "collection",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2008,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language collection publication",
+        "note": "Publication year of this collection, not the first appearance of every included story. Earlier magazine or individual book appearances remain separate.",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection record",
+            "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Everyday routines become uncertain in this collection of stories about encounters, grief and disturbances in reality. A hitchhiker, an exercise routine and a psychiatric patient's fears are among the starting points for journeys beyond the reassuringly familiar.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+            "supports": "collection-overview"
+          }
+        ]
+      }
+    },
+    "editorial:640bcf4cc50c565ebcfe2876": {
+      "title": "Night Shift",
+      "form": "collection",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1978,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language collection publication",
+        "note": "Publication year of this collection, not the first appearance of every included story. Earlier magazine or individual book appearances remain separate.",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection record",
+            "url": "https://stephenking.com/works/collection/night-shift.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Factories, roads, small towns and domestic spaces become settings for unsettling encounters in this early collection. Its stories bring danger into familiar routines, whether through strange machines, isolated communities or the return of something thought safely in the past.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/night-shift.html",
+            "supports": "collection-overview"
+          }
+        ]
+      }
+    },
+    "editorial:9c02623251fd253140cc87bc": {
+      "title": "Nightmares & Dreamscapes",
+      "form": "collection",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1993,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language collection publication",
+        "note": "Publication year of this collection, not the first appearance of every included story. Earlier magazine or individual book appearances remain separate.",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection record",
+            "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "A broad collection moves through predatory objects, strange visitors and mysteries with disturbing explanations. Alongside its varied fiction are other forms, including a screenplay, a poem and an account of Little League baseball.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+            "supports": "collection-overview"
+          }
+        ]
+      }
+    },
+    "editorial:5a26548f66a078fcf9697e22": {
+      "title": "Skeleton Crew",
+      "form": "collection",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1985,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language collection publication",
+        "note": "Publication year of this collection, not the first appearance of every included story. Earlier magazine or individual book appearances remain separate.",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection record",
+            "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "A supermarket surrounded by mist, a disturbing toy and an unusual shortcut are among the entrances into this collection. Its stories and poems range across supernatural threats, speculative journeys and the fears people carry into ordinary places.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+            "supports": "collection-overview"
+          }
+        ]
+      }
+    },
+    "editorial:bbec74f00ae214888cadea57": {
+      "title": "Stephen King Goes to the Movies",
+      "form": "collection",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2009,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language collection publication",
+        "note": "Publication year of this collection, not the first appearance of every included story. Earlier magazine or individual book appearances remain separate.",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection record",
+            "url": "https://stephenking.com/works/collection/stephen-king-goes-to-the-movies.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Five previously published stories are gathered around their journeys to the screen. New introductions and commentary from King accompany the fiction, allowing readers to consider the written stories alongside the different choices made in their adaptations.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "Hodder — publisher introduction",
+            "url": "https://www.hodder.co.uk/titles/stephen-king-3/stephen-king-goes-to-the-movies/9781848942875/",
+            "supports": "collection-overview"
+          }
+        ]
+      }
+    },
+    "editorial:c4322615022fb9e35e1f71fb": {
+      "title": "You Like It Darker",
+      "form": "collection",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2024,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language collection publication",
+        "note": "Publication year of this collection, not the first appearance of every included story. Earlier magazine or individual book appearances remain separate.",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection record",
+            "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Twelve stories consider mortality, luck and the consequences of glimpsing something beyond everyday experience. Their premises include a life disrupted by a psychic dream, unexplained talent and questions about whether knowing the future would bring reassurance or fear.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+            "supports": "collection-overview"
+          }
+        ]
+      }
+    },
+    "editorial:002ae7b28c39143b0cb886b7": {
+      "title": "Fairy Tale",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2022,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the individual official work record. Later editions, ISBNs and pagination are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/fairy-tale.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Teenager Charlie Reade befriends an elderly neighbor and his dog, Radar. An inheritance reveals a passage into another world, where Charlie's wish to help those he loves draws him into a struggle far beyond his hometown.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/fairy-tale.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "editorial:0a6cbf7c09bee2c69da87689": {
+      "title": "Gwendy's Final Task",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2022,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the individual official work record. Later editions, ISBNs and pagination are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/gwendys-final-task.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Gwendy Peterson is now a senator, but responsibility for the dangerous button box has returned to her. A mission taking her into space becomes an attempt to keep its powers beyond the reach of forces determined to possess it.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/gwendys-final-task.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "editorial:b4ca3e6185cad0930055085d": {
+      "title": "Holly",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2023,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the individual official work record. Later editions, ISBNs and pagination are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/holly.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Private investigator Holly Gibney reluctantly accepts a mother's request to find her missing daughter. Following the disappearance draws her toward other unanswered cases and people whose respectable appearances provide little guidance about what they may be hiding.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/holly.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "editorial:0c0cdcdba6c949d97d46d7ca": {
+      "title": "Never Flinch",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2025,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the individual official work record. Later editions, ISBNs and pagination are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/never-flinch.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Holly Gibney takes a job protecting an activist whose public appearances have attracted a threatening stalker. Meanwhile, a police detective seeks her help with a letter promising a series of killings, creating two urgent demands on her investigative skills.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/never-flinch.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "editorial:43402179f608133f02dd053d": {
+      "title": "Other Worlds Than These",
+      "form": "novel",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2026,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the individual official work record. Later editions, ISBNs and pagination are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novel/other-worlds-than-these.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "An older Jack Sawyer faces dangers spreading between America and Mid-World. With his companions under strain, he must confront infected teenagers and a destructive force whose reach threatens more than a single world.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novel/other-worlds-than-these.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "editorial:b2518cca5e64e4642c77ae94": {
+      "title": "The Bachman Books",
+      "form": "collection",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 1985,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language collection publication",
+        "note": "Publication year of this collection, not the first appearance of every included story. Earlier magazine or individual book appearances remain separate.",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection record",
+            "url": "https://stephenking.com/works/novel/bachman-books.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Four novels originally published under the Richard Bachman name are brought together with an essay about King's use of that identity. The stories examine coercion, desperation and resistance through a classroom siege, a deadly walk, a highway dispute and televised pursuit.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/novel/bachman-books.html",
+            "supports": "collection-overview"
+          }
+        ]
+      }
+    },
+    "entity:0e1373b48c9363be8dcd5544": {
+      "title": "Mr. Harrigan's Phone",
+      "form": "novella",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2020,
+        "precision": "year",
+        "status": "source-checked",
+        "medium": "in-collection",
+        "containerWorkId": "editorial:c7d5d66c173c4b644629c319",
+        "scope": "First English-language publication — in If It Bleeds",
+        "note": "First published in the If It Bleeds collection in 2020. The individual official novella record and collection record agree on the year. This is a story publication in a containing volume; later standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual novella record",
+            "url": "https://stephenking.com/works/novella/mr-harrigans-phone.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/if-it-bleeds.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ],
+        "legacyYear": 2022
+      },
+      "synopsis": {
+        "text": "Craig earns money helping an elderly neighbor, and their unlikely friendship comes to include a new phone. After Mr. Harrigan dies, Craig discovers that attempts to contact him may still receive an answer, changing what the device means to him.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — novella introduction",
+            "url": "https://stephenking.com/works/novella/mr-harrigans-phone.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:32bf79d6039471ce2d41651e": {
+      "title": "The Life of Chuck",
+      "form": "novella",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2020,
+        "precision": "year",
+        "status": "source-checked",
+        "medium": "in-collection",
+        "containerWorkId": "editorial:c7d5d66c173c4b644629c319",
+        "scope": "First English-language publication — in If It Bleeds",
+        "note": "First published in the If It Bleeds collection in 2020. The individual official novella record and collection record agree on the year. This is a story publication in a containing volume; later standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual novella record",
+            "url": "https://stephenking.com/works/novella/life-of-chuck.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/if-it-bleeds.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ],
+        "legacyYear": 2025
+      },
+      "synopsis": {
+        "text": "The life of Charles Krantz unfolds in three parts presented in reverse order. Moving toward his childhood, the story invites readers to reconsider how ordinary experiences, memories and the places a person inhabits can shape the meaning of a life.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — novella introduction",
+            "url": "https://stephenking.com/works/novella/life-of-chuck.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:54809a167ec671e69b7756d6": {
+      "title": "Rat",
+      "form": "novella",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2020,
+        "precision": "year",
+        "status": "source-checked",
+        "medium": "in-collection",
+        "containerWorkId": "editorial:c7d5d66c173c4b644629c319",
+        "scope": "First English-language publication — in If It Bleeds",
+        "note": "First published in the If It Bleeds collection in 2020. The individual official novella record and collection record agree on the year. This is a story publication in a containing volume; later standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual novella record",
+            "url": "https://stephenking.com/works/novella/rat.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/if-it-bleeds.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ],
+        "legacyYear": 2025
+      },
+      "synopsis": {
+        "text": "Drew Larson retreats to a family cabin to write a novel, hoping to overcome the difficulties that have defeated his earlier attempts. Illness and a storm unsettle his plans, leaving him vulnerable to an offer that promises a troubling solution.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — novella introduction",
+            "url": "https://stephenking.com/works/novella/rat.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:9e8d1440bd902746ac92ca83": {
+      "title": "If It Bleeds",
+      "form": "novella",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2020,
+        "precision": "year",
+        "status": "source-checked",
+        "medium": "in-collection",
+        "containerWorkId": "editorial:c7d5d66c173c4b644629c319",
+        "scope": "First English-language publication — in If It Bleeds",
+        "note": "First published in the If It Bleeds collection in 2020. The individual official novella record and collection record agree on the year. This is a story publication in a containing volume; later standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual novella record",
+            "url": "https://stephenking.com/works/novella/if-it-bleeds.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/if-it-bleeds.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ],
+        "legacyYear": 2020
+      },
+      "synopsis": {
+        "text": "Holly Gibney looks into a school bombing and becomes interested in a television reporter who repeatedly appears at major disasters. Her investigation centers on a disturbing pattern in the coverage, drawing her beyond the explanations an ordinary crime inquiry might provide.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — novella introduction",
+            "url": "https://stephenking.com/works/novella/if-it-bleeds.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:0dfab0d0f1dcc43fb957fd39": {
+      "title": "Rita Hayworth and Shawshank Redemption",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 1982,
+        "medium": "in-collection",
+        "containerWorkId": "editorial:7f18030d35e671885d911e5a",
+        "legacyYear": 1982,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Different Seasons",
+        "note": "First published in the Different Seasons collection in 1982. The individual official novella record and collection record agree on the year. Later standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual novella record",
+            "url": "https://stephenking.com/works/novella/rita-hayworth-and-shawshank-redemption.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/different-seasons.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "In Shawshank Prison, Andy Dufresne forms a bond with fellow inmate Red. Their relationship anchors an account of unjust imprisonment, the restrictions of institutional life and the possibility of holding on to hope despite the pressures of confinement.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — novella introduction",
+            "url": "https://stephenking.com/works/novella/rita-hayworth-and-shawshank-redemption.html",
+            "supports": "story-premise"
+          },
+          {
+            "name": "Hodder — novella introduction",
+            "url": "https://www.hodder.co.uk/titles/stephen-king-3/rita-hayworth-and-shawshank-redemption/9781529363494/",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:11e73e679052edc02c320de0": {
+      "title": "Apt Pupil",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 1982,
+        "medium": "in-collection",
+        "containerWorkId": "editorial:7f18030d35e671885d911e5a",
+        "legacyYear": 1982,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Different Seasons",
+        "note": "First published in the Different Seasons collection in 1982. The individual official novella record and collection record agree on the year. Later standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual novella record",
+            "url": "https://stephenking.com/works/novella/apt-pupil.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/different-seasons.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "A California schoolboy discovers that an elderly neighbor has concealed a past as a Nazi war criminal. His fascination draws the two into a disturbing relationship, in which knowledge and secrecy give each a dangerous influence over the other.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — novella introduction",
+            "url": "https://stephenking.com/works/novella/apt-pupil.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:0194ce7d888c6109a8573fb7": {
+      "title": "The Body",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 1982,
+        "medium": "in-collection",
+        "containerWorkId": "editorial:7f18030d35e671885d911e5a",
+        "legacyYear": 1982,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Different Seasons",
+        "note": "First published in the Different Seasons collection in 1982. The individual official novella record and collection record agree on the year. Later standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual novella record",
+            "url": "https://stephenking.com/works/novella/body.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/different-seasons.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Four boys venture into the Maine woods to find the body of a child. Their expedition takes them beyond familiar surroundings, testing their friendship and bringing them face to face with the vulnerability beneath their childhood adventures.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — novella introduction",
+            "url": "https://stephenking.com/works/novella/body.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:2ee68d4ab51536901418dfc7": {
+      "title": "The Breathing Method",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 1982,
+        "medium": "in-collection",
+        "containerWorkId": "editorial:7f18030d35e671885d911e5a",
+        "legacyYear": 1984,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Different Seasons",
+        "note": "First published in the Different Seasons collection in 1982. The individual official novella record and collection record agree on the year. Later standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual novella record",
+            "url": "https://stephenking.com/works/novella/breathing-method.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/different-seasons.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "At an unusual club, a doctor tells the story of a pregnant woman whose determination has stayed with him. The account draws its listeners toward an unsettling encounter between medical care, the act of storytelling and an extraordinary will to give birth.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — novella introduction",
+            "url": "https://stephenking.com/works/novella/breathing-method.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:3ef87309ee844f37eb6f50f3": {
+      "title": "The Langoliers",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 1990,
+        "medium": "in-collection",
+        "containerWorkId": "editorial:ea67b029f857b8a9a6fd52de",
+        "legacyYear": 1990,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Four Past Midnight",
+        "note": "First published in the Four Past Midnight collection in 1990. The individual official novella record and collection record agree on the year. Later standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual novella record",
+            "url": "https://stephenking.com/works/novella/langoliers.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/four-past-midnight.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Travelers wake during an overnight flight to find most of the passengers and the entire crew missing. Those still aboard must work together to reach the ground, while the disappearance raises questions that go far beyond an ordinary aviation emergency.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — novella introduction",
+            "url": "https://stephenking.com/works/novella/langoliers.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:b81b787f2f4d9c07a974efa4": {
+      "title": "Secret Window, Secret Garden",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 1990,
+        "medium": "in-collection",
+        "containerWorkId": "editorial:ea67b029f857b8a9a6fd52de",
+        "legacyYear": 1991,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Four Past Midnight",
+        "note": "First published in the Four Past Midnight collection in 1990. The individual official novella record and collection record agree on the year. Later standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual novella record",
+            "url": "https://stephenking.com/works/novella/secret-window-secret-garden.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/four-past-midnight.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Writer Mort Rainey's troubled retreat from a failing marriage is interrupted by a stranger accusing him of plagiarism. His attempts to establish which story came first become increasingly difficult as evidence and possible witnesses begin to disappear.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — novella introduction",
+            "url": "https://stephenking.com/works/novella/secret-window-secret-garden.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:97c61981859be8c5885acbdc": {
+      "title": "The Library Policeman",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 1990,
+        "medium": "in-collection",
+        "containerWorkId": "editorial:ea67b029f857b8a9a6fd52de",
+        "legacyYear": 1991,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Four Past Midnight",
+        "note": "First published in the Four Past Midnight collection in 1990. The individual official novella record and collection record agree on the year. Later standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual novella record",
+            "url": "https://stephenking.com/works/novella/library-policeman.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/four-past-midnight.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Sam Peebles borrows library books while preparing a speech, only to find himself unable to return them. What begins as an overdue loan becomes a frightening encounter with the library's supposed enforcer, unsettling his sense of what is real.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — novella introduction",
+            "url": "https://stephenking.com/works/novella/library-policeman.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:df14c64beecb6f0c70849652": {
+      "title": "The Sun Dog",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 1990,
+        "medium": "in-collection",
+        "containerWorkId": "editorial:ea67b029f857b8a9a6fd52de",
+        "legacyYear": 1991,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Four Past Midnight",
+        "note": "First published in the Four Past Midnight collection in 1990. The individual official novella record and collection record agree on the year. Later standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual novella record",
+            "url": "https://stephenking.com/works/novella/sun-dog.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/four-past-midnight.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Kevin Delevan receives a camera for his birthday, but its photographs refuse to show what he points it at. Instead, the same threatening dog appears again and again, seeming to move closer with every picture he takes.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — novella introduction",
+            "url": "https://stephenking.com/works/novella/sun-dog.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:d4bb1b97b1b423f9059db3c7": {
+      "title": "1922",
+      "form": "short fiction",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 2010,
+        "medium": "in-collection",
+        "containerWorkId": "editorial:03e243cfa7da268032e80747",
+        "legacyYear": 2010,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Full Dark, No Stars",
+        "note": "First published in the Full Dark, No Stars collection in 2010. The individual official story record and original collection record agree on the year. Later standalone editions and screen adaptations have separate dates. Under the Weather was added to the 2011 paperback and is outside the original four-story contents.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual story record",
+            "url": "https://stephenking.com/works/short/1922.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+            "supports": "original-collection-publication-and-contents"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "A dispute over farmland and a proposed move divides Wilfred James and his wife, Arlette. Framed as Wilfred's confession, the story examines a terrible decision within a family and the fear and guilt that follow it.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/short/1922.html",
+            "supports": "story-premise"
+          },
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:c5dea91578f769407fcd7de5": {
+      "title": "Big Driver",
+      "form": "short fiction",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 2010,
+        "medium": "in-collection",
+        "containerWorkId": "editorial:03e243cfa7da268032e80747",
+        "legacyYear": 2014,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Full Dark, No Stars",
+        "note": "First published in the Full Dark, No Stars collection in 2010. The individual official story record and original collection record agree on the year. Later standalone editions and screen adaptations have separate dates. Under the Weather was added to the 2011 paperback and is outside the original four-story contents.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual story record",
+            "url": "https://stephenking.com/works/short/big-driver.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+            "supports": "original-collection-publication-and-contents"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Mystery writer Tess takes a speaking engagement at a book club, expecting another routine trip. A shortcut on her journey home leads to a violent assault, forcing her to confront questions of survival, justice and revenge.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/short/big-driver.html",
+            "supports": "story-premise"
+          },
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:7e90a3c9fc559bebd619fdb8": {
+      "title": "Fair Extension",
+      "form": "short fiction",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 2010,
+        "medium": "in-collection",
+        "containerWorkId": "editorial:03e243cfa7da268032e80747",
+        "legacyYear": 1989,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Full Dark, No Stars",
+        "note": "First published in the Full Dark, No Stars collection in 2010. The individual official story record and original collection record agree on the year. Later standalone editions and screen adaptations have separate dates. Under the Weather was added to the 2011 paperback and is outside the original four-story contents.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual story record",
+            "url": "https://stephenking.com/works/short/fair-extension.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+            "supports": "original-collection-publication-and-contents"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Facing cancer, a man is offered a bargain that promises to change his prospects. The possibility of more time brings a disturbing price, drawing his resentments into a transaction whose apparent fairness becomes increasingly difficult to accept.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/short/fair-extension.html",
+            "supports": "story-premise"
+          },
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:b5b7ef0c8bcddd504f02e1c9": {
+      "title": "A Good Marriage",
+      "form": "short fiction",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 2010,
+        "medium": "in-collection",
+        "containerWorkId": "editorial:03e243cfa7da268032e80747",
+        "legacyYear": 2010,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Full Dark, No Stars",
+        "note": "First published in the Full Dark, No Stars collection in 2010. The individual official story record and original collection record agree on the year. Later standalone editions and screen adaptations have separate dates. Under the Weather was added to the 2011 paperback and is outside the original four-story contents.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual story record",
+            "url": "https://stephenking.com/works/short/a-good-marriage.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+            "supports": "original-collection-publication-and-contents"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Darcy Anderson believes she knows the man with whom she has shared more than twenty years of marriage. A chance discovery in their garage makes that certainty impossible to sustain, forcing her to reconsider the life they have built together.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/short/a-good-marriage.html",
+            "supports": "story-premise"
+          },
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:59c63d62a990f63bbec98c01": {
+      "title": "Low Men in Yellow Coats",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 1999,
+        "medium": "in-collection",
+        "legacyYear": 2018,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Hearts in Atlantis",
+        "note": "First published in the Hearts in Atlantis collection in 1999. The individual official story record and collection record agree on the year. Later reprints, standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual story record",
+            "url": "https://stephenking.com/works/novella/low-men-in-yellow-coats.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — containing collection",
+            "url": "https://stephenking.com/works/collection/hearts-in-atlantis.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ],
+        "containerWorkId": "editorial:951e68078e7e3b1e9b1c2702"
+      },
+      "synopsis": {
+        "text": "Bobby Garfield befriends Ted Brautigan, an elderly man who moves into the house where Bobby lives with his mother. Reading to his new neighbor leads to an unusual assignment: watching the neighborhood for signs that someone may be looking for Ted.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novella/low-men-in-yellow-coats.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:d9bc8cb3015873a018e8c8d6": {
+      "title": "Hearts in Atlantis",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 1999,
+        "medium": "in-collection",
+        "legacyYear": 1998,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Hearts in Atlantis",
+        "note": "First published in the Hearts in Atlantis collection in 1999. The individual official story record and collection record agree on the year. Later reprints, standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual story record",
+            "url": "https://stephenking.com/works/novella/hearts-in-atlantis.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — containing collection",
+            "url": "https://stephenking.com/works/collection/hearts-in-atlantis.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ],
+        "containerWorkId": "editorial:951e68078e7e3b1e9b1c2702"
+      },
+      "synopsis": {
+        "text": "Arriving at the University of Maine in 1966, Pete Riley faces a world in which academic failure can mean losing protection from the draft. An absorbing card game begins competing with his studies, while friendship, romance and protest shape his first year.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novella/hearts-in-atlantis.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:ad81bb1c0f46b58d36c7083d": {
+      "title": "Blind Willie",
+      "form": "short fiction",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 1994,
+        "medium": "periodical",
+        "legacyYear": 2025,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — Antaeus No. 75/76",
+        "note": "First published in Antaeus No. 75/76 in 1994. The official story page identifies the later Six Stories appearance and an expanded version in Hearts in Atlantis (1999). The original story year and the expanded collection version are recorded separately.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual story record",
+            "url": "https://stephenking.com/works/novella/blind-willie.html",
+            "supports": "first-publication-and-expanded-version"
+          },
+          {
+            "name": "StephenKing.com — original Antaeus issue",
+            "url": "https://stephenking.com/works/anthology/antaeus-no-75-76-the-final-issue.html",
+            "supports": "first-periodical-publication"
+          },
+          {
+            "name": "StephenKing.com — containing collection",
+            "url": "https://stephenking.com/works/collection/hearts-in-atlantis.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ],
+        "collectionVersion": {
+          "year": 1999,
+          "containerWorkId": "editorial:951e68078e7e3b1e9b1c2702",
+          "note": "Expanded for Hearts in Atlantis; this is a later version, not the story’s first appearance."
+        }
+      },
+      "synopsis": {
+        "text": "A man earns money on New York streets by presenting himself as blind. Arrangements that once protected his routine begin to fail when a police officer proves less willing to cooperate, threatening the precarious separation between his public appearance and his hidden life.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novella/blind-willie.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:2cfaeed163a97b85389a2034": {
+      "title": "Why We're in Vietnam",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 1999,
+        "medium": "in-collection",
+        "legacyYear": 2017,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Hearts in Atlantis",
+        "note": "First published in the Hearts in Atlantis collection in 1999. The individual official story record and collection record agree on the year. Later reprints, standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual story record",
+            "url": "https://stephenking.com/works/novella/why-we-re-in-vietnam.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — containing collection",
+            "url": "https://stephenking.com/works/collection/hearts-in-atlantis.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ],
+        "containerWorkId": "editorial:951e68078e7e3b1e9b1c2702"
+      },
+      "synopsis": {
+        "text": "Attending the funeral of a fellow Vietnam veteran, John Sullivan finds himself revisiting the people and events of his past. The gathering becomes an occasion to reckon with wartime memories and the distance between the life he once imagined and the years that followed.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novella/why-we-re-in-vietnam.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:7039f47fb8ffb87347f0ddc8": {
+      "title": "Heavenly Shades of Night Are Falling",
+      "form": "short fiction",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 1999,
+        "medium": "in-collection",
+        "legacyYear": 1999,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Hearts in Atlantis",
+        "note": "First published in the Hearts in Atlantis collection in 1999. The individual official story record and collection record agree on the year. Later reprints, standalone editions and screen adaptations have separate dates.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual story record",
+            "url": "https://stephenking.com/works/novella/heavenly-shades-of-night-are-falling.html",
+            "supports": "first-publication-in-collection"
+          },
+          {
+            "name": "StephenKing.com — containing collection",
+            "url": "https://stephenking.com/works/collection/hearts-in-atlantis.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ],
+        "containerWorkId": "editorial:951e68078e7e3b1e9b1c2702"
+      },
+      "synopsis": {
+        "text": "After nearly forty years, Bobby Garfield returns to the neighborhood where he once knew Ted Brautigan. His homecoming draws childhood memories into the present, raising questions about the connections that endure and the circumstances that bring people back to places they left behind.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novella/heavenly-shades-of-night-are-falling.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:0dc3c8a33057b449ff263e24": {
+      "title": "A Very Tight Place",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 2008,
+        "medium": "periodical",
+        "legacyYear": 2016,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — McSweeney's Issue 27",
+        "note": "First published in McSweeney's Issue 27 in 2008, before its inclusion in Just After Sunset later that year. Magazine publication and collection inclusion are distinct appearances.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual work record",
+            "url": "https://stephenking.com/works/novella/a-very-tight-place.html",
+            "supports": "first-publication"
+          },
+          {
+            "name": "StephenKing.com — later collection",
+            "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ],
+        "collectionVersion": {
+          "year": 2008,
+          "containerWorkId": "editorial:ac96eea32b43b69a3303c3fa",
+          "label": "Later collection appearance",
+          "note": "Collected in Just After Sunset later in 2008; the original publication was in McSweeney's Issue 27."
+        }
+      },
+      "synopsis": {
+        "text": "Curtis Johnson agrees to meet a neighbor at an abandoned construction site, hoping to settle their legal dispute. The meeting instead puts him in a dangerous predicament, turning an already bitter conflict into an immediate struggle to get out alive.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novella/a-very-tight-place.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:1865c7e2a0ed928bfd9f2a46": {
+      "title": "Blockade Billy",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 2010,
+        "medium": "book",
+        "legacyYear": 2010,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language standalone book publication",
+        "note": "First published as a standalone book in 2010. Its inclusion in The Bazaar of Bad Dreams followed in 2015; that collection year does not replace the original release.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual work record",
+            "url": "https://stephenking.com/works/novella/blockade-billy.html",
+            "supports": "first-publication"
+          },
+          {
+            "name": "StephenKing.com — later collection",
+            "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ],
+        "collectionVersion": {
+          "year": 2015,
+          "containerWorkId": "editorial:5ccda61706f133d45600fa32",
+          "label": "Later collection appearance",
+          "note": "Collected in The Bazaar of Bad Dreams in 2015; first standalone publication was in 2010."
+        }
+      },
+      "synopsis": {
+        "text": "William Blakely's baseball career has disappeared from the record books, despite the extraordinary talent attributed to him. The story approaches the secret behind that absence, asking why a player and even his team could be so thoroughly forgotten.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novella/blockade-billy.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:a993fab32bde775560b45346": {
+      "title": "N.",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 2008,
+        "medium": "in-collection",
+        "legacyYear": 2016,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language prose publication — in Just After Sunset",
+        "note": "The prose story appeared in Just After Sunset in 2008. Graphic and motion-comic adaptations are separate works; their release dates are not substituted for the prose publication. The official site has both N and N. entries for this story.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual work record",
+            "url": "https://stephenking.com/works/novella/n.html",
+            "supports": "first-publication"
+          },
+          {
+            "name": "StephenKing.com — original collection",
+            "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ],
+        "containerWorkId": "editorial:ac96eea32b43b69a3303c3fa"
+      },
+      "synopsis": {
+        "text": "A psychiatrist's death leads his sister to question the influence of a patient identified in his notes only as N. Accounts of that patient's fears draw an investigation toward the possibility that compulsive behavior may be connected to a threat beyond the mind.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novella/n.html",
+            "supports": "story-premise"
+          },
+          {
+            "name": "StephenKing.com — collection introduction",
+            "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:17f726621b52c5d5e926e0ab": {
+      "title": "The Mist",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 1980,
+        "medium": "anthology",
+        "legacyYear": 1925,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — in Dark Forces",
+        "note": "First published in the Dark Forces anthology in 1980. Its later appearance in Skeleton Crew was in 1985. The standalone editions and screen adaptations have their own release histories.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual work record",
+            "url": "https://stephenking.com/works/novella/mist.html",
+            "supports": "first-publication"
+          },
+          {
+            "name": "StephenKing.com — original Dark Forces anthology",
+            "url": "https://stephenking.com/works/anthology/dark-forces.html",
+            "supports": "first-anthology-publication"
+          },
+          {
+            "name": "StephenKing.com — later collection",
+            "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ],
+        "collectionVersion": {
+          "year": 1985,
+          "containerWorkId": "editorial:5a26548f66a078fcf9697e22",
+          "label": "Later collection appearance",
+          "note": "Collected in Skeleton Crew in 1985; the original anthology publication was in Dark Forces in 1980."
+        }
+      },
+      "synopsis": {
+        "text": "After a severe storm, David Drayton and his son join shoppers seeking supplies at a local supermarket. A strange mist traps them inside, while threats outside the building and growing divisions among the people within make safety increasingly uncertain.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novella/mist.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:caa64bfc9deec277786406d3": {
+      "title": "Ur",
+      "form": "novella",
+      "reviewedOn": "2026-11-08",
+      "publication": {
+        "year": 2009,
+        "medium": "ebook",
+        "legacyYear": 2010,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language publication — Kindle e-book",
+        "note": "First released as a Kindle e-book in 2009. The official work record separately dates the audiobook to 2010 and identifies a heavily revised version in The Bazaar of Bad Dreams in 2015.",
+        "sources": [
+          {
+            "name": "StephenKing.com — individual work record",
+            "url": "https://stephenking.com/works/novella/ur.html",
+            "supports": "first-publication"
+          },
+          {
+            "name": "StephenKing.com — later collection",
+            "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+            "supports": "collection-publication-and-contents"
+          }
+        ],
+        "collectionVersion": {
+          "year": 2015,
+          "containerWorkId": "editorial:5ccda61706f133d45600fa32",
+          "label": "Revised collection version",
+          "note": "Heavily revised for The Bazaar of Bad Dreams in 2015. The original Kindle publication was in 2009, and the audiobook followed in 2010."
+        }
+      },
+      "synopsis": {
+        "text": "After a breakup, English instructor Wesley Smith orders an e-reader, partly in response to a challenge from his former partner. The unusual device that arrives offers access to a literary world beyond anything he expected from an ordinary purchase.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novella/ur.html",
+            "supports": "story-premise"
+          }
+        ]
+      }
+    },
+    "entity:b5dfafd4d928f9790ea6ea26": {
+      "title": "Elevation",
+      "form": "novella",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2018,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novella/elevation.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "Scott Carey is losing weight even though his body appears unchanged. While trying to understand his condition, he becomes involved with two neighbors whose restaurant faces hostility in Castle Rock, creating an unexpected opportunity for friendship.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "StephenKing.com — story introduction",
+            "url": "https://stephenking.com/works/novella/elevation.html",
+            "supports": "story-premise"
+          }
+        ]
+      },
+      "legacyWorkIds": [
+        "entity:0482b43732a50c83066cc998"
+      ]
+    },
+    "entity:774e19cbe3adb80b77b91b24": {
+      "title": "Gwendy's Button Box",
+      "form": "novella",
+      "reviewedOn": "2026-11-07",
+      "publication": {
+        "year": 2017,
+        "precision": "year",
+        "status": "source-checked",
+        "scope": "First English-language book publication",
+        "note": "Year checked against the official work record. Later reprints, translations and edition specifications are outside this review.",
+        "sources": [
+          {
+            "name": "StephenKing.com — work record",
+            "url": "https://stephenking.com/works/novella/gwendys-button-box.html",
+            "supports": "publication-year"
+          },
+          {
+            "name": "Cemetery Dance — original publication",
+            "url": "https://www.cemeterydance.com/gwendys-button-box.html",
+            "supports": "publication-year"
+          }
+        ]
+      },
+      "synopsis": {
+        "text": "In Castle Rock, twelve-year-old Gwendy Peterson accepts a peculiar box from a stranger. Its apparent rewards are accompanied by powers she barely understands, leaving her responsible for choices with consequences beyond her own life.",
+        "authorship": "Original editorial introduction",
+        "spoilers": "premise-only",
+        "sources": [
+          {
+            "name": "Cemetery Dance — publisher introduction",
+            "url": "https://www.cemeterydance.com/gwendys-button-box.html",
+            "supports": "story-premise"
+          }
+        ]
+      },
+      "legacyWorkIds": [
+        "entity:2f178a63b2c324e4dbfd1d8d"
+      ]
+    }
+  }
+}

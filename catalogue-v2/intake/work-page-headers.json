@@ -1,0 +1,2339 @@
+{
+  "retrievedOn": "2026-11-14",
+  "scope": "Work identity/header observations only. Index and work-page dates may refer to different versions or be erroneous; first publication is not inferred.",
+  "records": [
+    {
+      "intakeId": "intake:4400ca7ae515cd621db75afe",
+      "url": "https://stephenking.com/works/novel/salems-lot-illustrated-edition.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/salems-lot-illustrated-edition.html",
+      "title": "'Salem's Lot Illustrated Edition",
+      "headerFields": {
+        "Released": "November 11th, 2005",
+        "Available Format(s)": "Hardcover",
+        "Publisher": "Doubleday"
+      },
+      "htmlSha256": "ba81323054ad0ce937e521337d63f6628919e0a101294f376aafc210d82d309c",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:ff4675637121caa6bcbe574d",
+      "url": "https://stephenking.com/works/novel/salems-lot.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/salems-lot.html",
+      "title": "'Salem's Lot",
+      "headerFields": {
+        "Released": "October 17th, 1975",
+        "Available Format(s)": "Hardcover / Paperback / Trade / Limited Edition / Audiobook",
+        "Publisher": "Doubleday"
+      },
+      "htmlSha256": "89f9f620db3a9de9035f94167ff1dfa5d7dc1f7778e2451614b974c1dfe333ee",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:d454a62f0712a30b055c8ea6",
+      "url": "https://stephenking.com/works/novel/11-22-63.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/11-22-63.html",
+      "title": "11/22/63",
+      "headerFields": {
+        "Released": "November 8th, 2011",
+        "Available Format(s)": "Hardcover / Paperback / eBook / Audiobook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "2b9281c3285445bf25058b6b9afb2a9fc0aa51157f94acbf928bd7b3d1464432",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:9db4445d7c247645b8d93cf2",
+      "url": "https://stephenking.com/works/novella/a-very-tight-place.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/a-very-tight-place.html",
+      "title": "A Very Tight Place",
+      "headerFields": {
+        "Released": "May 1st, 2008",
+        "Available Format(s)": "Magazine / Collection"
+      },
+      "htmlSha256": "06980ecc00746d994374fede796bb6c0694a0e75f7ece8267d49ef9263e47d22",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:8ed52162fad0ce2dac1cc890",
+      "url": "https://stephenking.com/works/unpublished/aftermath.html",
+      "resolvedUrl": "https://stephenking.com/works/unpublished/aftermath.html",
+      "title": "The Aftermath",
+      "headerFields": {
+        "Year": "1963"
+      },
+      "htmlSha256": "6f1c58482df0ebe7ee29aa61a1dbdcb58b7247e94cca9ba0195a04cbf018d269",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:a9cde614ef386d0963fdc08b",
+      "url": "https://stephenking.com/works/novella/apt-pupil.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/apt-pupil.html",
+      "title": "Apt Pupil",
+      "headerFields": {
+        "Released": "August 27th, 1982",
+        "Available Format(s)": "In Collection / Paperback"
+      },
+      "htmlSha256": "c9dacb65fd7d1d6b91564204c813940863ee79a35edc31fb63d8235473bc0e9d",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:c196d6d1c711b58b4e3e5f36",
+      "url": "https://stephenking.com/works/novel/bachman-books.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/bachman-books.html",
+      "title": "The Bachman Books",
+      "headerFields": {
+        "Released": "October 1985",
+        "Available Format(s)": "Hardcover",
+        "Publisher": "New American Library (NAL)"
+      },
+      "htmlSha256": "f71052798fe8fc53870c300a9b5afbaf8f76fce2e9626dd00aa48ec506c06043",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:2d13897ee701e8ee21ccbaf9",
+      "url": "https://stephenking.com/works/novel/bag-of-bones.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/bag-of-bones.html",
+      "title": "Bag of Bones",
+      "headerFields": {
+        "Released": "September 22nd, 1998",
+        "Available Format(s)": "Hardcover / Paperback / Audio / eBook / Kindle",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "e3598bd330a4c58f449b83ca80812a74bc81eeba64f8779a36754d6a76c30afc",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:e24205672f1c49d35b83728d",
+      "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+      "resolvedUrl": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+      "title": "The Bazaar of Bad Dreams",
+      "headerFields": {
+        "Released": "November 2015",
+        "Available Format(s)": "Hardcover / Paperback / eBook / Audiobook",
+        "Publisher": "Scribner"
+      },
+      "collectionContents": [
+        {
+          "url": "https://stephenking.com/works/short/mile-81.html",
+          "title": "Mile 81"
+        },
+        {
+          "url": "https://stephenking.com/works/short/premium-harmony.html",
+          "title": "Premium Harmony"
+        },
+        {
+          "url": "https://stephenking.com/works/short/batman-and-robin-have-an-altercation.html",
+          "title": "Batman and Robin Have An Altercation"
+        },
+        {
+          "url": "https://stephenking.com/works/short/dune.html",
+          "title": "The Dune"
+        },
+        {
+          "url": "https://stephenking.com/works/short/a-death.html",
+          "title": "A Death"
+        },
+        {
+          "url": "https://stephenking.com/works/short/morality.html",
+          "title": "Morality"
+        },
+        {
+          "url": "https://stephenking.com/works/poem/bone-church.html",
+          "title": "The Bone Church"
+        },
+        {
+          "url": "https://stephenking.com/works/short/afterlife.html",
+          "title": "Afterlife"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/ur.html",
+          "title": "UR"
+        },
+        {
+          "url": "https://stephenking.com/works/short/herman-wouk-is-still-alive.html",
+          "title": "Herman Wouk is Still Alive"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/blockade-billy.html",
+          "title": "Blockade Billy"
+        },
+        {
+          "url": "https://stephenking.com/works/poem/tommy.html",
+          "title": "Tommy"
+        },
+        {
+          "url": "https://stephenking.com/works/short/little-green-god-of-agony.html",
+          "title": "Little Green God of Agony"
+        },
+        {
+          "url": "https://stephenking.com/works/short/that-bus-is-another-world.html",
+          "title": "That Bus Is Another World"
+        },
+        {
+          "url": "https://stephenking.com/works/short/drunken-fireworks.html",
+          "title": "Drunken Fireworks"
+        },
+        {
+          "url": "https://stephenking.com/works/short/bad-little-kid.html",
+          "title": "Bad Little Kid"
+        },
+        {
+          "url": "https://stephenking.com/works/short/under-the-weather.html",
+          "title": "Under the Weather"
+        },
+        {
+          "url": "https://stephenking.com/works/short/mister-yummy.html",
+          "title": "Mister Yummy"
+        },
+        {
+          "url": "https://stephenking.com/works/short/obits.html",
+          "title": "Obits"
+        },
+        {
+          "url": "https://stephenking.com/works/short/summer-thunder.html",
+          "title": "Summer Thunder"
+        }
+      ],
+      "encoding": "utf-8",
+      "htmlSha256": "1e89ce8a35c722ab4c9296a6a47834c77b24163c2d5425dc8ce611df61904b9e",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:da357b0a1b21f8cc7ece1ee1",
+      "url": "https://stephenking.com/works/novel/billy-summers.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/billy-summers.html",
+      "title": "Billy Summers",
+      "headerFields": {
+        "Released": "August 3rd, 2021",
+        "Available Format(s)": "Hardcover / eBook / Audiobook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "2ec251592efcf086c9f73acfaa7796c9f1f5445c6f97f797854103d8b4255d93",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:9e5a594f30acbe739f84ea87",
+      "url": "https://stephenking.com/works/novel/black-house.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/black-house.html",
+      "title": "Black House",
+      "headerFields": {
+        "Released": "September 15th, 2001",
+        "Available Format(s)": "Hardcover / Paperback / Limited Edition / Audio / Kindle",
+        "Written With": "Peter Straub",
+        "Publisher": "Random House"
+      },
+      "htmlSha256": "76eeeeb71c4157a67259c5fe6d1854ef4e5277fb2c2b0798c49477d58a0e15c1",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:694e638ea7d90f5df213350c",
+      "url": "https://stephenking.com/works/novel/blaze.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/blaze.html",
+      "title": "Blaze",
+      "headerFields": {
+        "Released": "2007",
+        "Available Format(s)": "Hardcover",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "2be1cb05d2b0535d18d1a8e31ce05abf8623d79c50a06c9075725f64cc94efbb",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:4707368730a7e370eb93ddad",
+      "url": "https://stephenking.com/works/novella/blind-willie.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/blind-willie.html",
+      "title": "Blind Willie",
+      "headerFields": {
+        "Released": "October 1994",
+        "Available Format(s)": "In Collection"
+      },
+      "htmlSha256": "666f55e9771009de8372f39a595666e019fde12b774da03ea0c539fba069cd41",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:8ff0ef3c5a7fa3398199e6c9",
+      "url": "https://stephenking.com/works/novella/blockade-billy.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/blockade-billy.html",
+      "title": "Blockade Billy",
+      "headerFields": {
+        "Released": "April 20th, 2010",
+        "Available Format(s)": "Trade hardcover / Deluxe Signed Limited"
+      },
+      "htmlSha256": "10df5e50fa4f229d29eadd4be44722a8c8192e60f4987164be6ec7934074a86e",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:d681429daa10a4fb2102c0bd",
+      "url": "https://stephenking.com/works/novella/body.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/body.html",
+      "title": "The Body",
+      "headerFields": {
+        "Released": "August 27th, 1982",
+        "Available Format(s)": "In Collection"
+      },
+      "htmlSha256": "8e9135effe0045d3159fe70b79ceef2ec93321cb3f7ecad89c858d117ca3eda6",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:c793f237779c9593b088f57b",
+      "url": "https://stephenking.com/works/novella/breathing-method.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/breathing-method.html",
+      "title": "The Breathing Method",
+      "headerFields": {
+        "Released": "August 27th, 1982",
+        "Available Format(s)": "In Collection"
+      },
+      "htmlSha256": "ddcb5b7fc52172d3924ba6fa00a6667033b7638e535996960ca0b7bf796fbc57",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:86a6d01e8a5f59c2eb35603f",
+      "url": "https://stephenking.com/works/unpublished/cannibals.html",
+      "resolvedUrl": "https://stephenking.com/works/unpublished/cannibals.html",
+      "title": "The Cannibals",
+      "headerFields": {
+        "Year": "1982"
+      },
+      "htmlSha256": "f6fb76f161a347bca7e60b76d5c4e4e4c072775df87e0ddbb357f6e1ae6284d4",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:18a2631b506a8902d3b9f7c1",
+      "url": "https://stephenking.com/works/novel/carrie.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/carrie.html",
+      "title": "Carrie",
+      "headerFields": {
+        "Released": "April 5th, 1974",
+        "Available Format(s)": "Hardcover / Paperback / Audio / Kindle",
+        "Publisher": "Doubleday"
+      },
+      "htmlSha256": "6e8808a5ab8cd90bfe903cbdbea45f42e1bfea563fb4028e9b49efd6eef319de",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:cf9dcab7739c5c765c7e7c9b",
+      "url": "https://stephenking.com/works/unpublished/cats-eye.html",
+      "resolvedUrl": "https://stephenking.com/works/unpublished/cats-eye.html",
+      "title": "Cat's Eye",
+      "headerFields": {
+        "Year": "1985"
+      },
+      "htmlSha256": "1389a6bbb2f82ff6f57e3cf15bb8a95c075605ee6c507c410e94c08b0f19b4a1",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:d4f2b60499fd81790b323942",
+      "url": "https://stephenking.com/works/novel/cell.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/cell.html",
+      "title": "Cell",
+      "headerFields": {
+        "Released": "January 24th, 2006",
+        "Available Format(s)": "Hardcover / Paperback / Audio / eBook / Kindle",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "7d5bde32bf0dab07fd9c9defd6a768217a2e1fe65df9c3998c6974732aa0f171",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:cefc7e47af3c0e79616119a8",
+      "url": "https://stephenking.com/works/unpublished/chinga.html",
+      "resolvedUrl": "https://stephenking.com/works/unpublished/chinga.html",
+      "title": "Chinga",
+      "headerFields": {
+        "Year": "1998"
+      },
+      "htmlSha256": "1717584fd14c685149fa31e49c489943ef6f7fa10bea7ad59662282608ba5f79",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:85103253fdd212446446bfe4",
+      "url": "https://stephenking.com/works/novel/christine.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/christine.html",
+      "title": "Christine",
+      "headerFields": {
+        "Released": "April 29th, 1983",
+        "Available Format(s)": "Hardcover / Paperback",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "216856055b84502e35defa40085b5bb2df56942c7a665c079cbbf346b3abbe42",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:ec6423a297b0e3dfea724267",
+      "url": "https://stephenking.com/works/novel/colorado-kid.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/colorado-kid.html",
+      "title": "The Colorado Kid",
+      "headerFields": {
+        "Released": "October 2005",
+        "Available Format(s)": "Paperback / Limited Edition / eBook / Kindle / Audio",
+        "Publisher": "Dorchester Publishing Co., Inc."
+      },
+      "htmlSha256": "193a0503ca14c4255ff22b21be0e3484fa96e84a1194cf27f3e11759698020c8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:a4ac3b60b2e8ee5fd5e23abf",
+      "url": "https://stephenking.com/works/novel/cujo.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/cujo.html",
+      "title": "Cujo",
+      "headerFields": {
+        "Released": "September 8th, 1981",
+        "Available Format(s)": "Hardcover / Paperback",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "25551fb9fb36cb8c769905858cfda9957823323985afbdd996d04d661879dfa3",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:2d424d789b77adf8da4fa77a",
+      "url": "https://stephenking.com/works/novel/cycle-of-the-werewolf.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/cycle-of-the-werewolf.html",
+      "title": "Cycle of the Werewolf",
+      "headerFields": {
+        "Released": "April 1985",
+        "Available Format(s)": "Trade Paperback / Limited Edition",
+        "Publisher": "Signet"
+      },
+      "htmlSha256": "c10aa505aec775293fade948dd1bdb179479d5d0e27f201fdd977d9d740f6e06",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:dc82f0ca7cb9bcbeb5172140",
+      "url": "https://stephenking.com/works/nonfiction/danse-macabre.html",
+      "resolvedUrl": "https://stephenking.com/works/nonfiction/danse-macabre.html",
+      "title": "Danse Macabre",
+      "headerFields": {
+        "Released": "1981",
+        "Available Format(s)": "Hardcover / Paperback / CD / Limited Edition"
+      },
+      "htmlSha256": "ae4d528edcd7617efe7cadaf07a683aeb0e109ae1ade8338383333adea15032a",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:d4294d19d5900f904517bb61",
+      "url": "https://stephenking.com/works/novel/dark-half.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/dark-half.html",
+      "title": "The Dark Half",
+      "headerFields": {
+        "Released": "November 1989",
+        "Available Format(s)": "Hardcover / Paperback / Movie / DVD",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "2616599fb30b0ad2f1da2fb49fc86cf81d9c654961f5fe7408552e188c095d60",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:7b691a1884aabbfa0afeb1d0",
+      "url": "https://stephenking.com/works/novel/dark-tower.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/dark-tower.html",
+      "title": "The Dark Tower",
+      "headerFields": {
+        "Released": "September 2004",
+        "Available Format(s)": "Hardcover / Paperback / Trade / Limited Edition / eBook / Audio / / Kindle",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "1e80e71d2cd85c7567a17b0badfdaad124297c47d9c5f54309ea551d6110c541",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:4e7dbce19a2b9fd70414d770",
+      "url": "https://stephenking.com/works/novel/dark-tower-song-of-susannah.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/dark-tower-song-of-susannah.html",
+      "title": "The Dark Tower: Song of Susannah",
+      "headerFields": {
+        "Released": "June 2004",
+        "Available Format(s)": "Hardcover / Paperback / Trade / Limited Edition / eBook / Audio / Kindle",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "a96090523c55023e51872cec770f66b4b0698d86acf392501572f98e35298882",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:96fa8ba4350daed971ef711a",
+      "url": "https://stephenking.com/works/novel/dark-tower-the-drawing-of-the-three.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/dark-tower-the-drawing-of-the-three.html",
+      "title": "The Dark Tower: The Drawing of the Three",
+      "headerFields": {
+        "Released": "May 1987",
+        "Available Format(s)": "Hardcover / Paperback / Trade / Limited Edition / eBook / Audio / Kindle",
+        "Publisher": "Donald M. Grant, Publisher"
+      },
+      "htmlSha256": "a5ba0df82727ee10145fd5f3dbbb98aaa6fb5b0158f721564ad1327e15d440a2",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:0f5629ea9cb9116363a5df7a",
+      "url": "https://stephenking.com/works/novel/dark-tower-the-gunslinger-(revised).html",
+      "resolvedUrl": "https://stephenking.com/works/novel/dark-tower-the-gunslinger-(revised).html",
+      "title": "The Dark Tower: The Gunslinger (Revised)",
+      "headerFields": {
+        "Released": "June 2003",
+        "Available Format(s)": "Hardcover / Paperback / Trade / Limited Edition / eBook / Audio / Kindle",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "065502ed6a664ddcf0b20574fdd9cabdb6aa4333bfb4172d7f425840186cb661",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:119829476f49cea97683ce01",
+      "url": "https://stephenking.com/works/novel/dark-tower-the-gunslinger.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/dark-tower-the-gunslinger.html",
+      "title": "The Dark Tower: The Gunslinger",
+      "headerFields": {
+        "Released": "June 1982",
+        "Available Format(s)": "Paperback / Hardcover",
+        "Publisher": "Donald M. Grant, Publisher"
+      },
+      "htmlSha256": "a3c46787d4f340dd69a8a071f83ea6c33745410633efbb996ecfcb9afad0c5f2",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:4c434cb4ea42bd54710dcae0",
+      "url": "https://stephenking.com/works/novel/dark-tower-the-waste-lands.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/dark-tower-the-waste-lands.html",
+      "title": "The Dark Tower: The Waste Lands",
+      "headerFields": {
+        "Released": "August 1991",
+        "Available Format(s)": "Hardcover / Paperback / Trade / Limited Edition / eBook / Audio / Kindle",
+        "Publisher": "Donald M. Grant, Publisher"
+      },
+      "htmlSha256": "d81e960672f94c4ae4785b013004374f0bc2b8e807a5d35e7347287403fa0916",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:9262821fbe8848cefa0bec88",
+      "url": "https://stephenking.com/works/novel/dark-tower-the-wind-through-the-keyhole.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/dark-tower-the-wind-through-the-keyhole.html",
+      "title": "The Dark Tower: The Wind Through the Keyhole",
+      "headerFields": {
+        "Released": "April 2012",
+        "Available Format(s)": "Hardcover / eBook / Audiobook / Paperback",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "af5a820a9c23b1c088061f6690c614c73d45ea20b817a67928def6a5681c4348",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:6c06b98d3595696104993cad",
+      "url": "https://stephenking.com/works/novel/dark-tower-wizard-and-glass.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/dark-tower-wizard-and-glass.html",
+      "title": "The Dark Tower: Wizard and Glass",
+      "headerFields": {
+        "Released": "November 1997",
+        "Available Format(s)": "Hardcover / Paperback / Trade / Limited Edition / eBook / Audio / Kindle",
+        "Publisher": "Donald M. Grant, Publisher"
+      },
+      "htmlSha256": "772e854f7eabad1040890f4a37a7a08c7dc4060aa8d39981517c36b3cb380970",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:c8ae1c7443ac366458c3c8d2",
+      "url": "https://stephenking.com/works/novel/dark-tower-wolves-of-the-calla.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/dark-tower-wolves-of-the-calla.html",
+      "title": "The Dark Tower: Wolves of the Calla",
+      "headerFields": {
+        "Released": "November 2003",
+        "Available Format(s)": "Hardcover / Paperback / Trade / Limited Edition / eBook / Audio / Kindle",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "d5f58f6c51e62de830359be668dc48437c7dab39cc03aaf5694843e4feaa4da1",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:ab6e07107bfa9f7b1500d879",
+      "url": "https://stephenking.com/works/novel/dead-zone.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/dead-zone.html",
+      "title": "The Dead Zone",
+      "headerFields": {
+        "Released": "August 1979",
+        "Available Format(s)": "Hardcover / Paperback / Movie / DVD",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "81f058d3070d7d76834c50bfd6d209ddb16d51c104c8ee5b341c4b07646c4e11",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:8cad95de788e4825332e72ec",
+      "url": "https://stephenking.com/works/novel/desperation.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/desperation.html",
+      "title": "Desperation",
+      "headerFields": {
+        "Released": "September 24th, 1996",
+        "Available Format(s)": "Hardcover / Paperback",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "df6e74a3142e4facab2c197a745568fa57348d2363730828a5167dd75532c39b",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:c0a309d70f2fe9f6abc477ce",
+      "url": "https://stephenking.com/works/collection/different-seasons.html",
+      "resolvedUrl": "https://stephenking.com/works/collection/different-seasons.html",
+      "title": "Different Seasons",
+      "headerFields": {
+        "Released": "August 1982",
+        "Available Format(s)": "Hardcover / Paperback / Audiobook",
+        "Publisher": "Viking Press"
+      },
+      "collectionContents": [
+        {
+          "url": "https://stephenking.com/works/novella/apt-pupil.html",
+          "title": "Apt Pupil"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/rita-hayworth-and-shawshank-redemption.html",
+          "title": "Rita Hayworth and Shawshank Redemption"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/body.html",
+          "title": "The Body"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/breathing-method.html",
+          "title": "The Breathing Method"
+        }
+      ],
+      "encoding": "utf-8",
+      "htmlSha256": "1da600fa529651c2316a9f6853e762b362550ffa84c888bbb01e89970ffc985c",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:5237cc45e6cf83ac2d7905f2",
+      "url": "https://stephenking.com/works/novel/doctor-sleep.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/doctor-sleep.html",
+      "title": "Doctor Sleep",
+      "headerFields": {
+        "Released": "September 24th, 2013",
+        "Available Format(s)": "Hardcover / eBook / Audiobook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "b7a072a70787b246126ae51263b25a4addce162067772e5b21e51ffe2b102786",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:3c3ab06e12bf8a098dbc59aa",
+      "url": "https://stephenking.com/works/novel/dolores-claiborne.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/dolores-claiborne.html",
+      "title": "Dolores Claiborne",
+      "headerFields": {
+        "Released": "November 1993",
+        "Available Format(s)": "Hardcover / Paperback / Audio / Movie / DVD",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "7fd6035b7d4ee112f1a83f5ac139e5e4a1ed8ee3b52077f6134b284e424998ba",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:5a893d186450da569f7a12db",
+      "url": "https://stephenking.com/works/novel/dreamcatcher.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/dreamcatcher.html",
+      "title": "Dreamcatcher",
+      "headerFields": {
+        "Released": "February 20th, 2001",
+        "Available Format(s)": "Hardcover / Paperback / Audio / eBook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "c47beb844efee5d44e8b37b4a921aee679da379f89b95ac03df4a3b39678acfc",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:2c4e1bdc9e1f092c7647eea6",
+      "url": "https://stephenking.com/works/novel/duma-key.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/duma-key.html",
+      "title": "Duma Key",
+      "headerFields": {
+        "Released": "January 22nd, 2008",
+        "Available Format(s)": "Hardcover / Paperback / Audio / eBook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "ff7feeb1a5c0489b7203e02c355f2d1f92f2dbca657136f4cefaff20f3b14541",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:094c603c7a39babce4a8052a",
+      "url": "https://stephenking.com/works/novella/elevation.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/elevation.html",
+      "title": "Elevation",
+      "headerFields": {
+        "Released": "October 30th, 2018",
+        "Available Format(s)": "Hardcover"
+      },
+      "htmlSha256": "c82e204cb5d906c19ac8ad4109fcadcc8ebb64d7608692105fb062552d6ffb82",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:be9427e79af062cb01b7d67e",
+      "url": "https://stephenking.com/works/novel/end-of-watch.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/end-of-watch.html",
+      "title": "End of Watch",
+      "headerFields": {
+        "Released": "June 7th, 2016",
+        "Available Format(s)": "Hardcover / Paperback / Audio / eBook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "181fc1fecaf49df41555b5652b4d35018d95090571e464dbd1993ac1218b8e9f",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:1ad815a5e19371c9b8556a27",
+      "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+      "resolvedUrl": "https://stephenking.com/works/collection/everythings-eventual.html",
+      "title": "Everything's Eventual",
+      "headerFields": {
+        "Released": "March 2002",
+        "Available Format(s)": "Hardcover / Paperback / ebook / Kindle / Audiobooks",
+        "Publisher": "Scribner"
+      },
+      "collectionContents": [
+        {
+          "url": "https://stephenking.com/works/short/1408.html",
+          "title": "1408"
+        },
+        {
+          "url": "https://stephenking.com/works/short/all-that-you-love-will-be-carried-away.html",
+          "title": "All That You Love Will Be Carried Away"
+        },
+        {
+          "url": "https://stephenking.com/works/short/autopsy-room-four.html",
+          "title": "Autopsy Room Four"
+        },
+        {
+          "url": "https://stephenking.com/works/short/everythings-eventual.html",
+          "title": "Everything's Eventual"
+        },
+        {
+          "url": "https://stephenking.com/works/short/in-the-deathroom.html",
+          "title": "In the Deathroom"
+        },
+        {
+          "url": "https://stephenking.com/works/short/lts-theory-of-pets.html",
+          "title": "L.T.'s Theory of Pets"
+        },
+        {
+          "url": "https://stephenking.com/works/short/luckey-quarter.html",
+          "title": "Luckey Quarter"
+        },
+        {
+          "url": "https://stephenking.com/works/short/lunch-at-the-gotham-cafe.html",
+          "title": "Lunch at the Gotham Cafe"
+        },
+        {
+          "url": "https://stephenking.com/works/short/that-feeling-you-can-only-say-what-it-is-in-french.html",
+          "title": "That Feeling, You Can Only Say What It Is in French"
+        },
+        {
+          "url": "https://stephenking.com/works/short/riding-the-bullet.html",
+          "title": "Riding the Bullet"
+        },
+        {
+          "url": "https://stephenking.com/works/short/road-virus-heads-north.html",
+          "title": "The Road Virus Heads North"
+        },
+        {
+          "url": "https://stephenking.com/works/short/little-sisters-of-eluria.html",
+          "title": "The Little Sisters of Eluria"
+        },
+        {
+          "url": "https://stephenking.com/works/short/man-in-the-black-suit.html",
+          "title": "The Man in the Black Suit"
+        },
+        {
+          "url": "https://stephenking.com/works/short/death-of-jack-hamilton.html",
+          "title": "The Death of Jack Hamilton"
+        }
+      ],
+      "encoding": "utf-8",
+      "htmlSha256": "85ffaf3fec0ac8a4bc3b237375b74602053be576ad9b218f1844582de3b7c7be",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:fa09e3a298252f133b05b972",
+      "url": "https://stephenking.com/works/novel/eyes-of-the-dragon.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/eyes-of-the-dragon.html",
+      "title": "The Eyes of the Dragon",
+      "headerFields": {
+        "Released": "February 1987",
+        "Available Format(s)": "Hardcover / Paperback / Limited Edition",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "2d6cf8efa02c725c1251a4bb808191a8199658939614bc97b84d48852f4367e8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:0bacfd9bffb92f1dc4c94950",
+      "url": "https://stephenking.com/works/novel/fairy-tale.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/fairy-tale.html",
+      "title": "Fairy Tale",
+      "headerFields": {
+        "Released": "September 6th, 2022",
+        "Available Format(s)": "Hardcover / eBook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "81ced2fbe8df2ee4355eb8127558938237dd2675bcc92a5791f8ab5beaf4dc1a",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:b4bc6e3d55c9d7767e40a445",
+      "url": "https://stephenking.com/works/nonfiction/faithful.html",
+      "resolvedUrl": "https://stephenking.com/works/nonfiction/faithful.html",
+      "title": "Faithful",
+      "headerFields": {
+        "Released": "September 2005",
+        "Available Format(s)": "Hardcover",
+        "Written With": "Stewart O'Nan",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "aff02a648d030818864616601a7f37c55f365ebeab439784d46cab4e9c6a6afd",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:bf64a94cd151093f6c66f460",
+      "url": "https://stephenking.com/works/novel/finders-keepers.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/finders-keepers.html",
+      "title": "Finders Keepers",
+      "headerFields": {
+        "Released": "June 2nd, 2015",
+        "Available Format(s)": "Hardcover / Paperback / eBook / Audiobook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "851f03b1c4c72cf240eaa6033da323a867e26f98ad2646dd83f61f5de3bc75df",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:b8dd65189c615113b387fe55",
+      "url": "https://stephenking.com/works/novel/firestarter.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/firestarter.html",
+      "title": "Firestarter",
+      "headerFields": {
+        "Released": "September 29th, 1980",
+        "Available Format(s)": "Hardcover / Paperback / Limited Edition",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "e750d9ba780b95ce4a06f173a7118ae9c66941a09ea0ab47357a6c408d95dfa1",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:f716ce2964315dd1667f7533",
+      "url": "https://stephenking.com/works/collection/four-past-midnight.html",
+      "resolvedUrl": "https://stephenking.com/works/collection/four-past-midnight.html",
+      "title": "Four Past Midnight",
+      "headerFields": {
+        "Released": "September 1990",
+        "Available Format(s)": "Hardcover / Paperback / Audiobooks",
+        "Publisher": "Viking Press"
+      },
+      "collectionContents": [
+        {
+          "url": "https://stephenking.com/works/novella/secret-window-secret-garden.html",
+          "title": "Secret Window, Secret Garden"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/langoliers.html",
+          "title": "The Langoliers"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/library-policeman.html",
+          "title": "The Library Policeman"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/sun-dog.html",
+          "title": "The Sun Dog"
+        }
+      ],
+      "encoding": "utf-8",
+      "htmlSha256": "ddabcaa53dbb17007c76cf5f3efa4115d8599ee55ce4a87cc447134601a8e859",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:ca1ae738f11ac1c1b369c793",
+      "url": "https://stephenking.com/works/novel/from-a-buick-8.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/from-a-buick-8.html",
+      "title": "From A Buick 8",
+      "headerFields": {
+        "Released": "September 24th, 2002",
+        "Available Format(s)": "Hardcover / Paperback / Limited Edition / eBook / Audiobook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "071c587685351e728d428dc687345ce8e430abc7e0fe3560e21101a9461b9316",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:bd627b73f489ce217301cd0d",
+      "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+      "resolvedUrl": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+      "title": "Full Dark, No Stars",
+      "headerFields": {
+        "Released": "November 2010",
+        "Available Format(s)": "Hardcover / Paperback / Kindle / Audiobook / Ebook / MP3",
+        "Publisher": "Scribner"
+      },
+      "collectionContents": [
+        {
+          "url": "https://stephenking.com/works/short/1922.html",
+          "title": "1922"
+        },
+        {
+          "url": "https://stephenking.com/works/short/a-good-marriage.html",
+          "title": "A Good Marriage"
+        },
+        {
+          "url": "https://stephenking.com/works/short/big-driver.html",
+          "title": "Big Driver"
+        },
+        {
+          "url": "https://stephenking.com/works/short/fair-extension.html",
+          "title": "Fair Extension"
+        }
+      ],
+      "encoding": "utf-8",
+      "htmlSha256": "a984099c762f4c0b60c06b0bfa25427c1573d018a7e7e8be404ee2dadc1c7f6b",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:890a64ed0d58eb6702f2004e",
+      "url": "https://stephenking.com/works/nonfiction/guns.html",
+      "resolvedUrl": "https://stephenking.com/works/nonfiction/guns.html",
+      "title": "GUNS",
+      "headerFields": {
+        "Released": "January 2013",
+        "Available Format(s)": "Amazon Kindle Single",
+        "Publisher": "Amazon (Kindle Single)"
+      },
+      "htmlSha256": "1de710e6ff959876108cbf2777a5581eddae213fd8138923ddce71c4dd0566b8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:e3292083ef21e32c5e4035e8",
+      "url": "https://stephenking.com/works/novel/geralds-game.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/geralds-game.html",
+      "title": "Gerald's Game",
+      "headerFields": {
+        "Released": "May 1992",
+        "Available Format(s)": "Hardcover / Paperback / Audio",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "0ecd07d6f84b5b234c69518df1db00cc503a3828d64ae941f4de4214bffd7162",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:9f581d03f34dc2d44055a569",
+      "url": "https://stephenking.com/works/novel/girl-who-loved-tom-gordon.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/girl-who-loved-tom-gordon.html",
+      "title": "The Girl Who Loved Tom Gordon",
+      "headerFields": {
+        "Released": "April 1999",
+        "Available Format(s)": "Hardcover / Paperback / eBook / Kindle / Audio",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "d96fea70bea51827b0bbd89e5eb4917f1bf500c6e0b8a60b03dc8fd2c0d7396f",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:ce9d555704d6b25dc0de92f9",
+      "url": "https://stephenking.com/works/novel/green-mile-coffey-on-the-mile.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/green-mile-coffey-on-the-mile.html",
+      "title": "The Green Mile: Coffey on the Mile",
+      "headerFields": {
+        "Released": "August 1996",
+        "Available Format(s)": "Paperback",
+        "Publisher": "Signet"
+      },
+      "htmlSha256": "9440f77bd3cebd0dce203d7e2c7d9545e2f3ec367201d37990b6ea8997cfaa15",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:46627c4099d9e7cdd592cce2",
+      "url": "https://stephenking.com/works/novel/green-mile-coffeys-hands.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/green-mile-coffeys-hands.html",
+      "title": "The Green Mile: Coffey's Hands",
+      "headerFields": {
+        "Released": "May 1996",
+        "Available Format(s)": "Paperback",
+        "Publisher": "Signet"
+      },
+      "htmlSha256": "74c52802c468ab39fe41a2a2da607314a677105f49990d082f8911b93161747d",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:944664f58e54f5af8c71cdf7",
+      "url": "https://stephenking.com/works/novel/green-mile-night-journey.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/green-mile-night-journey.html",
+      "title": "The Green Mile: Night Journey",
+      "headerFields": {
+        "Released": "July 1996",
+        "Available Format(s)": "Paperback",
+        "Publisher": "Signet"
+      },
+      "htmlSha256": "9f26dc9a414030c55dc81aa4424011af1ab9c13d08d0ec0d061b24f53e6a4f7e",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:2e6d2d42af9c1934cf8f813d",
+      "url": "https://stephenking.com/works/novel/green-mile-the-bad-death-of-eduard-delacroix.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/green-mile-the-bad-death-of-eduard-delacroix.html",
+      "title": "The Green Mile: The Bad Death of Eduard Delacroix",
+      "headerFields": {
+        "Released": "June 1996",
+        "Available Format(s)": "Paperback",
+        "Publisher": "Signet"
+      },
+      "htmlSha256": "2b36127454cedb764e45ee21834ff74def6c6910ef393a280ccf0c4191039b75",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:f2a116760bb79026b2fe16fd",
+      "url": "https://stephenking.com/works/novel/green-mile-the-complete-serial-novel.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/green-mile-the-complete-serial-novel.html",
+      "title": "The Green Mile: The Complete Serial Novel",
+      "headerFields": {
+        "Released": "October 2000",
+        "Available Format(s)": "Hardcover / Paperback / Audio / Movie / DVD",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "bddda54dc3325702e917516d6a6e58d60049eea643624c34be5e99e8c52016c8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:3d785cb71fb0dc4e89f702b7",
+      "url": "https://stephenking.com/works/novel/green-mile-the-mouse-on-the-mile.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/green-mile-the-mouse-on-the-mile.html",
+      "title": "The Green Mile: The Mouse on the Mile",
+      "headerFields": {
+        "Released": "April 1996",
+        "Available Format(s)": "Paperback",
+        "Publisher": "Signet"
+      },
+      "htmlSha256": "d5cce21c4ec11d9910d2a8f6d8b10ed2ba75b94ccdc0e84bec6bf66066ff1317",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:14eee4af99e8df6b07b9ce67",
+      "url": "https://stephenking.com/works/novel/green-mile-the-two-dead-girls.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/green-mile-the-two-dead-girls.html",
+      "title": "The Green Mile: The Two Dead Girls",
+      "headerFields": {
+        "Released": "March 1996",
+        "Available Format(s)": "Paperback",
+        "Publisher": "Signet"
+      },
+      "htmlSha256": "3d674e8b98797275eb67498c711adf885d3ba679a584562afd3f638073741587",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:434738091068135600687e77",
+      "url": "https://stephenking.com/works/novella/gwendys-button-box.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/gwendys-button-box.html",
+      "title": "Gwendy's Button Box",
+      "headerFields": {
+        "Released": "May 16th, 2017",
+        "Available Format(s)": "Hardcover"
+      },
+      "htmlSha256": "64ca706f8a7aae871eb0d5683d43abb9a175a65929ba1ecf743e78275a531be1",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:a35a1a330da3a7ccd3ce574c",
+      "url": "https://stephenking.com/works/novel/gwendys-final-task.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/gwendys-final-task.html",
+      "title": "Gwendy's Final Task",
+      "headerFields": {
+        "Released": "February 15th, 2022",
+        "Available Format(s)": "Trade Hardcover",
+        "Written With": "Richard Chizmar",
+        "Publisher": "Cemetery Dance Publications"
+      },
+      "htmlSha256": "02b6242cef297a1f711b5358ad495015f230fd27bf8443603acb47b93022b994",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:67ef8f475cfa3c4ea5661f5b",
+      "url": "https://stephenking.com/works/collection/hearts-in-atlantis.html",
+      "resolvedUrl": "https://stephenking.com/works/collection/hearts-in-atlantis.html",
+      "title": "Hearts in Atlantis",
+      "headerFields": {
+        "Released": "September 1999",
+        "Available Format(s)": "Hardcover / Paperback / ebook / Kindle / Audio",
+        "Publisher": "Scribner"
+      },
+      "collectionContents": [
+        {
+          "url": "https://stephenking.com/works/novella/blind-willie.html",
+          "title": "Blind Willie"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/hearts-in-atlantis.html",
+          "title": "Hearts in Atlantis"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/heavenly-shades-of-night-are-falling.html",
+          "title": "Heavenly Shades of Night Are Falling"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/low-men-in-yellow-coats.html",
+          "title": "Low Men in Yellow Coats"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/why-we-re-in-vietnam.html",
+          "title": "Why We're in Vietnam"
+        }
+      ],
+      "encoding": "utf-8",
+      "htmlSha256": "7ac4ee86718cdb9624655251621cdc155be93c43eb1d416790329db67f94751d",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:bfc802d2ac6a0ce5012c3b99",
+      "url": "https://stephenking.com/works/novella/hearts-in-atlantis.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/hearts-in-atlantis.html",
+      "title": "Hearts in Atlantis",
+      "headerFields": {
+        "Released": "September 14th, 1999",
+        "Available Format(s)": "In Collection Only"
+      },
+      "htmlSha256": "76951f78f47f840bc88f539387a8902a36e15bdb618c6ba927e11eeed543576e",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:a2d909c9070c97ceb04a6db7",
+      "url": "https://stephenking.com/works/novella/heavenly-shades-of-night-are-falling.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/heavenly-shades-of-night-are-falling.html",
+      "title": "Heavenly Shades of Night Are Falling",
+      "headerFields": {
+        "Released": "September 14th, 1999",
+        "Available Format(s)": "In Collection"
+      },
+      "htmlSha256": "d82f6e38a1e0a2a3543c4ab0242fc89f82c510dda21cd8d0b491267b0856e336",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:84222ef509d8d3d0c8dafb8e",
+      "url": "https://stephenking.com/works/novel/holly.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/holly.html",
+      "title": "Holly",
+      "headerFields": {
+        "Released": "September 5th, 2023",
+        "Available Format(s)": "Hardcover / Audiobook / eBook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "d9fe23b2b584f95e6e859144ea2758af07947603ea869f9709c96c9441330a72",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:b5232b4b90e64ee82a1637ee",
+      "url": "https://stephenking.com/works/novel/it.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/it.html",
+      "title": "IT",
+      "headerFields": {
+        "Released": "September 1986",
+        "Available Format(s)": "Hardcover / Paperbook / TV Movie / DVD",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "543842c9afdf572cd6b6c1524a6a0207588dd05f6e25e510499a3d9e31e18b7d",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:d6059ecd5386be084fdfaa08",
+      "url": "https://stephenking.com/works/collection/if-it-bleeds.html",
+      "resolvedUrl": "https://stephenking.com/works/collection/if-it-bleeds.html",
+      "title": "If It Bleeds",
+      "headerFields": {
+        "Released": "April 2020",
+        "Available Format(s)": "Hardcover / Audiobook",
+        "Publisher": "Scribner"
+      },
+      "collectionContents": [
+        {
+          "url": "https://stephenking.com/works/novella/mr-harrigans-phone.html",
+          "title": "Mr. Harrigan's Phone"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/life-of-chuck.html",
+          "title": "The Life of Chuck"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/rat.html",
+          "title": "Rat"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/if-it-bleeds.html",
+          "title": "If It Bleeds"
+        }
+      ],
+      "encoding": "utf-8",
+      "htmlSha256": "ab486e6172fd291086b9c2a64834260dc5254e03c5afcc83fd5eb2a154d286f9",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:ec202d295ddd9971a38bbdc0",
+      "url": "https://stephenking.com/works/novella/if-it-bleeds.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/if-it-bleeds.html",
+      "title": "If It Bleeds",
+      "headerFields": {
+        "Released": "April 21st, 2020",
+        "Available Format(s)": "In Collection"
+      },
+      "htmlSha256": "53c46bba3e89e79767a3715bd32116156d8922a0dffd4f01e4572438b3b93802",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:fd88d274a39f8bcbda70676f",
+      "url": "https://stephenking.com/works/novel/insomnia.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/insomnia.html",
+      "title": "Insomnia",
+      "headerFields": {
+        "Released": "September 1994",
+        "Available Format(s)": "Hardcover / Paperback / Limited Edition / Audio",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "5f2501efff71eb3d57986cd71a431eeac0b65cf61fbd3e41e123b11f5eee5858",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:cd4e957851796eb03024c85e",
+      "url": "https://stephenking.com/works/novel/institute.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/institute.html",
+      "title": "The Institute",
+      "headerFields": {
+        "Released": "September 2019",
+        "Available Format(s)": "Hardcover / eBook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "e5074965d8a866cec8623d78f928f6a28c3d9528019fc8948fcb7f34c61e249b",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:81df1e5b83b0034ef1b0dd03",
+      "url": "https://stephenking.com/works/novel/joyland-illustrated-edition.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/joyland-illustrated-edition.html",
+      "title": "Joyland Illustrated Edition",
+      "headerFields": {
+        "Released": "September 2015",
+        "Available Format(s)": "Hardcover",
+        "Publisher": "Hard Case Crime"
+      },
+      "htmlSha256": "d4380cdf14d4ed3182b8412d2dd467830847dc3c08382d95e27e11dad39e9890",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:fb5bfb8b8af1ced98912e0e2",
+      "url": "https://stephenking.com/works/novel/joyland.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/joyland.html",
+      "title": "Joyland",
+      "headerFields": {
+        "Released": "June 2013",
+        "Available Format(s)": "Paperback / Limited Edition Hardcover",
+        "Publisher": "Titan Books"
+      },
+      "htmlSha256": "ee7d0b81d582a990f66e9923839a33556fe7574aaeb833e735611034273f7588",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:9f39dfb9a6580c6de1bbbab8",
+      "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+      "resolvedUrl": "https://stephenking.com/works/collection/just-after-sunset.html",
+      "title": "Just After Sunset",
+      "headerFields": {
+        "Released": "November 2008",
+        "Available Format(s)": "Hardcover / eBook / Kindle / Audio / Paperback",
+        "Publisher": "Scribner"
+      },
+      "collectionContents": [
+        {
+          "url": "https://stephenking.com/works/short/willa.html",
+          "title": "Willa"
+        },
+        {
+          "url": "https://stephenking.com/works/short/gingerbread-girl.html",
+          "title": "The Gingerbread Girl"
+        },
+        {
+          "url": "https://stephenking.com/works/short/harveys-dream.html",
+          "title": "Harvey's Dream"
+        },
+        {
+          "url": "https://stephenking.com/works/short/rest-stop.html",
+          "title": "Rest Stop"
+        },
+        {
+          "url": "https://stephenking.com/works/short/stationary-bike.html",
+          "title": "Stationary Bike"
+        },
+        {
+          "url": "https://stephenking.com/works/short/things-they-left-behind.html",
+          "title": "The Things They Left Behind"
+        },
+        {
+          "url": "https://stephenking.com/works/short/graduation-afternoon.html",
+          "title": "Graduation Afternoon"
+        },
+        {
+          "url": "https://stephenking.com/works/short/cat-from-hell.html",
+          "title": "The Cat from Hell"
+        },
+        {
+          "url": "https://stephenking.com/works/short/new-york-times-at-special-bargain-rates.html",
+          "title": "The New York Times at Special Bargain Rates"
+        },
+        {
+          "url": "https://stephenking.com/works/short/mute.html",
+          "title": "Mute"
+        },
+        {
+          "url": "https://stephenking.com/works/short/ayana.html",
+          "title": "Ayana"
+        },
+        {
+          "url": "https://stephenking.com/works/short/n.html",
+          "title": "N."
+        },
+        {
+          "url": "https://stephenking.com/works/novella/a-very-tight-place.html",
+          "title": "A Very Tight Place"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/n.html",
+          "title": "N"
+        }
+      ],
+      "encoding": "utf-8",
+      "htmlSha256": "d508c113477937d1b8f9dbba563a483e84e3729d2aa94b7aa8ccb197891d4c10",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:24e8c29de5600ebdf3bed00d",
+      "url": "https://stephenking.com/works/novella/langoliers.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/langoliers.html",
+      "title": "The Langoliers",
+      "headerFields": {
+        "Released": "September 24th, 1990",
+        "Available Format(s)": "In Collection"
+      },
+      "htmlSha256": "d809f98693b6235264dbfa602b561ac847cbefa7d7c11730ecd073f6f793745f",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:85eef2e46865ef83463e8e92",
+      "url": "https://stephenking.com/works/novel/later.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/later.html",
+      "title": "Later",
+      "headerFields": {
+        "Released": "March 2nd, 2021",
+        "Available Format(s)": "Paperback / Limited Edition Hardcover / eBook",
+        "Publisher": "Hard Case Crime"
+      },
+      "htmlSha256": "38281cd6e9ca7c586c00ba612f9fb1fa667175faac637f5b8eaa2548397918cc",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:a456f5901e7414897b7207f3",
+      "url": "https://stephenking.com/works/novella/library-policeman.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/library-policeman.html",
+      "title": "The Library Policeman",
+      "headerFields": {
+        "Released": "September 24th, 1990",
+        "Available Format(s)": "In Collection"
+      },
+      "encoding": "windows-1252",
+      "htmlSha256": "94a08de5dc8955b2dee462815939661f2bf41dd982c0c13416a94be4dfb3e0d9",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:247fc8549a9f5bf22952a113",
+      "url": "https://stephenking.com/works/novella/life-of-chuck.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/life-of-chuck.html",
+      "title": "The Life of Chuck",
+      "headerFields": {
+        "Released": "April 21st, 2020",
+        "Available Format(s)": "In Collection"
+      },
+      "htmlSha256": "433c98ac27b8160aeae56886d9f1e04d24765d063b2f5b83c8f7474502c200b7",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:ca4e7d5b81ee46ca524cf489",
+      "url": "https://stephenking.com/works/novel/liseys-story.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/liseys-story.html",
+      "title": "Lisey's Story",
+      "headerFields": {
+        "Released": "October 2006",
+        "Available Format(s)": "Hardcover / Paperback / eBook / Kindle / Audio",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "3dc3819573b9280b4553759ce3d2cecfcf3c50e46f250b9ce24f759d97769252",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:600170df08b305f56c5ae937",
+      "url": "https://stephenking.com/works/novel/long-walk.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/long-walk.html",
+      "title": "The Long Walk",
+      "headerFields": {
+        "Released": "1979",
+        "Available Format(s)": "Paperback / Audio",
+        "Publisher": "New American Library (NAL)"
+      },
+      "htmlSha256": "c940d610d2221c0e0a2f8482ee9b174d97f84a957ed57c07084dac09b682b6b7",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:35d8cbc9dd3b902680bca4dd",
+      "url": "https://stephenking.com/works/novella/low-men-in-yellow-coats.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/low-men-in-yellow-coats.html",
+      "title": "Low Men in Yellow Coats",
+      "headerFields": {
+        "Released": "September 14th, 1999",
+        "Available Format(s)": "In Collection"
+      },
+      "htmlSha256": "780b3966f05a742954fa9b54fa9b8ae2a5aea9337cc7517ff986007f8bdd88ee",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:df149604bda6f1a1b876512e",
+      "url": "https://stephenking.com/works/nonfiction/mid-life-confidential-the-rock-bottom-remainders-tour-america-with-three-chords-and-an-attitude.html",
+      "resolvedUrl": "https://stephenking.com/works/nonfiction/mid-life-confidential-the-rock-bottom-remainders-tour-america-with-three-chords-and-an-attitude.html",
+      "title": "Mid-Life Confidential: The Rock Bottom Remainders Tour America With Three Chords and an Attitude",
+      "headerFields": {
+        "Released": "1994",
+        "Available Format(s)": "Hardcover",
+        "Written With": "Dave Barry, Amy Tan et al",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "78406d6666654cc46f1cd7de572f3a708b955f74d5d749769ce01f71f74c97ef",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:9f6de72c978bc8b6790386be",
+      "url": "https://stephenking.com/works/novel/misery.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/misery.html",
+      "title": "Misery",
+      "headerFields": {
+        "Released": "June 1987",
+        "Available Format(s)": "Hardcover / Paperback / Movie / DVD",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "bb8065810bd79f8fda94a9d8fff849d0dcc21e694cdaffaa01e05c8d0a4d3db5",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:bba29a83d07561b393e70fd8",
+      "url": "https://stephenking.com/works/novella/mist.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/mist.html",
+      "title": "The Mist",
+      "headerFields": {
+        "Released": "August 29th, 1980",
+        "Available Format(s)": "In Collection / Paperback"
+      },
+      "htmlSha256": "129f77466a3c44acfee4b1e270e7a86ead6929016a39739a8eb518723999e157",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:0e0492074941467a6cec6e85",
+      "url": "https://stephenking.com/works/novella/mr-harrigans-phone.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/mr-harrigans-phone.html",
+      "title": "Mr. Harrigan's Phone",
+      "headerFields": {
+        "Released": "April 21st, 2020",
+        "Available Format(s)": "In Collection"
+      },
+      "htmlSha256": "8a1a0006579961ae830abd50f9005a1a8b1ee21176c2c95a3cd438b8a58d2ea1",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:2727cb4435596f02c51ea44a",
+      "url": "https://stephenking.com/works/novel/mr-mercedes.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/mr-mercedes.html",
+      "title": "Mr. Mercedes",
+      "headerFields": {
+        "Released": "June 2014",
+        "Available Format(s)": "Hard Cover",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "791cd07efc13e260c39691b5f1f798a4500d45c4cfdf729e4ada30ba203206b2",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:65fb5674661e2b6244c7a9cf",
+      "url": "https://stephenking.com/works/novel/needful-things.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/needful-things.html",
+      "title": "Needful Things",
+      "headerFields": {
+        "Released": "October 1991",
+        "Available Format(s)": "Hardcover / Paperback / Audio / Movie / DVD",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "a3139c28a89f557664e89327808caa48e4b758d5a86e9ae5bf71ffb34da70b0e",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:d4c6615c0f5481a5bdafbe4d",
+      "url": "https://stephenking.com/works/novel/never-flinch.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/never-flinch.html",
+      "title": "Never Flinch",
+      "headerFields": {
+        "Released": "May 27th, 2025",
+        "Available Format(s)": "Hardcover / eBook / Audiobook",
+        "Publisher": "Simon & Schuster Audio"
+      },
+      "htmlSha256": "f2a3b2e13ee4c04454567e08dd0ca73fa74ef55b6bce6e247c436a6a286a98ba",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:039791768947cc63f4cf4ca5",
+      "url": "https://stephenking.com/works/collection/night-shift.html",
+      "resolvedUrl": "https://stephenking.com/works/collection/night-shift.html",
+      "title": "Night Shift",
+      "headerFields": {
+        "Released": "February 1978",
+        "Available Format(s)": "Hardcover / Paperback / Kindle / Audio",
+        "Publisher": "Doubleday"
+      },
+      "collectionContents": [
+        {
+          "url": "https://stephenking.com/works/short/battleground.html",
+          "title": "Battleground"
+        },
+        {
+          "url": "https://stephenking.com/works/short/children-of-the-corn.html",
+          "title": "Children of the Corn"
+        },
+        {
+          "url": "https://stephenking.com/works/short/graveyard-shift.html",
+          "title": "Graveyard Shift"
+        },
+        {
+          "url": "https://stephenking.com/works/short/i-am-the-doorway.html",
+          "title": "I Am the Doorway"
+        },
+        {
+          "url": "https://stephenking.com/works/short/i-know-what-you-need.html",
+          "title": "I Know What You Need"
+        },
+        {
+          "url": "https://stephenking.com/works/short/jerusalems-lot.html",
+          "title": "Jerusalem's Lot"
+        },
+        {
+          "url": "https://stephenking.com/works/short/night-surf.html",
+          "title": "Night Surf"
+        },
+        {
+          "url": "https://stephenking.com/works/short/one-for-the-road.html",
+          "title": "One for the Road"
+        },
+        {
+          "url": "https://stephenking.com/works/short/quitters-inc.html",
+          "title": "Quitters Inc."
+        },
+        {
+          "url": "https://stephenking.com/works/short/sometimes-they-come-back.html",
+          "title": "Sometimes They Come Back"
+        },
+        {
+          "url": "https://stephenking.com/works/short/strawberry-spring.html",
+          "title": "Strawberry Spring"
+        },
+        {
+          "url": "https://stephenking.com/works/short/boogeyman.html",
+          "title": "The Boogeyman"
+        },
+        {
+          "url": "https://stephenking.com/works/short/last-rung-on-the-ladder.html",
+          "title": "The Last Rung on the Ladder"
+        },
+        {
+          "url": "https://stephenking.com/works/short/lawnmower-man.html",
+          "title": "The Lawnmower Man"
+        },
+        {
+          "url": "https://stephenking.com/works/short/ledge.html",
+          "title": "The Ledge"
+        },
+        {
+          "url": "https://stephenking.com/works/short/man-who-loved-flowers.html",
+          "title": "The Man Who Loved Flowers"
+        },
+        {
+          "url": "https://stephenking.com/works/short/mangler.html",
+          "title": "The Mangler"
+        },
+        {
+          "url": "https://stephenking.com/works/short/woman-in-the-room.html",
+          "title": "The Woman in the Room"
+        },
+        {
+          "url": "https://stephenking.com/works/short/trucks.html",
+          "title": "Trucks"
+        },
+        {
+          "url": "https://stephenking.com/works/short/grey-matter.html",
+          "title": "Grey Matter"
+        }
+      ],
+      "encoding": "utf-8",
+      "htmlSha256": "1158d1b18abdfeac6ab8c6bcc012c37583a2b676e71f8ee49d489fd64ced5ec8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:1a0ca32ba7cfb4aa422887cc",
+      "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+      "resolvedUrl": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+      "title": "Nightmares & Dreamscapes",
+      "headerFields": {
+        "Released": "October 1993",
+        "Available Format(s)": "Hardcover / Paperback / Audio",
+        "Publisher": "Viking Press"
+      },
+      "collectionContents": [
+        {
+          "url": "https://stephenking.com/works/essay/head-down.html",
+          "title": "Head Down"
+        },
+        {
+          "url": "https://stephenking.com/works/screenplay/sorry-right-number.html",
+          "title": "Sorry, Right Number"
+        },
+        {
+          "url": "https://stephenking.com/works/poem/brooklyn-august.html",
+          "title": "Brooklyn August"
+        },
+        {
+          "url": "https://stephenking.com/works/short/you-know-they-got-a-hell-of-a-band.html",
+          "title": "You Know They Got a Hell of a Band"
+        },
+        {
+          "url": "https://stephenking.com/works/short/chattery-teeth.html",
+          "title": "Chattery Teeth"
+        },
+        {
+          "url": "https://stephenking.com/works/short/crouch-end.html",
+          "title": "Crouch End"
+        },
+        {
+          "url": "https://stephenking.com/works/short/dedication.html",
+          "title": "Dedication"
+        },
+        {
+          "url": "https://stephenking.com/works/short/doctors-case.html",
+          "title": "The Doctor's Case"
+        },
+        {
+          "url": "https://stephenking.com/works/short/dolans-cadillac.html",
+          "title": "Dolan's Cadillac"
+        },
+        {
+          "url": "https://stephenking.com/works/short/end-of-the-whole-mess.html",
+          "title": "The End of the Whole Mess"
+        },
+        {
+          "url": "https://stephenking.com/works/short/fifth-quarter.html",
+          "title": "The Fifth Quarter"
+        },
+        {
+          "url": "https://stephenking.com/works/short/home-delivery.html",
+          "title": "Home Delivery"
+        },
+        {
+          "url": "https://stephenking.com/works/short/house-on-maple-street.html",
+          "title": "The House on Maple Street"
+        },
+        {
+          "url": "https://stephenking.com/works/short/it-grows-on-you.html",
+          "title": "It Grows on You"
+        },
+        {
+          "url": "https://stephenking.com/works/short/moving-finger.html",
+          "title": "The Moving Finger"
+        },
+        {
+          "url": "https://stephenking.com/works/short/my-pretty-pony.html",
+          "title": "My Pretty Pony"
+        },
+        {
+          "url": "https://stephenking.com/works/short/night-flier.html",
+          "title": "The Night Flier"
+        },
+        {
+          "url": "https://stephenking.com/works/short/popsy.html",
+          "title": "Popsy"
+        },
+        {
+          "url": "https://stephenking.com/works/short/rainy-season.html",
+          "title": "Rainy Season"
+        },
+        {
+          "url": "https://stephenking.com/works/short/sneakers.html",
+          "title": "Sneakers"
+        },
+        {
+          "url": "https://stephenking.com/works/short/suffer-the-little-children.html",
+          "title": "Suffer the Little Children"
+        },
+        {
+          "url": "https://stephenking.com/works/short/ten-o-clock-people.html",
+          "title": "The Ten O'Clock People"
+        },
+        {
+          "url": "https://stephenking.com/works/short/umneys-last-case.html",
+          "title": "Umney's Last Case"
+        }
+      ],
+      "encoding": "utf-8",
+      "htmlSha256": "9391c5375704efe0859326c265a5e12dcadf371d35945802dda5a4ab5e2b086c",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:9935f23077a86e42ecb4e453",
+      "url": "https://stephenking.com/works/nonfiction/nightmares-in-the-sky.html",
+      "resolvedUrl": "https://stephenking.com/works/nonfiction/nightmares-in-the-sky.html",
+      "title": "Nightmares in the Sky",
+      "headerFields": {
+        "Released": "1988",
+        "Available Format(s)": "Hardcover",
+        "Written With": "f-stop Fitzgerald",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "73a6389e91547c8f43ad4b50955eb269138753addf17bf18004c948b3c2ea967",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:c3b1c549385fd9f10f4a4ef1",
+      "url": "https://stephenking.com/works/novella/n.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/n.html",
+      "title": "N",
+      "headerFields": {
+        "Released": "November 11th, 2008",
+        "Available Format(s)": "In Collection"
+      },
+      "htmlSha256": "4a5274dd266cac7fb3896f38877de5cdb2e9a8c298d81773730813b27060c372",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:9afe73e0b93dfb138e08bebd",
+      "url": "https://stephenking.com/works/nonfiction/on-writing-a-memoir-of-the-craft.html",
+      "resolvedUrl": "https://stephenking.com/works/nonfiction/on-writing-a-memoir-of-the-craft.html",
+      "title": "On Writing: A Memoir of the Craft",
+      "headerFields": {
+        "Released": "2000",
+        "Available Format(s)": "Hardcover / Paperback / eBook / Audiobook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "c37ae2d62242519723c9aceba3705a0780c7731cfcd3781475c2418edd3e11d8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:f11b5c424defa3f378ccf20a",
+      "url": "https://stephenking.com/works/novel/other-worlds-than-these.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/other-worlds-than-these.html",
+      "title": "Other Worlds Than These",
+      "headerFields": {
+        "Released": "October 6th, 2026",
+        "Available Format(s)": "Hardcover / Audiobook / eBook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "4c2a8416cff9b8fd1c8114c2e6ef96eaad99141ba72ac156b41d4be1db45dee5",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:f0824a057e8175447bdf7cb0",
+      "url": "https://stephenking.com/works/novel/outsider.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/outsider.html",
+      "title": "The Outsider",
+      "headerFields": {
+        "Released": "May 2018",
+        "Available Format(s)": "Hardcover / eBook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "15c3f19d4131ac07df300b57b22df122e2982b215d5c9df461a2cdfa0c6c384e",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:9287536341aae60d88734e5f",
+      "url": "https://stephenking.com/works/novel/pet-sematary.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/pet-sematary.html",
+      "title": "Pet Sematary",
+      "headerFields": {
+        "Released": "November 1983",
+        "Available Format(s)": "Hardcover / Paperback / Trade Paperback / Audio / Movie / DVD",
+        "Publisher": "Doubleday"
+      },
+      "htmlSha256": "5c5f63119d6f58ea93cf465f9d9621db7134cb953f38d10bbda6f0595035fa6f",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:acb851194cc30c08ee779261",
+      "url": "https://stephenking.com/works/novel/rage.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/rage.html",
+      "title": "Rage",
+      "headerFields": {
+        "Released": "1977",
+        "Available Format(s)": "Paperback",
+        "Publisher": "New American Library (NAL)"
+      },
+      "htmlSha256": "3937e1277585cb275a268260289ab6642703c0482324ee371dd826d20daf9bad",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:37266649d64710cc735429e3",
+      "url": "https://stephenking.com/works/novella/rat.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/rat.html",
+      "title": "Rat",
+      "headerFields": {
+        "Released": "April 21st, 2020",
+        "Available Format(s)": "In Collection"
+      },
+      "htmlSha256": "47a624901577693a70b33fa75d67a6cf80b993ca1d907d53df50aa0d49724c27",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:97143f3036ed96c042b3e3a2",
+      "url": "https://stephenking.com/works/novel/regulators.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/regulators.html",
+      "title": "The Regulators",
+      "headerFields": {
+        "Released": "1996",
+        "Available Format(s)": "Hardcover",
+        "Publisher": "Dutton"
+      },
+      "htmlSha256": "f892fbb67ee534942b041ed0e2b1414e02c62c300110f061f233fa4174cbf619",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:413a255d40ad1eaa97a1f4f5",
+      "url": "https://stephenking.com/works/novel/revival.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/revival.html",
+      "title": "Revival",
+      "headerFields": {
+        "Released": "November 2014",
+        "Available Format(s)": "Hardcover / Audiobook / eBook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "49db155c308b48285a1cff9638b67207fabd4475ebf3ce6add2c45bec8075339",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:1c12baf8ac9a2757defc933d",
+      "url": "https://stephenking.com/works/novella/rita-hayworth-and-shawshank-redemption.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/rita-hayworth-and-shawshank-redemption.html",
+      "title": "Rita Hayworth and Shawshank Redemption",
+      "headerFields": {
+        "Released": "August 27th, 1982",
+        "Available Format(s)": "In Collection / Paperback"
+      },
+      "htmlSha256": "d28cda88289de15695846a7acdfb4769a0fe44417798e1dbfe71d39fb00f4cea",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:f9aa96c36fb0087ba5a194de",
+      "url": "https://stephenking.com/works/novel/roadwork.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/roadwork.html",
+      "title": "Roadwork",
+      "headerFields": {
+        "Released": "1981",
+        "Available Format(s)": "Paperback / Audio",
+        "Publisher": "New American Library (NAL)"
+      },
+      "htmlSha256": "35559acd39138fd83242569da8c4700bc50ae61df4fbfac335613bbac0ad5c59",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:30b76e14d6576ace804a178b",
+      "url": "https://stephenking.com/works/novel/rose-madder.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/rose-madder.html",
+      "title": "Rose Madder",
+      "headerFields": {
+        "Released": "June 1995",
+        "Available Format(s)": "Hardcover / Paperback / Audio",
+        "Publisher": "Viking Press"
+      },
+      "htmlSha256": "8722c418c170586773d41dfbb6ee166701d956cd6fe9644f404c3551dd3cfb7e",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:e6484d8e342ffa9e41ea9abe",
+      "url": "https://stephenking.com/works/novel/running-man.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/running-man.html",
+      "title": "The Running Man",
+      "headerFields": {
+        "Released": "1982",
+        "Available Format(s)": "Paperback / Audio",
+        "Publisher": "New American Library (NAL)"
+      },
+      "htmlSha256": "50edf0a117e0844ce41cb0458819d87a54ccbabe36512d27d1fa85cdd1864cda",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:f3e17fa8cba8c4bcd34163dc",
+      "url": "https://stephenking.com/works/novella/secret-window-secret-garden.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/secret-window-secret-garden.html",
+      "title": "Secret Window, Secret Garden",
+      "headerFields": {
+        "Released": "September 24th, 1990",
+        "Available Format(s)": "In Collection"
+      },
+      "htmlSha256": "3512e8a9eb6ab3a633ab995cf77103bde93b15c9387381f5a489da878fff4ca2",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:f509222850b5e72648bf550f",
+      "url": "https://stephenking.com/works/nonfiction/secret-windows-essays-and-fiction-on-the-craft-of-writing.html",
+      "resolvedUrl": "https://stephenking.com/works/nonfiction/secret-windows-essays-and-fiction-on-the-craft-of-writing.html",
+      "title": "Secret Windows: Essays and Fiction on the Craft of Writing",
+      "headerFields": {
+        "Released": "2000",
+        "Available Format(s)": "Hardcover",
+        "Publisher": "Book of the Month Club"
+      },
+      "htmlSha256": "2ea1a732f7b36c960f42e93c7c365ba4a3cd9cbae23743e37f169885cefdfb83",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:44ed8b52d136815fe3bbd794",
+      "url": "https://stephenking.com/works/novel/shining.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/shining.html",
+      "title": "The Shining",
+      "headerFields": {
+        "Released": "January 1977",
+        "Available Format(s)": "Hardcover / Paperback / Trade / Kindle / Audio / Movie / TV Miniseries / DVD",
+        "Publisher": "Doubleday"
+      },
+      "htmlSha256": "5af6ab00cd8c3a6a5ee4ac1899aba09010f0e84b802170ee248f27a38d4a95ce",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:a7c39978617b8a7bf4d63c99",
+      "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+      "resolvedUrl": "https://stephenking.com/works/collection/skeleton-crew.html",
+      "title": "Skeleton Crew",
+      "headerFields": {
+        "Released": "June 1985",
+        "Available Format(s)": "Hardcover / Paperback / Limited Edition / Audio",
+        "Publisher": "G.P. Putnam's & Sons"
+      },
+      "collectionContents": [
+        {
+          "url": "https://stephenking.com/works/short/monkey.html",
+          "title": "The Monkey"
+        },
+        {
+          "url": "https://stephenking.com/works/short/beachworld.html",
+          "title": "Beachworld"
+        },
+        {
+          "url": "https://stephenking.com/works/short/big-wheels-a-tale-of-the-laundry-game-(milkman-2).html",
+          "title": "Big Wheels: A Tale of the Laundry Game (Milkman #2)"
+        },
+        {
+          "url": "https://stephenking.com/works/short/cain-rose-up.html",
+          "title": "Cain Rose Up"
+        },
+        {
+          "url": "https://stephenking.com/works/short/gramma.html",
+          "title": "Gramma"
+        },
+        {
+          "url": "https://stephenking.com/works/short/here-there-be-tygers.html",
+          "title": "Here There Be Tygers"
+        },
+        {
+          "url": "https://stephenking.com/works/short/morning-deliveries-(milkman-1).html",
+          "title": "Morning Deliveries (Milkman #1)"
+        },
+        {
+          "url": "https://stephenking.com/works/short/mrs-todds-shortcut.html",
+          "title": "Mrs. Todd's Shortcut"
+        },
+        {
+          "url": "https://stephenking.com/works/short/nona.html",
+          "title": "Nona"
+        },
+        {
+          "url": "https://stephenking.com/works/short/survivor-type.html",
+          "title": "Survivor Type"
+        },
+        {
+          "url": "https://stephenking.com/works/short/ballad-of-the-flexible-bullet.html",
+          "title": "The Ballad of the Flexible Bullet"
+        },
+        {
+          "url": "https://stephenking.com/works/short/jaunt.html",
+          "title": "The Jaunt"
+        },
+        {
+          "url": "https://stephenking.com/works/short/man-who-would-not-shake-hands.html",
+          "title": "The Man Who Would Not Shake Hands"
+        },
+        {
+          "url": "https://stephenking.com/works/short/raft.html",
+          "title": "The Raft"
+        },
+        {
+          "url": "https://stephenking.com/works/short/reach.html",
+          "title": "The Reach"
+        },
+        {
+          "url": "https://stephenking.com/works/short/reapers-image.html",
+          "title": "The Reaper's Image"
+        },
+        {
+          "url": "https://stephenking.com/works/short/wedding-gig.html",
+          "title": "The Wedding Gig"
+        },
+        {
+          "url": "https://stephenking.com/works/short/uncle-ottos-truck.html",
+          "title": "Uncle Otto's Truck"
+        },
+        {
+          "url": "https://stephenking.com/works/short/word-processor-of-the-gods.html",
+          "title": "Word Processor of the Gods"
+        },
+        {
+          "url": "https://stephenking.com/works/poem/for-owen.html",
+          "title": "For Owen"
+        },
+        {
+          "url": "https://stephenking.com/works/poem/paranoid-a-chant.html",
+          "title": "Paranoid: A Chant"
+        },
+        {
+          "url": "https://stephenking.com/works/novella/mist.html",
+          "title": "The Mist"
+        }
+      ],
+      "encoding": "utf-8",
+      "htmlSha256": "e9c0cf9dedeb8ef7ab895248281f8f74d2303f333f525ec268feb1a810335fb1",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:ee8d5aea1bfa817bd9d54584",
+      "url": "https://stephenking.com/works/novel/sleeping-beauties.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/sleeping-beauties.html",
+      "title": "Sleeping Beauties",
+      "headerFields": {
+        "Released": "September 26th, 2017",
+        "Available Format(s)": "Hardcover / eBook / Audiobook",
+        "Written With": "Owen King",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "ca0ef3446654aa308da9801bec6ac9527df2d95ceaebe2885429af3ce47da2d8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:c51bc84dd6fb92d789f5d3e3",
+      "url": "https://stephenking.com/works/novel/stand.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/stand.html",
+      "title": "The Stand",
+      "headerFields": {
+        "Released": "October 1978",
+        "Available Format(s)": "Hardcover / Paperback",
+        "Publisher": "Doubleday"
+      },
+      "htmlSha256": "ee580eb1576a341b0776d1981a5c9afa7a382a4096300987454583aa1ef8dd50",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:853f904e438e2435c76c5f30",
+      "url": "https://stephenking.com/works/novel/stand-the-complete-uncut-edition.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/stand-the-complete-uncut-edition.html",
+      "title": "The Stand: The Complete & Uncut Edition",
+      "headerFields": {
+        "Released": "May 1990",
+        "Available Format(s)": "Hardcover / Paperback / Limited Edition / TV Miniseries / DVD",
+        "Publisher": "Doubleday"
+      },
+      "htmlSha256": "a54436f54958b4486b051997a1edc590f762b09d5a251221d453c9861d718a58",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:fdac77ede5f37287c8150fa2",
+      "url": "https://stephenking.com/works/collection/stephen-king-goes-to-the-movies.html",
+      "resolvedUrl": "https://stephenking.com/works/collection/stephen-king-goes-to-the-movies.html",
+      "title": "Stephen King Goes to the Movies",
+      "headerFields": {
+        "Released": "January 2009",
+        "Available Format(s)": "Trade Paperback",
+        "Publisher": "Plume"
+      },
+      "collectionContents": [],
+      "encoding": "utf-8",
+      "htmlSha256": "83fb63ee3778dbe6e81268cdd24bc21f334debd69165970d1c37b33ca2f56038",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:ecd8bbbef7858d0984d9cd83",
+      "url": "https://stephenking.com/works/novella/sun-dog.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/sun-dog.html",
+      "title": "The Sun Dog",
+      "headerFields": {
+        "Released": "September 24th, 1990",
+        "Available Format(s)": "In Collection"
+      },
+      "htmlSha256": "56997eb2b5ae2cf81c86f839ead205579bcd06f5e772e4119180637b4a551997",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:b643fd33491b4a7bd9bc2d71",
+      "url": "https://stephenking.com/works/novel/talisman.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/talisman.html",
+      "title": "The Talisman",
+      "headerFields": {
+        "Released": "November 1984",
+        "Available Format(s)": "Hardcover / Paperback / Limited Edition / Kindle / Audio",
+        "Written With": "Peter Straub",
+        "Publisher": "G.P. Putnam's & Sons"
+      },
+      "htmlSha256": "9bb93247abcd81e87cde446b64a882cf6a3b7f5708668f0bc30b3bba48440db5",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:b2931168e701cddce2c91e0b",
+      "url": "https://stephenking.com/works/novel/thinner.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/thinner.html",
+      "title": "Thinner",
+      "headerFields": {
+        "Released": "November 1984",
+        "Available Format(s)": "Hardcover",
+        "Publisher": "New American Library (NAL)"
+      },
+      "htmlSha256": "5037fdb1d8290188a65bfa67cd50a4a1a7328417380a531e1a272ddf54f8683b",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:50d7b22dfa3a0863f4612dcf",
+      "url": "https://stephenking.com/works/novel/tommyknockers.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/tommyknockers.html",
+      "title": "The Tommyknockers",
+      "headerFields": {
+        "Released": "November 1987",
+        "Available Format(s)": "Hardcover / Paperback / TV Miniseries / DVD",
+        "Publisher": "G.P. Putnam's & Sons"
+      },
+      "htmlSha256": "13bdde67f8707662a7f25a001c4fb9f8fd5af7e82671e1fb8d495abfbedf8312",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:ec30353717e960235549905a",
+      "url": "https://stephenking.com/works/novella/ur.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/ur.html",
+      "title": "UR",
+      "headerFields": {
+        "Released": "February 12th, 2009",
+        "Available Format(s)": "Kindle / Audiobook / In Collection"
+      },
+      "htmlSha256": "55a6254d8772a3954b02823d6bba4bfdbf418f98099db03045676109e4e2b447",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:cd62bf5a03b75927da9b4803",
+      "url": "https://stephenking.com/works/novel/under-the-dome.html",
+      "resolvedUrl": "https://stephenking.com/works/novel/under-the-dome.html",
+      "title": "Under the Dome",
+      "headerFields": {
+        "Released": "November 2009",
+        "Available Format(s)": "Hardcover / Paperback / Audiobook",
+        "Publisher": "Scribner"
+      },
+      "htmlSha256": "2fbfd546603de785254e7e1cac3101c12660cb587543e27688f630e61f874ad9",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:776ac182ac6499bea7339fe2",
+      "url": "https://stephenking.com/works/novella/why-we-re-in-vietnam.html",
+      "resolvedUrl": "https://stephenking.com/works/novella/why-we-re-in-vietnam.html",
+      "title": "Why We're in Vietnam",
+      "headerFields": {
+        "Released": "September 14th, 1999",
+        "Available Format(s)": "In Collection"
+      },
+      "htmlSha256": "df16cb09992f322b2165ceec9f609a5b401e9392f0ee1f04b804d2933d0682ef",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "intakeId": "intake:b3d43ed9f75aa7762f5d6ffc",
+      "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+      "resolvedUrl": "https://stephenking.com/works/collection/you-like-it-darker.html",
+      "title": "You Like It Darker",
+      "headerFields": {
+        "Released": "May 2024",
+        "Available Format(s)": "Hard Cover / eBook / Audiobook",
+        "Publisher": "Scribner"
+      },
+      "collectionContents": [
+        {
+          "url": "https://stephenking.com/works/short/two-talented-bastids.html",
+          "title": "Two Talented Bastids"
+        },
+        {
+          "url": "https://stephenking.com/works/short/fifth-step.html",
+          "title": "The Fifth Step"
+        },
+        {
+          "url": "https://stephenking.com/works/short/willie-the-weirdo.html",
+          "title": "Willie the Weirdo"
+        },
+        {
+          "url": "https://stephenking.com/works/short/danny-coughlins-bad-dream.html",
+          "title": "Danny Coughlin's Bad Dream"
+        },
+        {
+          "url": "https://stephenking.com/works/short/finn.html",
+          "title": "Finn"
+        },
+        {
+          "url": "https://stephenking.com/works/short/on-slide-inn-road.html",
+          "title": "On Slide Inn Road"
+        },
+        {
+          "url": "https://stephenking.com/works/short/red-screen.html",
+          "title": "Red Screen"
+        },
+        {
+          "url": "https://stephenking.com/works/short/turbulence-expert.html",
+          "title": "The Turbulence Expert"
+        },
+        {
+          "url": "https://stephenking.com/works/short/laurie.html",
+          "title": "Laurie"
+        },
+        {
+          "url": "https://stephenking.com/works/short/rattlesnakes.html",
+          "title": "Rattlesnakes"
+        },
+        {
+          "url": "https://stephenking.com/works/short/dreamers.html",
+          "title": "The Dreamers"
+        },
+        {
+          "url": "https://stephenking.com/works/short/answer-man.html",
+          "title": "The Answer Man"
+        }
+      ],
+      "encoding": "utf-8",
+      "htmlSha256": "a2136ec42d3db6ebe00ca8d45cd29906fcc081be8f135fc4d482fcba776eafdf",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "method": "Built-in image_gen",
+  "images": [
+    {
+      "id": "home",
+      "prompt": "Use case: photorealistic-natural. Asset type: text-free website hero image. Warm welcoming pale-theme landscape, original quiet northern lakeside landscape with birch trees, wild grass, gently curving footpath toward a small generic timber reading pavilion, soft morning sunlight, cream and sage tones, uplifting sophisticated hospitality advertising photography. Wide 16:9 architectural/environmental photograph, carefully crafted atmospheric realistic materials, balanced composition whose central subject also survives a portrait crop. Entirely original generic setting. No people, characters, text, lettering, numbers, logos, watermarks, signage, named places, franchise props, recognizable fictional objects, book covers or recognizable copyrighted designs. Output a single full-bleed image, no collage or borders.",
+      "source": "exec-f0882506-7a57-4be9-b935-efd831e06932.png"
+    },
+    {
+      "id": "works",
+      "prompt": "Use case: photorealistic-natural. Asset type: text-free website hero image. Dark brutalist concrete library, monumental board-formed concrete walls and deep shelves containing entirely blank unmarked book spines, warm recessed amber lights, a simple empty reading table, architectural drama, charcoal gray, no recognizable architecture. Wide 16:9 architectural/environmental photograph, carefully crafted atmospheric realistic materials, balanced composition whose central subject also survives a portrait crop. Entirely original generic setting. No people, characters, text, lettering, numbers, logos, watermarks, signage, named places, franchise props, recognizable fictional objects, book covers or recognizable copyrighted designs. Output a single full-bleed image, no collage or borders.",
+      "source": "exec-9a5631d3-7922-41e5-9753-7eaaf6b945f9.png"
+    },
+    {
+      "id": "adaptations",
+      "prompt": "Use case: photorealistic-natural. Asset type: text-free website hero image. Minimalist underground screening room, pale blank projection screen with absolutely no image or writing, low rows of simple unoccupied cinema seating, concrete floor and walls, subtle amber aisle light, dark cinematic architectural photography. Wide 16:9 architectural/environmental photograph, carefully crafted atmospheric realistic materials, balanced composition whose central subject also survives a portrait crop. Entirely original generic setting. No people, characters, text, lettering, numbers, logos, watermarks, signage, named places, franchise props, recognizable fictional objects, book covers or recognizable copyrighted designs. Output a single full-bleed image, no collage or borders.",
+      "source": "exec-7c140b50-ecdd-431d-ac22-e28a2c092a44.png"
+    },
+    {
+      "id": "characters",
+      "prompt": "Use case: photorealistic-natural. Asset type: text-free website hero image. Glass-walled observation and research room, empty generic research workspace behind glass partitions, blank unmarked folders, simple desk and chairs, frosted glass panels and subtle reflections, cool muted sage gray, calm mysterious architectural photography. Wide 16:9 architectural/environmental photograph, carefully crafted atmospheric realistic materials, balanced composition whose central subject also survives a portrait crop. Entirely original generic setting. No people, characters, text, lettering, numbers, logos, watermarks, signage, named places, franchise props, recognizable fictional objects, book covers or recognizable copyrighted designs. Output a single full-bleed image, no collage or borders.",
+      "source": "exec-44bd5baf-7a5f-472d-9d62-fc0940d3c524.png"
+    }
+  ]
+}

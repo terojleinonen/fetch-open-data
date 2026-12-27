@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-27",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:henry-parmalee",
+        "kind": "character",
+        "label": "Henry Parmalee",
+        "slug": "henry-parmalee"
+      },
+      {
+        "id": "character:richie-grenadine",
+        "kind": "character",
+        "label": "Richie Grenadine",
+        "slug": "richie-grenadine"
+      },
+      {
+        "id": "character:timmy-grenadine",
+        "kind": "character",
+        "label": "Timmy Grenadine",
+        "slug": "timmy-grenadine"
+      },
+      {
+        "id": "character:john-hunton",
+        "kind": "character",
+        "label": "John Hunton",
+        "slug": "john-hunton"
+      },
+      {
+        "id": "character:mark-jackson-mangler",
+        "kind": "character",
+        "label": "Mark Jackson (The Mangler)",
+        "slug": "mark-jackson-mangler"
+      },
+      {
+        "id": "character:roger-martin-mangler",
+        "kind": "character",
+        "label": "Roger Martin (The Mangler)",
+        "slug": "roger-martin-mangler"
+      },
+      {
+        "id": "character:adelle-frawley",
+        "kind": "character",
+        "label": "Adelle Frawley",
+        "slug": "adelle-frawley"
+      },
+      {
+        "id": "character:sherry-ouelette",
+        "kind": "character",
+        "label": "Sherry Ouelette",
+        "slug": "sherry-ouelette"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:henry-parmalee",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:richie-grenadine",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:timmy-grenadine",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:john-hunton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mark-jackson-mangler",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:roger-martin-mangler",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:adelle-frawley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sherry-ouelette",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast61:grey-matter:henry-parmalee",
+        "subject_id": "character:henry-parmalee",
+        "predicate": "appearance",
+        "object_id": "work:short-story:grey-matter",
+        "context_work_id": "work:short-story:grey-matter",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast61:grey-matter:richie-grenadine",
+        "subject_id": "character:richie-grenadine",
+        "predicate": "appearance",
+        "object_id": "work:short-story:grey-matter",
+        "context_work_id": "work:short-story:grey-matter",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast61:grey-matter:timmy-grenadine",
+        "subject_id": "character:timmy-grenadine",
+        "predicate": "appearance",
+        "object_id": "work:short-story:grey-matter",
+        "context_work_id": "work:short-story:grey-matter",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast61:mangler:john-hunton",
+        "subject_id": "character:john-hunton",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mangler",
+        "context_work_id": "work:short-story:mangler",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast61:mangler:mark-jackson-mangler",
+        "subject_id": "character:mark-jackson-mangler",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mangler",
+        "context_work_id": "work:short-story:mangler",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast61:mangler:roger-martin-mangler",
+        "subject_id": "character:roger-martin-mangler",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mangler",
+        "context_work_id": "work:short-story:mangler",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast61:mangler:adelle-frawley",
+        "subject_id": "character:adelle-frawley",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mangler",
+        "context_work_id": "work:short-story:mangler",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast61:mangler:sherry-ouelette",
+        "subject_id": "character:sherry-ouelette",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mangler",
+        "context_work_id": "work:short-story:mangler",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast61:grey-matter:henry-parmalee",
+        "source_id": "source:short:361e437d24960d62c2b42ec0",
+        "locator": "Official Characters: Parmalee, Henry",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast61:grey-matter:richie-grenadine",
+        "source_id": "source:short:361e437d24960d62c2b42ec0",
+        "locator": "Official Characters: Grenadine, Richie",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast61:grey-matter:timmy-grenadine",
+        "source_id": "source:short:361e437d24960d62c2b42ec0",
+        "locator": "Official Characters: Grenadine, Timmy",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast61:mangler:john-hunton",
+        "source_id": "source:cast61:mangler",
+        "locator": "Plot summary: detective John Hunton",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast61:mangler:mark-jackson-mangler",
+        "source_id": "source:cast61:mangler",
+        "locator": "Plot summary: Mark Jackson",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast61:mangler:roger-martin-mangler",
+        "source_id": "source:cast61:mangler",
+        "locator": "Plot summary: inspector Roger Martin",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast61:mangler:adelle-frawley",
+        "source_id": "source:cast61:mangler",
+        "locator": "Plot summary: Adelle Frawley",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast61:mangler:sherry-ouelette",
+        "source_id": "source:cast61:mangler",
+        "locator": "Plot summary: Sherry Ouelette",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast61:grey-matter:henry-parmalee",
+        "character_id": "character:henry-parmalee",
+        "work_id": "work:short-story:grey-matter",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast61:grey-matter:richie-grenadine",
+        "character_id": "character:richie-grenadine",
+        "work_id": "work:short-story:grey-matter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast61:grey-matter:timmy-grenadine",
+        "character_id": "character:timmy-grenadine",
+        "work_id": "work:short-story:grey-matter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast61:mangler:john-hunton",
+        "character_id": "character:john-hunton",
+        "work_id": "work:short-story:mangler",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast61:mangler:mark-jackson-mangler",
+        "character_id": "character:mark-jackson-mangler",
+        "work_id": "work:short-story:mangler",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast61:mangler:roger-martin-mangler",
+        "character_id": "character:roger-martin-mangler",
+        "work_id": "work:short-story:mangler",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast61:mangler:adelle-frawley",
+        "character_id": "character:adelle-frawley",
+        "work_id": "work:short-story:mangler",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast61:mangler:sherry-ouelette",
+        "character_id": "character:sherry-ouelette",
+        "work_id": "work:short-story:mangler",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast61:mangler",
+        "url": "https://en.wikipedia.org/wiki/The_Mangler",
+        "title": "Wikipedia — The Mangler, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

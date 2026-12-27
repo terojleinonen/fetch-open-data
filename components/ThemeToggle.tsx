@@ -7,7 +7,7 @@ export function ThemeToggle() {
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
       const saved =
-        localStorage.getItem("sku-theme") === "ivory" ? "ivory" : "noir";
+        (document.documentElement.dataset.theme === "ivory" ? "ivory" : "noir");
       setTheme(saved);
       document.documentElement.dataset.theme = saved;
     });
@@ -17,17 +17,19 @@ export function ThemeToggle() {
     const next = theme === "noir" ? "ivory" : "noir";
     setTheme(next);
     document.documentElement.dataset.theme = next;
-    localStorage.setItem("sku-theme", next);
+    try { localStorage.setItem("sku-theme", next); } catch { /* Storage is optional in private sessions. */ }
   };
   return (
     <button
       className="theme-toggle"
       type="button"
+      aria-pressed={theme === "ivory"}
       onClick={change}
-      aria-label={`Switch to ${theme === "noir" ? "Ivory Light" : "Maine Noir"} theme`}
+      aria-label="Light theme"
+      title={`Switch to ${theme === "noir" ? "light" : "dark"} theme`}
     >
       <i aria-hidden="true" />
-      <span>{theme === "noir" ? "IVORY LIGHT" : "MAINE NOIR"}</span>
+      <span>Light theme</span>
     </button>
   );
 }

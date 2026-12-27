@@ -1,0 +1,404 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:pete-simmons",
+        "kind": "character",
+        "label": "Pete Simmons",
+        "slug": "pete-simmons"
+      },
+      {
+        "id": "character:doug-clayton",
+        "kind": "character",
+        "label": "Doug Clayton",
+        "slug": "doug-clayton"
+      },
+      {
+        "id": "character:julianne-vernon",
+        "kind": "character",
+        "label": "Julianne Vernon",
+        "slug": "julianne-vernon"
+      },
+      {
+        "id": "character:rachel-lussier",
+        "kind": "character",
+        "label": "Rachel Lussier",
+        "slug": "rachel-lussier"
+      },
+      {
+        "id": "character:blake-lussier",
+        "kind": "character",
+        "label": "Blake Lussier",
+        "slug": "blake-lussier"
+      },
+      {
+        "id": "character:deedee-mile-81",
+        "kind": "character",
+        "label": "Deedee (Mile 81)",
+        "slug": "deedee-mile-81"
+      },
+      {
+        "id": "character:william-andrews-afterlife",
+        "kind": "character",
+        "label": "William Andrews",
+        "slug": "william-andrews-afterlife"
+      },
+      {
+        "id": "character:isaac-harris",
+        "kind": "character",
+        "label": "Isaac Harris",
+        "slug": "isaac-harris"
+      },
+      {
+        "id": "character:michael-anderson-obits",
+        "kind": "character",
+        "label": "Michael Anderson (Obits)",
+        "slug": "michael-anderson-obits"
+      },
+      {
+        "id": "character:katie-obits",
+        "kind": "character",
+        "label": "Katie (Obits)",
+        "slug": "katie-obits"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:pete-simmons",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:doug-clayton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:julianne-vernon",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rachel-lussier",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:blake-lussier",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:deedee-mile-81",
+        "character_kind": "animal"
+      },
+      {
+        "id": "character:william-andrews-afterlife",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:isaac-harris",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:michael-anderson-obits",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:katie-obits",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast55:mile-81:pete-simmons",
+        "subject_id": "character:pete-simmons",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mile-81",
+        "context_work_id": "work:short-story:mile-81",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast55:mile-81:doug-clayton",
+        "subject_id": "character:doug-clayton",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mile-81",
+        "context_work_id": "work:short-story:mile-81",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast55:mile-81:julianne-vernon",
+        "subject_id": "character:julianne-vernon",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mile-81",
+        "context_work_id": "work:short-story:mile-81",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast55:mile-81:rachel-lussier",
+        "subject_id": "character:rachel-lussier",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mile-81",
+        "context_work_id": "work:short-story:mile-81",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast55:mile-81:blake-lussier",
+        "subject_id": "character:blake-lussier",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mile-81",
+        "context_work_id": "work:short-story:mile-81",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast55:mile-81:deedee-mile-81",
+        "subject_id": "character:deedee-mile-81",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mile-81",
+        "context_work_id": "work:short-story:mile-81",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast55:afterlife:william-andrews-afterlife",
+        "subject_id": "character:william-andrews-afterlife",
+        "predicate": "appearance",
+        "object_id": "work:short-story:afterlife",
+        "context_work_id": "work:short-story:afterlife",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast55:afterlife:isaac-harris",
+        "subject_id": "character:isaac-harris",
+        "predicate": "appearance",
+        "object_id": "work:short-story:afterlife",
+        "context_work_id": "work:short-story:afterlife",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast55:obits:michael-anderson-obits",
+        "subject_id": "character:michael-anderson-obits",
+        "predicate": "appearance",
+        "object_id": "work:short-story:obits",
+        "context_work_id": "work:short-story:obits",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast55:obits:katie-obits",
+        "subject_id": "character:katie-obits",
+        "predicate": "appearance",
+        "object_id": "work:short-story:obits",
+        "context_work_id": "work:short-story:obits",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast55:mile-81:pete-simmons",
+        "source_id": "source:short:a073cc984fac1e317fd00553",
+        "locator": "Synopsis: Pete Simmons",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast55:mile-81:doug-clayton",
+        "source_id": "source:short:a073cc984fac1e317fd00553",
+        "locator": "Synopsis: Doug Clayton",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast55:mile-81:julianne-vernon",
+        "source_id": "source:short:a073cc984fac1e317fd00553",
+        "locator": "Synopsis: Julianne Vernon",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast55:mile-81:rachel-lussier",
+        "source_id": "source:short:a073cc984fac1e317fd00553",
+        "locator": "Synopsis: Rachel Lussier",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast55:mile-81:blake-lussier",
+        "source_id": "source:short:a073cc984fac1e317fd00553",
+        "locator": "Synopsis: Blake Lussier",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast55:mile-81:deedee-mile-81",
+        "source_id": "source:short:a073cc984fac1e317fd00553",
+        "locator": "Synopsis: horse Deedee",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast55:afterlife:william-andrews-afterlife",
+        "source_id": "source:short:e6cfcb78c10e672d5a52bf99",
+        "locator": "Synopsis: William Andrews",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast55:afterlife:isaac-harris",
+        "source_id": "source:cast55:afterlife",
+        "locator": "Plot summary: Isaac Harris",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast55:obits:michael-anderson-obits",
+        "source_id": "source:cast55:obits",
+        "locator": "Literary review: Michael Anderson",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast55:obits:katie-obits",
+        "source_id": "source:cast55:obits",
+        "locator": "Literary review: Katie",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast55:mile-81:pete-simmons",
+        "character_id": "character:pete-simmons",
+        "work_id": "work:short-story:mile-81",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast55:mile-81:doug-clayton",
+        "character_id": "character:doug-clayton",
+        "work_id": "work:short-story:mile-81",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast55:mile-81:julianne-vernon",
+        "character_id": "character:julianne-vernon",
+        "work_id": "work:short-story:mile-81",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast55:mile-81:rachel-lussier",
+        "character_id": "character:rachel-lussier",
+        "work_id": "work:short-story:mile-81",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast55:mile-81:blake-lussier",
+        "character_id": "character:blake-lussier",
+        "work_id": "work:short-story:mile-81",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast55:mile-81:deedee-mile-81",
+        "character_id": "character:deedee-mile-81",
+        "work_id": "work:short-story:mile-81",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast55:afterlife:william-andrews-afterlife",
+        "character_id": "character:william-andrews-afterlife",
+        "work_id": "work:short-story:afterlife",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast55:afterlife:isaac-harris",
+        "character_id": "character:isaac-harris",
+        "work_id": "work:short-story:afterlife",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast55:obits:michael-anderson-obits",
+        "character_id": "character:michael-anderson-obits",
+        "work_id": "work:short-story:obits",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast55:obits:katie-obits",
+        "character_id": "character:katie-obits",
+        "work_id": "work:short-story:obits",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast55:afterlife",
+        "url": "https://en.wikipedia.org/wiki/Afterlife_(short_story)",
+        "title": "Wikipedia — Afterlife, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast55:obits",
+        "url": "https://lelaebuis.wordpress.com/2016/06/09/review-of-obits-by-stephen-king/",
+        "title": "Lela E. Buis — Review of Obits by Stephen King",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

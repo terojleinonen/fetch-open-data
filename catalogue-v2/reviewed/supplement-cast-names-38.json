@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-17",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:curtis-johnson",
+        "kind": "character",
+        "label": "Curtis Johnson",
+        "slug": "curtis-johnson"
+      },
+      {
+        "id": "character:tim-grunwald",
+        "kind": "character",
+        "label": "Tim Grunwald",
+        "slug": "tim-grunwald"
+      },
+      {
+        "id": "character:betsy-tight-place",
+        "kind": "character",
+        "label": "Betsy (A Very Tight Place)",
+        "slug": "betsy-tight-place"
+      },
+      {
+        "id": "character:johnny-n",
+        "kind": "character",
+        "label": "Johnny (N)",
+        "slug": "johnny-n"
+      },
+      {
+        "id": "character:patient-n",
+        "kind": "character",
+        "label": "N (patient)",
+        "slug": "patient-n"
+      },
+      {
+        "id": "character:sheila-n",
+        "kind": "character",
+        "label": "Sheila (N)",
+        "slug": "sheila-n"
+      },
+      {
+        "id": "character:charlie-n",
+        "kind": "character",
+        "label": "Charlie (N)",
+        "slug": "charlie-n"
+      },
+      {
+        "id": "character:nora-morality",
+        "kind": "character",
+        "label": "Nora (Morality)",
+        "slug": "nora-morality"
+      },
+      {
+        "id": "character:chad-morality",
+        "kind": "character",
+        "label": "Chad (Morality)",
+        "slug": "chad-morality"
+      },
+      {
+        "id": "character:george-winston",
+        "kind": "character",
+        "label": "George Winston",
+        "slug": "george-winston"
+      },
+      {
+        "id": "character:david-sanderson",
+        "kind": "character",
+        "label": "David Sanderson",
+        "slug": "david-sanderson"
+      },
+      {
+        "id": "character:willa",
+        "kind": "character",
+        "label": "Willa",
+        "slug": "willa"
+      },
+      {
+        "id": "character:stan-norris",
+        "kind": "character",
+        "label": "Stan Norris",
+        "slug": "stan-norris"
+      },
+      {
+        "id": "character:cressner-ledge",
+        "kind": "character",
+        "label": "Cressner (The Ledge)",
+        "slug": "cressner-ledge"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:curtis-johnson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tim-grunwald",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:betsy-tight-place",
+        "character_kind": "animal"
+      },
+      {
+        "id": "character:johnny-n",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:patient-n",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sheila-n",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:charlie-n",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:nora-morality",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:chad-morality",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-winston",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:david-sanderson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:willa",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:stan-norris",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:cressner-ledge",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast38:a-very-tight-place:curtis-johnson",
+        "subject_id": "character:curtis-johnson",
+        "predicate": "appearance",
+        "object_id": "work:novella:a-very-tight-place",
+        "context_work_id": "work:novella:a-very-tight-place",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast38:a-very-tight-place:tim-grunwald",
+        "subject_id": "character:tim-grunwald",
+        "predicate": "appearance",
+        "object_id": "work:novella:a-very-tight-place",
+        "context_work_id": "work:novella:a-very-tight-place",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast38:a-very-tight-place:betsy-tight-place",
+        "subject_id": "character:betsy-tight-place",
+        "predicate": "appearance",
+        "object_id": "work:novella:a-very-tight-place",
+        "context_work_id": "work:novella:a-very-tight-place",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast38:n:johnny-n",
+        "subject_id": "character:johnny-n",
+        "predicate": "appearance",
+        "object_id": "work:novella:n",
+        "context_work_id": "work:novella:n",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast38:n:patient-n",
+        "subject_id": "character:patient-n",
+        "predicate": "appearance",
+        "object_id": "work:novella:n",
+        "context_work_id": "work:novella:n",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast38:n:sheila-n",
+        "subject_id": "character:sheila-n",
+        "predicate": "appearance",
+        "object_id": "work:novella:n",
+        "context_work_id": "work:novella:n",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast38:n:charlie-n",
+        "subject_id": "character:charlie-n",
+        "predicate": "appearance",
+        "object_id": "work:novella:n",
+        "context_work_id": "work:novella:n",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast38:morality:nora-morality",
+        "subject_id": "character:nora-morality",
+        "predicate": "appearance",
+        "object_id": "work:short-story:morality",
+        "context_work_id": "work:short-story:morality",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast38:morality:chad-morality",
+        "subject_id": "character:chad-morality",
+        "predicate": "appearance",
+        "object_id": "work:short-story:morality",
+        "context_work_id": "work:short-story:morality",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast38:morality:george-winston",
+        "subject_id": "character:george-winston",
+        "predicate": "appearance",
+        "object_id": "work:short-story:morality",
+        "context_work_id": "work:short-story:morality",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast38:willa:david-sanderson",
+        "subject_id": "character:david-sanderson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:willa",
+        "context_work_id": "work:short-story:willa",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast38:willa:willa",
+        "subject_id": "character:willa",
+        "predicate": "appearance",
+        "object_id": "work:short-story:willa",
+        "context_work_id": "work:short-story:willa",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast38:ledge:stan-norris",
+        "subject_id": "character:stan-norris",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ledge",
+        "context_work_id": "work:short-story:ledge",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast38:ledge:cressner-ledge",
+        "subject_id": "character:cressner-ledge",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ledge",
+        "context_work_id": "work:short-story:ledge",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast38:a-very-tight-place:curtis-johnson",
+        "source_id": "source:bibliography:7972d07ffb46003b92b5a6c4",
+        "locator": "Synopsis: Curtis Johnson",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast38:a-very-tight-place:tim-grunwald",
+        "source_id": "source:bibliography:7972d07ffb46003b92b5a6c4",
+        "locator": "Synopsis: Tim Grunwald",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast38:a-very-tight-place:betsy-tight-place",
+        "source_id": "source:bibliography:7972d07ffb46003b92b5a6c4",
+        "locator": "Synopsis: Johnson’s dog Betsy",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast38:n:johnny-n",
+        "source_id": "source:bibliography:38fdff0a0111375b34495b91",
+        "locator": "Synopsis: Johnny, psychiatrist and author of notes",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast38:n:patient-n",
+        "source_id": "source:bibliography:38fdff0a0111375b34495b91",
+        "locator": "Synopsis: patient anonymously designated N in Johnny’s notes",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast38:n:sheila-n",
+        "source_id": "source:bibliography:38fdff0a0111375b34495b91",
+        "locator": "Synopsis: Sheila writes to Charlie",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast38:n:charlie-n",
+        "source_id": "source:bibliography:38fdff0a0111375b34495b91",
+        "locator": "Synopsis: letter recipient Charlie",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast38:morality:nora-morality",
+        "source_id": "source:short:0451e91b9b8c52d926114d36",
+        "locator": "Synopsis: Nora",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast38:morality:chad-morality",
+        "source_id": "source:short:0451e91b9b8c52d926114d36",
+        "locator": "Synopsis: Chad",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast38:morality:george-winston",
+        "source_id": "source:cast38:morality",
+        "locator": "Plot summary: retired clergyman George Winston",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast38:willa:david-sanderson",
+        "source_id": "source:short:0ed2045b6ed6332d8ae170c5",
+        "locator": "Synopsis: David Sanderson",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast38:willa:willa",
+        "source_id": "source:short:0ed2045b6ed6332d8ae170c5",
+        "locator": "Synopsis: Willa",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast38:ledge:stan-norris",
+        "source_id": "source:cast38:ledge",
+        "locator": "Literary plot summary: Stan Norris",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast38:ledge:cressner-ledge",
+        "source_id": "source:cast38:ledge",
+        "locator": "Literary plot summary: Cressner",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast38:a-very-tight-place:curtis-johnson",
+        "character_id": "character:curtis-johnson",
+        "work_id": "work:novella:a-very-tight-place",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. N’s patient is represented in the psychiatrist’s notes, separately from the letter/notes frame. Remembered participants do not imply physical presence. Missing surnames, adaptations, outcomes and physical traits are not inferred. Betsy is a dog, not the Big Driver character.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast38:a-very-tight-place:tim-grunwald",
+        "character_id": "character:tim-grunwald",
+        "work_id": "work:novella:a-very-tight-place",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. N’s patient is represented in the psychiatrist’s notes, separately from the letter/notes frame. Remembered participants do not imply physical presence. Missing surnames, adaptations, outcomes and physical traits are not inferred. Betsy is a dog, not the Big Driver character.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast38:a-very-tight-place:betsy-tight-place",
+        "character_id": "character:betsy-tight-place",
+        "work_id": "work:novella:a-very-tight-place",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. N’s patient is represented in the psychiatrist’s notes, separately from the letter/notes frame. Remembered participants do not imply physical presence. Missing surnames, adaptations, outcomes and physical traits are not inferred. Betsy is a dog, not the Big Driver character.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast38:n:johnny-n",
+        "character_id": "character:johnny-n",
+        "work_id": "work:novella:n",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. N’s patient is represented in the psychiatrist’s notes, separately from the letter/notes frame. Remembered participants do not imply physical presence. Missing surnames, adaptations, outcomes and physical traits are not inferred. Betsy is a dog, not the Big Driver character.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast38:n:patient-n",
+        "character_id": "character:patient-n",
+        "work_id": "work:novella:n",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only literary selection. N’s patient is represented in the psychiatrist’s notes, separately from the letter/notes frame. Remembered participants do not imply physical presence. Missing surnames, adaptations, outcomes and physical traits are not inferred. Betsy is a dog, not the Big Driver character.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast38:n:sheila-n",
+        "character_id": "character:sheila-n",
+        "work_id": "work:novella:n",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. N’s patient is represented in the psychiatrist’s notes, separately from the letter/notes frame. Remembered participants do not imply physical presence. Missing surnames, adaptations, outcomes and physical traits are not inferred. Betsy is a dog, not the Big Driver character.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast38:n:charlie-n",
+        "character_id": "character:charlie-n",
+        "work_id": "work:novella:n",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. N’s patient is represented in the psychiatrist’s notes, separately from the letter/notes frame. Remembered participants do not imply physical presence. Missing surnames, adaptations, outcomes and physical traits are not inferred. Betsy is a dog, not the Big Driver character.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast38:morality:nora-morality",
+        "character_id": "character:nora-morality",
+        "work_id": "work:short-story:morality",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. N’s patient is represented in the psychiatrist’s notes, separately from the letter/notes frame. Remembered participants do not imply physical presence. Missing surnames, adaptations, outcomes and physical traits are not inferred. Betsy is a dog, not the Big Driver character.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast38:morality:chad-morality",
+        "character_id": "character:chad-morality",
+        "work_id": "work:short-story:morality",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. N’s patient is represented in the psychiatrist’s notes, separately from the letter/notes frame. Remembered participants do not imply physical presence. Missing surnames, adaptations, outcomes and physical traits are not inferred. Betsy is a dog, not the Big Driver character.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast38:morality:george-winston",
+        "character_id": "character:george-winston",
+        "work_id": "work:short-story:morality",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. N’s patient is represented in the psychiatrist’s notes, separately from the letter/notes frame. Remembered participants do not imply physical presence. Missing surnames, adaptations, outcomes and physical traits are not inferred. Betsy is a dog, not the Big Driver character.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast38:willa:david-sanderson",
+        "character_id": "character:david-sanderson",
+        "work_id": "work:short-story:willa",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. N’s patient is represented in the psychiatrist’s notes, separately from the letter/notes frame. Remembered participants do not imply physical presence. Missing surnames, adaptations, outcomes and physical traits are not inferred. Betsy is a dog, not the Big Driver character.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast38:willa:willa",
+        "character_id": "character:willa",
+        "work_id": "work:short-story:willa",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. N’s patient is represented in the psychiatrist’s notes, separately from the letter/notes frame. Remembered participants do not imply physical presence. Missing surnames, adaptations, outcomes and physical traits are not inferred. Betsy is a dog, not the Big Driver character.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast38:ledge:stan-norris",
+        "character_id": "character:stan-norris",
+        "work_id": "work:short-story:ledge",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. N’s patient is represented in the psychiatrist’s notes, separately from the letter/notes frame. Remembered participants do not imply physical presence. Missing surnames, adaptations, outcomes and physical traits are not inferred. Betsy is a dog, not the Big Driver character.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast38:ledge:cressner-ledge",
+        "character_id": "character:cressner-ledge",
+        "work_id": "work:short-story:ledge",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. N’s patient is represented in the psychiatrist’s notes, separately from the letter/notes frame. Remembered participants do not imply physical presence. Missing surnames, adaptations, outcomes and physical traits are not inferred. Betsy is a dog, not the Big Driver character.",
+        "reviewed_on": "2026-11-17"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast38:morality",
+        "url": "https://en.wikipedia.org/wiki/Morality_(novella)",
+        "title": "Wikipedia — Morality, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast38:ledge",
+        "url": "https://en.wikipedia.org/wiki/The_Ledge_(short_story)",
+        "title": "Wikipedia — The Ledge, literary short-story plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

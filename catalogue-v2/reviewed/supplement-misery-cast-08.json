@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "scope": "Nine selected literary identities: eight outer-story participants and one embedded character. No new physical descriptions.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:bryce-bell",
+        "kind": "character",
+        "label": "Bryce Bell",
+        "slug": "bryce-bell"
+      },
+      {
+        "id": "character:charlie-merrill",
+        "kind": "character",
+        "label": "Charlie Merrill",
+        "slug": "charlie-merrill"
+      },
+      {
+        "id": "character:duane-kushner",
+        "kind": "character",
+        "label": "Duane Kushner",
+        "slug": "duane-kushner"
+      },
+      {
+        "id": "character:trooper-mcknight",
+        "kind": "character",
+        "label": "Trooper McKnight",
+        "slug": "trooper-mcknight"
+      },
+      {
+        "id": "character:david-wicks",
+        "kind": "character",
+        "label": "David Wicks",
+        "slug": "david-wicks"
+      },
+      {
+        "id": "character:misery-chastain",
+        "kind": "character",
+        "label": "Misery Chastain",
+        "slug": "misery-chastain"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:bryce-bell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:charlie-merrill",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:duane-kushner",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:trooper-mcknight",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:david-wicks",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:misery-chastain",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast08:bryce-bell",
+        "subject_id": "character:bryce-bell",
+        "predicate": "appearance",
+        "object_id": "work:misery",
+        "context_work_id": "work:misery",
+        "story_stage": "Novel-level participation; exact scene not checked.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast08:charlie-merrill",
+        "subject_id": "character:charlie-merrill",
+        "predicate": "appearance",
+        "object_id": "work:misery",
+        "context_work_id": "work:misery",
+        "story_stage": "Novel-level participation; exact scene not checked.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast08:duane-kushner",
+        "subject_id": "character:duane-kushner",
+        "predicate": "appearance",
+        "object_id": "work:misery",
+        "context_work_id": "work:misery",
+        "story_stage": "Novel-level participation; exact scene not checked.",
+        "verification": "reference-reviewed",
+        "spoiler": true
+      },
+      {
+        "id": "assertion:cast08:trooper-mcknight",
+        "subject_id": "character:trooper-mcknight",
+        "predicate": "appearance",
+        "object_id": "work:misery",
+        "context_work_id": "work:misery",
+        "story_stage": "Novel-level participation; exact scene not checked.",
+        "verification": "reference-reviewed",
+        "spoiler": true
+      },
+      {
+        "id": "assertion:cast08:david-wicks",
+        "subject_id": "character:david-wicks",
+        "predicate": "appearance",
+        "object_id": "work:misery",
+        "context_work_id": "work:misery",
+        "story_stage": "Novel-level participation; exact scene not checked.",
+        "verification": "reference-reviewed",
+        "spoiler": true
+      },
+      {
+        "id": "assertion:cast08:misery-chastain",
+        "subject_id": "character:misery-chastain",
+        "predicate": "appearance",
+        "object_id": "work:misery",
+        "context_work_id": "work:misery",
+        "story_stage": "Embedded romance character in Paul Sheldon’s fiction.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast08:bryce-bell",
+        "source_id": "source:misery",
+        "locator": "Characters → Bell, Bryce",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official literary reference. The embedded romance heroine is not presented as a participant at Annie’s farmhouse. No physical features or film casting inferred. Later-story police involvement is spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:cast08:charlie-merrill",
+        "source_id": "source:misery",
+        "locator": "Characters → Merrill, Charlie",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official literary reference. The embedded romance heroine is not presented as a participant at Annie’s farmhouse. No physical features or film casting inferred. Later-story police involvement is spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:cast08:duane-kushner",
+        "source_id": "source:misery",
+        "locator": "Characters → Kushner, Duane",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official literary reference. The embedded romance heroine is not presented as a participant at Annie’s farmhouse. No physical features or film casting inferred. Later-story police involvement is spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:cast08:trooper-mcknight",
+        "source_id": "source:misery",
+        "locator": "Characters → McKnight, Trooper",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official literary reference. The embedded romance heroine is not presented as a participant at Annie’s farmhouse. No physical features or film casting inferred. Later-story police involvement is spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:cast08:david-wicks",
+        "source_id": "source:misery",
+        "locator": "Characters → Wicks, Trooper (David)",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official literary reference. The embedded romance heroine is not presented as a participant at Annie’s farmhouse. No physical features or film casting inferred. Later-story police involvement is spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:cast08:misery-chastain",
+        "source_id": "source:misery",
+        "locator": "Characters → Chastain, Misery; Synopsis",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official literary reference. The embedded romance heroine is not presented as a participant at Annie’s farmhouse. No physical features or film casting inferred. Later-story police involvement is spoiler-protected."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast08:bryce-bell",
+        "character_id": "character:bryce-bell",
+        "work_id": "work:misery",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial editorial cast review. An embedded character has no outer-story prominence ranking. Police plot outcomes are not part of the public description.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast08:charlie-merrill",
+        "character_id": "character:charlie-merrill",
+        "work_id": "work:misery",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial editorial cast review. An embedded character has no outer-story prominence ranking. Police plot outcomes are not part of the public description.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast08:duane-kushner",
+        "character_id": "character:duane-kushner",
+        "work_id": "work:misery",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial editorial cast review. An embedded character has no outer-story prominence ranking. Police plot outcomes are not part of the public description.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast08:trooper-mcknight",
+        "character_id": "character:trooper-mcknight",
+        "work_id": "work:misery",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial editorial cast review. An embedded character has no outer-story prominence ranking. Police plot outcomes are not part of the public description.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast08:david-wicks",
+        "character_id": "character:david-wicks",
+        "work_id": "work:misery",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial editorial cast review. An embedded character has no outer-story prominence ranking. Police plot outcomes are not part of the public description.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast08:misery-chastain",
+        "character_id": "character:misery-chastain",
+        "work_id": "work:misery",
+        "role": "unclassified",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial editorial cast review. An embedded character has no outer-story prominence ranking. Police plot outcomes are not part of the public description.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:appearance:annie-wilkes",
+        "character_id": "character:annie-wilkes",
+        "work_id": "work:misery",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial editorial prominence classification; not a complete cast or source-provided ranking.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp:appearance:paul-sheldon",
+        "character_id": "character:paul-sheldon",
+        "work_id": "work:misery",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial editorial prominence classification; not a complete cast or source-provided ranking.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp:appearance:dumpster",
+        "character_id": "character:dumpster",
+        "work_id": "work:misery",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial editorial prominence classification; not a complete cast or source-provided ranking.",
+        "reviewed_on": "2026-11-14"
+      }
+    ]
+  }
+}

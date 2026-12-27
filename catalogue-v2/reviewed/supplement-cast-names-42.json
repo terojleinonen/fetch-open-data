@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-17",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:bill-hogan",
+        "kind": "character",
+        "label": "Bill Hogan",
+        "slug": "bill-hogan"
+      },
+      {
+        "id": "character:mrs-scooter-chattery",
+        "kind": "character",
+        "label": "Mrs. Scooter (Chattery Teeth)",
+        "slug": "mrs-scooter-chattery"
+      },
+      {
+        "id": "character:briggs-sheridan",
+        "kind": "character",
+        "label": "Briggs Sheridan",
+        "slug": "briggs-sheridan"
+      },
+      {
+        "id": "character:popsy",
+        "kind": "character",
+        "label": "Popsy",
+        "slug": "popsy"
+      },
+      {
+        "id": "character:boy-popsy",
+        "kind": "character",
+        "label": "The Boy (Popsy)",
+        "slug": "boy-popsy"
+      },
+      {
+        "id": "character:mr-wizard-popsy",
+        "kind": "character",
+        "label": "Mr. Wizard (Popsy)",
+        "slug": "mr-wizard-popsy"
+      },
+      {
+        "id": "character:mr-reggie-popsy",
+        "kind": "character",
+        "label": "Mr. Reggie (Popsy)",
+        "slug": "mr-reggie-popsy"
+      },
+      {
+        "id": "character:richard-dees",
+        "kind": "character",
+        "label": "Richard Dees",
+        "slug": "richard-dees"
+      },
+      {
+        "id": "character:night-flier",
+        "kind": "character",
+        "label": "The Night Flier",
+        "slug": "night-flier"
+      },
+      {
+        "id": "character:clyde-umney",
+        "kind": "character",
+        "label": "Clyde Umney",
+        "slug": "clyde-umney"
+      },
+      {
+        "id": "character:landry-umney",
+        "kind": "character",
+        "label": "Landry (Umney’s Last Case)",
+        "slug": "landry-umney"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:bill-hogan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mrs-scooter-chattery",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:briggs-sheridan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:popsy",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:boy-popsy",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:mr-wizard-popsy",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mr-reggie-popsy",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:richard-dees",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:night-flier",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:clyde-umney",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:landry-umney",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast42:chattery-teeth:bill-hogan",
+        "subject_id": "character:bill-hogan",
+        "predicate": "appearance",
+        "object_id": "work:short-story:chattery-teeth",
+        "context_work_id": "work:short-story:chattery-teeth",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast42:chattery-teeth:mrs-scooter-chattery",
+        "subject_id": "character:mrs-scooter-chattery",
+        "predicate": "appearance",
+        "object_id": "work:short-story:chattery-teeth",
+        "context_work_id": "work:short-story:chattery-teeth",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast42:popsy:briggs-sheridan",
+        "subject_id": "character:briggs-sheridan",
+        "predicate": "appearance",
+        "object_id": "work:short-story:popsy",
+        "context_work_id": "work:short-story:popsy",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast42:popsy:popsy",
+        "subject_id": "character:popsy",
+        "predicate": "appearance",
+        "object_id": "work:short-story:popsy",
+        "context_work_id": "work:short-story:popsy",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast42:popsy:boy-popsy",
+        "subject_id": "character:boy-popsy",
+        "predicate": "appearance",
+        "object_id": "work:short-story:popsy",
+        "context_work_id": "work:short-story:popsy",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast42:popsy:mr-wizard-popsy",
+        "subject_id": "character:mr-wizard-popsy",
+        "predicate": "appearance",
+        "object_id": "work:short-story:popsy",
+        "context_work_id": "work:short-story:popsy",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast42:popsy:mr-reggie-popsy",
+        "subject_id": "character:mr-reggie-popsy",
+        "predicate": "appearance",
+        "object_id": "work:short-story:popsy",
+        "context_work_id": "work:short-story:popsy",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast42:night-flier:richard-dees",
+        "subject_id": "character:richard-dees",
+        "predicate": "appearance",
+        "object_id": "work:short-story:night-flier",
+        "context_work_id": "work:short-story:night-flier",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast42:night-flier:night-flier",
+        "subject_id": "character:night-flier",
+        "predicate": "appearance",
+        "object_id": "work:short-story:night-flier",
+        "context_work_id": "work:short-story:night-flier",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast42:umneys-last-case:clyde-umney",
+        "subject_id": "character:clyde-umney",
+        "predicate": "appearance",
+        "object_id": "work:short-story:umneys-last-case",
+        "context_work_id": "work:short-story:umneys-last-case",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast42:umneys-last-case:landry-umney",
+        "subject_id": "character:landry-umney",
+        "predicate": "appearance",
+        "object_id": "work:short-story:umneys-last-case",
+        "context_work_id": "work:short-story:umneys-last-case",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast42:chattery-teeth:bill-hogan",
+        "source_id": "source:short:3471ebb822e590d7ea94e88e",
+        "locator": "Official synopsis: Bill Hogan",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast42:chattery-teeth:mrs-scooter-chattery",
+        "source_id": "source:cast42:chattery",
+        "locator": "Literary plot summary: Mrs. Scooter",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast42:popsy:briggs-sheridan",
+        "source_id": "source:cast42:popsy",
+        "locator": "Literary plot summary: Briggs Sheridan",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast42:popsy:popsy",
+        "source_id": "source:cast42:popsy",
+        "locator": "Literary plot summary: grandfather called Popsy",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast42:popsy:boy-popsy",
+        "source_id": "source:cast42:popsy",
+        "locator": "Literary plot summary: unnamed boy calling his grandfather Popsy",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast42:popsy:mr-wizard-popsy",
+        "source_id": "source:cast42:popsy",
+        "locator": "Literary plot summary: Mr. Wizard",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast42:popsy:mr-reggie-popsy",
+        "source_id": "source:cast42:popsy",
+        "locator": "Literary plot summary: Mr. Reggie",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast42:night-flier:richard-dees",
+        "source_id": "source:cast42:night-flier",
+        "locator": "Literary plot summary: reporter Richard Dees",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast42:night-flier:night-flier",
+        "source_id": "source:cast42:night-flier",
+        "locator": "Literary plot summary: Night Flier",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast42:umneys-last-case:clyde-umney",
+        "source_id": "source:short:b192ed4c656886f6b299219a",
+        "locator": "Official synopsis: Clyde Umney",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast42:umneys-last-case:landry-umney",
+        "source_id": "source:cast42:umney",
+        "locator": "Literary plot summary: author Landry",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast42:chattery-teeth:bill-hogan",
+        "character_id": "character:bill-hogan",
+        "work_id": "work:short-story:chattery-teeth",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Popsy and the Night Flier remain separate pending identity verification. The Boy is an explicit unnamed role, not an invented proper name. Umney and Landry remain separate despite crossing narrative worlds. Screen roles, physical traits, outcomes and names from other authors are not imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast42:chattery-teeth:mrs-scooter-chattery",
+        "character_id": "character:mrs-scooter-chattery",
+        "work_id": "work:short-story:chattery-teeth",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Popsy and the Night Flier remain separate pending identity verification. The Boy is an explicit unnamed role, not an invented proper name. Umney and Landry remain separate despite crossing narrative worlds. Screen roles, physical traits, outcomes and names from other authors are not imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast42:popsy:briggs-sheridan",
+        "character_id": "character:briggs-sheridan",
+        "work_id": "work:short-story:popsy",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Popsy and the Night Flier remain separate pending identity verification. The Boy is an explicit unnamed role, not an invented proper name. Umney and Landry remain separate despite crossing narrative worlds. Screen roles, physical traits, outcomes and names from other authors are not imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast42:popsy:popsy",
+        "character_id": "character:popsy",
+        "work_id": "work:short-story:popsy",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Popsy and the Night Flier remain separate pending identity verification. The Boy is an explicit unnamed role, not an invented proper name. Umney and Landry remain separate despite crossing narrative worlds. Screen roles, physical traits, outcomes and names from other authors are not imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast42:popsy:boy-popsy",
+        "character_id": "character:boy-popsy",
+        "work_id": "work:short-story:popsy",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Popsy and the Night Flier remain separate pending identity verification. The Boy is an explicit unnamed role, not an invented proper name. Umney and Landry remain separate despite crossing narrative worlds. Screen roles, physical traits, outcomes and names from other authors are not imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast42:popsy:mr-wizard-popsy",
+        "character_id": "character:mr-wizard-popsy",
+        "work_id": "work:short-story:popsy",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Popsy and the Night Flier remain separate pending identity verification. The Boy is an explicit unnamed role, not an invented proper name. Umney and Landry remain separate despite crossing narrative worlds. Screen roles, physical traits, outcomes and names from other authors are not imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast42:popsy:mr-reggie-popsy",
+        "character_id": "character:mr-reggie-popsy",
+        "work_id": "work:short-story:popsy",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Popsy and the Night Flier remain separate pending identity verification. The Boy is an explicit unnamed role, not an invented proper name. Umney and Landry remain separate despite crossing narrative worlds. Screen roles, physical traits, outcomes and names from other authors are not imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast42:night-flier:richard-dees",
+        "character_id": "character:richard-dees",
+        "work_id": "work:short-story:night-flier",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Popsy and the Night Flier remain separate pending identity verification. The Boy is an explicit unnamed role, not an invented proper name. Umney and Landry remain separate despite crossing narrative worlds. Screen roles, physical traits, outcomes and names from other authors are not imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast42:night-flier:night-flier",
+        "character_id": "character:night-flier",
+        "work_id": "work:short-story:night-flier",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Popsy and the Night Flier remain separate pending identity verification. The Boy is an explicit unnamed role, not an invented proper name. Umney and Landry remain separate despite crossing narrative worlds. Screen roles, physical traits, outcomes and names from other authors are not imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast42:umneys-last-case:clyde-umney",
+        "character_id": "character:clyde-umney",
+        "work_id": "work:short-story:umneys-last-case",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Popsy and the Night Flier remain separate pending identity verification. The Boy is an explicit unnamed role, not an invented proper name. Umney and Landry remain separate despite crossing narrative worlds. Screen roles, physical traits, outcomes and names from other authors are not imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast42:umneys-last-case:landry-umney",
+        "character_id": "character:landry-umney",
+        "work_id": "work:short-story:umneys-last-case",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Popsy and the Night Flier remain separate pending identity verification. The Boy is an explicit unnamed role, not an invented proper name. Umney and Landry remain separate despite crossing narrative worlds. Screen roles, physical traits, outcomes and names from other authors are not imported.",
+        "reviewed_on": "2026-11-17"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast42:chattery",
+        "url": "https://en.wikipedia.org/wiki/Chattery_Teeth_(short_story)",
+        "title": "Wikipedia — Chattery Teeth, literary short-story summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast42:popsy",
+        "url": "https://en.wikipedia.org/wiki/Popsy_(short_story)",
+        "title": "Wikipedia — Popsy, literary short-story summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast42:night-flier",
+        "url": "https://en.wikipedia.org/wiki/The_Night_Flier",
+        "title": "Wikipedia — The Night Flier, literary short-story summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast42:umney",
+        "url": "https://en.wikipedia.org/wiki/Umney%27s_Last_Case",
+        "title": "Wikipedia — Umney’s Last Case, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ],
+    "research_task": [
+      {
+        "id": "research:cast42:popsy-night-flier",
+        "entity_id": "character:popsy",
+        "source_id": "source:cast42:popsy",
+        "reason": "character-identity",
+        "detail": "Literary secondary summaries attribute to King’s collection notes the possibility that Popsy and the Night Flier could be the same character. This conditional suggestion does not authorize merging. Check a specified edition of the author’s notes before adding a qualified identity relationship. Do not import the name Andrews from Kim Newman’s separate story."
+      }
+    ]
+  }
+}

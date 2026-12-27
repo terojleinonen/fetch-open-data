@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:fletcher-deathroom",
+        "kind": "character",
+        "label": "Fletcher (In the Deathroom)",
+        "slug": "fletcher-deathroom"
+      },
+      {
+        "id": "character:escobar-deathroom",
+        "kind": "character",
+        "label": "Escobar (In the Deathroom)",
+        "slug": "escobar-deathroom"
+      },
+      {
+        "id": "character:heinz-deathroom",
+        "kind": "character",
+        "label": "Heinz (In the Deathroom)",
+        "slug": "heinz-deathroom"
+      },
+      {
+        "id": "character:richard-kinnell",
+        "kind": "character",
+        "label": "Richard Kinnell",
+        "slug": "richard-kinnell"
+      },
+      {
+        "id": "character:kinnells-aunt",
+        "kind": "character",
+        "label": "Kinnell’s Aunt",
+        "slug": "kinnells-aunt"
+      },
+      {
+        "id": "character:richard-sifkitz",
+        "kind": "character",
+        "label": "Richard Sifkitz",
+        "slug": "richard-sifkitz"
+      },
+      {
+        "id": "character:brady-stationary-bike",
+        "kind": "character",
+        "label": "Dr. Brady (Stationary Bike)",
+        "slug": "brady-stationary-bike"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:fletcher-deathroom",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:escobar-deathroom",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:heinz-deathroom",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:richard-kinnell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:kinnells-aunt",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:richard-sifkitz",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:brady-stationary-bike",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast51:in-the-deathroom:fletcher-deathroom",
+        "subject_id": "character:fletcher-deathroom",
+        "predicate": "appearance",
+        "object_id": "work:short-story:in-the-deathroom",
+        "context_work_id": "work:short-story:in-the-deathroom",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast51:in-the-deathroom:escobar-deathroom",
+        "subject_id": "character:escobar-deathroom",
+        "predicate": "appearance",
+        "object_id": "work:short-story:in-the-deathroom",
+        "context_work_id": "work:short-story:in-the-deathroom",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast51:in-the-deathroom:heinz-deathroom",
+        "subject_id": "character:heinz-deathroom",
+        "predicate": "appearance",
+        "object_id": "work:short-story:in-the-deathroom",
+        "context_work_id": "work:short-story:in-the-deathroom",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast51:road-virus-heads-north:richard-kinnell",
+        "subject_id": "character:richard-kinnell",
+        "predicate": "appearance",
+        "object_id": "work:short-story:road-virus-heads-north",
+        "context_work_id": "work:short-story:road-virus-heads-north",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast51:road-virus-heads-north:kinnells-aunt",
+        "subject_id": "character:kinnells-aunt",
+        "predicate": "appearance",
+        "object_id": "work:short-story:road-virus-heads-north",
+        "context_work_id": "work:short-story:road-virus-heads-north",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast51:stationary-bike:richard-sifkitz",
+        "subject_id": "character:richard-sifkitz",
+        "predicate": "appearance",
+        "object_id": "work:short-story:stationary-bike",
+        "context_work_id": "work:short-story:stationary-bike",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast51:stationary-bike:brady-stationary-bike",
+        "subject_id": "character:brady-stationary-bike",
+        "predicate": "appearance",
+        "object_id": "work:short-story:stationary-bike",
+        "context_work_id": "work:short-story:stationary-bike",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast51:in-the-deathroom:fletcher-deathroom",
+        "source_id": "source:short:ac8fb6f116f105044b02ada5",
+        "locator": "Author synopsis: Fletcher",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast51:in-the-deathroom:escobar-deathroom",
+        "source_id": "source:cast51:deathroom",
+        "locator": "Character index: Escobar",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast51:in-the-deathroom:heinz-deathroom",
+        "source_id": "source:cast51:deathroom",
+        "locator": "Character index: Heinz",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast51:road-virus-heads-north:richard-kinnell",
+        "source_id": "source:short:3c1e4164c2c04c566bdece5f",
+        "locator": "Author synopsis: Richard Kinnell",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast51:road-virus-heads-north:kinnells-aunt",
+        "source_id": "source:cast51:road",
+        "locator": "Literary summary: Kinnell visits his aunt",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast51:stationary-bike:richard-sifkitz",
+        "source_id": "source:cast51:bike",
+        "locator": "Literary plot summary: Richard Sifkitz",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast51:stationary-bike:brady-stationary-bike",
+        "source_id": "source:cast51:brady",
+        "locator": "Stationary Bike analysis: Doctor Brady",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast51:in-the-deathroom:fletcher-deathroom",
+        "character_id": "character:fletcher-deathroom",
+        "work_id": "work:short-story:in-the-deathroom",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast51:in-the-deathroom:escobar-deathroom",
+        "character_id": "character:escobar-deathroom",
+        "work_id": "work:short-story:in-the-deathroom",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast51:in-the-deathroom:heinz-deathroom",
+        "character_id": "character:heinz-deathroom",
+        "work_id": "work:short-story:in-the-deathroom",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast51:road-virus-heads-north:richard-kinnell",
+        "character_id": "character:richard-kinnell",
+        "work_id": "work:short-story:road-virus-heads-north",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast51:road-virus-heads-north:kinnells-aunt",
+        "character_id": "character:kinnells-aunt",
+        "work_id": "work:short-story:road-virus-heads-north",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast51:stationary-bike:richard-sifkitz",
+        "character_id": "character:richard-sifkitz",
+        "work_id": "work:short-story:stationary-bike",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast51:stationary-bike:brady-stationary-bike",
+        "character_id": "character:brady-stationary-bike",
+        "work_id": "work:short-story:stationary-bike",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast51:deathroom",
+        "url": "https://thekingatlas.com/single-book-characters/story-in-the-deathroom/",
+        "title": "The King Atlas — In the Deathroom, literary character index",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast51:road",
+        "url": "https://en.wikipedia.org/wiki/The_Road_Virus_Heads_North",
+        "title": "Wikipedia — The Road Virus Heads North, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast51:bike",
+        "url": "https://en.wikipedia.org/wiki/Stationary_Bike",
+        "title": "Wikipedia — Stationary Bike, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast51:brady",
+        "url": "https://theses.cz/id/dvsm42/Deverova_-_DP.pdf?stahnout=1%3Bdk%3DORoxSHvu",
+        "title": "University of South Bohemia — Stationary Bike literary analysis",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

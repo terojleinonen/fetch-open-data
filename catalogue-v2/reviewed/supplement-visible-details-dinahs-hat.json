@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-28",
+  "tables": {
+    "assertion": [
+      {
+        "id": "assertion:details-dinah:dinah:hat",
+        "subject_id": "character:dinah-dinahs-hat",
+        "predicate": "physical-feature",
+        "value_text": "Wears a wide-brimmed red hat.",
+        "context_work_id": "work:short-story:dinahs-hat",
+        "story_stage": "Before the walk to the beach",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-dinah:dinah:hair",
+        "subject_id": "character:dinah-dinahs-hat",
+        "predicate": "physical-feature",
+        "value_text": "Hair is thin enough for her scalp to show.",
+        "context_work_id": "work:short-story:dinahs-hat",
+        "story_stage": "In Morris’s trailer when Colin returns",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-dinah:colin:hair",
+        "subject_id": "character:colin-dinahs-hat",
+        "predicate": "physical-feature",
+        "value_text": "Blond hair.",
+        "context_work_id": "work:short-story:dinahs-hat",
+        "story_stage": "First encounter on the beach",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-dinah:colin:build",
+        "subject_id": "character:colin-dinahs-hat",
+        "predicate": "physical-feature",
+        "value_text": "Muscular build.",
+        "context_work_id": "work:short-story:dinahs-hat",
+        "story_stage": "In Morris’s trailer when Colin returns",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-dinah:morris:headwear",
+        "subject_id": "character:morris-dinahs-hat",
+        "predicate": "physical-feature",
+        "value_text": "Wears a kippah.",
+        "context_work_id": "work:short-story:dinahs-hat",
+        "story_stage": "During the encounter on the beach",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-dinah:morris:morrie",
+        "subject_id": "character:morris-dinahs-hat",
+        "predicate": "character-alias",
+        "value_text": "Morrie",
+        "context_work_id": "work:short-story:dinahs-hat",
+        "story_stage": "Sherry addresses Morris as Morrie",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-dinah:colin:blondie",
+        "subject_id": "character:colin-dinahs-hat",
+        "predicate": "character-alias",
+        "value_text": "Blondie",
+        "context_work_id": "work:short-story:dinahs-hat",
+        "story_stage": "Sherry refers to Colin as Blondie",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:details-dinah:dinah:hat",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:details-dinah:dinah:hair",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:details-dinah:colin:hair",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:details-dinah:colin:build",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:details-dinah:morris:headwear",
+        "category": "clothing"
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:details-dinah:dinah:hat",
+        "source_id": "source:cast70:dinah",
+        "locator": "Before the walk to the beach",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Details from the published short story, scoped to the cited scene."
+      },
+      {
+        "assertion_id": "assertion:details-dinah:dinah:hair",
+        "source_id": "source:cast70:dinah",
+        "locator": "In Morris’s trailer when Colin returns",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Details from the published short story, scoped to the cited scene."
+      },
+      {
+        "assertion_id": "assertion:details-dinah:colin:hair",
+        "source_id": "source:cast70:dinah",
+        "locator": "First encounter on the beach",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Details from the published short story, scoped to the cited scene."
+      },
+      {
+        "assertion_id": "assertion:details-dinah:colin:build",
+        "source_id": "source:cast70:dinah",
+        "locator": "In Morris’s trailer when Colin returns",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Details from the published short story, scoped to the cited scene."
+      },
+      {
+        "assertion_id": "assertion:details-dinah:morris:headwear",
+        "source_id": "source:cast70:dinah",
+        "locator": "During the encounter on the beach",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Details from the published short story, scoped to the cited scene."
+      },
+      {
+        "assertion_id": "assertion:details-dinah:morris:morrie",
+        "source_id": "source:cast70:dinah",
+        "locator": "Sherry addresses Morris as Morrie",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Details from the published short story, scoped to the cited scene."
+      },
+      {
+        "assertion_id": "assertion:details-dinah:colin:blondie",
+        "source_id": "source:cast70:dinah",
+        "locator": "Sherry refers to Colin as Blondie",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Details from the published short story, scoped to the cited scene."
+      }
+    ]
+  }
+}

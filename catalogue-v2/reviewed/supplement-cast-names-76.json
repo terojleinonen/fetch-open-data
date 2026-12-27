@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-27",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:joe-newall",
+        "kind": "character",
+        "label": "Joe Newall",
+        "slug": "joe-newall"
+      },
+      {
+        "id": "character:cora-newall",
+        "kind": "character",
+        "label": "Cora Newall",
+        "slug": "cora-newall"
+      },
+      {
+        "id": "character:eddie-johnston",
+        "kind": "character",
+        "label": "Eddie Johnston",
+        "slug": "eddie-johnston"
+      },
+      {
+        "id": "character:mr-indrasil",
+        "kind": "character",
+        "label": "Mr. Indrasil",
+        "slug": "mr-indrasil"
+      },
+      {
+        "id": "character:green-terror",
+        "kind": "character",
+        "label": "Green Terror",
+        "slug": "green-terror"
+      },
+      {
+        "id": "character:lady-oriza",
+        "kind": "character",
+        "label": "Lady Oriza",
+        "slug": "lady-oriza"
+      },
+      {
+        "id": "character:gray-dick",
+        "kind": "character",
+        "label": "Gray Dick",
+        "slug": "gray-dick"
+      },
+      {
+        "id": "character:john-bracken",
+        "kind": "character",
+        "label": "John Bracken",
+        "slug": "john-bracken"
+      },
+      {
+        "id": "character:norma-correzente",
+        "kind": "character",
+        "label": "Norma Correzente",
+        "slug": "norma-correzente"
+      },
+      {
+        "id": "character:vittorio-correzente",
+        "kind": "character",
+        "label": "Vittorio Correzente",
+        "slug": "vittorio-correzente"
+      },
+      {
+        "id": "character:benito-torreos",
+        "kind": "character",
+        "label": "Benito Torreos",
+        "slug": "benito-torreos"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:joe-newall",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:cora-newall",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:eddie-johnston",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mr-indrasil",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:green-terror",
+        "character_kind": "animal"
+      },
+      {
+        "id": "character:lady-oriza",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gray-dick",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:john-bracken",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:norma-correzente",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:vittorio-correzente",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:benito-torreos",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast76:it-grows-on-you:joe-newall",
+        "subject_id": "character:joe-newall",
+        "predicate": "appearance",
+        "object_id": "work:short-story:it-grows-on-you",
+        "context_work_id": "work:short-story:it-grows-on-you",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast76:it-grows-on-you:cora-newall",
+        "subject_id": "character:cora-newall",
+        "predicate": "appearance",
+        "object_id": "work:short-story:it-grows-on-you",
+        "context_work_id": "work:short-story:it-grows-on-you",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast76:night-of-the-tiger:eddie-johnston",
+        "subject_id": "character:eddie-johnston",
+        "predicate": "appearance",
+        "object_id": "work:short-story:night-of-the-tiger",
+        "context_work_id": "work:short-story:night-of-the-tiger",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast76:night-of-the-tiger:mr-indrasil",
+        "subject_id": "character:mr-indrasil",
+        "predicate": "appearance",
+        "object_id": "work:short-story:night-of-the-tiger",
+        "context_work_id": "work:short-story:night-of-the-tiger",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast76:night-of-the-tiger:green-terror",
+        "subject_id": "character:green-terror",
+        "predicate": "appearance",
+        "object_id": "work:short-story:night-of-the-tiger",
+        "context_work_id": "work:short-story:night-of-the-tiger",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast76:tale-of-gray-dick:lady-oriza",
+        "subject_id": "character:lady-oriza",
+        "predicate": "appearance",
+        "object_id": "work:short-story:tale-of-gray-dick",
+        "context_work_id": "work:short-story:tale-of-gray-dick",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast76:tale-of-gray-dick:gray-dick",
+        "subject_id": "character:gray-dick",
+        "predicate": "appearance",
+        "object_id": "work:short-story:tale-of-gray-dick",
+        "context_work_id": "work:short-story:tale-of-gray-dick",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast76:man-with-a-belly:john-bracken",
+        "subject_id": "character:john-bracken",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-with-a-belly",
+        "context_work_id": "work:short-story:man-with-a-belly",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast76:man-with-a-belly:norma-correzente",
+        "subject_id": "character:norma-correzente",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-with-a-belly",
+        "context_work_id": "work:short-story:man-with-a-belly",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast76:man-with-a-belly:vittorio-correzente",
+        "subject_id": "character:vittorio-correzente",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-with-a-belly",
+        "context_work_id": "work:short-story:man-with-a-belly",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast76:man-with-a-belly:benito-torreos",
+        "subject_id": "character:benito-torreos",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-with-a-belly",
+        "context_work_id": "work:short-story:man-with-a-belly",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast76:it-grows-on-you:joe-newall",
+        "source_id": "source:cast76:it-grows-on-you",
+        "locator": "Joe Newall",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast76:it-grows-on-you:cora-newall",
+        "source_id": "source:cast76:it-grows-on-you",
+        "locator": "Cora Newall",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast76:night-of-the-tiger:eddie-johnston",
+        "source_id": "source:cast76:night-of-the-tiger",
+        "locator": "Eddie Johnston",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast76:night-of-the-tiger:mr-indrasil",
+        "source_id": "source:cast76:night-of-the-tiger",
+        "locator": "Mr. Indrasil",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast76:night-of-the-tiger:green-terror",
+        "source_id": "source:cast76:night-of-the-tiger",
+        "locator": "Green Terror",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast76:tale-of-gray-dick:lady-oriza",
+        "source_id": "source:cast76:tale-of-gray-dick",
+        "locator": "Lady Oriza",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast76:tale-of-gray-dick:gray-dick",
+        "source_id": "source:cast76:tale-of-gray-dick",
+        "locator": "Gray Dick",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast76:man-with-a-belly:john-bracken",
+        "source_id": "source:cast76:man-with-a-belly",
+        "locator": "John Bracken",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast76:man-with-a-belly:norma-correzente",
+        "source_id": "source:cast76:man-with-a-belly",
+        "locator": "Norma Correzente",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast76:man-with-a-belly:vittorio-correzente",
+        "source_id": "source:cast76:man-with-a-belly",
+        "locator": "Vittorio Correzente",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast76:man-with-a-belly:benito-torreos",
+        "source_id": "source:cast76:man-with-a-belly",
+        "locator": "Benito Torreos",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast76:it-grows-on-you:joe-newall",
+        "character_id": "character:joe-newall",
+        "work_id": "work:short-story:it-grows-on-you",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast76:it-grows-on-you:cora-newall",
+        "character_id": "character:cora-newall",
+        "work_id": "work:short-story:it-grows-on-you",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast76:night-of-the-tiger:eddie-johnston",
+        "character_id": "character:eddie-johnston",
+        "work_id": "work:short-story:night-of-the-tiger",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast76:night-of-the-tiger:mr-indrasil",
+        "character_id": "character:mr-indrasil",
+        "work_id": "work:short-story:night-of-the-tiger",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast76:night-of-the-tiger:green-terror",
+        "character_id": "character:green-terror",
+        "work_id": "work:short-story:night-of-the-tiger",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast76:tale-of-gray-dick:lady-oriza",
+        "character_id": "character:lady-oriza",
+        "work_id": "work:short-story:tale-of-gray-dick",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast76:tale-of-gray-dick:gray-dick",
+        "character_id": "character:gray-dick",
+        "work_id": "work:short-story:tale-of-gray-dick",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast76:man-with-a-belly:john-bracken",
+        "character_id": "character:john-bracken",
+        "work_id": "work:short-story:man-with-a-belly",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast76:man-with-a-belly:norma-correzente",
+        "character_id": "character:norma-correzente",
+        "work_id": "work:short-story:man-with-a-belly",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast76:man-with-a-belly:vittorio-correzente",
+        "character_id": "character:vittorio-correzente",
+        "work_id": "work:short-story:man-with-a-belly",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast76:man-with-a-belly:benito-torreos",
+        "character_id": "character:benito-torreos",
+        "work_id": "work:short-story:man-with-a-belly",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast76:it-grows-on-you",
+        "url": "https://exploringkingsmaine.com/2024/07/23/it-grows-on-you/",
+        "title": "Alissa Burger — It Grows on You",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast76:night-of-the-tiger",
+        "url": "https://en.wikipedia.org/wiki/The_Night_of_the_Tiger",
+        "title": "The Night of the Tiger — literary synopsis",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast76:tale-of-gray-dick",
+        "url": "https://reactormag.com/a-read-of-the-dark-tower-constant-reader-tackles-wolves-of-the-calla-part-2-qtelling-talesq-chapter-5-qthe-tale-of-gray-dickq/",
+        "title": "Reactor — The Tale of Gray Dick, section 2",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast76:man-with-a-belly",
+        "url": "https://en.wikipedia.org/wiki/Man_With_a_Belly",
+        "title": "Man With a Belly — literary synopsis",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      }
+    ]
+  }
+}

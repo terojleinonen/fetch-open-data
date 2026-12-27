@@ -1,0 +1,118 @@
+{
+  "reviewedAt": "2026-11-14",
+  "baseline": "archives/appearance-review-2026-11-14",
+  "method": "Manually inspected the official IT work page Characters index and From the Flap via web lookup. No novel edition/page was inspected. Original factual statements only; no synopsis or character-description text copied.",
+  "outcome": {
+    "reviewed": 7,
+    "supportedByOfficialReference": 7,
+    "unresolved": 0,
+    "newOrRemovedAppearanceLinks": 0
+  },
+  "records": [
+    {
+      "appearanceId": "character-appearance:b5da1208cbc877e5d686f511",
+      "characterId": "entity:84f55b1cb457104aec29bd58",
+      "name": "Bill Denbrough",
+      "workId": "entity:d4ad48e35f3cd14d4b64f643",
+      "decision": "supported-by-official-reference",
+      "verification": "secondary-verified",
+      "source": {
+        "url": "https://stephenking.com/works/novel/it.html",
+        "sourceTitle": "Stephen King | IT",
+        "locator": "Characters — Denbrough, William (Stuttering Bill)",
+        "retrievedAt": "2026-11-14"
+      },
+      "scope": "Appearance in the 1986 novel only. Official character-index match; no edition/page verification, screen appearance, physical description or other-work identity is established."
+    },
+    {
+      "appearanceId": "character-appearance:84385279a6728ff1572d15b2",
+      "characterId": "entity:df46dbe1cbaff7f0206b0e06",
+      "name": "Beverly Marsh",
+      "workId": "entity:d4ad48e35f3cd14d4b64f643",
+      "decision": "supported-by-official-reference",
+      "verification": "secondary-verified",
+      "source": {
+        "url": "https://stephenking.com/works/novel/it.html",
+        "sourceTitle": "Stephen King | IT",
+        "locator": "Characters — Marsh, Beverly",
+        "retrievedAt": "2026-11-14"
+      },
+      "scope": "Appearance in the 1986 novel only. Official character-index match; no edition/page verification, screen appearance, physical description or other-work identity is established."
+    },
+    {
+      "appearanceId": "character-appearance:2f6524749e046eea41a30e49",
+      "characterId": "entity:2b7a5c68262aef5dacf9db99",
+      "name": "Ben Hanscom",
+      "workId": "entity:d4ad48e35f3cd14d4b64f643",
+      "decision": "supported-by-official-reference",
+      "verification": "secondary-verified",
+      "source": {
+        "url": "https://stephenking.com/works/novel/it.html",
+        "sourceTitle": "Stephen King | IT",
+        "locator": "Characters — Hanscom, Benjamin",
+        "retrievedAt": "2026-11-14"
+      },
+      "scope": "Appearance in the 1986 novel only. Official character-index match; no edition/page verification, screen appearance, physical description or other-work identity is established."
+    },
+    {
+      "appearanceId": "character-appearance:dede4955bfe35c7a89b423c0",
+      "characterId": "entity:566acb0a1abf1e61a6176ae7",
+      "name": "Richie Tozier",
+      "workId": "entity:d4ad48e35f3cd14d4b64f643",
+      "decision": "supported-by-official-reference",
+      "verification": "secondary-verified",
+      "source": {
+        "url": "https://stephenking.com/works/novel/it.html",
+        "sourceTitle": "Stephen King | IT",
+        "locator": "Characters — Tozier, Richard (Trashmouth)",
+        "retrievedAt": "2026-11-14"
+      },
+      "scope": "Appearance in the 1986 novel only. Official character-index match; no edition/page verification, screen appearance, physical description or other-work identity is established."
+    },
+    {
+      "appearanceId": "character-appearance:37233c7e3d47ec8eff142693",
+      "characterId": "entity:e9330bb7df466ff28ecab0d0",
+      "name": "Eddie Kaspbrak",
+      "workId": "entity:d4ad48e35f3cd14d4b64f643",
+      "decision": "supported-by-official-reference",
+      "verification": "secondary-verified",
+      "source": {
+        "url": "https://stephenking.com/works/novel/it.html",
+        "sourceTitle": "Stephen King | IT",
+        "locator": "Characters — Kaspbrak, Eddie",
+        "retrievedAt": "2026-11-14"
+      },
+      "scope": "Appearance in the 1986 novel only. Official character-index match; no edition/page verification, screen appearance, physical description or other-work identity is established."
+    },
+    {
+      "appearanceId": "character-appearance:fe3ccf811687990946f808eb",
+      "characterId": "entity:757571a8a2e7bc311c287939",
+      "name": "Stanley Uris",
+      "workId": "entity:d4ad48e35f3cd14d4b64f643",
+      "decision": "supported-by-official-reference",
+      "verification": "secondary-verified",
+      "source": {
+        "url": "https://stephenking.com/works/novel/it.html",
+        "sourceTitle": "Stephen King | IT",
+        "locator": "Characters — Uris, Stanley",
+        "retrievedAt": "2026-11-14"
+      },
+      "scope": "Appearance in the 1986 novel only. Official character-index match; no edition/page verification, screen appearance, physical description or other-work identity is established."
+    },
+    {
+      "appearanceId": "character-appearance:5c455e34f466ccfc7c46d632",
+      "characterId": "entity:fdb38640ad3c61ead814abcf",
+      "name": "Mike Hanlon",
+      "workId": "entity:d4ad48e35f3cd14d4b64f643",
+      "decision": "supported-by-official-reference",
+      "verification": "secondary-verified",
+      "source": {
+        "url": "https://stephenking.com/works/novel/it.html",
+        "sourceTitle": "Stephen King | IT",
+        "locator": "Characters — Hanlon, Michael",
+        "retrievedAt": "2026-11-14"
+      },
+      "scope": "Appearance in the 1986 novel only. Official character-index match; no edition/page verification, screen appearance, physical description or other-work identity is established."
+    }
+  ]
+}

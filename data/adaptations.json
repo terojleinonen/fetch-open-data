@@ -4,7 +4,6 @@
     "type": "movie",
     "title": "'Salem's Lot (2024 film)",
     "year": 2024,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "'Salem's Lot",
@@ -17,17 +16,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.357Z"
+        "retrievedAt": "2026-08-09T19:00:15.357Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:46a94337fd98d5d6f68b7e59",
     "type": "television",
     "title": "11.22.63 (miniseries)",
     "year": 2016,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "11/22/63",
@@ -40,17 +42,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.352Z"
+        "retrievedAt": "2026-08-09T19:00:15.352Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.425Z"
+    "updatedAt": "2026-07-15T15:15:09.425Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:fd470e74a509cd69e9b82993",
     "type": "movie",
     "title": "1408 (film)",
     "year": 2007,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "1408",
@@ -63,17 +68,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.352Z"
+        "retrievedAt": "2026-08-09T19:00:15.352Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:967d615256cdb3a23fe4301f",
     "type": "movie",
     "title": "1922 (2017 film)",
     "year": 2017,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "1922",
@@ -86,17 +94,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.352Z"
+        "retrievedAt": "2026-08-09T19:00:15.352Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:2864b392a2a5911cc64408e7",
     "type": "movie",
     "title": "A Good Marriage (film)",
     "year": 2014,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "A Good Marriage",
@@ -109,17 +120,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.352Z"
+        "retrievedAt": "2026-08-09T19:00:15.352Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:2891f4e6aedd88616979f288",
     "type": "movie",
     "title": "Apt Pupil (film)",
     "year": 1998,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Apt Pupil",
@@ -132,17 +146,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.352Z"
+        "retrievedAt": "2026-08-09T19:00:15.352Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:367f89449ed270d8cb1b85aa",
     "type": "television",
     "title": "Bag of Bones (miniseries)",
     "year": 2011,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Bag of Bones",
@@ -155,17 +172,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.352Z"
+        "retrievedAt": "2026-08-09T19:00:15.352Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.425Z"
+    "updatedAt": "2026-07-15T15:15:09.425Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:bb5b486f20fac9e3fd5334ef",
     "type": "television",
     "title": "Big Driver (TV film)",
     "year": 2014,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Big Driver",
@@ -178,16 +198,19 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.352Z"
+        "retrievedAt": "2026-08-09T19:00:15.352Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.425Z"
+    "updatedAt": "2026-07-15T15:15:09.425Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:fa66db90fdb93a9defce46a6",
     "type": "movie",
     "title": "Billy Summers (film)",
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Billy Summers",
@@ -200,17 +223,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.352Z"
+        "retrievedAt": "2026-08-09T19:00:15.352Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "pending",
+    "format": "film"
   },
   {
     "id": "entity:329d25fa9b56f3f78208d123",
     "type": "movie",
     "title": "Carrie (1976 film)",
     "year": 1976,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Carrie",
@@ -223,17 +249,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.352Z"
+        "retrievedAt": "2026-08-09T19:00:15.352Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:f35ea54b5b2097e06e787f6e",
     "type": "television",
     "title": "Carrie (2002 TV film)",
     "year": 2002,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Carrie",
@@ -246,17 +275,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.353Z"
+        "retrievedAt": "2026-08-09T19:00:15.353Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:2114a35618a3f59d18c7380e",
     "type": "movie",
     "title": "Carrie (2013 film)",
     "year": 2013,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Carrie",
@@ -269,17 +301,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.353Z"
+        "retrievedAt": "2026-08-09T19:00:15.353Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:0f0a58f4b747eaa8cd579fa1",
     "type": "television",
     "title": "Carrie (upcoming TV series)",
     "year": 2025,
-    "status": "approved",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Carrie",
@@ -295,17 +330,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.353Z"
+        "retrievedAt": "2026-08-09T19:00:15.353Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:19:21.759Z"
+    "updatedAt": "2026-07-15T15:19:21.759Z",
+    "recordStatus": "published",
+    "reviewStatus": "pending",
+    "format": "television"
   },
   {
     "id": "entity:169e5caaa9bc935372390d0a",
     "type": "movie",
     "title": "Cat's Eye",
     "year": 1985,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Quitters, Inc. and The Ledge",
@@ -318,38 +356,28 @@
         "url": "https://stephenking.com/works/movie/cats-eye.html",
         "status": "verified",
         "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/cats-eye.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/cats-eye.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
+        "retrievedAt": "2026-08-09T19:01:09.357Z",
+        "sourceRef": "source:dd5cca47922f2fe71d288eef"
       },
       {
         "name": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.353Z"
+        "retrievedAt": "2026-08-09T19:00:15.353Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:fbe35b560aaf46423a2f9e72",
     "type": "movie",
     "title": "Cell (film)",
     "year": 2016,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Cell",
@@ -362,17 +390,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.353Z"
+        "retrievedAt": "2026-08-09T19:00:15.353Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:5fbd510abae7f32c61f74a86",
     "type": "television",
     "title": "Chapelwaite",
     "year": 2021,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Jerusalem's Lot",
@@ -385,38 +416,28 @@
         "url": "https://stephenking.com/works/television/chapelwaite.html",
         "status": "verified",
         "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/television/chapelwaite.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/television/chapelwaite.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
+        "retrievedAt": "2026-08-09T19:01:09.357Z",
+        "sourceRef": "source:c3af5c35ee1e8fcf42cd033b"
       },
       {
         "name": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.353Z"
+        "retrievedAt": "2026-08-09T19:00:15.353Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.426Z"
+    "updatedAt": "2026-07-15T15:15:09.426Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:37d2482aa8476578b35e0c00",
     "type": "movie",
     "title": "Children of the Corn (1984 film)",
     "year": 1984,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Children of the Corn",
@@ -429,17 +450,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.353Z"
+        "retrievedAt": "2026-08-09T19:00:15.353Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:a0046927680f3da7f9c56f03",
     "type": "television",
     "title": "Children of the Corn (2009 TV film)",
     "year": 2009,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Children of the Corn",
@@ -452,17 +476,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.353Z"
+        "retrievedAt": "2026-08-09T19:00:15.353Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.425Z"
+    "updatedAt": "2026-07-15T15:15:09.425Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:1bc499500b0b6862c7432307",
     "type": "movie",
     "title": "Children of the Corn (2020 film)",
     "year": 2020,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Children of the Corn",
@@ -475,17 +502,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.353Z"
+        "retrievedAt": "2026-08-09T19:00:15.353Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:30cc68ab8a830dd3ec3f6428",
     "type": "movie",
     "title": "Christine (1983 film)",
     "year": 1983,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Christine",
@@ -498,17 +528,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.353Z"
+        "retrievedAt": "2026-08-09T19:00:15.353Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:538e26f774bd6f782223ded5",
     "type": "movie",
     "title": "Creepshow",
     "year": 1982,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Weeds and The Crate",
@@ -521,37 +554,27 @@
         "url": "https://stephenking.com/works/movie/creepshow.html",
         "status": "verified",
         "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/creepshow.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/creepshow.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
+        "retrievedAt": "2026-08-09T19:01:09.357Z",
+        "sourceRef": "source:fa5c8ebbdfbf0515bb8ef934"
       },
       {
         "name": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.354Z"
+        "retrievedAt": "2026-08-09T19:00:15.354Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:f32852f7ec553afd78b21921",
     "type": "television",
     "title": "Creepshow (TV series)",
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Gray Matter and Survivor Type",
@@ -564,17 +587,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.354Z"
+        "retrievedAt": "2026-08-09T19:00:15.354Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.426Z"
+    "updatedAt": "2026-07-15T15:15:09.426Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:4d6cc985adcc08506eb42d5d",
     "type": "movie",
     "title": "Creepshow 2",
     "year": 1987,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Raft",
@@ -587,38 +613,28 @@
         "url": "https://stephenking.com/works/movie/creepshow-2.html",
         "status": "verified",
         "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/creepshow-2.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/creepshow-2.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
+        "retrievedAt": "2026-08-09T19:01:09.357Z",
+        "sourceRef": "source:9939cd28af4b6bd6b79605ec"
       },
       {
         "name": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.354Z"
+        "retrievedAt": "2026-08-09T19:00:15.354Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:2dba93037a4d9c4f76c5aff0",
     "type": "movie",
     "title": "Cujo (film)",
     "year": 1983,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Cujo",
@@ -631,17 +647,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.354Z"
+        "retrievedAt": "2026-08-09T19:00:15.354Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:90978abd3fd67ad02e988869",
     "type": "television",
     "title": "Desperation (TV film)",
     "year": 2006,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Desperation",
@@ -654,17 +673,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.354Z"
+        "retrievedAt": "2026-08-09T19:00:15.354Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:e3ef2259ee3eb49d83650094",
     "type": "movie",
     "title": "Doctor Sleep (2019 film)",
     "year": 2019,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Doctor Sleep",
@@ -677,17 +699,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.354Z"
+        "retrievedAt": "2026-08-09T19:00:15.354Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:ba0dd71fa59de62d33ef1a5e",
     "type": "movie",
     "title": "Dolan's Cadillac (film)",
     "year": 2009,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Dolan's Cadillac",
@@ -700,17 +725,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.354Z"
+        "retrievedAt": "2026-08-09T19:00:15.354Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:a0072ca89c26da28335531f4",
     "type": "movie",
     "title": "Dolores Claiborne (film)",
     "year": 1995,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Dolores Claiborne",
@@ -723,17 +751,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.354Z"
+        "retrievedAt": "2026-08-09T19:00:15.354Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:d0166aeeff00f5ef6af3792f",
     "type": "movie",
     "title": "Dreamcatcher (2003 film)",
     "year": 2003,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Dreamcatcher",
@@ -746,16 +777,19 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.354Z"
+        "retrievedAt": "2026-08-09T19:00:15.354Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:eca4b72aab86e7f93fc321f3",
     "type": "television",
     "title": "Fairy Tale (TV series)",
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Fairy Tale",
@@ -768,17 +802,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.354Z"
+        "retrievedAt": "2026-08-09T19:00:15.354Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.426Z"
+    "updatedAt": "2026-07-15T15:15:09.426Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:7063a99dc83b51c57cbade44",
     "type": "movie",
     "title": "Firestarter (1984 film)",
     "year": 1984,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Firestarter",
@@ -791,17 +828,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.354Z"
+        "retrievedAt": "2026-08-09T19:00:15.354Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:9ae10284f8e39acc8c0c8ada",
     "type": "movie",
     "title": "Firestarter (2022 film)",
     "year": 2022,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Firestarter",
@@ -814,17 +854,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.355Z"
+        "retrievedAt": "2026-08-09T19:00:15.355Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:2194d12fc4c9d0494aa12ca4",
     "type": "movie",
     "title": "Gerald's Game (film)",
     "year": 2017,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Gerald's Game",
@@ -837,17 +880,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.355Z"
+        "retrievedAt": "2026-08-09T19:00:15.355Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:0728fa45f896f7294d87406c",
     "type": "television",
     "title": "Gramma (The Twilight Zone episode)",
     "year": 1986,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Gramma",
@@ -860,17 +906,22 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.355Z"
+        "retrievedAt": "2026-08-09T19:00:15.355Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "pending",
+    "format": "episode",
+    "parentSeriesTitle": "The Twilight Zone",
+    "parentRelationshipStatus": "needs-review"
   },
   {
     "id": "entity:42bd9fe601af1402179fa310",
     "type": "movie",
     "title": "Graveyard Shift (1990 film)",
     "year": 1990,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Graveyard Shift",
@@ -883,16 +934,19 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.355Z"
+        "retrievedAt": "2026-08-09T19:00:15.355Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:223f303af85fab42c7c4c2b8",
     "type": "television",
     "title": "Haven (TV series)",
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "The Colorado Kid",
@@ -905,17 +959,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.355Z"
+        "retrievedAt": "2026-08-09T19:00:15.355Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.425Z"
+    "updatedAt": "2026-07-15T15:15:09.425Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:8fef310657ff93fb0f76bb3e",
     "type": "television",
     "title": "Heads Will Roll (Under the Dome episode)",
     "year": 2014,
-    "status": "approved",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Under the Dome",
@@ -931,17 +988,22 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.355Z"
+        "retrievedAt": "2026-08-09T19:00:15.355Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:18:55.679Z"
+    "updatedAt": "2026-07-15T15:18:55.679Z",
+    "recordStatus": "published",
+    "reviewStatus": "pending",
+    "format": "episode",
+    "parentSeriesTitle": "Under the Dome",
+    "parentRelationshipStatus": "needs-review"
   },
   {
     "id": "entity:b42290f74152c39c562ebfca",
     "type": "movie",
     "title": "Hearts in Atlantis (film)",
     "year": 2001,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Low Men in Yellow Coats",
@@ -954,17 +1016,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.355Z"
+        "retrievedAt": "2026-08-09T19:00:15.355Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:666fb39ce0c6ea150541fdf2",
     "type": "movie",
     "title": "In the Tall Grass (film)",
     "year": 2019,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "In the Tall Grass",
@@ -977,17 +1042,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.355Z"
+        "retrievedAt": "2026-08-09T19:00:15.355Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:2c76840eb9ba2478b7b16630",
     "type": "movie",
     "title": "It (2017 film)",
     "year": 2017,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "It",
@@ -1000,17 +1068,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.355Z"
+        "retrievedAt": "2026-08-09T19:00:15.355Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:48d2e4e8c08ac5830dadb34b",
     "type": "television",
     "title": "It (miniseries)",
     "year": 1990,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "It",
@@ -1023,17 +1094,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.355Z"
+        "retrievedAt": "2026-08-09T19:00:15.355Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:c18e9817a7f7bcb7ff714381",
     "type": "movie",
     "title": "It Chapter Two",
     "year": 2019,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "It",
@@ -1046,38 +1120,28 @@
         "url": "https://stephenking.com/works/movie/it-chapter-two.html",
         "status": "verified",
         "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/it-chapter-two.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/it-chapter-two.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
+        "retrievedAt": "2026-08-09T19:01:09.357Z",
+        "sourceRef": "source:2981635e5dafdbd97a1ab8d7"
       },
       {
         "name": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.355Z"
+        "retrievedAt": "2026-08-09T19:00:15.355Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:9a503316f4ae9067525775b7",
     "type": "television",
     "title": "Lisey's Story (miniseries)",
     "year": 2021,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Lisey's Story",
@@ -1090,17 +1154,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.355Z"
+        "retrievedAt": "2026-08-09T19:00:15.355Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:626cd46da564ab06877cd427",
     "type": "movie",
     "title": "Maximum Overdrive",
     "year": 1986,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Trucks",
@@ -1113,38 +1180,28 @@
         "url": "https://stephenking.com/works/movie/maximum-overdrive.html",
         "status": "verified",
         "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/maximum-overdrive.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/maximum-overdrive.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
+        "retrievedAt": "2026-08-09T19:01:09.357Z",
+        "sourceRef": "source:414af221c5493240e8ff4e15"
       },
       {
         "name": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.356Z"
+        "retrievedAt": "2026-08-09T19:00:15.356Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:86444e0048dc1f04985957b5",
     "type": "movie",
     "title": "Mercy (2014 film)",
     "year": 2014,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Gramma",
@@ -1157,17 +1214,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.356Z"
+        "retrievedAt": "2026-08-09T19:00:15.356Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:e4e5f2ac3fa98dbc6a838080",
     "type": "movie",
     "title": "Misery (film)",
     "year": 1990,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Misery",
@@ -1180,17 +1240,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.356Z"
+        "retrievedAt": "2026-08-09T19:00:15.356Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:729d1c606e0abb8bd9bfd229",
     "type": "movie",
     "title": "Mr. Harrigan's Phone (film)",
     "year": 2022,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Mr. Harrigan's Phone",
@@ -1203,16 +1266,19 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.356Z"
+        "retrievedAt": "2026-08-09T19:00:15.356Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:c721c8708f4964a0b68170bc",
     "type": "television",
     "title": "Mr. Mercedes (TV series)",
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Mr. Mercedes, Finders Keepers and End of Watch",
@@ -1225,17 +1291,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.356Z"
+        "retrievedAt": "2026-08-09T19:00:15.356Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.425Z"
+    "updatedAt": "2026-07-15T15:15:09.425Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:4b7d9873b2eddeff53e8d10f",
     "type": "movie",
     "title": "Needful Things (film)",
     "year": 1993,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Needful Things",
@@ -1248,17 +1317,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.356Z"
+        "retrievedAt": "2026-08-09T19:00:15.356Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:a9f8f7fe927a3592f5603a57",
     "type": "television",
     "title": "Nightmares & Dreamscapes: From the Stories of Stephen King",
     "year": 2006,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Nightmares & Dreamscapes, Everything's Eventual, and Night Shift",
@@ -1271,17 +1343,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.356Z"
+        "retrievedAt": "2026-08-09T19:00:15.356Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.425Z"
+    "updatedAt": "2026-07-15T15:15:09.425Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:3ac1eb588f8ad5dc75049d23",
     "type": "movie",
     "title": "No Smoking (2007 film)",
     "year": 2007,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Quitters, Inc.",
@@ -1294,17 +1369,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.356Z"
+        "retrievedAt": "2026-08-09T19:00:15.356Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:d9a0679059542742500f4ba9",
     "type": "television",
     "title": "People in the Rain (Mr. Mercedes episode)",
     "year": 2017,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Mr. Mercedes",
@@ -1317,17 +1395,22 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.356Z"
+        "retrievedAt": "2026-08-09T19:00:15.356Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "pending",
+    "format": "episode",
+    "parentSeriesTitle": "Mr. Mercedes",
+    "parentRelationshipStatus": "needs-review"
   },
   {
     "id": "entity:d90531aadb5655747b74f9cd",
     "type": "movie",
     "title": "Pet Sematary (1989 film)",
     "year": 1989,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Pet Sematary",
@@ -1340,17 +1423,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.356Z"
+        "retrievedAt": "2026-08-09T19:00:15.356Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:d0b6c2bdbbc76d32ebd4de70",
     "type": "movie",
     "title": "Pet Sematary (2019 film)",
     "year": 2019,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Pet Sematary",
@@ -1363,17 +1449,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.357Z"
+        "retrievedAt": "2026-08-09T19:00:15.357Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:ecd3c6b761596d608bf09fd9",
     "type": "television",
     "title": "Quicksilver Highway",
     "year": 1997,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Chattery Teeth",
@@ -1386,38 +1475,28 @@
         "url": "https://stephenking.com/works/television/quicksilver-highway.html",
         "status": "verified",
         "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/television/quicksilver-highway.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/television/quicksilver-highway.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
+        "retrievedAt": "2026-08-09T19:01:09.357Z",
+        "sourceRef": "source:7c4ec781670d684fccfa67a4"
       },
       {
         "name": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.357Z"
+        "retrievedAt": "2026-08-09T19:00:15.357Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:e7cac0484450a73adb7d7090",
     "type": "movie",
     "title": "Riding the Bullet (film)",
     "year": 2004,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Riding the Bullet",
@@ -1430,17 +1509,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.357Z"
+        "retrievedAt": "2026-08-09T19:00:15.357Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:cfa16d31bb68978825cd225d",
     "type": "television",
     "title": "Salem's Lot (1979 miniseries)",
     "year": 1979,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "'Salem's Lot",
@@ -1453,17 +1535,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.357Z"
+        "retrievedAt": "2026-08-09T19:00:15.357Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:1c159fb5840e106f16ef6cea",
     "type": "television",
     "title": "Salem's Lot (2004 miniseries)",
     "year": 2004,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "'Salem's Lot",
@@ -1476,17 +1561,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.357Z"
+        "retrievedAt": "2026-08-09T19:00:15.357Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.425Z"
+    "updatedAt": "2026-07-15T15:15:09.425Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:dd861ffba5338aadfb181815",
     "type": "movie",
     "title": "Secret Window",
     "year": 2004,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Secret Window, Secret Garden",
@@ -1499,38 +1587,28 @@
         "url": "https://stephenking.com/works/movie/secret-window.html",
         "status": "verified",
         "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/secret-window.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/secret-window.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
+        "retrievedAt": "2026-08-09T19:01:09.357Z",
+        "sourceRef": "source:c381720cc56ac1d0ae10b3b6"
       },
       {
         "name": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.357Z"
+        "retrievedAt": "2026-08-09T19:00:15.357Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:a6af6cb180a8488e069032f7",
     "type": "movie",
     "title": "Silver Bullet",
     "year": 1985,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Cycle of the Werewolf",
@@ -1543,38 +1621,28 @@
         "url": "https://stephenking.com/works/movie/silver-bullet.html",
         "status": "verified",
         "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/silver-bullet.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/silver-bullet.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
+        "retrievedAt": "2026-08-09T19:01:09.357Z",
+        "sourceRef": "source:5bc2617471571b1793a16879"
       },
       {
         "name": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.357Z"
+        "retrievedAt": "2026-08-09T19:00:15.357Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:e500f38cb9341fa0f8eb6c0a",
     "type": "television",
     "title": "Sometimes They Come Back (TV film)",
     "year": 1991,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Sometimes They Come Back",
@@ -1587,17 +1655,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.357Z"
+        "retrievedAt": "2026-08-09T19:00:15.357Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:6feac12f7f5c718a509a08f1",
     "type": "movie",
     "title": "Stand by Me (film)",
     "year": 1986,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Body",
@@ -1610,17 +1681,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.357Z"
+        "retrievedAt": "2026-08-09T19:00:15.357Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:b9f53dcaa040d2d953f0a785",
     "type": "movie",
     "title": "Tales from the Darkside: The Movie",
     "year": 1990,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Cat from Hell",
@@ -1633,38 +1707,28 @@
         "url": "https://stephenking.com/works/movie/tales-from-the-darkside-the-movie.html",
         "status": "verified",
         "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/tales-from-the-darkside-the-movie.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/tales-from-the-darkside-the-movie.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
+        "retrievedAt": "2026-08-09T19:01:09.357Z",
+        "sourceRef": "source:2157db3587055544c1e43ef0"
       },
       {
         "name": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.357Z"
+        "retrievedAt": "2026-08-09T19:00:15.357Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:7c0c1c635efd104525941e67",
     "type": "movie",
     "title": "The Boogeyman (2023 film)",
     "year": 2023,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Boogeyman",
@@ -1677,17 +1741,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.358Z"
+        "retrievedAt": "2026-08-09T19:00:15.358Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:fdd91db82c61e5b7bbe3bf20",
     "type": "television",
     "title": "The Circle Closes (The Stand episode)",
     "year": 2021,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "The Stand",
@@ -1700,17 +1767,22 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.358Z"
+        "retrievedAt": "2026-08-09T19:00:15.358Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "pending",
+    "format": "episode",
+    "parentSeriesTitle": "The Stand",
+    "parentRelationshipStatus": "needs-review"
   },
   {
     "id": "entity:bc2b137c312c25a309252440",
     "type": "movie",
     "title": "The Dark Half (film)",
     "year": 1993,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Dark Half",
@@ -1723,17 +1795,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.358Z"
+        "retrievedAt": "2026-08-09T19:00:15.358Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:d1279698df03e018b79388ba",
     "type": "movie",
     "title": "The Dark Tower (2017 film)",
     "year": 2017,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Dark Tower",
@@ -1746,16 +1821,19 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.358Z"
+        "retrievedAt": "2026-08-09T19:00:15.358Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:30a96e07d8effc8ba47d107a",
     "type": "television",
     "title": "The Dead Zone (TV series)",
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "The Dead Zone",
@@ -1768,17 +1846,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.358Z"
+        "retrievedAt": "2026-08-09T19:00:15.358Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.425Z"
+    "updatedAt": "2026-07-15T15:15:09.425Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:3a644b1e41ffd5b50b9deec9",
     "type": "movie",
     "title": "The Dead Zone (film)",
     "year": 1983,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Dead Zone",
@@ -1791,17 +1872,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.358Z"
+        "retrievedAt": "2026-08-09T19:00:15.358Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:75ab077adcf31ca444c8eb92",
     "type": "movie",
     "title": "The Green Mile (film)",
     "year": 1999,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Green Mile",
@@ -1814,17 +1898,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.358Z"
+        "retrievedAt": "2026-08-09T19:00:15.358Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:d7c8189e8bd32bb0726aa25e",
     "type": "television",
     "title": "The House of the Dead (The Stand episode)",
     "year": 2021,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "The Stand",
@@ -1837,17 +1924,22 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.358Z"
+        "retrievedAt": "2026-08-09T19:00:15.358Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "pending",
+    "format": "episode",
+    "parentSeriesTitle": "The Stand",
+    "parentRelationshipStatus": "needs-review"
   },
   {
     "id": "entity:78ea3e56a3346f0e1094078b",
     "type": "television",
     "title": "The Institute (TV series)",
     "year": 2025,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "The Institute",
@@ -1860,17 +1952,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.358Z"
+        "retrievedAt": "2026-08-09T19:00:15.358Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.426Z"
+    "updatedAt": "2026-07-15T15:15:09.426Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:54c8d969c79eb6671a7f8457",
     "type": "television",
     "title": "The Langoliers (miniseries)",
     "year": 1995,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "The Langoliers",
@@ -1883,17 +1978,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.358Z"
+        "retrievedAt": "2026-08-09T19:00:15.358Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:fb2219c1033aec3029953224",
     "type": "movie",
     "title": "The Life of Chuck (film)",
     "year": 2024,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Life of Chuck",
@@ -1906,17 +2004,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.358Z"
+        "retrievedAt": "2026-08-09T19:00:15.358Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:f4ec3f0c70eb6a7403ce5115",
     "type": "movie",
     "title": "The Long Walk (2025 film)",
     "year": 2025,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Long Walk",
@@ -1929,17 +2030,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.359Z"
+        "retrievedAt": "2026-08-09T19:00:15.359Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:ac42b52ea87df89fe5fa953a",
     "type": "movie",
     "title": "The Mangler (film)",
     "year": 1995,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Mangler",
@@ -1952,17 +2056,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.359Z"
+        "retrievedAt": "2026-08-09T19:00:15.359Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:f944d2ef8feff90826c08ed1",
     "type": "television",
     "title": "The Mist (TV series)",
     "year": 2017,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "The Mist",
@@ -1975,17 +2082,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.359Z"
+        "retrievedAt": "2026-08-09T19:00:15.359Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.425Z"
+    "updatedAt": "2026-07-15T15:15:09.425Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:4ca685df2316a93d36080c0b",
     "type": "movie",
     "title": "The Mist (film)",
     "year": 2007,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Mist",
@@ -1998,17 +2108,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.359Z"
+        "retrievedAt": "2026-08-09T19:00:15.359Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:0e53fdb37e65e751e5d68a59",
     "type": "movie",
     "title": "The Monkey (film)",
     "year": 2025,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Monkey",
@@ -2021,17 +2134,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.359Z"
+        "retrievedAt": "2026-08-09T19:00:15.359Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:f0938c0a5381525ae4a1553e",
     "type": "television",
     "title": "The Moving Finger (Monsters episode)",
     "year": 1991,
-    "status": "approved",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "The Moving Finger",
@@ -2044,17 +2160,22 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.359Z"
+        "retrievedAt": "2026-08-09T19:00:15.359Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T16:46:06.709Z"
+    "updatedAt": "2026-07-15T16:46:06.709Z",
+    "recordStatus": "published",
+    "reviewStatus": "pending",
+    "format": "episode",
+    "parentSeriesTitle": "Monsters",
+    "parentRelationshipStatus": "needs-review"
   },
   {
     "id": "entity:61b0dedc26ccad3d5cfb53cf",
     "type": "movie",
     "title": "The Night Flier (film)",
     "year": 1997,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Night Flier",
@@ -2067,17 +2188,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.359Z"
+        "retrievedAt": "2026-08-09T19:00:15.359Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:47956a8953957d353e484ab5",
     "type": "television",
     "title": "The Outsider (miniseries)",
     "year": 2020,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "The Outsider",
@@ -2090,17 +2214,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.359Z"
+        "retrievedAt": "2026-08-09T19:00:15.359Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.426Z"
+    "updatedAt": "2026-07-15T15:15:09.426Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:e7e72762d130625ae6a533e3",
     "type": "television",
     "title": "The Revelations of 'Becka Paulson (The Outer Limits episode)",
     "year": 1997,
-    "status": "approved",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "The Revelations of 'Becka Paulson",
@@ -2113,17 +2240,22 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.359Z"
+        "retrievedAt": "2026-08-09T19:00:15.359Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T16:57:21.321Z"
+    "updatedAt": "2026-07-15T16:57:21.321Z",
+    "recordStatus": "published",
+    "reviewStatus": "pending",
+    "format": "episode",
+    "parentSeriesTitle": "The Outer Limits",
+    "parentRelationshipStatus": "needs-review"
   },
   {
     "id": "entity:265e1c1665512d5629d2c031",
     "type": "movie",
     "title": "The Running Man (1987 film)",
     "year": 1987,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Running Man",
@@ -2136,17 +2268,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.359Z"
+        "retrievedAt": "2026-08-09T19:00:15.359Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:a4600aa6525934818bc1583e",
     "type": "movie",
     "title": "The Running Man (2025 film)",
     "year": 2025,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Running Man",
@@ -2159,17 +2294,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.359Z"
+        "retrievedAt": "2026-08-09T19:00:15.359Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:9d26f42b725b29d217c11bf4",
     "type": "movie",
     "title": "The Shawshank Redemption",
     "year": 1994,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Rita Hayworth and Shawshank Redemption",
@@ -2182,38 +2320,28 @@
         "url": "https://stephenking.com/works/movie/shawshank-redemption.html",
         "status": "verified",
         "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/shawshank-redemption.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/shawshank-redemption.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
+        "retrievedAt": "2026-08-09T19:01:09.357Z",
+        "sourceRef": "source:58da71b3507ed0d19499d9dc"
       },
       {
         "name": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.359Z"
+        "retrievedAt": "2026-08-09T19:00:15.359Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.423Z"
+    "updatedAt": "2026-07-15T15:15:09.423Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:fde0d2a7e3d5f0e934951c18",
     "type": "movie",
     "title": "The Shining (film)",
     "year": 1980,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "The Shining",
@@ -2226,17 +2354,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.360Z"
+        "retrievedAt": "2026-08-09T19:00:15.360Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:8c8af270f39e1262f7248cfd",
     "type": "television",
     "title": "The Shining (miniseries)",
     "year": 1997,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "The Shining",
@@ -2249,17 +2380,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.360Z"
+        "retrievedAt": "2026-08-09T19:00:15.360Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:926ef4a7a7b75100e0687bf9",
     "type": "television",
     "title": "The Stand (1994 miniseries)",
     "year": 1994,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "The Stand",
@@ -2272,16 +2406,19 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.360Z"
+        "retrievedAt": "2026-08-09T19:00:15.360Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:dff8181ae58b2b73149807e6",
     "type": "television",
     "title": "The Stand (2020 miniseries)",
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "The Stand",
@@ -2294,17 +2431,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.360Z"
+        "retrievedAt": "2026-08-09T19:00:15.360Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.426Z"
+    "updatedAt": "2026-07-15T15:15:09.426Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:5a9ee1f2b82033416a1462d0",
     "type": "television",
     "title": "The Tommyknockers (miniseries)",
     "year": 1993,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "The Tommyknockers",
@@ -2317,17 +2457,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.360Z"
+        "retrievedAt": "2026-08-09T19:00:15.360Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:99a636bbf4c8bc6b1d49aa25",
     "type": "television",
     "title": "The Word Processor of the Gods (Tales from the Darkside episode)",
     "year": 1998,
-    "status": "approved",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Word Processor of the Gods",
@@ -2343,17 +2486,22 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.360Z"
+        "retrievedAt": "2026-08-09T19:00:15.360Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:17:49.665Z"
+    "updatedAt": "2026-07-15T15:17:49.665Z",
+    "recordStatus": "published",
+    "reviewStatus": "pending",
+    "format": "episode",
+    "parentSeriesTitle": "Tales from the Darkside",
+    "parentRelationshipStatus": "needs-review"
   },
   {
     "id": "entity:c842cad85d0e611ee77e615e",
     "type": "movie",
     "title": "Thinner",
     "year": 1996,
-    "status": "ready",
     "facts": {
       "type": "Film",
       "originalWorkTitle": "Thinner",
@@ -2366,38 +2514,28 @@
         "url": "https://stephenking.com/works/movie/thinner.html",
         "status": "verified",
         "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/thinner.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
-      },
-      {
-        "name": "StephenKing.com",
-        "url": "https://stephenking.com/works/movie/thinner.html",
-        "status": "verified",
-        "confidence": 1,
-        "retrievedAt": "2026-08-09T19:01:09.357Z"
+        "retrievedAt": "2026-08-09T19:01:09.357Z",
+        "sourceRef": "source:dc7d8f98561c8055a8a77630"
       },
       {
         "name": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.360Z"
+        "retrievedAt": "2026-08-09T19:00:15.360Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.422Z"
+    "updatedAt": "2026-07-15T15:15:09.422Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "film"
   },
   {
     "id": "entity:f686e62182c92db0bc24e391",
     "type": "television",
     "title": "Trucks (TV film)",
     "year": 1997,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Trucks",
@@ -2410,16 +2548,19 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.360Z"
+        "retrievedAt": "2026-08-09T19:00:15.360Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:93c27883c7f374906ac7d22f",
     "type": "television",
     "title": "Under the Dome (TV series)",
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "Under the Dome",
@@ -2432,17 +2573,20 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.360Z"
+        "retrievedAt": "2026-08-09T19:00:15.360Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.425Z"
+    "updatedAt": "2026-07-15T15:15:09.425Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   },
   {
     "id": "entity:47edea271567741a1c52cda2",
     "type": "television",
     "title": "Woh",
     "year": 1998,
-    "status": "ready",
     "facts": {
       "type": "Television",
       "originalWorkTitle": "It",
@@ -2455,9 +2599,13 @@
         "url": "https://stephen-king-api.onrender.com/api",
         "status": "observed",
         "confidence": 0.4,
-        "retrievedAt": "2026-08-09T19:00:15.360Z"
+        "retrievedAt": "2026-08-09T19:00:15.360Z",
+        "sourceRef": "source:f0a9087d66e4f6562e2ce07f"
       }
     ],
-    "updatedAt": "2026-07-15T15:15:09.424Z"
+    "updatedAt": "2026-07-15T15:15:09.424Z",
+    "recordStatus": "published",
+    "reviewStatus": "partial",
+    "format": "television"
   }
 ]

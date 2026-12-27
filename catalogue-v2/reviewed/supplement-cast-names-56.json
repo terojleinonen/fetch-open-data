@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:peter-robinson-summer-thunder",
+        "kind": "character",
+        "label": "Peter Robinson (Summer Thunder)",
+        "slug": "peter-robinson-summer-thunder"
+      },
+      {
+        "id": "character:timlin-summer-thunder",
+        "kind": "character",
+        "label": "Timlin (Summer Thunder)",
+        "slug": "timlin-summer-thunder"
+      },
+      {
+        "id": "character:gandalf-summer-thunder",
+        "kind": "character",
+        "label": "Gandalf (Summer Thunder)",
+        "slug": "gandalf-summer-thunder"
+      },
+      {
+        "id": "character:kat-macdonald",
+        "kind": "character",
+        "label": "Katherine “Kat” MacDonald",
+        "slug": "kat-macdonald"
+      },
+      {
+        "id": "character:andrew-newsome",
+        "kind": "character",
+        "label": "Andrew Newsome",
+        "slug": "andrew-newsome"
+      },
+      {
+        "id": "character:reverend-rideout",
+        "kind": "character",
+        "label": "Reverend Rideout",
+        "slug": "reverend-rideout"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:peter-robinson-summer-thunder",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:timlin-summer-thunder",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gandalf-summer-thunder",
+        "character_kind": "animal"
+      },
+      {
+        "id": "character:kat-macdonald",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:andrew-newsome",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:reverend-rideout",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast56:summer-thunder:peter-robinson-summer-thunder",
+        "subject_id": "character:peter-robinson-summer-thunder",
+        "predicate": "appearance",
+        "object_id": "work:short-story:summer-thunder",
+        "context_work_id": "work:short-story:summer-thunder",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast56:summer-thunder:timlin-summer-thunder",
+        "subject_id": "character:timlin-summer-thunder",
+        "predicate": "appearance",
+        "object_id": "work:short-story:summer-thunder",
+        "context_work_id": "work:short-story:summer-thunder",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast56:summer-thunder:gandalf-summer-thunder",
+        "subject_id": "character:gandalf-summer-thunder",
+        "predicate": "appearance",
+        "object_id": "work:short-story:summer-thunder",
+        "context_work_id": "work:short-story:summer-thunder",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast56:little-green-god-of-agony:kat-macdonald",
+        "subject_id": "character:kat-macdonald",
+        "predicate": "appearance",
+        "object_id": "work:short-story:little-green-god-of-agony",
+        "context_work_id": "work:short-story:little-green-god-of-agony",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast56:little-green-god-of-agony:andrew-newsome",
+        "subject_id": "character:andrew-newsome",
+        "predicate": "appearance",
+        "object_id": "work:short-story:little-green-god-of-agony",
+        "context_work_id": "work:short-story:little-green-god-of-agony",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast56:little-green-god-of-agony:reverend-rideout",
+        "subject_id": "character:reverend-rideout",
+        "predicate": "appearance",
+        "object_id": "work:short-story:little-green-god-of-agony",
+        "context_work_id": "work:short-story:little-green-god-of-agony",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast56:summer-thunder:peter-robinson-summer-thunder",
+        "source_id": "source:cast56:summer-thunder",
+        "locator": "Plot summary: Peter Robinson",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast56:summer-thunder:timlin-summer-thunder",
+        "source_id": "source:cast56:summer-thunder",
+        "locator": "Plot summary: Timlin",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast56:summer-thunder:gandalf-summer-thunder",
+        "source_id": "source:cast56:summer-thunder",
+        "locator": "Plot summary: the stray dog Robinson names Gandalf",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast56:little-green-god-of-agony:kat-macdonald",
+        "source_id": "source:short:bd483c4281563a1e146f8f29",
+        "locator": "Synopsis: Katherine Kat MacDonald",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast56:little-green-god-of-agony:andrew-newsome",
+        "source_id": "source:short:bd483c4281563a1e146f8f29",
+        "locator": "Synopsis: Andrew Newsome",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast56:little-green-god-of-agony:reverend-rideout",
+        "source_id": "source:short:bd483c4281563a1e146f8f29",
+        "locator": "Synopsis: Reverend Rideout",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast56:summer-thunder:peter-robinson-summer-thunder",
+        "character_id": "character:peter-robinson-summer-thunder",
+        "work_id": "work:short-story:summer-thunder",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast56:summer-thunder:timlin-summer-thunder",
+        "character_id": "character:timlin-summer-thunder",
+        "work_id": "work:short-story:summer-thunder",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast56:summer-thunder:gandalf-summer-thunder",
+        "character_id": "character:gandalf-summer-thunder",
+        "work_id": "work:short-story:summer-thunder",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast56:little-green-god-of-agony:kat-macdonald",
+        "character_id": "character:kat-macdonald",
+        "work_id": "work:short-story:little-green-god-of-agony",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast56:little-green-god-of-agony:andrew-newsome",
+        "character_id": "character:andrew-newsome",
+        "work_id": "work:short-story:little-green-god-of-agony",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast56:little-green-god-of-agony:reverend-rideout",
+        "character_id": "character:reverend-rideout",
+        "work_id": "work:short-story:little-green-god-of-agony",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast56:summer-thunder",
+        "url": "https://en.wikipedia.org/wiki/Summer_Thunder",
+        "title": "Wikipedia — Summer Thunder, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

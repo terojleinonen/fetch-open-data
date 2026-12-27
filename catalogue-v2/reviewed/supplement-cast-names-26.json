@@ -1,0 +1,2479 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-15",
+  "scope": "Names-only review across five novellas and five short stories: 66 roles, with four Breathing Method inner-story characters separated from the frame. No physical descriptions or new work identities.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:brian-engle",
+        "kind": "character",
+        "label": "Brian Engle",
+        "slug": "brian-engle"
+      },
+      {
+        "id": "character:dinah-bellman",
+        "kind": "character",
+        "label": "Dinah Bellman",
+        "slug": "dinah-bellman"
+      },
+      {
+        "id": "character:nick-hopewell",
+        "kind": "character",
+        "label": "Nick Hopewell",
+        "slug": "nick-hopewell"
+      },
+      {
+        "id": "character:bob-jenkins",
+        "kind": "character",
+        "label": "Bob Jenkins",
+        "slug": "bob-jenkins"
+      },
+      {
+        "id": "character:laurel-stevenson",
+        "kind": "character",
+        "label": "Laurel Stevenson",
+        "slug": "laurel-stevenson"
+      },
+      {
+        "id": "character:craig-toomy",
+        "kind": "character",
+        "label": "Craig Toomy",
+        "slug": "craig-toomy"
+      },
+      {
+        "id": "character:albert-kaussner",
+        "kind": "character",
+        "label": "Albert Kaussner",
+        "slug": "albert-kaussner"
+      },
+      {
+        "id": "character:bethany-simms",
+        "kind": "character",
+        "label": "Bethany Simms",
+        "slug": "bethany-simms"
+      },
+      {
+        "id": "character:don-gaffney",
+        "kind": "character",
+        "label": "Don Gaffney",
+        "slug": "don-gaffney"
+      },
+      {
+        "id": "character:rudy-warwick",
+        "kind": "character",
+        "label": "Rudy Warwick",
+        "slug": "rudy-warwick"
+      },
+      {
+        "id": "character:langoliers-creatures",
+        "kind": "character",
+        "label": "The Langoliers",
+        "slug": "langoliers-creatures"
+      },
+      {
+        "id": "character:sam-peebles",
+        "kind": "character",
+        "label": "Sam Peebles",
+        "slug": "sam-peebles"
+      },
+      {
+        "id": "character:naomi-higgins",
+        "kind": "character",
+        "label": "Naomi Higgins",
+        "slug": "naomi-higgins"
+      },
+      {
+        "id": "character:dave-duncan",
+        "kind": "character",
+        "label": "Dave Duncan",
+        "slug": "dave-duncan"
+      },
+      {
+        "id": "character:ardelia-lortz",
+        "kind": "character",
+        "label": "Ardelia Lortz",
+        "slug": "ardelia-lortz"
+      },
+      {
+        "id": "character:library-policeman",
+        "kind": "character",
+        "label": "The Library Policeman",
+        "slug": "library-policeman"
+      },
+      {
+        "id": "character:kevin-delevan",
+        "kind": "character",
+        "label": "Kevin Delevan",
+        "slug": "kevin-delevan"
+      },
+      {
+        "id": "character:john-delevan",
+        "kind": "character",
+        "label": "John Delevan",
+        "slug": "john-delevan"
+      },
+      {
+        "id": "character:mary-delevan",
+        "kind": "character",
+        "label": "Mary Delevan",
+        "slug": "mary-delevan"
+      },
+      {
+        "id": "character:meg-delevan",
+        "kind": "character",
+        "label": "Meg Delevan",
+        "slug": "meg-delevan"
+      },
+      {
+        "id": "character:pop-merrill",
+        "kind": "character",
+        "label": "Pop Merrill",
+        "slug": "pop-merrill"
+      },
+      {
+        "id": "character:sun-dog-creature",
+        "kind": "character",
+        "label": "The Sun Dog",
+        "slug": "sun-dog-creature"
+      },
+      {
+        "id": "character:david-adley",
+        "kind": "character",
+        "label": "David Adley",
+        "slug": "david-adley"
+      },
+      {
+        "id": "character:emlyn-mccarron",
+        "kind": "character",
+        "label": "Dr. Emlyn McCarron",
+        "slug": "emlyn-mccarron"
+      },
+      {
+        "id": "character:sandra-stansfield",
+        "kind": "character",
+        "label": "Sandra Stansfield",
+        "slug": "sandra-stansfield"
+      },
+      {
+        "id": "character:ella-davidson",
+        "kind": "character",
+        "label": "Ella Davidson",
+        "slug": "ella-davidson"
+      },
+      {
+        "id": "character:mrs-kelly-breathing-method",
+        "kind": "character",
+        "label": "Mrs. Kelly (The Breathing Method)",
+        "slug": "mrs-kelly-breathing-method"
+      },
+      {
+        "id": "character:mrs-gibbs-breathing-method",
+        "kind": "character",
+        "label": "Mrs. Gibbs (The Breathing Method)",
+        "slug": "mrs-gibbs-breathing-method"
+      },
+      {
+        "id": "character:stevens-club",
+        "kind": "character",
+        "label": "Stevens (The Club)",
+        "slug": "stevens-club"
+      },
+      {
+        "id": "character:ellen-adley",
+        "kind": "character",
+        "label": "Ellen Adley",
+        "slug": "ellen-adley"
+      },
+      {
+        "id": "character:mort-rainey",
+        "kind": "character",
+        "label": "Mort Rainey",
+        "slug": "mort-rainey"
+      },
+      {
+        "id": "character:john-shooter",
+        "kind": "character",
+        "label": "John Shooter",
+        "slug": "john-shooter"
+      },
+      {
+        "id": "character:amy-rainey",
+        "kind": "character",
+        "label": "Amy Rainey",
+        "slug": "amy-rainey"
+      },
+      {
+        "id": "character:ted-milner",
+        "kind": "character",
+        "label": "Ted Milner",
+        "slug": "ted-milner"
+      },
+      {
+        "id": "character:tom-greenleaf",
+        "kind": "character",
+        "label": "Tom Greenleaf",
+        "slug": "tom-greenleaf"
+      },
+      {
+        "id": "character:greg-carstairs",
+        "kind": "character",
+        "label": "Greg Carstairs",
+        "slug": "greg-carstairs"
+      },
+      {
+        "id": "character:herb-creekmore",
+        "kind": "character",
+        "label": "Herb Creekmore",
+        "slug": "herb-creekmore"
+      },
+      {
+        "id": "character:burt-robeson",
+        "kind": "character",
+        "label": "Burt Robeson",
+        "slug": "burt-robeson"
+      },
+      {
+        "id": "character:vicky-robeson",
+        "kind": "character",
+        "label": "Vicky Robeson",
+        "slug": "vicky-robeson"
+      },
+      {
+        "id": "character:malachi-boardman",
+        "kind": "character",
+        "label": "Malachi Boardman",
+        "slug": "malachi-boardman"
+      },
+      {
+        "id": "character:isaac-children-of-the-corn",
+        "kind": "character",
+        "label": "Isaac (Children of the Corn)",
+        "slug": "isaac-children-of-the-corn"
+      },
+      {
+        "id": "character:he-who-walks-behind-the-rows",
+        "kind": "character",
+        "label": "He Who Walks Behind the Rows",
+        "slug": "he-who-walks-behind-the-rows"
+      },
+      {
+        "id": "character:randy-the-raft",
+        "kind": "character",
+        "label": "Randy (The Raft)",
+        "slug": "randy-the-raft"
+      },
+      {
+        "id": "character:deke-the-raft",
+        "kind": "character",
+        "label": "Deke (The Raft)",
+        "slug": "deke-the-raft"
+      },
+      {
+        "id": "character:rachel-the-raft",
+        "kind": "character",
+        "label": "Rachel (The Raft)",
+        "slug": "rachel-the-raft"
+      },
+      {
+        "id": "character:laverne-the-raft",
+        "kind": "character",
+        "label": "LaVerne (The Raft)",
+        "slug": "laverne-the-raft"
+      },
+      {
+        "id": "character:hall-graveyard-shift",
+        "kind": "character",
+        "label": "Hall (Graveyard Shift)",
+        "slug": "hall-graveyard-shift"
+      },
+      {
+        "id": "character:warwick-graveyard-shift",
+        "kind": "character",
+        "label": "Warwick (Graveyard Shift)",
+        "slug": "warwick-graveyard-shift"
+      },
+      {
+        "id": "character:charlie-brochu",
+        "kind": "character",
+        "label": "Charlie Brochu",
+        "slug": "charlie-brochu"
+      },
+      {
+        "id": "character:cy-ippeston",
+        "kind": "character",
+        "label": "Cy Ippeston",
+        "slug": "cy-ippeston"
+      },
+      {
+        "id": "character:ray-upson",
+        "kind": "character",
+        "label": "Ray Upson",
+        "slug": "ray-upson"
+      },
+      {
+        "id": "character:harry-wisconsky",
+        "kind": "character",
+        "label": "Harry Wisconsky",
+        "slug": "harry-wisconsky"
+      },
+      {
+        "id": "character:tony-graveyard-shift",
+        "kind": "character",
+        "label": "Tony (Graveyard Shift)",
+        "slug": "tony-graveyard-shift"
+      },
+      {
+        "id": "character:rats-graveyard-shift",
+        "kind": "character",
+        "label": "The rats (Graveyard Shift)",
+        "slug": "rats-graveyard-shift"
+      },
+      {
+        "id": "character:john-renshaw",
+        "kind": "character",
+        "label": "John Renshaw",
+        "slug": "john-renshaw"
+      },
+      {
+        "id": "character:calvin-bates",
+        "kind": "character",
+        "label": "Calvin Bates",
+        "slug": "calvin-bates"
+      },
+      {
+        "id": "character:hans-morris",
+        "kind": "character",
+        "label": "Hans Morris",
+        "slug": "hans-morris"
+      },
+      {
+        "id": "character:mrs-morris-battleground",
+        "kind": "character",
+        "label": "Mrs. Morris (Battleground)",
+        "slug": "mrs-morris-battleground"
+      },
+      {
+        "id": "character:soldiers-battleground",
+        "kind": "character",
+        "label": "The soldiers (Battleground)",
+        "slug": "soldiers-battleground"
+      },
+      {
+        "id": "character:mark-oates",
+        "kind": "character",
+        "label": "Mark Oates",
+        "slug": "mark-oates"
+      },
+      {
+        "id": "character:marilys-oates",
+        "kind": "character",
+        "label": "Marilys Oates",
+        "slug": "marilys-oates"
+      },
+      {
+        "id": "character:ricky-oates",
+        "kind": "character",
+        "label": "Ricky Oates",
+        "slug": "ricky-oates"
+      },
+      {
+        "id": "character:patty-oates",
+        "kind": "character",
+        "label": "Patty Oates",
+        "slug": "patty-oates"
+      },
+      {
+        "id": "character:victor-carune",
+        "kind": "character",
+        "label": "Victor Carune",
+        "slug": "victor-carune"
+      },
+      {
+        "id": "character:lester-michaelson",
+        "kind": "character",
+        "label": "Lester Michaelson",
+        "slug": "lester-michaelson"
+      },
+      {
+        "id": "character:rudy-foggia",
+        "kind": "character",
+        "label": "Rudy Foggia",
+        "slug": "rudy-foggia"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:brian-engle",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dinah-bellman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:nick-hopewell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bob-jenkins",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:laurel-stevenson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:craig-toomy",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:albert-kaussner",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bethany-simms",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:don-gaffney",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rudy-warwick",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:langoliers-creatures",
+        "character_kind": "collective"
+      },
+      {
+        "id": "character:sam-peebles",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:naomi-higgins",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dave-duncan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ardelia-lortz",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:library-policeman",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:kevin-delevan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:john-delevan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mary-delevan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:meg-delevan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:pop-merrill",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sun-dog-creature",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:david-adley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:emlyn-mccarron",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sandra-stansfield",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ella-davidson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mrs-kelly-breathing-method",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mrs-gibbs-breathing-method",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:stevens-club",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ellen-adley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mort-rainey",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:john-shooter",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:amy-rainey",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ted-milner",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tom-greenleaf",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:greg-carstairs",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:herb-creekmore",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:burt-robeson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:vicky-robeson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:malachi-boardman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:isaac-children-of-the-corn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:he-who-walks-behind-the-rows",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:randy-the-raft",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:deke-the-raft",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rachel-the-raft",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:laverne-the-raft",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:hall-graveyard-shift",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:warwick-graveyard-shift",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:charlie-brochu",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:cy-ippeston",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ray-upson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:harry-wisconsky",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tony-graveyard-shift",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rats-graveyard-shift",
+        "character_kind": "collective"
+      },
+      {
+        "id": "character:john-renshaw",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:calvin-bates",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:hans-morris",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mrs-morris-battleground",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:soldiers-battleground",
+        "character_kind": "collective"
+      },
+      {
+        "id": "character:mark-oates",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:marilys-oates",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ricky-oates",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:patty-oates",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:victor-carune",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lester-michaelson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rudy-foggia",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast26:langoliers:brian-engle",
+        "subject_id": "character:brian-engle",
+        "predicate": "appearance",
+        "object_id": "work:novella:langoliers",
+        "context_work_id": "work:novella:langoliers",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:langoliers:dinah-bellman",
+        "subject_id": "character:dinah-bellman",
+        "predicate": "appearance",
+        "object_id": "work:novella:langoliers",
+        "context_work_id": "work:novella:langoliers",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:langoliers:nick-hopewell",
+        "subject_id": "character:nick-hopewell",
+        "predicate": "appearance",
+        "object_id": "work:novella:langoliers",
+        "context_work_id": "work:novella:langoliers",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:langoliers:bob-jenkins",
+        "subject_id": "character:bob-jenkins",
+        "predicate": "appearance",
+        "object_id": "work:novella:langoliers",
+        "context_work_id": "work:novella:langoliers",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:langoliers:laurel-stevenson",
+        "subject_id": "character:laurel-stevenson",
+        "predicate": "appearance",
+        "object_id": "work:novella:langoliers",
+        "context_work_id": "work:novella:langoliers",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:langoliers:craig-toomy",
+        "subject_id": "character:craig-toomy",
+        "predicate": "appearance",
+        "object_id": "work:novella:langoliers",
+        "context_work_id": "work:novella:langoliers",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:langoliers:albert-kaussner",
+        "subject_id": "character:albert-kaussner",
+        "predicate": "appearance",
+        "object_id": "work:novella:langoliers",
+        "context_work_id": "work:novella:langoliers",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:langoliers:bethany-simms",
+        "subject_id": "character:bethany-simms",
+        "predicate": "appearance",
+        "object_id": "work:novella:langoliers",
+        "context_work_id": "work:novella:langoliers",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:langoliers:don-gaffney",
+        "subject_id": "character:don-gaffney",
+        "predicate": "appearance",
+        "object_id": "work:novella:langoliers",
+        "context_work_id": "work:novella:langoliers",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:langoliers:rudy-warwick",
+        "subject_id": "character:rudy-warwick",
+        "predicate": "appearance",
+        "object_id": "work:novella:langoliers",
+        "context_work_id": "work:novella:langoliers",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:langoliers:langoliers-creatures",
+        "subject_id": "character:langoliers-creatures",
+        "predicate": "appearance",
+        "object_id": "work:novella:langoliers",
+        "context_work_id": "work:novella:langoliers",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:library-policeman:sam-peebles",
+        "subject_id": "character:sam-peebles",
+        "predicate": "appearance",
+        "object_id": "work:novella:library-policeman",
+        "context_work_id": "work:novella:library-policeman",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:library-policeman:naomi-higgins",
+        "subject_id": "character:naomi-higgins",
+        "predicate": "appearance",
+        "object_id": "work:novella:library-policeman",
+        "context_work_id": "work:novella:library-policeman",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:library-policeman:dave-duncan",
+        "subject_id": "character:dave-duncan",
+        "predicate": "appearance",
+        "object_id": "work:novella:library-policeman",
+        "context_work_id": "work:novella:library-policeman",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:library-policeman:ardelia-lortz",
+        "subject_id": "character:ardelia-lortz",
+        "predicate": "appearance",
+        "object_id": "work:novella:library-policeman",
+        "context_work_id": "work:novella:library-policeman",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:library-policeman:library-policeman",
+        "subject_id": "character:library-policeman",
+        "predicate": "appearance",
+        "object_id": "work:novella:library-policeman",
+        "context_work_id": "work:novella:library-policeman",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:sun-dog:kevin-delevan",
+        "subject_id": "character:kevin-delevan",
+        "predicate": "appearance",
+        "object_id": "work:novella:sun-dog",
+        "context_work_id": "work:novella:sun-dog",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:sun-dog:john-delevan",
+        "subject_id": "character:john-delevan",
+        "predicate": "appearance",
+        "object_id": "work:novella:sun-dog",
+        "context_work_id": "work:novella:sun-dog",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:sun-dog:mary-delevan",
+        "subject_id": "character:mary-delevan",
+        "predicate": "appearance",
+        "object_id": "work:novella:sun-dog",
+        "context_work_id": "work:novella:sun-dog",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:sun-dog:meg-delevan",
+        "subject_id": "character:meg-delevan",
+        "predicate": "appearance",
+        "object_id": "work:novella:sun-dog",
+        "context_work_id": "work:novella:sun-dog",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:sun-dog:pop-merrill",
+        "subject_id": "character:pop-merrill",
+        "predicate": "appearance",
+        "object_id": "work:novella:sun-dog",
+        "context_work_id": "work:novella:sun-dog",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:sun-dog:sun-dog-creature",
+        "subject_id": "character:sun-dog-creature",
+        "predicate": "appearance",
+        "object_id": "work:novella:sun-dog",
+        "context_work_id": "work:novella:sun-dog",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:breathing-method:david-adley",
+        "subject_id": "character:david-adley",
+        "predicate": "appearance",
+        "object_id": "work:novella:breathing-method",
+        "context_work_id": "work:novella:breathing-method",
+        "story_stage": "Club frame and storytelling participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:breathing-method:emlyn-mccarron",
+        "subject_id": "character:emlyn-mccarron",
+        "predicate": "appearance",
+        "object_id": "work:novella:breathing-method",
+        "context_work_id": "work:novella:breathing-method",
+        "story_stage": "Club frame and storytelling participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:breathing-method:sandra-stansfield",
+        "subject_id": "character:sandra-stansfield",
+        "predicate": "appearance",
+        "object_id": "work:novella:breathing-method",
+        "context_work_id": "work:novella:breathing-method",
+        "story_stage": "McCarron’s account told inside the Club frame; not a Club attendee.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:breathing-method:ella-davidson",
+        "subject_id": "character:ella-davidson",
+        "predicate": "appearance",
+        "object_id": "work:novella:breathing-method",
+        "context_work_id": "work:novella:breathing-method",
+        "story_stage": "McCarron’s account told inside the Club frame; not a Club attendee.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:breathing-method:mrs-kelly-breathing-method",
+        "subject_id": "character:mrs-kelly-breathing-method",
+        "predicate": "appearance",
+        "object_id": "work:novella:breathing-method",
+        "context_work_id": "work:novella:breathing-method",
+        "story_stage": "McCarron’s account told inside the Club frame; not a Club attendee.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:breathing-method:mrs-gibbs-breathing-method",
+        "subject_id": "character:mrs-gibbs-breathing-method",
+        "predicate": "appearance",
+        "object_id": "work:novella:breathing-method",
+        "context_work_id": "work:novella:breathing-method",
+        "story_stage": "McCarron’s account told inside the Club frame; not a Club attendee.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:breathing-method:stevens-club",
+        "subject_id": "character:stevens-club",
+        "predicate": "appearance",
+        "object_id": "work:novella:breathing-method",
+        "context_work_id": "work:novella:breathing-method",
+        "story_stage": "Club frame and storytelling participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:breathing-method:ellen-adley",
+        "subject_id": "character:ellen-adley",
+        "predicate": "appearance",
+        "object_id": "work:novella:breathing-method",
+        "context_work_id": "work:novella:breathing-method",
+        "story_stage": "Club frame and storytelling participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:secret-window-secret-garden:mort-rainey",
+        "subject_id": "character:mort-rainey",
+        "predicate": "appearance",
+        "object_id": "work:novella:secret-window-secret-garden",
+        "context_work_id": "work:novella:secret-window-secret-garden",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:secret-window-secret-garden:john-shooter",
+        "subject_id": "character:john-shooter",
+        "predicate": "appearance",
+        "object_id": "work:novella:secret-window-secret-garden",
+        "context_work_id": "work:novella:secret-window-secret-garden",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:secret-window-secret-garden:amy-rainey",
+        "subject_id": "character:amy-rainey",
+        "predicate": "appearance",
+        "object_id": "work:novella:secret-window-secret-garden",
+        "context_work_id": "work:novella:secret-window-secret-garden",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:secret-window-secret-garden:ted-milner",
+        "subject_id": "character:ted-milner",
+        "predicate": "appearance",
+        "object_id": "work:novella:secret-window-secret-garden",
+        "context_work_id": "work:novella:secret-window-secret-garden",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:secret-window-secret-garden:tom-greenleaf",
+        "subject_id": "character:tom-greenleaf",
+        "predicate": "appearance",
+        "object_id": "work:novella:secret-window-secret-garden",
+        "context_work_id": "work:novella:secret-window-secret-garden",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:secret-window-secret-garden:greg-carstairs",
+        "subject_id": "character:greg-carstairs",
+        "predicate": "appearance",
+        "object_id": "work:novella:secret-window-secret-garden",
+        "context_work_id": "work:novella:secret-window-secret-garden",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:secret-window-secret-garden:herb-creekmore",
+        "subject_id": "character:herb-creekmore",
+        "predicate": "appearance",
+        "object_id": "work:novella:secret-window-secret-garden",
+        "context_work_id": "work:novella:secret-window-secret-garden",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:children-of-the-corn:burt-robeson",
+        "subject_id": "character:burt-robeson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:children-of-the-corn",
+        "context_work_id": "work:short-story:children-of-the-corn",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:children-of-the-corn:vicky-robeson",
+        "subject_id": "character:vicky-robeson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:children-of-the-corn",
+        "context_work_id": "work:short-story:children-of-the-corn",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:children-of-the-corn:malachi-boardman",
+        "subject_id": "character:malachi-boardman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:children-of-the-corn",
+        "context_work_id": "work:short-story:children-of-the-corn",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:children-of-the-corn:isaac-children-of-the-corn",
+        "subject_id": "character:isaac-children-of-the-corn",
+        "predicate": "appearance",
+        "object_id": "work:short-story:children-of-the-corn",
+        "context_work_id": "work:short-story:children-of-the-corn",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:children-of-the-corn:he-who-walks-behind-the-rows",
+        "subject_id": "character:he-who-walks-behind-the-rows",
+        "predicate": "appearance",
+        "object_id": "work:short-story:children-of-the-corn",
+        "context_work_id": "work:short-story:children-of-the-corn",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:raft:randy-the-raft",
+        "subject_id": "character:randy-the-raft",
+        "predicate": "appearance",
+        "object_id": "work:short-story:raft",
+        "context_work_id": "work:short-story:raft",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:raft:deke-the-raft",
+        "subject_id": "character:deke-the-raft",
+        "predicate": "appearance",
+        "object_id": "work:short-story:raft",
+        "context_work_id": "work:short-story:raft",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:raft:rachel-the-raft",
+        "subject_id": "character:rachel-the-raft",
+        "predicate": "appearance",
+        "object_id": "work:short-story:raft",
+        "context_work_id": "work:short-story:raft",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:raft:laverne-the-raft",
+        "subject_id": "character:laverne-the-raft",
+        "predicate": "appearance",
+        "object_id": "work:short-story:raft",
+        "context_work_id": "work:short-story:raft",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:graveyard-shift:hall-graveyard-shift",
+        "subject_id": "character:hall-graveyard-shift",
+        "predicate": "appearance",
+        "object_id": "work:short-story:graveyard-shift",
+        "context_work_id": "work:short-story:graveyard-shift",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:graveyard-shift:warwick-graveyard-shift",
+        "subject_id": "character:warwick-graveyard-shift",
+        "predicate": "appearance",
+        "object_id": "work:short-story:graveyard-shift",
+        "context_work_id": "work:short-story:graveyard-shift",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:graveyard-shift:charlie-brochu",
+        "subject_id": "character:charlie-brochu",
+        "predicate": "appearance",
+        "object_id": "work:short-story:graveyard-shift",
+        "context_work_id": "work:short-story:graveyard-shift",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:graveyard-shift:cy-ippeston",
+        "subject_id": "character:cy-ippeston",
+        "predicate": "appearance",
+        "object_id": "work:short-story:graveyard-shift",
+        "context_work_id": "work:short-story:graveyard-shift",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:graveyard-shift:ray-upson",
+        "subject_id": "character:ray-upson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:graveyard-shift",
+        "context_work_id": "work:short-story:graveyard-shift",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:graveyard-shift:harry-wisconsky",
+        "subject_id": "character:harry-wisconsky",
+        "predicate": "appearance",
+        "object_id": "work:short-story:graveyard-shift",
+        "context_work_id": "work:short-story:graveyard-shift",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:graveyard-shift:tony-graveyard-shift",
+        "subject_id": "character:tony-graveyard-shift",
+        "predicate": "appearance",
+        "object_id": "work:short-story:graveyard-shift",
+        "context_work_id": "work:short-story:graveyard-shift",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:graveyard-shift:rats-graveyard-shift",
+        "subject_id": "character:rats-graveyard-shift",
+        "predicate": "appearance",
+        "object_id": "work:short-story:graveyard-shift",
+        "context_work_id": "work:short-story:graveyard-shift",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:battleground:john-renshaw",
+        "subject_id": "character:john-renshaw",
+        "predicate": "appearance",
+        "object_id": "work:short-story:battleground",
+        "context_work_id": "work:short-story:battleground",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:battleground:calvin-bates",
+        "subject_id": "character:calvin-bates",
+        "predicate": "appearance",
+        "object_id": "work:short-story:battleground",
+        "context_work_id": "work:short-story:battleground",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:battleground:hans-morris",
+        "subject_id": "character:hans-morris",
+        "predicate": "appearance",
+        "object_id": "work:short-story:battleground",
+        "context_work_id": "work:short-story:battleground",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:battleground:mrs-morris-battleground",
+        "subject_id": "character:mrs-morris-battleground",
+        "predicate": "appearance",
+        "object_id": "work:short-story:battleground",
+        "context_work_id": "work:short-story:battleground",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:battleground:soldiers-battleground",
+        "subject_id": "character:soldiers-battleground",
+        "predicate": "appearance",
+        "object_id": "work:short-story:battleground",
+        "context_work_id": "work:short-story:battleground",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:jaunt:mark-oates",
+        "subject_id": "character:mark-oates",
+        "predicate": "appearance",
+        "object_id": "work:short-story:jaunt",
+        "context_work_id": "work:short-story:jaunt",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:jaunt:marilys-oates",
+        "subject_id": "character:marilys-oates",
+        "predicate": "appearance",
+        "object_id": "work:short-story:jaunt",
+        "context_work_id": "work:short-story:jaunt",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:jaunt:ricky-oates",
+        "subject_id": "character:ricky-oates",
+        "predicate": "appearance",
+        "object_id": "work:short-story:jaunt",
+        "context_work_id": "work:short-story:jaunt",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:jaunt:patty-oates",
+        "subject_id": "character:patty-oates",
+        "predicate": "appearance",
+        "object_id": "work:short-story:jaunt",
+        "context_work_id": "work:short-story:jaunt",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:jaunt:victor-carune",
+        "subject_id": "character:victor-carune",
+        "predicate": "appearance",
+        "object_id": "work:short-story:jaunt",
+        "context_work_id": "work:short-story:jaunt",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:jaunt:lester-michaelson",
+        "subject_id": "character:lester-michaelson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:jaunt",
+        "context_work_id": "work:short-story:jaunt",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast26:jaunt:rudy-foggia",
+        "subject_id": "character:rudy-foggia",
+        "predicate": "appearance",
+        "object_id": "work:short-story:jaunt",
+        "context_work_id": "work:short-story:jaunt",
+        "story_stage": "Names-only literary participation; outcomes, screen names and physical descriptions excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast26:langoliers:brian-engle",
+        "source_id": "source:bibliography:222f95d2ac56e3c104e5aa9f",
+        "locator": "Characters → Engle, Brian",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:langoliers:dinah-bellman",
+        "source_id": "source:bibliography:222f95d2ac56e3c104e5aa9f",
+        "locator": "Characters → Bellman, Dinah Catherine",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:langoliers:nick-hopewell",
+        "source_id": "source:bibliography:222f95d2ac56e3c104e5aa9f",
+        "locator": "Characters → Hopewell, Nicholas (Nick)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:langoliers:bob-jenkins",
+        "source_id": "source:bibliography:222f95d2ac56e3c104e5aa9f",
+        "locator": "Characters → Jenkins, Robert",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:langoliers:laurel-stevenson",
+        "source_id": "source:bibliography:222f95d2ac56e3c104e5aa9f",
+        "locator": "Characters → Stevenson, Laurel",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:langoliers:craig-toomy",
+        "source_id": "source:bibliography:222f95d2ac56e3c104e5aa9f",
+        "locator": "Characters → Toomy, Craig",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:langoliers:albert-kaussner",
+        "source_id": "source:bibliography:222f95d2ac56e3c104e5aa9f",
+        "locator": "Characters → Kaussner, Albert (Ace) (The Arizona Jew)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:langoliers:bethany-simms",
+        "source_id": "source:bibliography:222f95d2ac56e3c104e5aa9f",
+        "locator": "Characters → Simms, Bethany",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:langoliers:don-gaffney",
+        "source_id": "source:bibliography:222f95d2ac56e3c104e5aa9f",
+        "locator": "Characters → Gaffney, Don",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:langoliers:rudy-warwick",
+        "source_id": "source:bibliography:222f95d2ac56e3c104e5aa9f",
+        "locator": "Characters → Warwick, Rudy",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:langoliers:langoliers-creatures",
+        "source_id": "source:bibliography:222f95d2ac56e3c104e5aa9f",
+        "locator": "Characters → Langoliers, The",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:library-policeman:sam-peebles",
+        "source_id": "source:bibliography:d7f2ed383ea23ecd994b8c43",
+        "locator": "Characters → Peebles, Samuel",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:library-policeman:naomi-higgins",
+        "source_id": "source:bibliography:d7f2ed383ea23ecd994b8c43",
+        "locator": "Characters → Higgins, Naomi Sarah (Omes)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:library-policeman:dave-duncan",
+        "source_id": "source:bibliography:d7f2ed383ea23ecd994b8c43",
+        "locator": "Characters → Duncan, Dave (Dirty Dave)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:library-policeman:ardelia-lortz",
+        "source_id": "source:bibliography:d7f2ed383ea23ecd994b8c43",
+        "locator": "Characters → Lortz, Ardelia",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:library-policeman:library-policeman",
+        "source_id": "source:bibliography:d7f2ed383ea23ecd994b8c43",
+        "locator": "Characters → Library Policeman, The",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:sun-dog:kevin-delevan",
+        "source_id": "source:bibliography:4442530325030bdd6b668ea1",
+        "locator": "Characters → Delevan, Kevin",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:sun-dog:john-delevan",
+        "source_id": "source:bibliography:4442530325030bdd6b668ea1",
+        "locator": "Characters → Delevan, John",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:sun-dog:mary-delevan",
+        "source_id": "source:bibliography:4442530325030bdd6b668ea1",
+        "locator": "Characters → Delevan, Mary",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:sun-dog:meg-delevan",
+        "source_id": "source:bibliography:4442530325030bdd6b668ea1",
+        "locator": "Characters → Delevan, Megan (Meg)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:sun-dog:pop-merrill",
+        "source_id": "source:bibliography:4442530325030bdd6b668ea1",
+        "locator": "Characters → Merrill, Reginald Marion (Pop)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:sun-dog:sun-dog-creature",
+        "source_id": "source:bibliography:4442530325030bdd6b668ea1",
+        "locator": "Characters → Sun Dog, The",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:breathing-method:david-adley",
+        "source_id": "source:bibliography:53195357167148e5b99c131b",
+        "locator": "Characters → Adley, David",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:breathing-method:emlyn-mccarron",
+        "source_id": "source:bibliography:53195357167148e5b99c131b",
+        "locator": "Characters → McCarron, Emlyn",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:breathing-method:sandra-stansfield",
+        "source_id": "source:bibliography:53195357167148e5b99c131b",
+        "locator": "Characters → Stansfield, Sandra",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:breathing-method:ella-davidson",
+        "source_id": "source:bibliography:53195357167148e5b99c131b",
+        "locator": "Characters → Davidson, Ella",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:breathing-method:mrs-kelly-breathing-method",
+        "source_id": "source:bibliography:53195357167148e5b99c131b",
+        "locator": "Characters → Kelly, Mrs.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:breathing-method:mrs-gibbs-breathing-method",
+        "source_id": "source:bibliography:53195357167148e5b99c131b",
+        "locator": "Characters → Gibbs, Mrs.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:breathing-method:stevens-club",
+        "source_id": "source:bibliography:53195357167148e5b99c131b",
+        "locator": "Characters → Stevens",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:breathing-method:ellen-adley",
+        "source_id": "source:bibliography:53195357167148e5b99c131b",
+        "locator": "Characters → Adley, Ellen",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:secret-window-secret-garden:mort-rainey",
+        "source_id": "source:bibliography:d3d1a769cafe4724008f9e6c",
+        "locator": "Characters → Rainey, Morton",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:secret-window-secret-garden:john-shooter",
+        "source_id": "source:bibliography:d3d1a769cafe4724008f9e6c",
+        "locator": "Characters → Shooter, John",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:secret-window-secret-garden:amy-rainey",
+        "source_id": "source:bibliography:d3d1a769cafe4724008f9e6c",
+        "locator": "Characters → Rainey, Amy",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:secret-window-secret-garden:ted-milner",
+        "source_id": "source:bibliography:d3d1a769cafe4724008f9e6c",
+        "locator": "Characters → Milner, Ted",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:secret-window-secret-garden:tom-greenleaf",
+        "source_id": "source:bibliography:d3d1a769cafe4724008f9e6c",
+        "locator": "Characters → Greenleaf, Tom",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:secret-window-secret-garden:greg-carstairs",
+        "source_id": "source:bibliography:d3d1a769cafe4724008f9e6c",
+        "locator": "Characters → Carstairs, Greg",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:secret-window-secret-garden:herb-creekmore",
+        "source_id": "source:bibliography:d3d1a769cafe4724008f9e6c",
+        "locator": "Characters → Creekmore, Herb",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:children-of-the-corn:burt-robeson",
+        "source_id": "source:short:dc6b1e95ca543eb0acf1c6fc",
+        "locator": "Characters → Robeson, Burt",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:children-of-the-corn:vicky-robeson",
+        "source_id": "source:short:dc6b1e95ca543eb0acf1c6fc",
+        "locator": "Characters → Robeson, Vicky",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:children-of-the-corn:malachi-boardman",
+        "source_id": "source:short:dc6b1e95ca543eb0acf1c6fc",
+        "locator": "Characters → Boardman, Malachi",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:children-of-the-corn:isaac-children-of-the-corn",
+        "source_id": "source:short:dc6b1e95ca543eb0acf1c6fc",
+        "locator": "Characters → ?, Isaac",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:children-of-the-corn:he-who-walks-behind-the-rows",
+        "source_id": "source:short:dc6b1e95ca543eb0acf1c6fc",
+        "locator": "Characters → He Who Walks Behind the Rows",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:raft:randy-the-raft",
+        "source_id": "source:short:ab0cc28475530f4d95b7e437",
+        "locator": "Characters → ?, Randy",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:raft:deke-the-raft",
+        "source_id": "source:short:ab0cc28475530f4d95b7e437",
+        "locator": "Characters → ?, Deke",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:raft:rachel-the-raft",
+        "source_id": "source:short:ab0cc28475530f4d95b7e437",
+        "locator": "Characters → ?, Rachel",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:raft:laverne-the-raft",
+        "source_id": "source:short:ab0cc28475530f4d95b7e437",
+        "locator": "Characters → ?, LaVerne",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:graveyard-shift:hall-graveyard-shift",
+        "source_id": "source:short:41f11ee89ba73c61e5579084",
+        "locator": "Characters → Hall, ?",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:graveyard-shift:warwick-graveyard-shift",
+        "source_id": "source:short:41f11ee89ba73c61e5579084",
+        "locator": "Characters → Warwick, ?",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:graveyard-shift:charlie-brochu",
+        "source_id": "source:short:41f11ee89ba73c61e5579084",
+        "locator": "Characters → Brochu, Charlie",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:graveyard-shift:cy-ippeston",
+        "source_id": "source:short:41f11ee89ba73c61e5579084",
+        "locator": "Characters → Ippeston, Cy",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:graveyard-shift:ray-upson",
+        "source_id": "source:short:41f11ee89ba73c61e5579084",
+        "locator": "Characters → Upson, Ray",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:graveyard-shift:harry-wisconsky",
+        "source_id": "source:short:41f11ee89ba73c61e5579084",
+        "locator": "Characters → Wisconsky, Harry",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:graveyard-shift:tony-graveyard-shift",
+        "source_id": "source:short:41f11ee89ba73c61e5579084",
+        "locator": "Characters → ?, Tony",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:graveyard-shift:rats-graveyard-shift",
+        "source_id": "source:short:41f11ee89ba73c61e5579084",
+        "locator": "Characters → Rats, The",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:battleground:john-renshaw",
+        "source_id": "source:short:cc55d4494015b51fb5c39a9b",
+        "locator": "Characters → Renshaw, John",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:battleground:calvin-bates",
+        "source_id": "source:short:cc55d4494015b51fb5c39a9b",
+        "locator": "Characters → Bates, Calvin",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:battleground:hans-morris",
+        "source_id": "source:short:cc55d4494015b51fb5c39a9b",
+        "locator": "Characters → Morris, Hans",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:battleground:mrs-morris-battleground",
+        "source_id": "source:short:cc55d4494015b51fb5c39a9b",
+        "locator": "Characters → Morris, Mrs.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:battleground:soldiers-battleground",
+        "source_id": "source:short:cc55d4494015b51fb5c39a9b",
+        "locator": "Characters → Soldiers, The",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:jaunt:mark-oates",
+        "source_id": "source:short:61baadcc8f1af9e32a924f6d",
+        "locator": "Characters → Oates, Mark",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:jaunt:marilys-oates",
+        "source_id": "source:short:61baadcc8f1af9e32a924f6d",
+        "locator": "Characters → Oates, Marilys",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:jaunt:ricky-oates",
+        "source_id": "source:short:61baadcc8f1af9e32a924f6d",
+        "locator": "Characters → Oates, Ricky",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:jaunt:patty-oates",
+        "source_id": "source:short:61baadcc8f1af9e32a924f6d",
+        "locator": "Characters → Oates, Patricia (Patty)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:jaunt:victor-carune",
+        "source_id": "source:short:61baadcc8f1af9e32a924f6d",
+        "locator": "Characters → Carune, Victor",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:jaunt:lester-michaelson",
+        "source_id": "source:short:61baadcc8f1af9e32a924f6d",
+        "locator": "Characters → Michaelson, Lester",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      },
+      {
+        "assertion_id": "assertion:cast26:jaunt:rudy-foggia",
+        "source_id": "source:short:61baadcc8f1af9e32a924f6d",
+        "locator": "Characters → Foggia, Rudy",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary index name only. Prominence and frame/story grouping are editorial, not a published ranking. No missing first or last name supplied from a film; no later fate, diagnosis or physical feature imported. Indexed adversary/accuser labels do not establish real-world humanity or reveal hidden identities."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast26:langoliers:brian-engle",
+        "character_id": "character:brian-engle",
+        "work_id": "work:novella:langoliers",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:langoliers:dinah-bellman",
+        "character_id": "character:dinah-bellman",
+        "work_id": "work:novella:langoliers",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:langoliers:nick-hopewell",
+        "character_id": "character:nick-hopewell",
+        "work_id": "work:novella:langoliers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:langoliers:bob-jenkins",
+        "character_id": "character:bob-jenkins",
+        "work_id": "work:novella:langoliers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:langoliers:laurel-stevenson",
+        "character_id": "character:laurel-stevenson",
+        "work_id": "work:novella:langoliers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:langoliers:craig-toomy",
+        "character_id": "character:craig-toomy",
+        "work_id": "work:novella:langoliers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:langoliers:albert-kaussner",
+        "character_id": "character:albert-kaussner",
+        "work_id": "work:novella:langoliers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:langoliers:bethany-simms",
+        "character_id": "character:bethany-simms",
+        "work_id": "work:novella:langoliers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:langoliers:don-gaffney",
+        "character_id": "character:don-gaffney",
+        "work_id": "work:novella:langoliers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:langoliers:rudy-warwick",
+        "character_id": "character:rudy-warwick",
+        "work_id": "work:novella:langoliers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:langoliers:langoliers-creatures",
+        "character_id": "character:langoliers-creatures",
+        "work_id": "work:novella:langoliers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:library-policeman:sam-peebles",
+        "character_id": "character:sam-peebles",
+        "work_id": "work:novella:library-policeman",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:library-policeman:naomi-higgins",
+        "character_id": "character:naomi-higgins",
+        "work_id": "work:novella:library-policeman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:library-policeman:dave-duncan",
+        "character_id": "character:dave-duncan",
+        "work_id": "work:novella:library-policeman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:library-policeman:ardelia-lortz",
+        "character_id": "character:ardelia-lortz",
+        "work_id": "work:novella:library-policeman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:library-policeman:library-policeman",
+        "character_id": "character:library-policeman",
+        "work_id": "work:novella:library-policeman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:sun-dog:kevin-delevan",
+        "character_id": "character:kevin-delevan",
+        "work_id": "work:novella:sun-dog",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:sun-dog:john-delevan",
+        "character_id": "character:john-delevan",
+        "work_id": "work:novella:sun-dog",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:sun-dog:mary-delevan",
+        "character_id": "character:mary-delevan",
+        "work_id": "work:novella:sun-dog",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:sun-dog:meg-delevan",
+        "character_id": "character:meg-delevan",
+        "work_id": "work:novella:sun-dog",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:sun-dog:pop-merrill",
+        "character_id": "character:pop-merrill",
+        "work_id": "work:novella:sun-dog",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:sun-dog:sun-dog-creature",
+        "character_id": "character:sun-dog-creature",
+        "work_id": "work:novella:sun-dog",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:breathing-method:david-adley",
+        "character_id": "character:david-adley",
+        "work_id": "work:novella:breathing-method",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:breathing-method:emlyn-mccarron",
+        "character_id": "character:emlyn-mccarron",
+        "work_id": "work:novella:breathing-method",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:breathing-method:sandra-stansfield",
+        "character_id": "character:sandra-stansfield",
+        "work_id": "work:novella:breathing-method",
+        "role": "primary",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:breathing-method:ella-davidson",
+        "character_id": "character:ella-davidson",
+        "work_id": "work:novella:breathing-method",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:breathing-method:mrs-kelly-breathing-method",
+        "character_id": "character:mrs-kelly-breathing-method",
+        "work_id": "work:novella:breathing-method",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:breathing-method:mrs-gibbs-breathing-method",
+        "character_id": "character:mrs-gibbs-breathing-method",
+        "work_id": "work:novella:breathing-method",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:breathing-method:stevens-club",
+        "character_id": "character:stevens-club",
+        "work_id": "work:novella:breathing-method",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:breathing-method:ellen-adley",
+        "character_id": "character:ellen-adley",
+        "work_id": "work:novella:breathing-method",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:secret-window-secret-garden:mort-rainey",
+        "character_id": "character:mort-rainey",
+        "work_id": "work:novella:secret-window-secret-garden",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:secret-window-secret-garden:john-shooter",
+        "character_id": "character:john-shooter",
+        "work_id": "work:novella:secret-window-secret-garden",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:secret-window-secret-garden:amy-rainey",
+        "character_id": "character:amy-rainey",
+        "work_id": "work:novella:secret-window-secret-garden",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:secret-window-secret-garden:ted-milner",
+        "character_id": "character:ted-milner",
+        "work_id": "work:novella:secret-window-secret-garden",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:secret-window-secret-garden:tom-greenleaf",
+        "character_id": "character:tom-greenleaf",
+        "work_id": "work:novella:secret-window-secret-garden",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:secret-window-secret-garden:greg-carstairs",
+        "character_id": "character:greg-carstairs",
+        "work_id": "work:novella:secret-window-secret-garden",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:secret-window-secret-garden:herb-creekmore",
+        "character_id": "character:herb-creekmore",
+        "work_id": "work:novella:secret-window-secret-garden",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:children-of-the-corn:burt-robeson",
+        "character_id": "character:burt-robeson",
+        "work_id": "work:short-story:children-of-the-corn",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:children-of-the-corn:vicky-robeson",
+        "character_id": "character:vicky-robeson",
+        "work_id": "work:short-story:children-of-the-corn",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:children-of-the-corn:malachi-boardman",
+        "character_id": "character:malachi-boardman",
+        "work_id": "work:short-story:children-of-the-corn",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:children-of-the-corn:isaac-children-of-the-corn",
+        "character_id": "character:isaac-children-of-the-corn",
+        "work_id": "work:short-story:children-of-the-corn",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:children-of-the-corn:he-who-walks-behind-the-rows",
+        "character_id": "character:he-who-walks-behind-the-rows",
+        "work_id": "work:short-story:children-of-the-corn",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:raft:randy-the-raft",
+        "character_id": "character:randy-the-raft",
+        "work_id": "work:short-story:raft",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:raft:deke-the-raft",
+        "character_id": "character:deke-the-raft",
+        "work_id": "work:short-story:raft",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:raft:rachel-the-raft",
+        "character_id": "character:rachel-the-raft",
+        "work_id": "work:short-story:raft",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:raft:laverne-the-raft",
+        "character_id": "character:laverne-the-raft",
+        "work_id": "work:short-story:raft",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:graveyard-shift:hall-graveyard-shift",
+        "character_id": "character:hall-graveyard-shift",
+        "work_id": "work:short-story:graveyard-shift",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:graveyard-shift:warwick-graveyard-shift",
+        "character_id": "character:warwick-graveyard-shift",
+        "work_id": "work:short-story:graveyard-shift",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:graveyard-shift:charlie-brochu",
+        "character_id": "character:charlie-brochu",
+        "work_id": "work:short-story:graveyard-shift",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:graveyard-shift:cy-ippeston",
+        "character_id": "character:cy-ippeston",
+        "work_id": "work:short-story:graveyard-shift",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:graveyard-shift:ray-upson",
+        "character_id": "character:ray-upson",
+        "work_id": "work:short-story:graveyard-shift",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:graveyard-shift:harry-wisconsky",
+        "character_id": "character:harry-wisconsky",
+        "work_id": "work:short-story:graveyard-shift",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:graveyard-shift:tony-graveyard-shift",
+        "character_id": "character:tony-graveyard-shift",
+        "work_id": "work:short-story:graveyard-shift",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:graveyard-shift:rats-graveyard-shift",
+        "character_id": "character:rats-graveyard-shift",
+        "work_id": "work:short-story:graveyard-shift",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:battleground:john-renshaw",
+        "character_id": "character:john-renshaw",
+        "work_id": "work:short-story:battleground",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:battleground:calvin-bates",
+        "character_id": "character:calvin-bates",
+        "work_id": "work:short-story:battleground",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:battleground:hans-morris",
+        "character_id": "character:hans-morris",
+        "work_id": "work:short-story:battleground",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:battleground:mrs-morris-battleground",
+        "character_id": "character:mrs-morris-battleground",
+        "work_id": "work:short-story:battleground",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:battleground:soldiers-battleground",
+        "character_id": "character:soldiers-battleground",
+        "work_id": "work:short-story:battleground",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:jaunt:mark-oates",
+        "character_id": "character:mark-oates",
+        "work_id": "work:short-story:jaunt",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:jaunt:marilys-oates",
+        "character_id": "character:marilys-oates",
+        "work_id": "work:short-story:jaunt",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:jaunt:ricky-oates",
+        "character_id": "character:ricky-oates",
+        "work_id": "work:short-story:jaunt",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:jaunt:patty-oates",
+        "character_id": "character:patty-oates",
+        "work_id": "work:short-story:jaunt",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:jaunt:victor-carune",
+        "character_id": "character:victor-carune",
+        "work_id": "work:short-story:jaunt",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:jaunt:lester-michaelson",
+        "character_id": "character:lester-michaelson",
+        "work_id": "work:short-story:jaunt",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast26:jaunt:rudy-foggia",
+        "character_id": "character:rudy-foggia",
+        "work_id": "work:short-story:jaunt",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. The Breathing Method distinguishes Club frame from McCarron’s account. The Jaunt includes named people in narrated history without implying they travel with the Oates family. Collectives are not counted as individual humans; the two Warwick names are separate people.",
+        "reviewed_on": "2026-11-15"
+      }
+    ],
+    "name_variant": [
+      {
+        "entity_id": "character:sandra-stansfield",
+        "name": "Jane Smith",
+        "context_work_id": "work:novella:breathing-method",
+        "note": "Explicit assumed name in Smith, Jane and Stansfield, Sandra entries; not another woman."
+      },
+      {
+        "entity_id": "character:malachi-boardman",
+        "name": "Craig Boardman",
+        "context_work_id": "work:short-story:children-of-the-corn",
+        "note": "Explicit original/adopted name pairing; not two children."
+      },
+      {
+        "entity_id": "character:amy-rainey",
+        "name": "Amy Dowd",
+        "context_work_id": "work:novella:secret-window-secret-garden",
+        "note": "Explicit maiden-name pairing; later married-name outcomes omitted."
+      }
+    ]
+  }
+}

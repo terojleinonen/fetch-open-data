@@ -1,0 +1,1679 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-16",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:david-carver-desperation",
+        "kind": "character",
+        "label": "David Carver (Desperation)",
+        "slug": "david-carver-desperation"
+      },
+      {
+        "id": "character:johnny-marinville-desperation",
+        "kind": "character",
+        "label": "Johnny Marinville (Desperation)",
+        "slug": "johnny-marinville-desperation"
+      },
+      {
+        "id": "character:collie-entragian-desperation",
+        "kind": "character",
+        "label": "Collie Entragian (Desperation)",
+        "slug": "collie-entragian-desperation"
+      },
+      {
+        "id": "character:tak-desperation",
+        "kind": "character",
+        "label": "Tak (Desperation)",
+        "slug": "tak-desperation"
+      },
+      {
+        "id": "character:danny-torrance",
+        "kind": "character",
+        "label": "Danny Torrance",
+        "slug": "danny-torrance"
+      },
+      {
+        "id": "character:abra-stone",
+        "kind": "character",
+        "label": "Abra Stone",
+        "slug": "abra-stone"
+      },
+      {
+        "id": "character:true-knot",
+        "kind": "character",
+        "label": "The True Knot",
+        "slug": "true-knot"
+      },
+      {
+        "id": "character:rose-the-hat",
+        "kind": "character",
+        "label": "Rose the Hat",
+        "slug": "rose-the-hat"
+      },
+      {
+        "id": "character:devin-jones",
+        "kind": "character",
+        "label": "Devin Jones",
+        "slug": "devin-jones"
+      },
+      {
+        "id": "character:tom-kennedy",
+        "kind": "character",
+        "label": "Tom Kennedy",
+        "slug": "tom-kennedy"
+      },
+      {
+        "id": "character:erin-cook",
+        "kind": "character",
+        "label": "Erin Cook",
+        "slug": "erin-cook"
+      },
+      {
+        "id": "character:linda-gray",
+        "kind": "character",
+        "label": "Linda Gray",
+        "slug": "linda-gray"
+      },
+      {
+        "id": "character:mike-ross",
+        "kind": "character",
+        "label": "Mike Ross",
+        "slug": "mike-ross"
+      },
+      {
+        "id": "character:annie-joyland",
+        "kind": "character",
+        "label": "Annie (Joyland)",
+        "slug": "annie-joyland"
+      },
+      {
+        "id": "character:bill-hodges",
+        "kind": "character",
+        "label": "Bill Hodges",
+        "slug": "bill-hodges"
+      },
+      {
+        "id": "character:holly-gibney",
+        "kind": "character",
+        "label": "Holly Gibney",
+        "slug": "holly-gibney"
+      },
+      {
+        "id": "character:brady-hartsfield",
+        "kind": "character",
+        "label": "Brady Hartsfield",
+        "slug": "brady-hartsfield"
+      },
+      {
+        "id": "character:jerome-robinson",
+        "kind": "character",
+        "label": "Jerome Robinson",
+        "slug": "jerome-robinson"
+      },
+      {
+        "id": "character:barbara-end-of-watch",
+        "kind": "character",
+        "label": "Barbara (End of Watch)",
+        "slug": "barbara-end-of-watch"
+      },
+      {
+        "id": "character:charlie-reade",
+        "kind": "character",
+        "label": "Charlie Reade",
+        "slug": "charlie-reade"
+      },
+      {
+        "id": "character:radar-fairy-tale",
+        "kind": "character",
+        "label": "Radar (Fairy Tale)",
+        "slug": "radar-fairy-tale"
+      },
+      {
+        "id": "character:howard-bowditch",
+        "kind": "character",
+        "label": "Howard Bowditch",
+        "slug": "howard-bowditch"
+      },
+      {
+        "id": "character:dale-barbara",
+        "kind": "character",
+        "label": "Dale Barbara",
+        "slug": "dale-barbara"
+      },
+      {
+        "id": "character:big-jim-rennie",
+        "kind": "character",
+        "label": "Big Jim Rennie",
+        "slug": "big-jim-rennie"
+      },
+      {
+        "id": "character:joseph-mcclatchey",
+        "kind": "character",
+        "label": "Joseph McClatchey",
+        "slug": "joseph-mcclatchey"
+      },
+      {
+        "id": "character:julia-shumway",
+        "kind": "character",
+        "label": "Julia Shumway",
+        "slug": "julia-shumway"
+      },
+      {
+        "id": "character:horace-greeley-dog",
+        "kind": "character",
+        "label": "Horace Greeley (Under the Dome)",
+        "slug": "horace-greeley-dog"
+      },
+      {
+        "id": "character:junior-rennie",
+        "kind": "character",
+        "label": "Junior Rennie",
+        "slug": "junior-rennie"
+      },
+      {
+        "id": "character:rose-twitchell",
+        "kind": "character",
+        "label": "Rose Twitchell",
+        "slug": "rose-twitchell"
+      },
+      {
+        "id": "character:andy-sanders",
+        "kind": "character",
+        "label": "Andy Sanders",
+        "slug": "andy-sanders"
+      },
+      {
+        "id": "character:james-o-cox",
+        "kind": "character",
+        "label": "Colonel James O. Cox",
+        "slug": "james-o-cox"
+      },
+      {
+        "id": "character:rusty-everett",
+        "kind": "character",
+        "label": "Rusty Everett",
+        "slug": "rusty-everett"
+      },
+      {
+        "id": "character:andrea-grinnell",
+        "kind": "character",
+        "label": "Andrea Grinnell",
+        "slug": "andrea-grinnell"
+      },
+      {
+        "id": "character:linda-everett",
+        "kind": "character",
+        "label": "Linda Everett",
+        "slug": "linda-everett"
+      },
+      {
+        "id": "character:romeo-burpee",
+        "kind": "character",
+        "label": "Romeo Burpee",
+        "slug": "romeo-burpee"
+      },
+      {
+        "id": "character:peter-randolph",
+        "kind": "character",
+        "label": "Peter Randolph",
+        "slug": "peter-randolph"
+      },
+      {
+        "id": "character:penny-dahl",
+        "kind": "character",
+        "label": "Penny Dahl",
+        "slug": "penny-dahl"
+      },
+      {
+        "id": "character:bonnie-dahl",
+        "kind": "character",
+        "label": "Bonnie Dahl",
+        "slug": "bonnie-dahl"
+      },
+      {
+        "id": "character:rodney-harris",
+        "kind": "character",
+        "label": "Rodney Harris",
+        "slug": "rodney-harris"
+      },
+      {
+        "id": "character:emily-harris",
+        "kind": "character",
+        "label": "Emily Harris",
+        "slug": "emily-harris"
+      },
+      {
+        "id": "character:pete-holly",
+        "kind": "character",
+        "label": "Pete (Holly)",
+        "slug": "pete-holly"
+      },
+      {
+        "id": "character:ralph-anderson",
+        "kind": "character",
+        "label": "Ralph Anderson",
+        "slug": "ralph-anderson"
+      },
+      {
+        "id": "character:terry-maitland",
+        "kind": "character",
+        "label": "Terry Maitland",
+        "slug": "terry-maitland"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:david-carver-desperation",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:johnny-marinville-desperation",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:collie-entragian-desperation",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tak-desperation",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:danny-torrance",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:abra-stone",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:true-knot",
+        "character_kind": "collective"
+      },
+      {
+        "id": "character:rose-the-hat",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:devin-jones",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tom-kennedy",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:erin-cook",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:linda-gray",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mike-ross",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:annie-joyland",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bill-hodges",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:holly-gibney",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:brady-hartsfield",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jerome-robinson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:barbara-end-of-watch",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:charlie-reade",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:radar-fairy-tale",
+        "character_kind": "animal"
+      },
+      {
+        "id": "character:howard-bowditch",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dale-barbara",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:big-jim-rennie",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:joseph-mcclatchey",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:julia-shumway",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:horace-greeley-dog",
+        "character_kind": "animal"
+      },
+      {
+        "id": "character:junior-rennie",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rose-twitchell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:andy-sanders",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:james-o-cox",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rusty-everett",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:andrea-grinnell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:linda-everett",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:romeo-burpee",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:peter-randolph",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:penny-dahl",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bonnie-dahl",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rodney-harris",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:emily-harris",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:pete-holly",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ralph-anderson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:terry-maitland",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast29:desperation:david-carver-desperation",
+        "subject_id": "character:david-carver-desperation",
+        "predicate": "appearance",
+        "object_id": "work:novel:desperation",
+        "context_work_id": "work:novel:desperation",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:desperation:johnny-marinville-desperation",
+        "subject_id": "character:johnny-marinville-desperation",
+        "predicate": "appearance",
+        "object_id": "work:novel:desperation",
+        "context_work_id": "work:novel:desperation",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:desperation:collie-entragian-desperation",
+        "subject_id": "character:collie-entragian-desperation",
+        "predicate": "appearance",
+        "object_id": "work:novel:desperation",
+        "context_work_id": "work:novel:desperation",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:desperation:tak-desperation",
+        "subject_id": "character:tak-desperation",
+        "predicate": "appearance",
+        "object_id": "work:novel:desperation",
+        "context_work_id": "work:novel:desperation",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:doctor-sleep:danny-torrance",
+        "subject_id": "character:danny-torrance",
+        "predicate": "appearance",
+        "object_id": "work:novel:doctor-sleep",
+        "context_work_id": "work:novel:doctor-sleep",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:doctor-sleep:abra-stone",
+        "subject_id": "character:abra-stone",
+        "predicate": "appearance",
+        "object_id": "work:novel:doctor-sleep",
+        "context_work_id": "work:novel:doctor-sleep",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:doctor-sleep:true-knot",
+        "subject_id": "character:true-knot",
+        "predicate": "appearance",
+        "object_id": "work:novel:doctor-sleep",
+        "context_work_id": "work:novel:doctor-sleep",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:doctor-sleep:rose-the-hat",
+        "subject_id": "character:rose-the-hat",
+        "predicate": "appearance",
+        "object_id": "work:novel:doctor-sleep",
+        "context_work_id": "work:novel:doctor-sleep",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:joyland:devin-jones",
+        "subject_id": "character:devin-jones",
+        "predicate": "appearance",
+        "object_id": "work:novel:joyland",
+        "context_work_id": "work:novel:joyland",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:joyland:tom-kennedy",
+        "subject_id": "character:tom-kennedy",
+        "predicate": "appearance",
+        "object_id": "work:novel:joyland",
+        "context_work_id": "work:novel:joyland",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:joyland:erin-cook",
+        "subject_id": "character:erin-cook",
+        "predicate": "appearance",
+        "object_id": "work:novel:joyland",
+        "context_work_id": "work:novel:joyland",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:joyland:linda-gray",
+        "subject_id": "character:linda-gray",
+        "predicate": "appearance",
+        "object_id": "work:novel:joyland",
+        "context_work_id": "work:novel:joyland",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:joyland:mike-ross",
+        "subject_id": "character:mike-ross",
+        "predicate": "appearance",
+        "object_id": "work:novel:joyland",
+        "context_work_id": "work:novel:joyland",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:joyland:annie-joyland",
+        "subject_id": "character:annie-joyland",
+        "predicate": "appearance",
+        "object_id": "work:novel:joyland",
+        "context_work_id": "work:novel:joyland",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:pp02:appearance:bill-hodges:end-of-watch",
+        "subject_id": "character:bill-hodges",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:end-of-watch",
+        "story_stage": "The novel’s investigation narrative; a narrower scene has not been checked.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:end-of-watch"
+      },
+      {
+        "id": "assertion:cast29:end-of-watch:holly-gibney",
+        "subject_id": "character:holly-gibney",
+        "predicate": "appearance",
+        "object_id": "work:novel:end-of-watch",
+        "context_work_id": "work:novel:end-of-watch",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:end-of-watch:brady-hartsfield",
+        "subject_id": "character:brady-hartsfield",
+        "predicate": "appearance",
+        "object_id": "work:novel:end-of-watch",
+        "context_work_id": "work:novel:end-of-watch",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:end-of-watch:jerome-robinson",
+        "subject_id": "character:jerome-robinson",
+        "predicate": "appearance",
+        "object_id": "work:novel:end-of-watch",
+        "context_work_id": "work:novel:end-of-watch",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:end-of-watch:barbara-end-of-watch",
+        "subject_id": "character:barbara-end-of-watch",
+        "predicate": "appearance",
+        "object_id": "work:novel:end-of-watch",
+        "context_work_id": "work:novel:end-of-watch",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:fairy-tale:charlie-reade",
+        "subject_id": "character:charlie-reade",
+        "predicate": "appearance",
+        "object_id": "work:novel:fairy-tale",
+        "context_work_id": "work:novel:fairy-tale",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:fairy-tale:radar-fairy-tale",
+        "subject_id": "character:radar-fairy-tale",
+        "predicate": "appearance",
+        "object_id": "work:novel:fairy-tale",
+        "context_work_id": "work:novel:fairy-tale",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:fairy-tale:howard-bowditch",
+        "subject_id": "character:howard-bowditch",
+        "predicate": "appearance",
+        "object_id": "work:novel:fairy-tale",
+        "context_work_id": "work:novel:fairy-tale",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:under-the-dome:dale-barbara",
+        "subject_id": "character:dale-barbara",
+        "predicate": "appearance",
+        "object_id": "work:novel:under-the-dome",
+        "context_work_id": "work:novel:under-the-dome",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:under-the-dome:big-jim-rennie",
+        "subject_id": "character:big-jim-rennie",
+        "predicate": "appearance",
+        "object_id": "work:novel:under-the-dome",
+        "context_work_id": "work:novel:under-the-dome",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:under-the-dome:joseph-mcclatchey",
+        "subject_id": "character:joseph-mcclatchey",
+        "predicate": "appearance",
+        "object_id": "work:novel:under-the-dome",
+        "context_work_id": "work:novel:under-the-dome",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:under-the-dome:julia-shumway",
+        "subject_id": "character:julia-shumway",
+        "predicate": "appearance",
+        "object_id": "work:novel:under-the-dome",
+        "context_work_id": "work:novel:under-the-dome",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:under-the-dome:horace-greeley-dog",
+        "subject_id": "character:horace-greeley-dog",
+        "predicate": "appearance",
+        "object_id": "work:novel:under-the-dome",
+        "context_work_id": "work:novel:under-the-dome",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:under-the-dome:junior-rennie",
+        "subject_id": "character:junior-rennie",
+        "predicate": "appearance",
+        "object_id": "work:novel:under-the-dome",
+        "context_work_id": "work:novel:under-the-dome",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:under-the-dome:rose-twitchell",
+        "subject_id": "character:rose-twitchell",
+        "predicate": "appearance",
+        "object_id": "work:novel:under-the-dome",
+        "context_work_id": "work:novel:under-the-dome",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:under-the-dome:andy-sanders",
+        "subject_id": "character:andy-sanders",
+        "predicate": "appearance",
+        "object_id": "work:novel:under-the-dome",
+        "context_work_id": "work:novel:under-the-dome",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:under-the-dome:james-o-cox",
+        "subject_id": "character:james-o-cox",
+        "predicate": "appearance",
+        "object_id": "work:novel:under-the-dome",
+        "context_work_id": "work:novel:under-the-dome",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:under-the-dome:rusty-everett",
+        "subject_id": "character:rusty-everett",
+        "predicate": "appearance",
+        "object_id": "work:novel:under-the-dome",
+        "context_work_id": "work:novel:under-the-dome",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:under-the-dome:andrea-grinnell",
+        "subject_id": "character:andrea-grinnell",
+        "predicate": "appearance",
+        "object_id": "work:novel:under-the-dome",
+        "context_work_id": "work:novel:under-the-dome",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:under-the-dome:linda-everett",
+        "subject_id": "character:linda-everett",
+        "predicate": "appearance",
+        "object_id": "work:novel:under-the-dome",
+        "context_work_id": "work:novel:under-the-dome",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:under-the-dome:romeo-burpee",
+        "subject_id": "character:romeo-burpee",
+        "predicate": "appearance",
+        "object_id": "work:novel:under-the-dome",
+        "context_work_id": "work:novel:under-the-dome",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:under-the-dome:peter-randolph",
+        "subject_id": "character:peter-randolph",
+        "predicate": "appearance",
+        "object_id": "work:novel:under-the-dome",
+        "context_work_id": "work:novel:under-the-dome",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:holly:holly-gibney",
+        "subject_id": "character:holly-gibney",
+        "predicate": "appearance",
+        "object_id": "work:novel:holly",
+        "context_work_id": "work:novel:holly",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:holly:penny-dahl",
+        "subject_id": "character:penny-dahl",
+        "predicate": "appearance",
+        "object_id": "work:novel:holly",
+        "context_work_id": "work:novel:holly",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:holly:bonnie-dahl",
+        "subject_id": "character:bonnie-dahl",
+        "predicate": "appearance",
+        "object_id": "work:novel:holly",
+        "context_work_id": "work:novel:holly",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:holly:rodney-harris",
+        "subject_id": "character:rodney-harris",
+        "predicate": "appearance",
+        "object_id": "work:novel:holly",
+        "context_work_id": "work:novel:holly",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:holly:emily-harris",
+        "subject_id": "character:emily-harris",
+        "predicate": "appearance",
+        "object_id": "work:novel:holly",
+        "context_work_id": "work:novel:holly",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:holly:pete-holly",
+        "subject_id": "character:pete-holly",
+        "predicate": "appearance",
+        "object_id": "work:novel:holly",
+        "context_work_id": "work:novel:holly",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast29:outsider:ralph-anderson",
+        "subject_id": "character:ralph-anderson",
+        "predicate": "appearance",
+        "object_id": "work:novel:outsider",
+        "context_work_id": "work:novel:outsider",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:content04:terry-maitland:appearance",
+        "subject_id": "character:terry-maitland",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:outsider",
+        "story_stage": "Opening baseball-game arrest.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:outsider"
+      },
+      {
+        "id": "assertion:cast29:outsider:holly-gibney",
+        "subject_id": "character:holly-gibney",
+        "predicate": "appearance",
+        "object_id": "work:novel:outsider",
+        "context_work_id": "work:novel:outsider",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast29:desperation:david-carver-desperation",
+        "source_id": "source:bibliography:2e9a73b642a4001889bdb770",
+        "locator": "From the Flap: David Carver",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:desperation:johnny-marinville-desperation",
+        "source_id": "source:bibliography:2e9a73b642a4001889bdb770",
+        "locator": "From the Flap: Johnny Marinville",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:desperation:collie-entragian-desperation",
+        "source_id": "source:bibliography:2e9a73b642a4001889bdb770",
+        "locator": "From the Flap: Collie Entragian",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:desperation:tak-desperation",
+        "source_id": "source:bibliography:2e9a73b642a4001889bdb770",
+        "locator": "Synopsis: Tak",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:doctor-sleep:danny-torrance",
+        "source_id": "source:bibliography:3d2b46f944f7765e30700b14",
+        "locator": "Synopsis: Dan Torrance; continuation of his Overlook childhood",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:doctor-sleep:abra-stone",
+        "source_id": "source:bibliography:3d2b46f944f7765e30700b14",
+        "locator": "Synopsis: Abra Stone",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:doctor-sleep:true-knot",
+        "source_id": "source:bibliography:3d2b46f944f7765e30700b14",
+        "locator": "Synopsis: The True Knot",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:doctor-sleep:rose-the-hat",
+        "source_id": "source:cast29:doctor-sleep-hachette",
+        "locator": "Hachette publisher description: Rose the Hat",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:joyland:devin-jones",
+        "source_id": "source:bibliography:93cac563cefd0c2d116f222b",
+        "locator": "Synopsis: Devin Jones",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:joyland:tom-kennedy",
+        "source_id": "source:bibliography:93cac563cefd0c2d116f222b",
+        "locator": "Synopsis: Tom Kennedy",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:joyland:erin-cook",
+        "source_id": "source:bibliography:93cac563cefd0c2d116f222b",
+        "locator": "Synopsis: Erin Cook",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:joyland:linda-gray",
+        "source_id": "source:bibliography:93cac563cefd0c2d116f222b",
+        "locator": "Synopsis: Linda Gray",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:joyland:mike-ross",
+        "source_id": "source:bibliography:93cac563cefd0c2d116f222b",
+        "locator": "Synopsis: Mike Ross",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:joyland:annie-joyland",
+        "source_id": "source:bibliography:93cac563cefd0c2d116f222b",
+        "locator": "Synopsis: Annie, Mike Ross’s mother",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:bill-hodges:end-of-watch",
+        "source_id": "source:bibliography:5754f2a76001ec45aac0fb1b",
+        "locator": "Synopsis: Bill Hodges",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:end-of-watch:holly-gibney",
+        "source_id": "source:bibliography:5754f2a76001ec45aac0fb1b",
+        "locator": "Synopsis: Holly Gibney",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:end-of-watch:brady-hartsfield",
+        "source_id": "source:bibliography:5754f2a76001ec45aac0fb1b",
+        "locator": "From the Flap: Brady Hartsfield",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:end-of-watch:jerome-robinson",
+        "source_id": "source:bibliography:5754f2a76001ec45aac0fb1b",
+        "locator": "From the Flap: Jerome Robinson",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:end-of-watch:barbara-end-of-watch",
+        "source_id": "source:bibliography:5754f2a76001ec45aac0fb1b",
+        "locator": "From the Flap: Barbara, Jerome Robinson’s sister",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:fairy-tale:charlie-reade",
+        "source_id": "source:bibliography:002ae7b28c39143b0cb886b7",
+        "locator": "Synopsis: Charlie Reade",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:fairy-tale:radar-fairy-tale",
+        "source_id": "source:bibliography:002ae7b28c39143b0cb886b7",
+        "locator": "Synopsis: Radar, the dog",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:fairy-tale:howard-bowditch",
+        "source_id": "source:bibliography:002ae7b28c39143b0cb886b7",
+        "locator": "Synopsis: Howard Bowditch",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:under-the-dome:dale-barbara",
+        "source_id": "source:cast29:utd-characters",
+        "locator": "Novel character guide → Dale Barbara",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:under-the-dome:big-jim-rennie",
+        "source_id": "source:cast29:utd-characters",
+        "locator": "Novel character guide → Jim Rennie, Sr.",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:under-the-dome:joseph-mcclatchey",
+        "source_id": "source:cast29:utd-characters",
+        "locator": "Novel character guide → Joseph McClatchey",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:under-the-dome:julia-shumway",
+        "source_id": "source:cast29:utd-characters",
+        "locator": "Novel character guide → Julia Shumway",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:under-the-dome:horace-greeley-dog",
+        "source_id": "source:cast29:utd-characters",
+        "locator": "Novel character guide → Horace Greeley",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:under-the-dome:junior-rennie",
+        "source_id": "source:cast29:utd-characters",
+        "locator": "Novel character guide → Jim Rennie, Jr.",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:under-the-dome:rose-twitchell",
+        "source_id": "source:cast29:utd-characters",
+        "locator": "Novel character guide → Rose Twitchell",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:under-the-dome:andy-sanders",
+        "source_id": "source:cast29:utd-characters",
+        "locator": "Novel character guide → Andy Sanders",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:under-the-dome:james-o-cox",
+        "source_id": "source:cast29:utd-characters",
+        "locator": "Novel character guide → Col. James O. Cox, U.S. Army",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:under-the-dome:rusty-everett",
+        "source_id": "source:cast29:utd-characters",
+        "locator": "Novel character guide → Eric Everett",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:under-the-dome:andrea-grinnell",
+        "source_id": "source:cast29:utd-characters",
+        "locator": "Novel character guide → Andrea Grinnell",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:under-the-dome:linda-everett",
+        "source_id": "source:cast29:utd-characters",
+        "locator": "Novel character guide → Linda Everett",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:under-the-dome:romeo-burpee",
+        "source_id": "source:cast29:utd-characters",
+        "locator": "Novel character guide → Romeo Burpee",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:under-the-dome:peter-randolph",
+        "source_id": "source:cast29:utd-characters",
+        "locator": "Novel character guide → Peter Randolph",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:holly:holly-gibney",
+        "source_id": "source:bibliography:b4ca3e6185cad0930055085d",
+        "locator": "Synopsis: Holly Gibney",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:holly:penny-dahl",
+        "source_id": "source:bibliography:b4ca3e6185cad0930055085d",
+        "locator": "Synopsis: Penny Dahl",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:holly:bonnie-dahl",
+        "source_id": "source:bibliography:b4ca3e6185cad0930055085d",
+        "locator": "Synopsis: Bonnie Dahl",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:holly:rodney-harris",
+        "source_id": "source:bibliography:b4ca3e6185cad0930055085d",
+        "locator": "Synopsis: Professors Rodney and Emily Harris",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:holly:emily-harris",
+        "source_id": "source:bibliography:b4ca3e6185cad0930055085d",
+        "locator": "Synopsis: Professors Rodney and Emily Harris",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:holly:pete-holly",
+        "source_id": "source:bibliography:b4ca3e6185cad0930055085d",
+        "locator": "Synopsis: Pete, Holly’s investigation partner",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:outsider:ralph-anderson",
+        "source_id": "source:bibliography:b653f210e5b2b9d85be5867b",
+        "locator": "Synopsis: Ralph Anderson",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:content04:terry-maitland:appearance",
+        "source_id": "source:bibliography:b653f210e5b2b9d85be5867b",
+        "locator": "Synopsis: Terry Maitland",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast29:outsider:holly-gibney",
+        "source_id": "source:bibliography:b4ca3e6185cad0930055085d",
+        "locator": "Holly synopsis: retrospective explicitly identifies her detective role in The Outsider",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast29:desperation:david-carver-desperation",
+        "character_id": "character:david-carver-desperation",
+        "work_id": "work:novel:desperation",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:desperation:johnny-marinville-desperation",
+        "character_id": "character:johnny-marinville-desperation",
+        "work_id": "work:novel:desperation",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:desperation:collie-entragian-desperation",
+        "character_id": "character:collie-entragian-desperation",
+        "work_id": "work:novel:desperation",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:desperation:tak-desperation",
+        "character_id": "character:tak-desperation",
+        "work_id": "work:novel:desperation",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:doctor-sleep:danny-torrance",
+        "character_id": "character:danny-torrance",
+        "work_id": "work:novel:doctor-sleep",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:doctor-sleep:abra-stone",
+        "character_id": "character:abra-stone",
+        "work_id": "work:novel:doctor-sleep",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:doctor-sleep:true-knot",
+        "character_id": "character:true-knot",
+        "work_id": "work:novel:doctor-sleep",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:doctor-sleep:rose-the-hat",
+        "character_id": "character:rose-the-hat",
+        "work_id": "work:novel:doctor-sleep",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:joyland:devin-jones",
+        "character_id": "character:devin-jones",
+        "work_id": "work:novel:joyland",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:joyland:tom-kennedy",
+        "character_id": "character:tom-kennedy",
+        "work_id": "work:novel:joyland",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:joyland:erin-cook",
+        "character_id": "character:erin-cook",
+        "work_id": "work:novel:joyland",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:joyland:linda-gray",
+        "character_id": "character:linda-gray",
+        "work_id": "work:novel:joyland",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:joyland:mike-ross",
+        "character_id": "character:mike-ross",
+        "work_id": "work:novel:joyland",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:joyland:annie-joyland",
+        "character_id": "character:annie-joyland",
+        "work_id": "work:novel:joyland",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:bill-hodges:end-of-watch",
+        "character_id": "character:bill-hodges",
+        "work_id": "work:novel:end-of-watch",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:end-of-watch:holly-gibney",
+        "character_id": "character:holly-gibney",
+        "work_id": "work:novel:end-of-watch",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:end-of-watch:brady-hartsfield",
+        "character_id": "character:brady-hartsfield",
+        "work_id": "work:novel:end-of-watch",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:end-of-watch:jerome-robinson",
+        "character_id": "character:jerome-robinson",
+        "work_id": "work:novel:end-of-watch",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:end-of-watch:barbara-end-of-watch",
+        "character_id": "character:barbara-end-of-watch",
+        "work_id": "work:novel:end-of-watch",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:fairy-tale:charlie-reade",
+        "character_id": "character:charlie-reade",
+        "work_id": "work:novel:fairy-tale",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:fairy-tale:radar-fairy-tale",
+        "character_id": "character:radar-fairy-tale",
+        "work_id": "work:novel:fairy-tale",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:fairy-tale:howard-bowditch",
+        "character_id": "character:howard-bowditch",
+        "work_id": "work:novel:fairy-tale",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:under-the-dome:dale-barbara",
+        "character_id": "character:dale-barbara",
+        "work_id": "work:novel:under-the-dome",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:under-the-dome:big-jim-rennie",
+        "character_id": "character:big-jim-rennie",
+        "work_id": "work:novel:under-the-dome",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:under-the-dome:joseph-mcclatchey",
+        "character_id": "character:joseph-mcclatchey",
+        "work_id": "work:novel:under-the-dome",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:under-the-dome:julia-shumway",
+        "character_id": "character:julia-shumway",
+        "work_id": "work:novel:under-the-dome",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:under-the-dome:horace-greeley-dog",
+        "character_id": "character:horace-greeley-dog",
+        "work_id": "work:novel:under-the-dome",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:under-the-dome:junior-rennie",
+        "character_id": "character:junior-rennie",
+        "work_id": "work:novel:under-the-dome",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:under-the-dome:rose-twitchell",
+        "character_id": "character:rose-twitchell",
+        "work_id": "work:novel:under-the-dome",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:under-the-dome:andy-sanders",
+        "character_id": "character:andy-sanders",
+        "work_id": "work:novel:under-the-dome",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:under-the-dome:james-o-cox",
+        "character_id": "character:james-o-cox",
+        "work_id": "work:novel:under-the-dome",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:under-the-dome:rusty-everett",
+        "character_id": "character:rusty-everett",
+        "work_id": "work:novel:under-the-dome",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:under-the-dome:andrea-grinnell",
+        "character_id": "character:andrea-grinnell",
+        "work_id": "work:novel:under-the-dome",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:under-the-dome:linda-everett",
+        "character_id": "character:linda-everett",
+        "work_id": "work:novel:under-the-dome",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:under-the-dome:romeo-burpee",
+        "character_id": "character:romeo-burpee",
+        "work_id": "work:novel:under-the-dome",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:under-the-dome:peter-randolph",
+        "character_id": "character:peter-randolph",
+        "work_id": "work:novel:under-the-dome",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:holly:holly-gibney",
+        "character_id": "character:holly-gibney",
+        "work_id": "work:novel:holly",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:holly:penny-dahl",
+        "character_id": "character:penny-dahl",
+        "work_id": "work:novel:holly",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:holly:bonnie-dahl",
+        "character_id": "character:bonnie-dahl",
+        "work_id": "work:novel:holly",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:holly:rodney-harris",
+        "character_id": "character:rodney-harris",
+        "work_id": "work:novel:holly",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:holly:emily-harris",
+        "character_id": "character:emily-harris",
+        "work_id": "work:novel:holly",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:holly:pete-holly",
+        "character_id": "character:pete-holly",
+        "work_id": "work:novel:holly",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:outsider:ralph-anderson",
+        "character_id": "character:ralph-anderson",
+        "work_id": "work:novel:outsider",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:content04:terry-maitland:appearance",
+        "character_id": "character:terry-maitland",
+        "work_id": "work:novel:outsider",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast29:outsider:holly-gibney",
+        "character_id": "character:holly-gibney",
+        "work_id": "work:novel:outsider",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Desperation identities remain separate from their Regulators namesakes. Dan and Danny Torrance use one identity. Quote attributions are not cast appearances. Pete in Holly is not identified as Pete Saubers. The Under the Dome guide is for the novel, not the television continuity.",
+        "reviewed_on": "2026-11-16"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast29:utd-characters",
+        "url": "https://stephenking.com/promo/utd_widget/characters/characters.html",
+        "title": "StephenKing.com — Under the Dome, novel character guide",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original factual metadata only; no source prose or artwork redistributed."
+      },
+      {
+        "id": "source:cast29:doctor-sleep-hachette",
+        "url": "https://www.hachette.co.uk/titles/stephen-king-3/doctor-sleep/9781444761191/",
+        "title": "Hachette UK — Stephen King, Doctor Sleep, publisher description",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original factual metadata only; no source prose or artwork redistributed."
+      }
+    ]
+  }
+}

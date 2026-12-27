@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-28",
+  "tables": {
+    "assertion": [
+      {
+        "id": "assertion:details-shelton-and-it:bill-shelton:dimple",
+        "subject_id": "character:bill-shelton",
+        "predicate": "physical-feature",
+        "value_text": "A dimple forms at the right corner of his mouth when he raises his left eyebrow.",
+        "context_work_id": "work:short-story:that-feeling-you-can-only-say-what-it-is-in-french",
+        "story_stage": "Opening drive; Carol observes Bill’s recurring expression",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-shelton-and-it:richie-tozier:records",
+        "subject_id": "character:richie-tozier",
+        "predicate": "character-alias",
+        "value_text": "Richie “Records” Tozier",
+        "context_work_id": "work:novel:it",
+        "story_stage": "From the Flap; the calls in 1985",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-shelton-and-it:stanley-uris:stan",
+        "subject_id": "character:stanley-uris",
+        "predicate": "character-alias",
+        "value_text": "Stan Uris",
+        "context_work_id": "work:novel:it",
+        "story_stage": "From the Flap; the calls in 1985",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-shelton-and-it:beverly-marsh:rogan",
+        "subject_id": "character:beverly-marsh",
+        "predicate": "character-alias",
+        "value_text": "Beverly Rogan",
+        "context_work_id": "work:novel:it",
+        "story_stage": "Characters: Rogan, Beverly; From the Flap",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:details-shelton-and-it:bill-shelton:dimple",
+        "category": "face"
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:details-shelton-and-it:bill-shelton:dimple",
+        "source_id": "source:cast71:that-feeling-you-can-only-say-what-it-is-in-french",
+        "locator": "Opening drive; Carol observes Bill’s recurring expression",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Applies to the cited literary context."
+      },
+      {
+        "assertion_id": "assertion:details-shelton-and-it:richie-tozier:records",
+        "source_id": "source:bibliography:8a4fed47b9f48ab8053f4934",
+        "locator": "From the Flap; the calls in 1985",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Applies to the cited literary context."
+      },
+      {
+        "assertion_id": "assertion:details-shelton-and-it:stanley-uris:stan",
+        "source_id": "source:bibliography:8a4fed47b9f48ab8053f4934",
+        "locator": "From the Flap; the calls in 1985",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Applies to the cited literary context."
+      },
+      {
+        "assertion_id": "assertion:details-shelton-and-it:beverly-marsh:rogan",
+        "source_id": "source:bibliography:8a4fed47b9f48ab8053f4934",
+        "locator": "Characters: Rogan, Beverly; From the Flap",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Applies to the cited literary context."
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+# Needful Things: osittainen henkilögalleria ja paikkakuvaukset
+
+Tarkistettu 15.11.2026. Lisätty 16 hahmoidentiteettiä. Aiemmat Alan Pangborn ja Leland Gaunt säilyvät samoina henkilöinä; Gauntin hyväksyttyä teosyhteyttä käytetään uudelleen. Valikoimassa on yhteensä 18 varsinaisen tarinan hahmoa. Toimituksellinen päähenkilövalikoima: Alan, Leland, Polly Chalmers ja Brian Rusk. Sivuhenkilövalikoima: Cora ja Sean Rusk, Myra Evans, Nettie Cobb, Wilma Jerzyck, Danforth ja Myrtle Keeton, Eddie Warburton, Lenore Potter, Ace Merrill, Henry Beaufort, Hugh Priest, John LaPointe sekä Sally Ratcliffe. Tämä ei ole täydellinen henkilöhakemisto.
+
+Kuusi rajattua tuntomerkkiä: Pollyn kapeat lanteet, Lenoren permanentti, Danforthin puku, Eddien työasu, Myrtlen turvonneet silmät sekä Acen kouluvuosien moottoripyörätakki ja -saappaat. Myrtlen piirre on kohtauksessa näkyvä tilapäinen tila: kertojan arveluja sen syystä ei julkaistu diagnoosina. Acen vaatetusta ei esitetä nykyhetken asuna. Brianin lapsuuden korjausleikkaus ei yksin vahvista hänen nykyistä ulkonäköään, joten hän jää ilman hyväksyttyjä näkyviä piirteitä.
+
+Suman kustantajalukunäytteen nimiö- ja tekijänoikeussivu vahvistavat portugalinkielisen Regiane Winarskin käännöksen, vuoden 2020 ensipainoksen sekä ISBN:n 9788556511003. Näytteelle luotiin oma tekstiversio ja painos, ei toista kirjallista teosidentiteettiä. Kaikki kuusi tuntomerkkiä sekä niitä tukevat esiintymät on sidottu tähän versioon. Tarkistustaso pysyy viitetarkistettuna: koko romaania tai käännöksen vastaavuutta englanninkielisiin painoksiin ei tarkistettu.
+
+Kaksi uutta paikkaa: Castle Rockin keskustan soittolava sekä Mellow Tiger -baari. Soittolavan askelmien kuntoa koskeva kuvaus on alkuhetken havainto. Baarin omistajayhteys tulee virallisesta henkilöhakemistosta, muut tässä lisätyt yksityiskohdat kustantajanäytteestä. Aiempi Needful Things -kauppa sai julkisivukuvauksen ennen avaamista; aiempi You Sew and Sew sai Needful Things -teosyhteyden ja ompeluliikkeen käyttötarkoituksen vahvistuksen. Kaupan avaamista edeltävää näkymää ei yleistetty sen myöhempään sisustukseen. Osoitteita tai koordinaatteja ei päätelty.
+
+Lähdekohdistukset: metadata PDF-sivu 6; torijohdannon vaatteet s. 15, hiukset ja silmät s. 16, Acen muistelukuvaus s. 17; Pollyn kuvaus s. 23. Tässä näytteessä varsinaisen tekstin painetut numerot vastaavat PDF:n yhden perusteella numeroituja sivuja. Kertojan asenteita, rasistisia solvauksia tai spekulatiivisia terveystulkintoja ei otettu hahmojen tuntomerkeiksi. Fiktiivisten televisio-ohjelmien henkilöitä ei lisätty romaanin varsinaiseen henkilögalleriaan.
+
+Lähteet: [virallinen romaanisivu ja Characters-hakemisto](https://stephenking.com/works/novel/needful-things.html), [Suman julkinen kustantajalukunäyte](https://cdl-static.s3-sa-east-1.amazonaws.com/trechos/9788556511003.pdf).
+
+Nykytilanne: **191 hahmoidentiteettiä, joista 73:lla vähintään yksi hyväksytty näkyvä piirre**; näistä 60 on ihmisiä. Yhden piirretyypin tietueita on 44 ja useamman piirretyypin tietueita samassa vaiheessa 29. Neljän hahmon hyväksytyt piirteet ovat kokonaan spoilerisuojattuja. 118 hahmolta tuntomerkit puuttuvat. Tämä erä lisää kuusi yhden piirretyypin tietuetta, ei kuutta kattavaa henkilökuvaa.
+
+Kirjallisia teos-/versioesiintymiä on 207. Kuvattuja paikkoja on 45, paikkatietueita kaikkiaan 46; yhdeltä paikalta kuvaus puuttuu. Osittainen henkilögalleria on aloitettu 13 teokselle. Kirjallisten teosten 292 identiteettiä, ruututuotantojen 84 tietuetta, 120 kantta ja 83 julistetta säilyvät ennallaan. Sivuston näkymä viedään uudelleen uudesta tietokannasta.
+
+150–400 käyttökelpoisesti kuvatun hahmon tavoite on kesken. Erityisesti ruumiinrakennetta, kasvoja ja hiuksia koskevat monipuoliset kuvaukset tarvitsevat lisää lähteitä; yksittäinen kohtausvaate ei vastaa tällaista kokonaiskuvaa.

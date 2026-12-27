@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-28",
+  "tables": {
+    "assertion": [
+      {
+        "id": "assertion:talisman-details:jack-sawyer:hair",
+        "subject_id": "character:jack-sawyer",
+        "predicate": "physical-feature",
+        "value_text": "Hair is almost entirely gray.",
+        "context_work_id": "work:novel:other-worlds-than-these",
+        "story_stage": "Chapter 1, section 1; on the balcony in Dezi",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:talisman-details:jack-sawyer:face",
+        "subject_id": "character:jack-sawyer",
+        "predicate": "physical-feature",
+        "value_text": "Deep lines at the corners of his mouth and eyes.",
+        "context_work_id": "work:novel:other-worlds-than-these",
+        "story_stage": "Chapter 1, section 1; on the balcony in Dezi",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:talisman-details:jack-sawyer:build",
+        "subject_id": "character:jack-sawyer",
+        "predicate": "physical-feature",
+        "value_text": "Thin build.",
+        "context_work_id": "work:novel:other-worlds-than-these",
+        "story_stage": "Chapter 1, section 1; on the balcony in Dezi",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:talisman-details:jack-sawyer:clothes",
+        "subject_id": "character:jack-sawyer",
+        "predicate": "physical-feature",
+        "value_text": "Wears faded jeans and a faded T-shirt.",
+        "context_work_id": "work:novel:other-worlds-than-these",
+        "story_stage": "Chapter 1, section 1; on the balcony in Dezi",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:talisman-details:jack-sawyer:travellin-jack",
+        "subject_id": "character:jack-sawyer",
+        "predicate": "character-alias",
+        "value_text": "Travellin’ Jack",
+        "context_work_id": "work:novel:talisman",
+        "story_stage": "From the Flap; Speedy addresses Jack Sawyer",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:talisman-details:speedy-parker:lester-parker",
+        "subject_id": "character:speedy-parker",
+        "predicate": "character-alias",
+        "value_text": "Lester Parker",
+        "context_work_id": "work:novel:talisman",
+        "story_stage": "Characters: Parker, Lester (Speedy)",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:talisman-details:lily-sawyer:lily-cavanaugh",
+        "subject_id": "character:lily-sawyer",
+        "predicate": "character-alias",
+        "value_text": "Lily Cavanaugh",
+        "context_work_id": "work:novel:talisman",
+        "story_stage": "Characters: Cavanaugh, Lily",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:talisman-details:jack-sawyer:hair",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:talisman-details:jack-sawyer:face",
+        "category": "face"
+      },
+      {
+        "assertion_id": "assertion:talisman-details:jack-sawyer:build",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:talisman-details:jack-sawyer:clothes",
+        "category": "clothing"
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:talisman-details:jack-sawyer:hair",
+        "source_id": "source:cast72:other-worlds-than-these",
+        "locator": "Chapter 1, section 1; on the balcony in Dezi",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; scoped to the cited work and passage."
+      },
+      {
+        "assertion_id": "assertion:talisman-details:jack-sawyer:face",
+        "source_id": "source:cast72:other-worlds-than-these",
+        "locator": "Chapter 1, section 1; on the balcony in Dezi",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; scoped to the cited work and passage."
+      },
+      {
+        "assertion_id": "assertion:talisman-details:jack-sawyer:build",
+        "source_id": "source:cast72:other-worlds-than-these",
+        "locator": "Chapter 1, section 1; on the balcony in Dezi",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; scoped to the cited work and passage."
+      },
+      {
+        "assertion_id": "assertion:talisman-details:jack-sawyer:clothes",
+        "source_id": "source:cast72:other-worlds-than-these",
+        "locator": "Chapter 1, section 1; on the balcony in Dezi",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; scoped to the cited work and passage."
+      },
+      {
+        "assertion_id": "assertion:talisman-details:jack-sawyer:travellin-jack",
+        "source_id": "source:bibliography:8c65f1b7652219e25dc8f2b4",
+        "locator": "From the Flap; Speedy addresses Jack Sawyer",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; scoped to the cited work and passage."
+      },
+      {
+        "assertion_id": "assertion:talisman-details:speedy-parker:lester-parker",
+        "source_id": "source:bibliography:8c65f1b7652219e25dc8f2b4",
+        "locator": "Characters: Parker, Lester (Speedy)",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; scoped to the cited work and passage."
+      },
+      {
+        "assertion_id": "assertion:talisman-details:lily-sawyer:lily-cavanaugh",
+        "source_id": "source:bibliography:8c65f1b7652219e25dc8f2b4",
+        "locator": "Characters: Cavanaugh, Lily",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; scoped to the cited work and passage."
+      }
+    ]
+  }
+}

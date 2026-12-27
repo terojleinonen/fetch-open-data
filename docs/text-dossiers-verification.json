@@ -1,0 +1,553 @@
+{
+  "checkedAt": "2026-11-13T20:18:01.659Z",
+  "desktop": [
+    {
+      "copyMasked": null,
+      "dossier": true,
+      "images": 0,
+      "mask": null,
+      "overflow": false,
+      "path": "/characters",
+      "theme": "noir",
+      "individualImages": [],
+      "contrast": {
+        "checked": 165,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/characters",
+        "theme": "noir"
+      }
+    },
+    {
+      "copyMasked": null,
+      "dossier": false,
+      "images": 0,
+      "mask": null,
+      "overflow": false,
+      "path": "/antagonists",
+      "theme": "noir",
+      "individualImages": [],
+      "contrast": {
+        "checked": 107,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/antagonists",
+        "theme": "noir"
+      }
+    },
+    {
+      "copyMasked": null,
+      "dossier": false,
+      "images": 0,
+      "mask": null,
+      "overflow": false,
+      "path": "/places",
+      "theme": "noir",
+      "individualImages": [],
+      "contrast": {
+        "checked": 108,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/places",
+        "theme": "noir"
+      }
+    },
+    {
+      "copyMasked": "none",
+      "dossier": true,
+      "images": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/characters/roland-deschain",
+      "theme": "noir",
+      "individualImages": [],
+      "contrast": {
+        "checked": 78,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/characters/roland-deschain",
+        "theme": "noir"
+      }
+    },
+    {
+      "copyMasked": "none",
+      "dossier": true,
+      "images": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/characters/annie-wilkes",
+      "theme": "noir",
+      "individualImages": [],
+      "contrast": {
+        "checked": 59,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/characters/annie-wilkes",
+        "theme": "noir"
+      }
+    },
+    {
+      "copyMasked": "none",
+      "dossier": true,
+      "images": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/characters/alvin-marsh",
+      "theme": "noir",
+      "individualImages": [],
+      "contrast": {
+        "checked": 67,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/characters/alvin-marsh",
+        "theme": "noir"
+      }
+    },
+    {
+      "copyMasked": "none",
+      "dossier": true,
+      "images": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/characters/little-sisters",
+      "theme": "noir",
+      "individualImages": [],
+      "contrast": {
+        "checked": 62,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/characters/little-sisters",
+        "theme": "noir"
+      }
+    },
+    {
+      "copyMasked": "none",
+      "dossier": true,
+      "images": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/places/overlook-hotel",
+      "theme": "noir",
+      "individualImages": [],
+      "contrast": {
+        "checked": 64,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/places/overlook-hotel",
+        "theme": "noir"
+      }
+    },
+    {
+      "copyMasked": "none",
+      "dossier": true,
+      "images": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/places/bangor",
+      "theme": "noir",
+      "individualImages": [],
+      "contrast": {
+        "checked": 60,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/places/bangor",
+        "theme": "noir"
+      }
+    },
+    {
+      "copyMasked": null,
+      "dossier": false,
+      "images": 0,
+      "mask": null,
+      "overflow": false,
+      "path": "/characters/the-institute",
+      "theme": "noir",
+      "individualImages": [],
+      "contrast": {
+        "checked": 194,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/characters/the-institute",
+        "theme": "noir"
+      }
+    },
+    {
+      "copyMasked": null,
+      "dossier": true,
+      "images": 0,
+      "mask": null,
+      "overflow": false,
+      "path": "/characters",
+      "theme": "ivory",
+      "individualImages": [],
+      "contrast": {
+        "checked": 165,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/characters",
+        "theme": "ivory"
+      }
+    },
+    {
+      "copyMasked": null,
+      "dossier": false,
+      "images": 0,
+      "mask": null,
+      "overflow": false,
+      "path": "/antagonists",
+      "theme": "ivory",
+      "individualImages": [],
+      "contrast": {
+        "checked": 107,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/antagonists",
+        "theme": "ivory"
+      }
+    },
+    {
+      "copyMasked": null,
+      "dossier": false,
+      "images": 0,
+      "mask": null,
+      "overflow": false,
+      "path": "/places",
+      "theme": "ivory",
+      "individualImages": [],
+      "contrast": {
+        "checked": 108,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/places",
+        "theme": "ivory"
+      }
+    },
+    {
+      "copyMasked": "none",
+      "dossier": true,
+      "images": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/characters/roland-deschain",
+      "theme": "ivory",
+      "individualImages": [],
+      "contrast": {
+        "checked": 78,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/characters/roland-deschain",
+        "theme": "ivory"
+      }
+    },
+    {
+      "copyMasked": "none",
+      "dossier": true,
+      "images": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/characters/annie-wilkes",
+      "theme": "ivory",
+      "individualImages": [],
+      "contrast": {
+        "checked": 59,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/characters/annie-wilkes",
+        "theme": "ivory"
+      }
+    },
+    {
+      "copyMasked": "none",
+      "dossier": true,
+      "images": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/characters/alvin-marsh",
+      "theme": "ivory",
+      "individualImages": [],
+      "contrast": {
+        "checked": 67,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/characters/alvin-marsh",
+        "theme": "ivory"
+      }
+    },
+    {
+      "copyMasked": "none",
+      "dossier": true,
+      "images": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/characters/little-sisters",
+      "theme": "ivory",
+      "individualImages": [],
+      "contrast": {
+        "checked": 62,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/characters/little-sisters",
+        "theme": "ivory"
+      }
+    },
+    {
+      "copyMasked": "none",
+      "dossier": true,
+      "images": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/places/overlook-hotel",
+      "theme": "ivory",
+      "individualImages": [],
+      "contrast": {
+        "checked": 64,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/places/overlook-hotel",
+        "theme": "ivory"
+      }
+    },
+    {
+      "copyMasked": "none",
+      "dossier": true,
+      "images": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/places/bangor",
+      "theme": "ivory",
+      "individualImages": [],
+      "contrast": {
+        "checked": 60,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/places/bangor",
+        "theme": "ivory"
+      }
+    },
+    {
+      "copyMasked": null,
+      "dossier": false,
+      "images": 0,
+      "mask": null,
+      "overflow": false,
+      "path": "/characters/the-institute",
+      "theme": "ivory",
+      "individualImages": [],
+      "contrast": {
+        "checked": 194,
+        "examples": [],
+        "failures": 0,
+        "overflow": false,
+        "path": "/characters/the-institute",
+        "theme": "ivory"
+      }
+    }
+  ],
+  "mobile": [
+    {
+      "dossierOverflow": false,
+      "images": 0,
+      "mask": null,
+      "overflow": false,
+      "path": "/characters",
+      "theme": "ivory",
+      "width": 320
+    },
+    {
+      "dossierOverflow": false,
+      "images": 0,
+      "mask": null,
+      "overflow": false,
+      "path": "/places",
+      "theme": "ivory",
+      "width": 320
+    },
+    {
+      "dossierOverflow": false,
+      "images": 0,
+      "mask": true,
+      "overflow": false,
+      "path": "/characters/roland-deschain",
+      "theme": "ivory",
+      "width": 320
+    },
+    {
+      "dossierOverflow": false,
+      "images": 0,
+      "mask": true,
+      "overflow": false,
+      "path": "/characters/alvin-marsh",
+      "theme": "ivory",
+      "width": 320
+    },
+    {
+      "dossierOverflow": false,
+      "images": 0,
+      "mask": true,
+      "overflow": false,
+      "path": "/places/overlook-hotel",
+      "theme": "ivory",
+      "width": 320
+    },
+    {
+      "dossierOverflow": false,
+      "images": 0,
+      "mask": null,
+      "overflow": false,
+      "path": "/characters",
+      "theme": "ivory",
+      "width": 390
+    },
+    {
+      "dossierOverflow": false,
+      "images": 0,
+      "mask": null,
+      "overflow": false,
+      "path": "/places",
+      "theme": "ivory",
+      "width": 390
+    },
+    {
+      "dossierOverflow": false,
+      "images": 0,
+      "mask": true,
+      "overflow": false,
+      "path": "/characters/roland-deschain",
+      "theme": "ivory",
+      "width": 390
+    },
+    {
+      "dossierOverflow": false,
+      "images": 0,
+      "mask": true,
+      "overflow": false,
+      "path": "/characters/alvin-marsh",
+      "theme": "ivory",
+      "width": 390
+    },
+    {
+      "dossierOverflow": false,
+      "images": 0,
+      "mask": true,
+      "overflow": false,
+      "path": "/places/overlook-hotel",
+      "theme": "ivory",
+      "width": 390
+    },
+    {
+      "dossierOverflow": false,
+      "images": 0,
+      "mask": null,
+      "overflow": false,
+      "path": "/characters",
+      "theme": "noir",
+      "width": 320
+    },
+    {
+      "dossierOverflow": false,
+      "images": 0,
+      "mask": null,
+      "overflow": false,
+      "path": "/places",
+      "theme": "noir",
+      "width": 320
+    },
+    {
+      "dossierOverflow": false,
+      "images": 0,
+      "mask": true,
+      "overflow": false,
+      "path": "/characters/roland-deschain",
+      "theme": "noir",
+      "width": 320
+    },
+    {
+      "dossierOverflow": false,
+      "images": 0,
+      "mask": true,
+      "overflow": false,
+      "path": "/characters/alvin-marsh",
+      "theme": "noir",
+      "width": 320
+    },
+    {
+      "dossierOverflow": false,
+      "images": 0,
+      "mask": true,
+      "overflow": false,
+      "path": "/places/overlook-hotel",
+      "theme": "noir",
+      "width": 320
+    }
+  ],
+  "interactions": [
+    {
+      "cards": 2,
+      "case": "Place search",
+      "count": "2 places foundClear filters ×",
+      "images": 0
+    },
+    {
+      "cards": 2,
+      "case": "Text list",
+      "images": 0
+    },
+    {
+      "case": "Keyboard record navigation",
+      "dossier": true,
+      "path": "/places/overlook-hotel"
+    },
+    {
+      "case": "Personnel file selection",
+      "focus": "personnel-file",
+      "images": 0,
+      "leadClosed": true,
+      "title": "Henry Bowers"
+    },
+    {
+      "case": "Unverified appearance disclosure",
+      "open": true,
+      "scope": "Unverified reference lead"
+    },
+    {
+      "case": "Spoiler description initially closed",
+      "closed": true,
+      "absentFromAccessibilityTree": true
+    },
+    {
+      "case": "Spoiler disclosure keyboard access",
+      "open": true
+    }
+  ],
+  "finalSpoiler": {
+    "closed": true,
+    "message": "Further identifying details are available below, behind a spoiler warning.",
+    "absentFromAccessibilityTree": true
+  },
+  "summary": {
+    "desktopCases": 20,
+    "mobileCases": 15,
+    "individualImageFailures": 0,
+    "contrastNodes": 1928,
+    "contrastFailures": 0
+  }
+}

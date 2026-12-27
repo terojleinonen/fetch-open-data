@@ -1,0 +1,1833 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-16",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:jack-sawyer",
+        "kind": "character",
+        "label": "Jack Sawyer",
+        "slug": "jack-sawyer"
+      },
+      {
+        "id": "character:henry-leyden",
+        "kind": "character",
+        "label": "Henry Leyden",
+        "slug": "henry-leyden"
+      },
+      {
+        "id": "character:dale-gilbertson",
+        "kind": "character",
+        "label": "Dale Gilbertson",
+        "slug": "dale-gilbertson"
+      },
+      {
+        "id": "character:judy-marshall",
+        "kind": "character",
+        "label": "Judy Marshall",
+        "slug": "judy-marshall"
+      },
+      {
+        "id": "character:fred-marshall",
+        "kind": "character",
+        "label": "Fred Marshall",
+        "slug": "fred-marshall"
+      },
+      {
+        "id": "character:tyler-marshall",
+        "kind": "character",
+        "label": "Tyler Marshall",
+        "slug": "tyler-marshall"
+      },
+      {
+        "id": "character:charles-burnside",
+        "kind": "character",
+        "label": "Charles Burnside",
+        "slug": "charles-burnside"
+      },
+      {
+        "id": "character:mr-munshun",
+        "kind": "character",
+        "label": "Mr. Munshun",
+        "slug": "mr-munshun"
+      },
+      {
+        "id": "character:beezer-st-pierre",
+        "kind": "character",
+        "label": "Beezer St. Pierre",
+        "slug": "beezer-st-pierre"
+      },
+      {
+        "id": "character:doc-amberson",
+        "kind": "character",
+        "label": "Doc Amberson",
+        "slug": "doc-amberson"
+      },
+      {
+        "id": "character:sonny-cantinaro",
+        "kind": "character",
+        "label": "Sonny Cantinaro",
+        "slug": "sonny-cantinaro"
+      },
+      {
+        "id": "character:mouse-baumann",
+        "kind": "character",
+        "label": "Mouse Baumann",
+        "slug": "mouse-baumann"
+      },
+      {
+        "id": "character:wendell-green",
+        "kind": "character",
+        "label": "Wendell Green",
+        "slug": "wendell-green"
+      },
+      {
+        "id": "character:marty-coslaw",
+        "kind": "character",
+        "label": "Marty Coslaw",
+        "slug": "marty-coslaw"
+      },
+      {
+        "id": "character:uncle-al-cycle-werewolf",
+        "kind": "character",
+        "label": "Uncle Al (Cycle of the Werewolf)",
+        "slug": "uncle-al-cycle-werewolf"
+      },
+      {
+        "id": "character:kate-coslaw",
+        "kind": "character",
+        "label": "Kate Coslaw",
+        "slug": "kate-coslaw"
+      },
+      {
+        "id": "character:herman-coslaw",
+        "kind": "character",
+        "label": "Herman Coslaw",
+        "slug": "herman-coslaw"
+      },
+      {
+        "id": "character:lester-lowe",
+        "kind": "character",
+        "label": "Reverend Lester Lowe",
+        "slug": "lester-lowe"
+      },
+      {
+        "id": "character:lander-neary",
+        "kind": "character",
+        "label": "Lander Neary",
+        "slug": "lander-neary"
+      },
+      {
+        "id": "character:stella-randolph",
+        "kind": "character",
+        "label": "Stella Randolph",
+        "slug": "stella-randolph"
+      },
+      {
+        "id": "character:arnie-westrum",
+        "kind": "character",
+        "label": "Arnie Westrum",
+        "slug": "arnie-westrum"
+      },
+      {
+        "id": "character:alfie-knopfler",
+        "kind": "character",
+        "label": "Alfie Knopfler",
+        "slug": "alfie-knopfler"
+      },
+      {
+        "id": "character:milt-sturmfuller",
+        "kind": "character",
+        "label": "Milt Sturmfuller",
+        "slug": "milt-sturmfuller"
+      },
+      {
+        "id": "character:edgar-freemantle",
+        "kind": "character",
+        "label": "Edgar Freemantle",
+        "slug": "edgar-freemantle"
+      },
+      {
+        "id": "character:wireman-duma-key",
+        "kind": "character",
+        "label": "Wireman (Duma Key)",
+        "slug": "wireman-duma-key"
+      },
+      {
+        "id": "character:elizabeth-eastlake",
+        "kind": "character",
+        "label": "Elizabeth Eastlake",
+        "slug": "elizabeth-eastlake"
+      },
+      {
+        "id": "character:perse-duma-key",
+        "kind": "character",
+        "label": "Perse (Duma Key)",
+        "slug": "perse-duma-key"
+      },
+      {
+        "id": "character:dr-kamen-duma-key",
+        "kind": "character",
+        "label": "Dr. Kamen (Duma Key)",
+        "slug": "dr-kamen-duma-key"
+      },
+      {
+        "id": "character:ilse-duma-key",
+        "kind": "character",
+        "label": "Ilse (Duma Key)",
+        "slug": "ilse-duma-key"
+      },
+      {
+        "id": "character:clayton-riddell",
+        "kind": "character",
+        "label": "Clayton Riddell",
+        "slug": "clayton-riddell"
+      },
+      {
+        "id": "character:tom-mccourt",
+        "kind": "character",
+        "label": "Tom McCourt",
+        "slug": "tom-mccourt"
+      },
+      {
+        "id": "character:alice-cell",
+        "kind": "character",
+        "label": "Alice (Cell)",
+        "slug": "alice-cell"
+      },
+      {
+        "id": "character:raggedy-man-cell",
+        "kind": "character",
+        "label": "Raggedy Man (Cell)",
+        "slug": "raggedy-man-cell"
+      },
+      {
+        "id": "character:johnny-cell",
+        "kind": "character",
+        "label": "Johnny (Cell)",
+        "slug": "johnny-cell"
+      },
+      {
+        "id": "character:jamie-morton",
+        "kind": "character",
+        "label": "Jamie Morton",
+        "slug": "jamie-morton"
+      },
+      {
+        "id": "character:charles-jacobs",
+        "kind": "character",
+        "label": "Charles Jacobs",
+        "slug": "charles-jacobs"
+      },
+      {
+        "id": "character:mrs-jacobs-revival",
+        "kind": "character",
+        "label": "Mrs. Jacobs (Revival)",
+        "slug": "mrs-jacobs-revival"
+      },
+      {
+        "id": "character:claire-revival",
+        "kind": "character",
+        "label": "Claire (Revival)",
+        "slug": "claire-revival"
+      },
+      {
+        "id": "character:jake-epping",
+        "kind": "character",
+        "label": "Jake Epping",
+        "slug": "jake-epping"
+      },
+      {
+        "id": "character:harry-dunning",
+        "kind": "character",
+        "label": "Harry Dunning",
+        "slug": "harry-dunning"
+      },
+      {
+        "id": "character:al-11-22-63",
+        "kind": "character",
+        "label": "Al (11/22/63)",
+        "slug": "al-11-22-63"
+      },
+      {
+        "id": "character:sadie-dunhill",
+        "kind": "character",
+        "label": "Sadie Dunhill",
+        "slug": "sadie-dunhill"
+      },
+      {
+        "id": "character:pete-saubers",
+        "kind": "character",
+        "label": "Pete Saubers",
+        "slug": "pete-saubers"
+      },
+      {
+        "id": "character:bill-hodges",
+        "kind": "character",
+        "label": "Bill Hodges",
+        "slug": "bill-hodges"
+      },
+      {
+        "id": "character:holly-gibney",
+        "kind": "character",
+        "label": "Holly Gibney",
+        "slug": "holly-gibney"
+      },
+      {
+        "id": "character:jerome-robinson",
+        "kind": "character",
+        "label": "Jerome Robinson",
+        "slug": "jerome-robinson"
+      },
+      {
+        "id": "character:john-rothstein",
+        "kind": "character",
+        "label": "John Rothstein",
+        "slug": "john-rothstein"
+      },
+      {
+        "id": "character:morris-bellamy",
+        "kind": "character",
+        "label": "Morris Bellamy",
+        "slug": "morris-bellamy"
+      },
+      {
+        "id": "character:lisey-landon",
+        "kind": "character",
+        "label": "Lisey Landon",
+        "slug": "lisey-landon"
+      },
+      {
+        "id": "character:scott-landon",
+        "kind": "character",
+        "label": "Scott Landon",
+        "slug": "scott-landon"
+      },
+      {
+        "id": "character:zack-mccool-liseys-story",
+        "kind": "character",
+        "label": "Zack McCool (Lisey’s Story)",
+        "slug": "zack-mccool-liseys-story"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:jack-sawyer",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:henry-leyden",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dale-gilbertson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:judy-marshall",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:fred-marshall",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tyler-marshall",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:charles-burnside",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mr-munshun",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:beezer-st-pierre",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:doc-amberson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sonny-cantinaro",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mouse-baumann",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:wendell-green",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:marty-coslaw",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:uncle-al-cycle-werewolf",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:kate-coslaw",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:herman-coslaw",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lester-lowe",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lander-neary",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:stella-randolph",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:arnie-westrum",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:alfie-knopfler",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:milt-sturmfuller",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:edgar-freemantle",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:wireman-duma-key",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:elizabeth-eastlake",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:perse-duma-key",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:dr-kamen-duma-key",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ilse-duma-key",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:clayton-riddell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tom-mccourt",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:alice-cell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:raggedy-man-cell",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:johnny-cell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jamie-morton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:charles-jacobs",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mrs-jacobs-revival",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:claire-revival",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jake-epping",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:harry-dunning",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:al-11-22-63",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sadie-dunhill",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:pete-saubers",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bill-hodges",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:holly-gibney",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jerome-robinson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:john-rothstein",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:morris-bellamy",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lisey-landon",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:scott-landon",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:zack-mccool-liseys-story",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast28:black-house:jack-sawyer",
+        "subject_id": "character:jack-sawyer",
+        "predicate": "appearance",
+        "object_id": "work:novel:black-house",
+        "context_work_id": "work:novel:black-house",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:black-house:henry-leyden",
+        "subject_id": "character:henry-leyden",
+        "predicate": "appearance",
+        "object_id": "work:novel:black-house",
+        "context_work_id": "work:novel:black-house",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:black-house:dale-gilbertson",
+        "subject_id": "character:dale-gilbertson",
+        "predicate": "appearance",
+        "object_id": "work:novel:black-house",
+        "context_work_id": "work:novel:black-house",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:black-house:judy-marshall",
+        "subject_id": "character:judy-marshall",
+        "predicate": "appearance",
+        "object_id": "work:novel:black-house",
+        "context_work_id": "work:novel:black-house",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:black-house:fred-marshall",
+        "subject_id": "character:fred-marshall",
+        "predicate": "appearance",
+        "object_id": "work:novel:black-house",
+        "context_work_id": "work:novel:black-house",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:black-house:tyler-marshall",
+        "subject_id": "character:tyler-marshall",
+        "predicate": "appearance",
+        "object_id": "work:novel:black-house",
+        "context_work_id": "work:novel:black-house",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:black-house:charles-burnside",
+        "subject_id": "character:charles-burnside",
+        "predicate": "appearance",
+        "object_id": "work:novel:black-house",
+        "context_work_id": "work:novel:black-house",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:black-house:mr-munshun",
+        "subject_id": "character:mr-munshun",
+        "predicate": "appearance",
+        "object_id": "work:novel:black-house",
+        "context_work_id": "work:novel:black-house",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:black-house:beezer-st-pierre",
+        "subject_id": "character:beezer-st-pierre",
+        "predicate": "appearance",
+        "object_id": "work:novel:black-house",
+        "context_work_id": "work:novel:black-house",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:black-house:doc-amberson",
+        "subject_id": "character:doc-amberson",
+        "predicate": "appearance",
+        "object_id": "work:novel:black-house",
+        "context_work_id": "work:novel:black-house",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:black-house:sonny-cantinaro",
+        "subject_id": "character:sonny-cantinaro",
+        "predicate": "appearance",
+        "object_id": "work:novel:black-house",
+        "context_work_id": "work:novel:black-house",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:black-house:mouse-baumann",
+        "subject_id": "character:mouse-baumann",
+        "predicate": "appearance",
+        "object_id": "work:novel:black-house",
+        "context_work_id": "work:novel:black-house",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:black-house:wendell-green",
+        "subject_id": "character:wendell-green",
+        "predicate": "appearance",
+        "object_id": "work:novel:black-house",
+        "context_work_id": "work:novel:black-house",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:cycle-of-the-werewolf:marty-coslaw",
+        "subject_id": "character:marty-coslaw",
+        "predicate": "appearance",
+        "object_id": "work:novel:cycle-of-the-werewolf",
+        "context_work_id": "work:novel:cycle-of-the-werewolf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:cycle-of-the-werewolf:uncle-al-cycle-werewolf",
+        "subject_id": "character:uncle-al-cycle-werewolf",
+        "predicate": "appearance",
+        "object_id": "work:novel:cycle-of-the-werewolf",
+        "context_work_id": "work:novel:cycle-of-the-werewolf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:cycle-of-the-werewolf:kate-coslaw",
+        "subject_id": "character:kate-coslaw",
+        "predicate": "appearance",
+        "object_id": "work:novel:cycle-of-the-werewolf",
+        "context_work_id": "work:novel:cycle-of-the-werewolf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:cycle-of-the-werewolf:herman-coslaw",
+        "subject_id": "character:herman-coslaw",
+        "predicate": "appearance",
+        "object_id": "work:novel:cycle-of-the-werewolf",
+        "context_work_id": "work:novel:cycle-of-the-werewolf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:cycle-of-the-werewolf:lester-lowe",
+        "subject_id": "character:lester-lowe",
+        "predicate": "appearance",
+        "object_id": "work:novel:cycle-of-the-werewolf",
+        "context_work_id": "work:novel:cycle-of-the-werewolf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:cycle-of-the-werewolf:lander-neary",
+        "subject_id": "character:lander-neary",
+        "predicate": "appearance",
+        "object_id": "work:novel:cycle-of-the-werewolf",
+        "context_work_id": "work:novel:cycle-of-the-werewolf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:cycle-of-the-werewolf:stella-randolph",
+        "subject_id": "character:stella-randolph",
+        "predicate": "appearance",
+        "object_id": "work:novel:cycle-of-the-werewolf",
+        "context_work_id": "work:novel:cycle-of-the-werewolf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:cycle-of-the-werewolf:arnie-westrum",
+        "subject_id": "character:arnie-westrum",
+        "predicate": "appearance",
+        "object_id": "work:novel:cycle-of-the-werewolf",
+        "context_work_id": "work:novel:cycle-of-the-werewolf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:cycle-of-the-werewolf:alfie-knopfler",
+        "subject_id": "character:alfie-knopfler",
+        "predicate": "appearance",
+        "object_id": "work:novel:cycle-of-the-werewolf",
+        "context_work_id": "work:novel:cycle-of-the-werewolf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:cycle-of-the-werewolf:milt-sturmfuller",
+        "subject_id": "character:milt-sturmfuller",
+        "predicate": "appearance",
+        "object_id": "work:novel:cycle-of-the-werewolf",
+        "context_work_id": "work:novel:cycle-of-the-werewolf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:duma-key:wireman-duma-key",
+        "subject_id": "character:wireman-duma-key",
+        "predicate": "appearance",
+        "object_id": "work:novel:duma-key",
+        "context_work_id": "work:novel:duma-key",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:duma-key:elizabeth-eastlake",
+        "subject_id": "character:elizabeth-eastlake",
+        "predicate": "appearance",
+        "object_id": "work:novel:duma-key",
+        "context_work_id": "work:novel:duma-key",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:duma-key:perse-duma-key",
+        "subject_id": "character:perse-duma-key",
+        "predicate": "appearance",
+        "object_id": "work:novel:duma-key",
+        "context_work_id": "work:novel:duma-key",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:duma-key:dr-kamen-duma-key",
+        "subject_id": "character:dr-kamen-duma-key",
+        "predicate": "appearance",
+        "object_id": "work:novel:duma-key",
+        "context_work_id": "work:novel:duma-key",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:duma-key:ilse-duma-key",
+        "subject_id": "character:ilse-duma-key",
+        "predicate": "appearance",
+        "object_id": "work:novel:duma-key",
+        "context_work_id": "work:novel:duma-key",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:cell:clayton-riddell",
+        "subject_id": "character:clayton-riddell",
+        "predicate": "appearance",
+        "object_id": "work:novel:cell",
+        "context_work_id": "work:novel:cell",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:cell:tom-mccourt",
+        "subject_id": "character:tom-mccourt",
+        "predicate": "appearance",
+        "object_id": "work:novel:cell",
+        "context_work_id": "work:novel:cell",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:cell:alice-cell",
+        "subject_id": "character:alice-cell",
+        "predicate": "appearance",
+        "object_id": "work:novel:cell",
+        "context_work_id": "work:novel:cell",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:cell:raggedy-man-cell",
+        "subject_id": "character:raggedy-man-cell",
+        "predicate": "appearance",
+        "object_id": "work:novel:cell",
+        "context_work_id": "work:novel:cell",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:cell:johnny-cell",
+        "subject_id": "character:johnny-cell",
+        "predicate": "appearance",
+        "object_id": "work:novel:cell",
+        "context_work_id": "work:novel:cell",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:revival:mrs-jacobs-revival",
+        "subject_id": "character:mrs-jacobs-revival",
+        "predicate": "appearance",
+        "object_id": "work:novel:revival",
+        "context_work_id": "work:novel:revival",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:revival:claire-revival",
+        "subject_id": "character:claire-revival",
+        "predicate": "appearance",
+        "object_id": "work:novel:revival",
+        "context_work_id": "work:novel:revival",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:11-22-63:jake-epping",
+        "subject_id": "character:jake-epping",
+        "predicate": "appearance",
+        "object_id": "work:novel:11-22-63",
+        "context_work_id": "work:novel:11-22-63",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:11-22-63:al-11-22-63",
+        "subject_id": "character:al-11-22-63",
+        "predicate": "appearance",
+        "object_id": "work:novel:11-22-63",
+        "context_work_id": "work:novel:11-22-63",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:11-22-63:sadie-dunhill",
+        "subject_id": "character:sadie-dunhill",
+        "predicate": "appearance",
+        "object_id": "work:novel:11-22-63",
+        "context_work_id": "work:novel:11-22-63",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:finders-keepers:pete-saubers",
+        "subject_id": "character:pete-saubers",
+        "predicate": "appearance",
+        "object_id": "work:novel:finders-keepers",
+        "context_work_id": "work:novel:finders-keepers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:finders-keepers:holly-gibney",
+        "subject_id": "character:holly-gibney",
+        "predicate": "appearance",
+        "object_id": "work:novel:finders-keepers",
+        "context_work_id": "work:novel:finders-keepers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:finders-keepers:jerome-robinson",
+        "subject_id": "character:jerome-robinson",
+        "predicate": "appearance",
+        "object_id": "work:novel:finders-keepers",
+        "context_work_id": "work:novel:finders-keepers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:liseys-story:lisey-landon",
+        "subject_id": "character:lisey-landon",
+        "predicate": "appearance",
+        "object_id": "work:novel:liseys-story",
+        "context_work_id": "work:novel:liseys-story",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:liseys-story:scott-landon",
+        "subject_id": "character:scott-landon",
+        "predicate": "appearance",
+        "object_id": "work:novel:liseys-story",
+        "context_work_id": "work:novel:liseys-story",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast28:liseys-story:zack-mccool-liseys-story",
+        "subject_id": "character:zack-mccool-liseys-story",
+        "predicate": "appearance",
+        "object_id": "work:novel:liseys-story",
+        "context_work_id": "work:novel:liseys-story",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast28:black-house:jack-sawyer",
+        "source_id": "source:bibliography:e9ed1ab875f173fc8d75764a",
+        "locator": "Characters → Sawyer, Jack",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:black-house:henry-leyden",
+        "source_id": "source:bibliography:e9ed1ab875f173fc8d75764a",
+        "locator": "Characters → Leyden, Henry",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:black-house:dale-gilbertson",
+        "source_id": "source:bibliography:e9ed1ab875f173fc8d75764a",
+        "locator": "Characters → Gilbertson, Dale",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:black-house:judy-marshall",
+        "source_id": "source:bibliography:e9ed1ab875f173fc8d75764a",
+        "locator": "Characters → Marshall, Judy",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:black-house:fred-marshall",
+        "source_id": "source:bibliography:e9ed1ab875f173fc8d75764a",
+        "locator": "Characters → Marshall, Fred",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:black-house:tyler-marshall",
+        "source_id": "source:bibliography:e9ed1ab875f173fc8d75764a",
+        "locator": "Characters → Marshall, Tyler",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:black-house:charles-burnside",
+        "source_id": "source:bibliography:e9ed1ab875f173fc8d75764a",
+        "locator": "Characters → Burnside, Charles (Burney)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:black-house:mr-munshun",
+        "source_id": "source:bibliography:e9ed1ab875f173fc8d75764a",
+        "locator": "Characters → Malshun, Lord (Mr Munshun)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:black-house:beezer-st-pierre",
+        "source_id": "source:bibliography:e9ed1ab875f173fc8d75764a",
+        "locator": "Characters → St Pierre, Armand (Beezer)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:black-house:doc-amberson",
+        "source_id": "source:bibliography:e9ed1ab875f173fc8d75764a",
+        "locator": "Characters → Amberson, Reginald (Doc)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:black-house:sonny-cantinaro",
+        "source_id": "source:bibliography:e9ed1ab875f173fc8d75764a",
+        "locator": "Characters → Cantinaro, Hubert (Sonny)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:black-house:mouse-baumann",
+        "source_id": "source:bibliography:e9ed1ab875f173fc8d75764a",
+        "locator": "Characters → Baumann, Mouse",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:black-house:wendell-green",
+        "source_id": "source:bibliography:e9ed1ab875f173fc8d75764a",
+        "locator": "Characters → Green, Wendell",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:cycle-of-the-werewolf:marty-coslaw",
+        "source_id": "source:bibliography:1517c5ab801c8d9fad755d7d",
+        "locator": "Characters → Coslaw, Marty",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:cycle-of-the-werewolf:uncle-al-cycle-werewolf",
+        "source_id": "source:bibliography:1517c5ab801c8d9fad755d7d",
+        "locator": "Characters → ?, Al",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:cycle-of-the-werewolf:kate-coslaw",
+        "source_id": "source:bibliography:1517c5ab801c8d9fad755d7d",
+        "locator": "Characters → Coslaw, Kate",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:cycle-of-the-werewolf:herman-coslaw",
+        "source_id": "source:bibliography:1517c5ab801c8d9fad755d7d",
+        "locator": "Characters → Coslaw, Herman",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:cycle-of-the-werewolf:lester-lowe",
+        "source_id": "source:bibliography:1517c5ab801c8d9fad755d7d",
+        "locator": "Characters → Lowe, Lester",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:cycle-of-the-werewolf:lander-neary",
+        "source_id": "source:bibliography:1517c5ab801c8d9fad755d7d",
+        "locator": "Characters → Neary, Lander",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:cycle-of-the-werewolf:stella-randolph",
+        "source_id": "source:bibliography:1517c5ab801c8d9fad755d7d",
+        "locator": "Characters → Randolph, Stella",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:cycle-of-the-werewolf:arnie-westrum",
+        "source_id": "source:bibliography:1517c5ab801c8d9fad755d7d",
+        "locator": "Characters → Westrum, Arnie",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:cycle-of-the-werewolf:alfie-knopfler",
+        "source_id": "source:bibliography:1517c5ab801c8d9fad755d7d",
+        "locator": "Characters → Knopfler, Alfie",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:cycle-of-the-werewolf:milt-sturmfuller",
+        "source_id": "source:bibliography:1517c5ab801c8d9fad755d7d",
+        "locator": "Characters → Sturmfuller, Milt",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:edgar-freemantle",
+        "source_id": "source:bibliography:7f8acc0a22f9134cfc6f0f13",
+        "locator": "Synopsis: Edgar Freemantle",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:duma-key:wireman-duma-key",
+        "source_id": "source:bibliography:7f8acc0a22f9134cfc6f0f13",
+        "locator": "Synopsis: Wireman",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:duma-key:elizabeth-eastlake",
+        "source_id": "source:bibliography:7f8acc0a22f9134cfc6f0f13",
+        "locator": "Synopsis: Elizabeth Eastlake",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:duma-key:perse-duma-key",
+        "source_id": "source:bibliography:7f8acc0a22f9134cfc6f0f13",
+        "locator": "Synopsis: Perse",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:duma-key:dr-kamen-duma-key",
+        "source_id": "source:bibliography:7f8acc0a22f9134cfc6f0f13",
+        "locator": "From the Flap: Dr. Kamen",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:duma-key:ilse-duma-key",
+        "source_id": "source:bibliography:7f8acc0a22f9134cfc6f0f13",
+        "locator": "From the Flap: Ilse",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:cell:clayton-riddell",
+        "source_id": "source:bibliography:bcf31f91c967f81ce4e5cdf6",
+        "locator": "Synopsis: Clayton Riddell",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:cell:tom-mccourt",
+        "source_id": "source:bibliography:bcf31f91c967f81ce4e5cdf6",
+        "locator": "Synopsis: Tom McCourt",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:cell:alice-cell",
+        "source_id": "source:bibliography:bcf31f91c967f81ce4e5cdf6",
+        "locator": "Synopsis: Alice",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:cell:raggedy-man-cell",
+        "source_id": "source:bibliography:bcf31f91c967f81ce4e5cdf6",
+        "locator": "Synopsis: Raggedy Man",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:cell:johnny-cell",
+        "source_id": "source:bibliography:bcf31f91c967f81ce4e5cdf6",
+        "locator": "From the Flap: Johnny",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:jamie-morton",
+        "source_id": "source:bibliography:60dd2a4b5e356cfb0731d1ef",
+        "locator": "Synopsis: Jamie Morton",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:charles-jacobs",
+        "source_id": "source:bibliography:60dd2a4b5e356cfb0731d1ef",
+        "locator": "Synopsis: Charles Jacobs",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:revival:mrs-jacobs-revival",
+        "source_id": "source:bibliography:60dd2a4b5e356cfb0731d1ef",
+        "locator": "Synopsis: Mrs. Jacobs",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:revival:claire-revival",
+        "source_id": "source:bibliography:60dd2a4b5e356cfb0731d1ef",
+        "locator": "Synopsis: Claire",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:11-22-63:jake-epping",
+        "source_id": "source:bibliography:c03159d63f173ced67b76280",
+        "locator": "Synopsis: Jake Epping; George Amberson is his assumed identity",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:harry-dunning",
+        "source_id": "source:bibliography:c03159d63f173ced67b76280",
+        "locator": "Synopsis: Harry Dunning",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:11-22-63:al-11-22-63",
+        "source_id": "source:bibliography:c03159d63f173ced67b76280",
+        "locator": "Synopsis: Al, the diner owner",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:11-22-63:sadie-dunhill",
+        "source_id": "source:bibliography:c03159d63f173ced67b76280",
+        "locator": "Synopsis: Sadie Dunhill",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:finders-keepers:pete-saubers",
+        "source_id": "source:bibliography:c4cef4db3aaef3e0e2b19575",
+        "locator": "Synopsis: Pete Saubers",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:bill-hodges:finders-keepers",
+        "source_id": "source:bibliography:c4cef4db3aaef3e0e2b19575",
+        "locator": "Synopsis: Bill Hodges",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:finders-keepers:holly-gibney",
+        "source_id": "source:bibliography:c4cef4db3aaef3e0e2b19575",
+        "locator": "Synopsis: Holly Gibney",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:finders-keepers:jerome-robinson",
+        "source_id": "source:bibliography:c4cef4db3aaef3e0e2b19575",
+        "locator": "Synopsis: Jerome Robinson",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:john-rothstein",
+        "source_id": "source:bibliography:c4cef4db3aaef3e0e2b19575",
+        "locator": "Synopsis: John Rothstein",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:morris-bellamy",
+        "source_id": "source:bibliography:c4cef4db3aaef3e0e2b19575",
+        "locator": "Synopsis: Morris Bellamy",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:liseys-story:lisey-landon",
+        "source_id": "source:bibliography:6cb2e03b74fe36b364a10973",
+        "locator": "Synopsis and From the Flap: Lisey Landon / Lisey Debusher Landon",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:liseys-story:scott-landon",
+        "source_id": "source:bibliography:6cb2e03b74fe36b364a10973",
+        "locator": "Synopsis: Scott Landon",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast28:liseys-story:zack-mccool-liseys-story",
+        "source_id": "source:bibliography:6cb2e03b74fe36b364a10973",
+        "locator": "Synopsis: Zack McCool, the name used by the threatening caller",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast28:black-house:jack-sawyer",
+        "character_id": "character:jack-sawyer",
+        "work_id": "work:novel:black-house",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:black-house:henry-leyden",
+        "character_id": "character:henry-leyden",
+        "work_id": "work:novel:black-house",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:black-house:dale-gilbertson",
+        "character_id": "character:dale-gilbertson",
+        "work_id": "work:novel:black-house",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:black-house:judy-marshall",
+        "character_id": "character:judy-marshall",
+        "work_id": "work:novel:black-house",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:black-house:fred-marshall",
+        "character_id": "character:fred-marshall",
+        "work_id": "work:novel:black-house",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:black-house:tyler-marshall",
+        "character_id": "character:tyler-marshall",
+        "work_id": "work:novel:black-house",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:black-house:charles-burnside",
+        "character_id": "character:charles-burnside",
+        "work_id": "work:novel:black-house",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:black-house:mr-munshun",
+        "character_id": "character:mr-munshun",
+        "work_id": "work:novel:black-house",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:black-house:beezer-st-pierre",
+        "character_id": "character:beezer-st-pierre",
+        "work_id": "work:novel:black-house",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:black-house:doc-amberson",
+        "character_id": "character:doc-amberson",
+        "work_id": "work:novel:black-house",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:black-house:sonny-cantinaro",
+        "character_id": "character:sonny-cantinaro",
+        "work_id": "work:novel:black-house",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:black-house:mouse-baumann",
+        "character_id": "character:mouse-baumann",
+        "work_id": "work:novel:black-house",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:black-house:wendell-green",
+        "character_id": "character:wendell-green",
+        "work_id": "work:novel:black-house",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:cycle-of-the-werewolf:marty-coslaw",
+        "character_id": "character:marty-coslaw",
+        "work_id": "work:novel:cycle-of-the-werewolf",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:cycle-of-the-werewolf:uncle-al-cycle-werewolf",
+        "character_id": "character:uncle-al-cycle-werewolf",
+        "work_id": "work:novel:cycle-of-the-werewolf",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:cycle-of-the-werewolf:kate-coslaw",
+        "character_id": "character:kate-coslaw",
+        "work_id": "work:novel:cycle-of-the-werewolf",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:cycle-of-the-werewolf:herman-coslaw",
+        "character_id": "character:herman-coslaw",
+        "work_id": "work:novel:cycle-of-the-werewolf",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:cycle-of-the-werewolf:lester-lowe",
+        "character_id": "character:lester-lowe",
+        "work_id": "work:novel:cycle-of-the-werewolf",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:cycle-of-the-werewolf:lander-neary",
+        "character_id": "character:lander-neary",
+        "work_id": "work:novel:cycle-of-the-werewolf",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:cycle-of-the-werewolf:stella-randolph",
+        "character_id": "character:stella-randolph",
+        "work_id": "work:novel:cycle-of-the-werewolf",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:cycle-of-the-werewolf:arnie-westrum",
+        "character_id": "character:arnie-westrum",
+        "work_id": "work:novel:cycle-of-the-werewolf",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:cycle-of-the-werewolf:alfie-knopfler",
+        "character_id": "character:alfie-knopfler",
+        "work_id": "work:novel:cycle-of-the-werewolf",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:cycle-of-the-werewolf:milt-sturmfuller",
+        "character_id": "character:milt-sturmfuller",
+        "work_id": "work:novel:cycle-of-the-werewolf",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp:appearance:edgar-freemantle",
+        "character_id": "character:edgar-freemantle",
+        "work_id": "work:novel:duma-key",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:duma-key:wireman-duma-key",
+        "character_id": "character:wireman-duma-key",
+        "work_id": "work:novel:duma-key",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:duma-key:elizabeth-eastlake",
+        "character_id": "character:elizabeth-eastlake",
+        "work_id": "work:novel:duma-key",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:duma-key:perse-duma-key",
+        "character_id": "character:perse-duma-key",
+        "work_id": "work:novel:duma-key",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:duma-key:dr-kamen-duma-key",
+        "character_id": "character:dr-kamen-duma-key",
+        "work_id": "work:novel:duma-key",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:duma-key:ilse-duma-key",
+        "character_id": "character:ilse-duma-key",
+        "work_id": "work:novel:duma-key",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:cell:clayton-riddell",
+        "character_id": "character:clayton-riddell",
+        "work_id": "work:novel:cell",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:cell:tom-mccourt",
+        "character_id": "character:tom-mccourt",
+        "work_id": "work:novel:cell",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:cell:alice-cell",
+        "character_id": "character:alice-cell",
+        "work_id": "work:novel:cell",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:cell:raggedy-man-cell",
+        "character_id": "character:raggedy-man-cell",
+        "work_id": "work:novel:cell",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:cell:johnny-cell",
+        "character_id": "character:johnny-cell",
+        "work_id": "work:novel:cell",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:jamie-morton",
+        "character_id": "character:jamie-morton",
+        "work_id": "work:novel:revival",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:charles-jacobs",
+        "character_id": "character:charles-jacobs",
+        "work_id": "work:novel:revival",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:revival:mrs-jacobs-revival",
+        "character_id": "character:mrs-jacobs-revival",
+        "work_id": "work:novel:revival",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:revival:claire-revival",
+        "character_id": "character:claire-revival",
+        "work_id": "work:novel:revival",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:11-22-63:jake-epping",
+        "character_id": "character:jake-epping",
+        "work_id": "work:novel:11-22-63",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:harry-dunning",
+        "character_id": "character:harry-dunning",
+        "work_id": "work:novel:11-22-63",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:11-22-63:al-11-22-63",
+        "character_id": "character:al-11-22-63",
+        "work_id": "work:novel:11-22-63",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:11-22-63:sadie-dunhill",
+        "character_id": "character:sadie-dunhill",
+        "work_id": "work:novel:11-22-63",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:finders-keepers:pete-saubers",
+        "character_id": "character:pete-saubers",
+        "work_id": "work:novel:finders-keepers",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:bill-hodges:finders-keepers",
+        "character_id": "character:bill-hodges",
+        "work_id": "work:novel:finders-keepers",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:finders-keepers:holly-gibney",
+        "character_id": "character:holly-gibney",
+        "work_id": "work:novel:finders-keepers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:finders-keepers:jerome-robinson",
+        "character_id": "character:jerome-robinson",
+        "work_id": "work:novel:finders-keepers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:john-rothstein",
+        "character_id": "character:john-rothstein",
+        "work_id": "work:novel:finders-keepers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:morris-bellamy",
+        "character_id": "character:morris-bellamy",
+        "work_id": "work:novel:finders-keepers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:liseys-story:lisey-landon",
+        "character_id": "character:lisey-landon",
+        "work_id": "work:novel:liseys-story",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:liseys-story:scott-landon",
+        "character_id": "character:scott-landon",
+        "work_id": "work:novel:liseys-story",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast28:liseys-story:zack-mccool-liseys-story",
+        "character_id": "character:zack-mccool-liseys-story",
+        "work_id": "work:novel:liseys-story",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Mentions of celebrities and characters from other authors are excluded. Jake Epping and George Amberson are one identity; unverified caller real names and film surnames are not added.",
+        "reviewed_on": "2026-11-16"
+      }
+    ]
+  }
+}

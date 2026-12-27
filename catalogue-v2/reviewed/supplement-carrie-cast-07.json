@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "scope": "Partial cast: eight literary participants. Only Freddy Holt adds a newly checked physical trait; five other new people await physical evidence.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:sue-snell",
+        "kind": "character",
+        "label": "Sue Snell",
+        "slug": "sue-snell"
+      },
+      {
+        "id": "character:margaret-white",
+        "kind": "character",
+        "label": "Margaret White",
+        "slug": "margaret-white"
+      },
+      {
+        "id": "character:chris-hargensen",
+        "kind": "character",
+        "label": "Chris Hargensen",
+        "slug": "chris-hargensen"
+      },
+      {
+        "id": "character:tommy-ross",
+        "kind": "character",
+        "label": "Tommy Ross",
+        "slug": "tommy-ross"
+      },
+      {
+        "id": "character:billy-nolan",
+        "kind": "character",
+        "label": "Billy Nolan",
+        "slug": "billy-nolan"
+      },
+      {
+        "id": "character:freddy-holt",
+        "kind": "character",
+        "label": "Freddy Holt",
+        "slug": "freddy-holt"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:sue-snell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:margaret-white",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:chris-hargensen",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tommy-ross",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:billy-nolan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:freddy-holt",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast07:sue-snell",
+        "subject_id": "character:sue-snell",
+        "predicate": "appearance",
+        "object_id": "work:novel:carrie",
+        "context_work_id": "work:novel:carrie",
+        "story_stage": "Novel-level participation; precise scene not established by this index review.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast07:margaret-white",
+        "subject_id": "character:margaret-white",
+        "predicate": "appearance",
+        "object_id": "work:novel:carrie",
+        "context_work_id": "work:novel:carrie",
+        "story_stage": "Novel-level participation; precise scene not established by this index review.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast07:chris-hargensen",
+        "subject_id": "character:chris-hargensen",
+        "predicate": "appearance",
+        "object_id": "work:novel:carrie",
+        "context_work_id": "work:novel:carrie",
+        "story_stage": "Novel-level participation; precise scene not established by this index review.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast07:tommy-ross",
+        "subject_id": "character:tommy-ross",
+        "predicate": "appearance",
+        "object_id": "work:novel:carrie",
+        "context_work_id": "work:novel:carrie",
+        "story_stage": "Novel-level participation; precise scene not established by this index review.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast07:billy-nolan",
+        "subject_id": "character:billy-nolan",
+        "predicate": "appearance",
+        "object_id": "work:novel:carrie",
+        "context_work_id": "work:novel:carrie",
+        "story_stage": "Novel-level participation; precise scene not established by this index review.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast07:freddy-holt",
+        "subject_id": "character:freddy-holt",
+        "predicate": "appearance",
+        "object_id": "work:novel:carrie",
+        "context_work_id": "work:novel:carrie",
+        "story_stage": "Novel-level participation; precise scene not established by this index review.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast07:freddy-holt:nose",
+        "subject_id": "character:freddy-holt",
+        "predicate": "physical-feature",
+        "value_text": "A prominent nose.",
+        "context_work_id": "work:novel:carrie",
+        "story_stage": "School-era description in the novel index; exact scene unverified.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast07:sue-snell",
+        "source_id": "source:bibliography:211d4f2fd19cbf8b66ec74e6",
+        "locator": "Characters → Snell, Sue",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary index identifies this participant. Relationships and occupation do not count as physical traits. No actor appearance, film name or later plot outcome imported."
+      },
+      {
+        "assertion_id": "assertion:cast07:margaret-white",
+        "source_id": "source:bibliography:211d4f2fd19cbf8b66ec74e6",
+        "locator": "Characters → White, Margaret",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary index identifies this participant. Relationships and occupation do not count as physical traits. No actor appearance, film name or later plot outcome imported."
+      },
+      {
+        "assertion_id": "assertion:cast07:chris-hargensen",
+        "source_id": "source:bibliography:211d4f2fd19cbf8b66ec74e6",
+        "locator": "Characters → Hargensen, Chris",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary index identifies this participant. Relationships and occupation do not count as physical traits. No actor appearance, film name or later plot outcome imported."
+      },
+      {
+        "assertion_id": "assertion:cast07:tommy-ross",
+        "source_id": "source:bibliography:211d4f2fd19cbf8b66ec74e6",
+        "locator": "Characters → Ross, Tommy (Thomas Everett)",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary index identifies this participant. Relationships and occupation do not count as physical traits. No actor appearance, film name or later plot outcome imported."
+      },
+      {
+        "assertion_id": "assertion:cast07:billy-nolan",
+        "source_id": "source:bibliography:211d4f2fd19cbf8b66ec74e6",
+        "locator": "Characters → Nolan, Billy",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary index identifies this participant. Relationships and occupation do not count as physical traits. No actor appearance, film name or later plot outcome imported."
+      },
+      {
+        "assertion_id": "assertion:cast07:freddy-holt",
+        "source_id": "source:bibliography:211d4f2fd19cbf8b66ec74e6",
+        "locator": "Characters → Holt, Freddy, The Beak",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary index identifies this participant. Relationships and occupation do not count as physical traits. No actor appearance, film name or later plot outcome imported."
+      },
+      {
+        "assertion_id": "assertion:cast07:freddy-holt:nose",
+        "source_id": "source:bibliography:211d4f2fd19cbf8b66ec74e6",
+        "locator": "Characters → Holt, Freddy, The Beak",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Single visible facial trait from the official literary index. Not a full portrait or inference from a nickname alone; the index explicitly describes the nose."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:cast07:freddy-holt:nose",
+        "category": "face"
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast07:sue-snell",
+        "character_id": "character:sue-snell",
+        "work_id": "work:novel:carrie",
+        "role": "supporting",
+        "editorial_note": "Editorial supporting-cast selection, not an explicit publisher ranking or exhaustive cast. Freddy Holt is a minor school participant within this broader category.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast07:margaret-white",
+        "character_id": "character:margaret-white",
+        "work_id": "work:novel:carrie",
+        "role": "supporting",
+        "editorial_note": "Editorial supporting-cast selection, not an explicit publisher ranking or exhaustive cast. Freddy Holt is a minor school participant within this broader category.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast07:chris-hargensen",
+        "character_id": "character:chris-hargensen",
+        "work_id": "work:novel:carrie",
+        "role": "supporting",
+        "editorial_note": "Editorial supporting-cast selection, not an explicit publisher ranking or exhaustive cast. Freddy Holt is a minor school participant within this broader category.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast07:tommy-ross",
+        "character_id": "character:tommy-ross",
+        "work_id": "work:novel:carrie",
+        "role": "supporting",
+        "editorial_note": "Editorial supporting-cast selection, not an explicit publisher ranking or exhaustive cast. Freddy Holt is a minor school participant within this broader category.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast07:billy-nolan",
+        "character_id": "character:billy-nolan",
+        "work_id": "work:novel:carrie",
+        "role": "supporting",
+        "editorial_note": "Editorial supporting-cast selection, not an explicit publisher ranking or exhaustive cast. Freddy Holt is a minor school participant within this broader category.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast07:freddy-holt",
+        "character_id": "character:freddy-holt",
+        "work_id": "work:novel:carrie",
+        "role": "supporting",
+        "editorial_note": "Editorial supporting-cast selection, not an explicit publisher ranking or exhaustive cast. Freddy Holt is a minor school participant within this broader category.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp:appearance:carrie-white",
+        "character_id": "character:carrie-white",
+        "work_id": "work:novel:carrie",
+        "role": "primary",
+        "editorial_note": "Editorial prominence classification in this partial literary cast. It does not certify complete coverage.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp:appearance:rita-desjardin",
+        "character_id": "character:rita-desjardin",
+        "work_id": "work:novel:carrie",
+        "role": "supporting",
+        "editorial_note": "Editorial prominence classification in this partial literary cast. It does not certify complete coverage.",
+        "reviewed_on": "2026-11-14"
+      }
+    ]
+  }
+}

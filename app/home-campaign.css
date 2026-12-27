@@ -1,0 +1,99 @@
+/* The actual home page: text-free original campaign artwork, switched by the existing theme. */
+body:has(.sk-campaign-hero) { --hero-height: 100svh; }
+body:has(.sk-campaign-hero) .sk-world-hero { background-position: center; }
+body:has(.sk-campaign-hero) .sk-world-hero::after {
+  background: linear-gradient(0deg, #101211 0%, #10121100 12%);
+}
+html[data-theme=ivory] body:has(.sk-campaign-hero) .sk-world-hero::after {
+  background: linear-gradient(0deg, #ece9df 0%, #ece9df00 12%);
+}
+body:has(.sk-campaign-hero) .sk-header {
+  background: #0a1826c9; color: #f0ecdf; border-color: #d6dce026;
+  backdrop-filter: blur(12px);
+}
+html[data-theme=ivory] body:has(.sk-campaign-hero) .sk-header {
+  background: #fff9eddf; color: #302b25; border-color: #77665226;
+}
+body:has(.sk-campaign-hero) .sk-campaign-hero {
+  height: calc(100svh - 90px); min-height: 0; max-height: none;
+  margin: 0; padding: 0; background: transparent;
+}
+.sk-campaign-sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+@media (max-width: 650px) {
+  body:has(.sk-campaign-hero) .sk-campaign-hero { height: calc(100svh - 75px); }
+}
+/* Keep the theme control legible and tappable while comparing on phones. */
+body:has(.sk-campaign-hero) .sk-header .theme-toggle {
+  display: flex; flex: 0 0 44px; width: 44px; min-height: 44px;
+  align-items: center; justify-content: center; padding: 0;
+}
+body:has(.sk-campaign-hero) .sk-header .theme-toggle i { display: block; flex: 0 0 14px; }
+/* Reference-image copy is real, accessible HTML; the artwork stays text-free. */
+body:has(.sk-campaign-hero) .sk-campaign-hero {
+  display: flex; flex-direction: column; justify-content: center;
+  height: auto; min-height: calc(100svh - 90px); padding: 52px 5% 0;
+  text-align: center; color: #eee8dc; --campaign-accent: #b92227;
+}
+body:has(.sk-campaign-hero) .sk-campaign-hero > .sk-world-hero {
+  position: absolute; inset: 0; height: 100%; z-index: -1;
+}
+body:has(.sk-campaign-hero) .sk-world-hero::after {
+  background: radial-gradient(ellipse at 50% 42%, #07131dd9, #07131d66 52%, #07131d12 85%), linear-gradient(0deg, #101211 0%, #10121100 30%);
+}
+html[data-theme=ivory] body:has(.sk-campaign-hero) .sk-world-hero::after {
+  background: radial-gradient(ellipse at 50% 38%, #fff5e3ed, #fff2d6a6 40%, #fff2d600 77%), linear-gradient(0deg, #ece9dff5, #ece9df00 32%);
+}
+.campaign-copy { width: min(100%, 850px); margin: auto; padding-bottom: 42px; }
+.sk-campaign-hero .campaign-eyebrow { font: 500 11px/1.9 var(--font-sans), sans-serif; letter-spacing: .34em; text-transform: uppercase; margin: 0 0 22px; color: #dddcd4; }
+.sk-campaign-hero h1 { margin: 0; font: 500 clamp(48px, 5.6vw, 86px)/.97 var(--font-display), Georgia, serif; letter-spacing: -.045em; text-transform: uppercase; color: #eee8dc; }
+.sk-campaign-hero h1 small { display: block; font-size: .35em; letter-spacing: .04em; margin-bottom: 7px; }
+.sk-campaign-hero h1 > span { display: block; }
+.sk-campaign-hero h1 em { display: block; font-style: normal; font-weight: 500; letter-spacing: .09em; font-size: .94em; color: #eee8dc; margin-top: 7px; }
+.sk-campaign-hero .campaign-tagline { font: italic 400 clamp(24px, 2.4vw, 36px)/1.3 var(--font-serif), Georgia, serif; margin: 20px 0; }
+.sk-campaign-hero .campaign-description { max-width: 565px; margin: 26px auto 0; font: 400 17px/1.65 var(--font-sans), sans-serif; color: #d3d4d1; text-wrap: pretty; }
+.campaign-actions { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
+.campaign-button { display: inline-flex; align-items: center; justify-content: center; gap: 20px; min-height: 54px; padding: 16px 26px; border: 1px solid #d7d9d2; font: 600 12px/1.4 var(--font-sans), sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+.campaign-button-primary { background: #a81620; color: #fff8ec; border-color: #a81620; }
+.campaign-button-secondary { background: #0c1926a6; color: #eee8dc; }
+.campaign-button:hover { filter: brightness(1.14); }
+.campaign-button:focus-visible, .campaign-destinations a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+.campaign-destinations { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); width: min(100%, 1050px); margin: 0 auto; padding: 22px 0 25px; border-top: 1px solid #dfded24d; }
+.campaign-destinations a { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0 12px; border-left: 1px solid #dfded233; }
+.campaign-destinations a:first-child { border-left: 0; }
+.campaign-destinations strong { font: 500 13px/1.2 var(--font-serif), Georgia, serif; text-transform: uppercase; }
+.campaign-destinations a > span { font: 12px/1.3 var(--font-serif), Georgia, serif; color: #c7cdc8; }
+.campaign-destinations a:hover { color: #e49c86; }
+.sk-campaign-hero .campaign-light { display: none; }
+html[data-theme=ivory] .sk-campaign-hero { color: #241b16; }
+html[data-theme=ivory] .sk-campaign-hero .campaign-light { display: block; }
+html[data-theme=ivory] .sk-campaign-hero .campaign-actions.campaign-light { display: flex; }
+html[data-theme=ivory] .sk-campaign-hero .campaign-dark { display: none; }
+html[data-theme=ivory] .sk-campaign-hero h1 { color: #211912; }
+html[data-theme=ivory] .sk-campaign-hero h1 em { color: #8f171c; }
+html[data-theme=ivory] .sk-campaign-hero .campaign-eyebrow { color: #433129; }
+html[data-theme=ivory] .sk-campaign-hero .campaign-description { color: #30251c; font-family: var(--font-serif), Georgia, serif; font-size: 19px; }
+html[data-theme=ivory] .campaign-button { border-radius: 40px; }
+html[data-theme=ivory] .campaign-button-secondary { background: #fff8e5b3; border-color: #762e22; color: #3c261d; }
+html[data-theme=ivory] .campaign-destinations { border-color: #79534444; }
+html[data-theme=ivory] .campaign-destinations a { border-color: #79534433; }
+html[data-theme=ivory] .campaign-destinations svg { color: #92251e; }
+html[data-theme=ivory] .campaign-destinations a > span { color: #47392c; }
+html[data-theme=ivory] .campaign-destinations a:hover { color: #92251e; }
+@media(max-width: 700px) {
+  body:has(.sk-campaign-hero) .sk-campaign-hero { height: auto; min-height: calc(100svh - 75px); padding: 40px 6% 0; }
+  .sk-campaign-hero h1 { font-size: clamp(37px, 10.5vw, 65px); letter-spacing: -.045em; }
+  .sk-campaign-hero .campaign-eyebrow { font-size: 9px; letter-spacing: .21em; }
+  .sk-campaign-hero .campaign-description, html[data-theme=ivory] .sk-campaign-hero .campaign-description { font-size: 16px; line-height: 1.65; margin-top: 22px; }
+  .campaign-actions { flex-direction: column; align-items: stretch; gap: 12px; }
+  .campaign-button { min-height: 52px; padding: 15px 18px; font-size: 11px; }
+  .campaign-copy { padding-bottom: 30px; }
+  .campaign-destinations { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 0; padding: 24px 0; }
+  .campaign-destinations a:nth-child(4) { border-left: 0; }
+  .campaign-destinations strong { font-size: 11px; }
+  .campaign-destinations a > span { font-size: 11px; }
+}
+/* Preserve white button text against the shared light-theme link palette. */
+html[data-theme=ivory] .sk-campaign-hero .campaign-button-primary { color: #fff8ec; }

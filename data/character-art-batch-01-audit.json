@@ -1,0 +1,178 @@
+{
+  "sourceCount": 6,
+  "sourceBytes": 17233704,
+  "outputCount": 24,
+  "outputBytes": 1209032,
+  "largeBudgetBytes": 120000,
+  "smallBudgetBytes": 45000,
+  "files": [
+    {
+      "file": "leland-gaunt-light-large.avif",
+      "bytes": 54044,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "leland-gaunt-light-large.webp",
+      "bytes": 64824,
+      "width": 768,
+      "height": 1024,
+      "quality": 78
+    },
+    {
+      "file": "leland-gaunt-light-small.avif",
+      "bytes": 15535,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "leland-gaunt-light-small.webp",
+      "bytes": 19438,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "leland-gaunt-dark-large.avif",
+      "bytes": 47108,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "leland-gaunt-dark-large.webp",
+      "bytes": 56080,
+      "width": 768,
+      "height": 1024,
+      "quality": 78
+    },
+    {
+      "file": "leland-gaunt-dark-small.avif",
+      "bytes": 13083,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "leland-gaunt-dark-small.webp",
+      "bytes": 15284,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "wendigo-light-large.avif",
+      "bytes": 107617,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "wendigo-light-large.webp",
+      "bytes": 115116,
+      "width": 768,
+      "height": 1024,
+      "quality": 63
+    },
+    {
+      "file": "wendigo-light-small.avif",
+      "bytes": 25661,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "wendigo-light-small.webp",
+      "bytes": 37622,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "wendigo-dark-large.avif",
+      "bytes": 92990,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "wendigo-dark-large.webp",
+      "bytes": 106114,
+      "width": 768,
+      "height": 1024,
+      "quality": 75
+    },
+    {
+      "file": "wendigo-dark-small.avif",
+      "bytes": 20266,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "wendigo-dark-small.webp",
+      "bytes": 25818,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "mother-of-the-null-light-large.avif",
+      "bytes": 78750,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "mother-of-the-null-light-large.webp",
+      "bytes": 87644,
+      "width": 768,
+      "height": 1024,
+      "quality": 78
+    },
+    {
+      "file": "mother-of-the-null-light-small.avif",
+      "bytes": 19510,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "mother-of-the-null-light-small.webp",
+      "bytes": 21948,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "mother-of-the-null-dark-large.avif",
+      "bytes": 71143,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "mother-of-the-null-dark-large.webp",
+      "bytes": 79142,
+      "width": 768,
+      "height": 1024,
+      "quality": 78
+    },
+    {
+      "file": "mother-of-the-null-dark-small.avif",
+      "bytes": 16455,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "mother-of-the-null-dark-small.webp",
+      "bytes": 17840,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    }
+  ]
+}

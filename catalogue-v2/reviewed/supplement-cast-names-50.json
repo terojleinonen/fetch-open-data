@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:jim-trusdale",
+        "kind": "character",
+        "label": "Jim Trusdale",
+        "slug": "jim-trusdale"
+      },
+      {
+        "id": "character:sheriff-barclay",
+        "kind": "character",
+        "label": "Sheriff Barclay",
+        "slug": "sheriff-barclay"
+      },
+      {
+        "id": "character:rebecca-cline",
+        "kind": "character",
+        "label": "Rebecca Cline",
+        "slug": "rebecca-cline"
+      },
+      {
+        "id": "character:prosecutor-mizell",
+        "kind": "character",
+        "label": "Prosecutor Mizell",
+        "slug": "prosecutor-mizell"
+      },
+      {
+        "id": "character:judge-mizell",
+        "kind": "character",
+        "label": "Judge Mizell",
+        "slug": "judge-mizell"
+      },
+      {
+        "id": "character:dale-gerard",
+        "kind": "character",
+        "label": "Dale Gerard",
+        "slug": "dale-gerard"
+      },
+      {
+        "id": "character:alfie-zimmer",
+        "kind": "character",
+        "label": "Alfie Zimmer",
+        "slug": "alfie-zimmer"
+      },
+      {
+        "id": "character:maura-all-you-love",
+        "kind": "character",
+        "label": "Maura (All That You Love Will Be Carried Away)",
+        "slug": "maura-all-you-love"
+      },
+      {
+        "id": "character:carlene-all-you-love",
+        "kind": "character",
+        "label": "Carlene (All That You Love Will Be Carried Away)",
+        "slug": "carlene-all-you-love"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:jim-trusdale",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sheriff-barclay",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rebecca-cline",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:prosecutor-mizell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:judge-mizell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dale-gerard",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:alfie-zimmer",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:maura-all-you-love",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:carlene-all-you-love",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast50:a-death:jim-trusdale",
+        "subject_id": "character:jim-trusdale",
+        "predicate": "appearance",
+        "object_id": "work:short-story:a-death",
+        "context_work_id": "work:short-story:a-death",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast50:a-death:sheriff-barclay",
+        "subject_id": "character:sheriff-barclay",
+        "predicate": "appearance",
+        "object_id": "work:short-story:a-death",
+        "context_work_id": "work:short-story:a-death",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast50:a-death:rebecca-cline",
+        "subject_id": "character:rebecca-cline",
+        "predicate": "appearance",
+        "object_id": "work:short-story:a-death",
+        "context_work_id": "work:short-story:a-death",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast50:a-death:prosecutor-mizell",
+        "subject_id": "character:prosecutor-mizell",
+        "predicate": "appearance",
+        "object_id": "work:short-story:a-death",
+        "context_work_id": "work:short-story:a-death",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast50:a-death:judge-mizell",
+        "subject_id": "character:judge-mizell",
+        "predicate": "appearance",
+        "object_id": "work:short-story:a-death",
+        "context_work_id": "work:short-story:a-death",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast50:a-death:dale-gerard",
+        "subject_id": "character:dale-gerard",
+        "predicate": "appearance",
+        "object_id": "work:short-story:a-death",
+        "context_work_id": "work:short-story:a-death",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast50:all-that-you-love-will-be-carried-away:alfie-zimmer",
+        "subject_id": "character:alfie-zimmer",
+        "predicate": "appearance",
+        "object_id": "work:short-story:all-that-you-love-will-be-carried-away",
+        "context_work_id": "work:short-story:all-that-you-love-will-be-carried-away",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast50:all-that-you-love-will-be-carried-away:maura-all-you-love",
+        "subject_id": "character:maura-all-you-love",
+        "predicate": "appearance",
+        "object_id": "work:short-story:all-that-you-love-will-be-carried-away",
+        "context_work_id": "work:short-story:all-that-you-love-will-be-carried-away",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast50:all-that-you-love-will-be-carried-away:carlene-all-you-love",
+        "subject_id": "character:carlene-all-you-love",
+        "predicate": "appearance",
+        "object_id": "work:short-story:all-that-you-love-will-be-carried-away",
+        "context_work_id": "work:short-story:all-that-you-love-will-be-carried-away",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast50:a-death:jim-trusdale",
+        "source_id": "source:cast50:a-death",
+        "locator": "Opening: Jim Trusdale",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast50:a-death:sheriff-barclay",
+        "source_id": "source:cast50:a-death",
+        "locator": "Opening: Sheriff Barclay",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast50:a-death:rebecca-cline",
+        "source_id": "source:cast50:a-death",
+        "locator": "Trial testimony: Rebecca Cline",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast50:a-death:prosecutor-mizell",
+        "source_id": "source:cast50:a-death",
+        "locator": "Trial: Prosecutor Mizell",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast50:a-death:judge-mizell",
+        "source_id": "source:cast50:a-death",
+        "locator": "Trial: Judge Mizell",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast50:a-death:dale-gerard",
+        "source_id": "source:cast50:a-death",
+        "locator": "Trial testimony: Dale Gerard",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast50:all-that-you-love-will-be-carried-away:alfie-zimmer",
+        "source_id": "source:cast50:all-that-you-love",
+        "locator": "Opening: Alfie Zimmer",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast50:all-that-you-love-will-be-carried-away:maura-all-you-love",
+        "source_id": "source:cast50:all-that-you-love",
+        "locator": "Alfie’s thoughts about his family: Maura",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast50:all-that-you-love-will-be-carried-away:carlene-all-you-love",
+        "source_id": "source:cast50:all-that-you-love",
+        "locator": "Alfie’s thoughts and phone message: Carlene",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast50:a-death:jim-trusdale",
+        "character_id": "character:jim-trusdale",
+        "work_id": "work:short-story:a-death",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast50:a-death:sheriff-barclay",
+        "character_id": "character:sheriff-barclay",
+        "work_id": "work:short-story:a-death",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast50:a-death:rebecca-cline",
+        "character_id": "character:rebecca-cline",
+        "work_id": "work:short-story:a-death",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast50:a-death:prosecutor-mizell",
+        "character_id": "character:prosecutor-mizell",
+        "work_id": "work:short-story:a-death",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast50:a-death:judge-mizell",
+        "character_id": "character:judge-mizell",
+        "work_id": "work:short-story:a-death",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast50:a-death:dale-gerard",
+        "character_id": "character:dale-gerard",
+        "work_id": "work:short-story:a-death",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast50:all-that-you-love-will-be-carried-away:alfie-zimmer",
+        "character_id": "character:alfie-zimmer",
+        "work_id": "work:short-story:all-that-you-love-will-be-carried-away",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast50:all-that-you-love-will-be-carried-away:maura-all-you-love",
+        "character_id": "character:maura-all-you-love",
+        "work_id": "work:short-story:all-that-you-love-will-be-carried-away",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast50:all-that-you-love-will-be-carried-away:carlene-all-you-love",
+        "character_id": "character:carlene-all-you-love",
+        "work_id": "work:short-story:all-that-you-love-will-be-carried-away",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast50:a-death",
+        "url": "https://www.newyorker.com/magazine/2015/03/09/a-death-stephen-king",
+        "title": "Stephen King — A Death, The New Yorker",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast50:all-that-you-love",
+        "url": "https://www.newyorker.com/magazine/2001/01/29/all-that-you-love-will-be-carried-away",
+        "title": "Stephen King — All That You Love Will Be Carried Away, The New Yorker",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

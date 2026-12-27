@@ -1,0 +1,829 @@
+{
+  "checkedAt": "2026-11-13T02:22:54.192Z",
+  "base": "http://127.0.0.1:3000",
+  "total": 164,
+  "passed": 164,
+  "failed": 0,
+  "results": [
+    {
+      "file": "public/art/backgrounds/reading-dark-v1.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/backgrounds/reading-dark-v1.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/backgrounds/reading-light-v1.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/backgrounds/reading-light-v1.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-book-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-book-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-book-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-book-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-book-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-book-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-book-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-book-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-character-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-character-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-character-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-character-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-character-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-character-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-character-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-character-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-collection-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-collection-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-collection-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-collection-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-collection-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-collection-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-collection-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-collection-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-film-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-film-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-film-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-film-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-film-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-film-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-film-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-film-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-manuscript-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-manuscript-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-manuscript-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-manuscript-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-manuscript-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-manuscript-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-manuscript-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-manuscript-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-place-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-place-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-place-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-place-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-place-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-place-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-place-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-place-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-route-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-route-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-route-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-route-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-route-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-route-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-route-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-route-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-television-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-television-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-television-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-television-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-television-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-television-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-television-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-television-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-world-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-world-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-world-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-world-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-world-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-world-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-world-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/detail-v1-world-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/home-campaign-v2-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/home-campaign-v2-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/home-campaign-v2-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/home-campaign-v2-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/home-campaign-v2-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/home-campaign-v2-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/home-campaign-v2-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/home-campaign-v2-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-adaptations-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-adaptations-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-adaptations-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-adaptations-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-adaptations-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-adaptations-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-adaptations-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-adaptations-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-antagonists-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-antagonists-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-antagonists-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-antagonists-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-antagonists-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-antagonists-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-antagonists-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-antagonists-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-characters-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-characters-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-characters-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-characters-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-characters-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-characters-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-characters-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-characters-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-desk-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-desk-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-desk-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-desk-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-desk-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-desk-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-desk-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-desk-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-multiverse-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-multiverse-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-multiverse-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-multiverse-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-multiverse-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-multiverse-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-multiverse-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-multiverse-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-places-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-places-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-places-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-places-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-places-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-places-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-places-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-places-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-sources-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-sources-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-sources-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-sources-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-sources-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-sources-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-sources-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-sources-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-timeline-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-timeline-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-timeline-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-timeline-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-timeline-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-timeline-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-timeline-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-timeline-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-trails-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-trails-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-trails-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-trails-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-trails-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-trails-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-trails-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-trails-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-works-dark-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-works-dark-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-works-dark-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-works-dark-mobile.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-works-light-desktop.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-works-light-desktop.webp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-works-light-mobile.avif",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "file": "public/art/heroes/section-v2-works-light-mobile.webp",
+      "status": 200,
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,3936 @@
+{
+  "checkedAt": "2026-11-13T20:52:59.292Z",
+  "baseline": "archives/data-cleanup-baseline-v1",
+  "baselineFiles": 36,
+  "summary": {
+    "mode": "apply",
+    "works": 291,
+    "characters": 138,
+    "places": 25,
+    "adaptations": 96,
+    "appearances": 166,
+    "sources": 876,
+    "pendingReviews": 632,
+    "changedFiles": [
+      "adaptations.json",
+      "antagonist-status.json",
+      "awards.json",
+      "book-editorial.json",
+      "catalogue-coverage.json",
+      "character-appearances.json",
+      "character-claims.json",
+      "character-community-research.json",
+      "character-roles.json",
+      "character-visual-research.json",
+      "characters.json",
+      "collection-membership.json",
+      "descriptions.json",
+      "editions.json",
+      "institute-cast.json",
+      "it-cast.json",
+      "research-index.json",
+      "stand-cast.json",
+      "works.json",
+      "places.json",
+      "descriptive-dossiers.json",
+      "sources.json",
+      "review-queue.json"
+    ],
+    "semanticChanges": 617
+  },
+  "files": [
+    {
+      "file": "adaptations.json",
+      "beforeSha256": "3338b9f0c566415d3cc7c40f203d027fa9c2728d37c18b1d2b13077308de726d",
+      "afterSha256": "b76e7552471d8111018cdc6500a904f78d23c2c795693ab90e7ae3fc01210858"
+    },
+    {
+      "file": "antagonist-status.json",
+      "beforeSha256": "825492e597af58c84e765470ab206eea5f7f6054487137fcac0619056ab3b245",
+      "afterSha256": "9ad3aeded5c4303cdbd0f5cfc157bf6054a958e2b7ed8a104beeeea2428f2385"
+    },
+    {
+      "file": "awards.json",
+      "beforeSha256": "a65761d6e0973bb9be8c8fa7a0d4e6f9277e47f78371bd37e38dc25223e7b073",
+      "afterSha256": "891909eabe5e7c675847eda7a970457ec3fc4444b3ad972ccfcfff289fcc0bfa"
+    },
+    {
+      "file": "book-editorial.json",
+      "beforeSha256": "fce2adb0ec09e37988faf35a82f0dc0345a601ac14c391e82767ccd20b12e99f",
+      "afterSha256": "29eb1019db9074f75ff053f974f2b669bbd4f95604f1d392a5a52541e0f28988"
+    },
+    {
+      "file": "catalogue-coverage.json",
+      "beforeSha256": "42bdfcfd68a3724726bbbf1062814463ca3dd4d4f5c1acfec6fc8786f53875b9",
+      "afterSha256": "8c0a30f97e4deb3a697bdaac05de6c4aab0a7a942278e157b000da0d64d3f1d5"
+    },
+    {
+      "file": "character-appearances.json",
+      "beforeSha256": "451f7f6a729e2fc23455ef7a4f0da23348ac9632d4e6c949f27d91aac5900981",
+      "afterSha256": "be45a5283d432de87fefa1b3e0d417ee56dc25cb5b5fb41a9bfd9e072b61d6e9"
+    },
+    {
+      "file": "character-claims.json",
+      "beforeSha256": "d0762ba7cb150f55e2b4fe95d5cd57e66a935e0e9badbad450fd0196512c8270",
+      "afterSha256": "7a374b64f4ee57d6a472f0bcb5f90013942bb4ec4589075f51d832702d9cf04d"
+    },
+    {
+      "file": "character-community-research.json",
+      "beforeSha256": "dc1036d544eb96f045f15a780b25051b3dc5676dfbdf36578c47be54d62d0db7",
+      "afterSha256": "1ff0b04c5e041d17e8ca440e63212871774065638560ac1ffa94aee2176a676b"
+    },
+    {
+      "file": "character-roles.json",
+      "beforeSha256": "6ae053a4ed786c052d5967745ef5212ccff0ea2a8efa2fd4f6a0ff35cc5e8912",
+      "afterSha256": "4d29d56b82f4fd55cbce1fcf65cb7342fae07da2cc998bfa3a7f73f8f0044c27"
+    },
+    {
+      "file": "character-visual-research.json",
+      "beforeSha256": "4c0bb7dab7f0c9fec417668f2089400faef1757e84593b289f8496dd7a1f6d21",
+      "afterSha256": "5beb91f089e706fd83b3545d8c8dcd6d87655976a83853301ceda2c0a200dc82"
+    },
+    {
+      "file": "characters.json",
+      "beforeSha256": "8b395728d58d7c470d27233388f8a0c1d990677729aa87bf6e24056d90895ed2",
+      "afterSha256": "fcf50e6f8cd831bdc2d49623d4e19229113a276397dba8ea3cd47d32a7c5e487"
+    },
+    {
+      "file": "collection-membership.json",
+      "beforeSha256": "84290acd3a4acad04f045da455b9ff62c7f322dd9d765cef8f57506a3870b7d4",
+      "afterSha256": "b95efc7eeeb9725fb0a7f88bdbd90457937e18c7acca5852e73deb790a2a4407"
+    },
+    {
+      "file": "descriptions.json",
+      "beforeSha256": "fbf364a7b6687414d8aa4b2e3687c96c80dcd38a3cdb4aa44c50e66ab8036160",
+      "afterSha256": "d5d67fee864dc9d6061b42bc83c8dbce83d60275276d63ac1b24a91257ff7893"
+    },
+    {
+      "file": "editions.json",
+      "beforeSha256": "16ecb0cf776eef3fbe7acf81a1f43542f8257a3005c6ad051abaf15454ec07a8",
+      "afterSha256": "11a2d4b05fd8dcd1fcafa72464fc7456064331f7f55299ea20e3d086e9b5a918"
+    },
+    {
+      "file": "institute-cast.json",
+      "beforeSha256": "b9e39bdbacb21c107eb94700a137885e1eabafed1e0e23d51eb6b75178bd4bcb",
+      "afterSha256": "a94c036dfc2b28636bfdfb86731960bcf7c0119078d6e9a008ea1c9cfe13b06b"
+    },
+    {
+      "file": "it-cast.json",
+      "beforeSha256": "81b858c6baf5a8e7466e7a02a6e72f34939cf2f28156808370c89229321dc4e5",
+      "afterSha256": "8be1034683798d45ef700670538ae665783a64694d1a4aece6752a3cd3ded9fd"
+    },
+    {
+      "file": "research-index.json",
+      "beforeSha256": "4c33f5144c13e2a18cf3f2498122b9e5256364cac9219768c5554c4b5c0d51b8",
+      "afterSha256": "f68a27daa0a3fe8f0678aee68a23c339b641f288733e1cf00c283dbb2762b73f"
+    },
+    {
+      "file": "stand-cast.json",
+      "beforeSha256": "558db2f4d15555aceb6f7295ebc613578fd1e1c9f4b7fc6cc5d902942b0eb3c8",
+      "afterSha256": "047719c559c3187a53d4754723166769d85164bb015e01d458a201cfc4d353b9"
+    },
+    {
+      "file": "works.json",
+      "beforeSha256": "ba3058a240205804f766833d478d9d56517ef4a5317a07b1b75ed25250fcf393",
+      "afterSha256": "61e81ba5938eaff1d3aea9a7b678e24013e6292dded473277c0152dda930c469"
+    },
+    {
+      "file": "places.json",
+      "beforeSha256": null,
+      "afterSha256": "7a7d9df9d8eafd4327a5bedb8adfb0701276cb1a6a2b691a2292192451787ec3"
+    },
+    {
+      "file": "descriptive-dossiers.json",
+      "beforeSha256": null,
+      "afterSha256": "b01168be64dd5212024dad5bfc268496f969abcab57654f644da91e5a9d6e2a5"
+    },
+    {
+      "file": "sources.json",
+      "beforeSha256": "de943c0ce189fc0bac6e45683258e5607e8960616f9d811c3e698d45baea4212",
+      "afterSha256": "b842238e0431c7cada86a7e63070fcfbaf067fd033276d10809e1529b6689799"
+    },
+    {
+      "file": "review-queue.json",
+      "beforeSha256": null,
+      "afterSha256": "9ff5f849d8c4de48e624510fee8dfe9667e1d3852163f3bc8f937d2ad29ea4db"
+    }
+  ],
+  "changes": [
+    {
+      "kind": "retire-duplicate",
+      "id": "entity:3270e1eaa91592e2c35a6786",
+      "before": "entity:3270e1eaa91592e2c35a6786",
+      "after": "entity:4fa5338eac3c8eb485c84041"
+    },
+    {
+      "kind": "retire-duplicate",
+      "id": "entity:0482b43732a50c83066cc998",
+      "before": "entity:0482b43732a50c83066cc998",
+      "after": "entity:b5dfafd4d928f9790ea6ea26"
+    },
+    {
+      "kind": "retire-duplicate",
+      "id": "entity:2f178a63b2c324e4dbfd1d8d",
+      "before": "entity:2f178a63b2c324e4dbfd1d8d",
+      "after": "entity:774e19cbe3adb80b77b91b24"
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:0dc3c8a33057b449ff263e24",
+      "before": 2016,
+      "after": 2008
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:ffff721fa6b021bcb4d0c4ca",
+      "before": 1940,
+      "after": 1985
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:c5dea91578f769407fcd7de5",
+      "before": 2014,
+      "after": 2010
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:ad81bb1c0f46b58d36c7083d",
+      "before": 2025,
+      "after": 1994
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:7e90a3c9fc559bebd619fdb8",
+      "before": 1989,
+      "after": 2010
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:179118e2173b270fc229ae74",
+      "before": 1965,
+      "after": 1997
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:d9bc8cb3015873a018e8c8d6",
+      "before": 1998,
+      "after": 1999
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:59c63d62a990f63bbec98c01",
+      "before": 2018,
+      "after": 1999
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:0e1373b48c9363be8dcd5544",
+      "before": 2022,
+      "after": 2020
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:a993fab32bde775560b45346",
+      "before": 2016,
+      "after": 2008
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:d0bec9aaa8c85d8e7cb04b0a",
+      "before": 1985,
+      "after": 1977
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:54809a167ec671e69b7756d6",
+      "before": 2025,
+      "after": 2020
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:a40484f1999d0407132a5a0d",
+      "before": 1985,
+      "after": 1981
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:b81b787f2f4d9c07a974efa4",
+      "before": 1991,
+      "after": 1990
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:2ee68d4ab51536901418dfc7",
+      "before": 1984,
+      "after": 1982
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:002e51e4bff4b913b7f1b52d",
+      "before": 1959,
+      "after": 1984
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:97c61981859be8c5885acbdc",
+      "before": 1991,
+      "after": 1990
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:32bf79d6039471ce2d41651e",
+      "before": 2025,
+      "after": 2020
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:17f726621b52c5d5e926e0ab",
+      "before": 1925,
+      "after": 1980
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:2bbff1bc50d7caf7d7582d70",
+      "before": 2026,
+      "after": 1961
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:9e67b40485c0274ba37d0ce1",
+      "before": 1896,
+      "after": 1985
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:df14c64beecb6f0c70849652",
+      "before": 1991,
+      "after": 1990
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:504f93129018fac91a6e49ff",
+      "before": 2026,
+      "after": 1963
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:caa64bfc9deec277786406d3",
+      "before": 2010,
+      "after": 2009
+    },
+    {
+      "kind": "publication-year",
+      "id": "entity:2cfaeed163a97b85389a2034",
+      "before": 2017,
+      "after": 1999
+    },
+    {
+      "kind": "work-reference",
+      "id": "editions.json[15].workId",
+      "before": "entity:0482b43732a50c83066cc998",
+      "after": "entity:b5dfafd4d928f9790ea6ea26"
+    },
+    {
+      "kind": "work-reference",
+      "id": "editions.json[21].workId",
+      "before": "entity:2f178a63b2c324e4dbfd1d8d",
+      "after": "entity:774e19cbe3adb80b77b91b24"
+    },
+    {
+      "kind": "work-reference",
+      "id": "editions.json[74].workId",
+      "before": "entity:3270e1eaa91592e2c35a6786",
+      "after": "entity:4fa5338eac3c8eb485c84041"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:474dad31704eff3b96a725b5",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:6f3850e9fed4585aafaa03e2",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:d4bb1b97b1b423f9059db3c7",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:3f9b45aba8474241b52eeaac",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:61e8a81f0a587543f0c430d1",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:b5b7ef0c8bcddd504f02e1c9",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:0dc3c8a33057b449ff263e24",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:5073c99db126ec81ff95c7ba",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:cc240f920a745be8d628da2d",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:a609c999d5fb6923d380aa58",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:11e73e679052edc02c320de0",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:92685f661c8a2b6e546f9498",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:f73b9b293c90a10da0af43ac",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:54e95028e2069e7cf14ba40f",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:eac7b5ca7c3d38aa1f4e572b",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:4a8909a2f5bc33142a26ba12",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:037b3046db8987d6ea566ea2",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:ffff721fa6b021bcb4d0c4ca",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:2a7c70c28204b238e767ec94",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:c5dea91578f769407fcd7de5",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:67156c0d2cf886b083038fbb",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:ec8ae25cb37297ebaa18a98b",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:dfc74cf2cce61063f95cd262",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:bb985166e62749c9183d907b",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:ad81bb1c0f46b58d36c7083d",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:1865c7e2a0ed928bfd9f2a46",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:57d47dc688c0723316455a95",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:ab7543bdbb910919296bdfbd",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:9e8665564c1721f3b659138a",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:ff4a17faeb9e2ea7202ee802",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:f0f6cd515c7afd43e39f419c",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:c1c06ecf22df3a095475f122",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:3f4dd0cf4bb2cd54b68b7de5",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:6734f2aa1ec9d51c1cf693c7",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:86dd279d8127d84d0e527042",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:438d9ffa671745f5f0682251",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:99120bab8e650a0cf9387320",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:26aba612488889cc99914659",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:4fa5338eac3c8eb485c84041",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:0b8cf368f990c7fa38fd44de",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:996f7ea1497bb6c495a15456",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:b297d5e9244db0d37667dcd4",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:3748c07e9fd6e70d855e7047",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:f28f012f4444cbfd9b31bbce",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:67f6cbfc9d32f0b89532297f",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:20df28acf77490df0735f8bc",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:3e6fdce4a0d66357a04096d8",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:887baf82654aa88b42c732d0",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:14a52b9bfb178a8f2532b472",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:b5dfafd4d928f9790ea6ea26",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:04924cd6b0868f3247e33dd2",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:b3d717e3f12dd08d0d40f9e9",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:7e90a3c9fc559bebd619fdb8",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:2aab2e47cf8f43bac037bb51",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:fd575488b8a3cab3a867de08",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:e3b205ee3532ce797b6d1e16",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:48cb7f794dfa3c715d20c218",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:82665f19c44e3a426305b0a7",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:179118e2173b270fc229ae74",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:e9ac75ead8ed1fbd3b578d30",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:9e5ae369c9937e43a626ede4",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:833a52d6cd5750643c4c628f",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:c0166d395013e77e59e5eae5",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:8edd1f14052edc0dca92d4a4",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:774e19cbe3adb80b77b91b24",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:390cd4c131c36a94bc25dc6d",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:9c394fef2fd6b096f4be7916",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:d9bc8cb3015873a018e8c8d6",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:7039f47fb8ffb87347f0ddc8",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:18e4e69ce64a85b2f16b5138",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:3abc3a7591015226f25b07e7",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:3e88d582d74c5a23c8e4b826",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:695fd9a5e2aa1b793038f7cc",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:c64c0475170afa86beeb68b0",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:e701e89c63a6219bc778cfcb",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:75e359c143c19a9c53944536",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:7dcf01e017af98d99aa707f0",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:9e8d1440bd902746ac92ca83",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:1e384e13b5bc270b642a7807",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:9a85c510f494192e1f75bf0e",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:3f443e31a7b0e709c9a1b49e",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:8f9180b5d314e6c8ea96ec15",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:d4ad48e35f3cd14d4b64f643",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:68c12d9331c8be579cecd169",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:c474f5751aa9cd6a55dd6972",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:db4d5e0619fdaa6f93c6154e",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:d966fcd3523247e798dfff44",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:365975faa838614fd66cc8c4",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:0a73e17b615dd73de4503d9c",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:add9512805db42b383996427",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:c0b9a12ebe0446a0468032d5",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:c1c275469f583e884e4d3750",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:028e65b50a919d5bb557c6c3",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:96233227dee9da01e2b8a534",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:59c63d62a990f63bbec98c01",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:33a1313811ebeca86d138a8a",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:feadd355e68012b2ddd56d0a",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:6f96475d3de03c8237cda6ce",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:069f0d205b4de55d095a16d4",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:560f10d209d9dcf96280161b",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:eeca473c4868f6207fdd1c97",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:d690a459b27aa8c76f1a3430",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:f64319a15f5658dabc769283",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:152102d76247f3b24620b4a7",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:017b8c5705f24b082a8596c9",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:0e1373b48c9363be8dcd5544",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:a4dc69348f5e0a93561e038e",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:561e4e7f5ece5141c825b29b",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:7fd562de3120bac66113d7be",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:8d82ca57c2d53c3643c90a10",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:a993fab32bde775560b45346",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:ca3c2a40dcb7956f8702e494",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:e1c2ce939e4152d76ee7a5fa",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:7b89f478cd7198308799da2a",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:53c8ecc0bba38d4c3600f75a",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:32869593580fb080f921fa42",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:a2a064a69ed371c4e5ea0894",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:71d725cbcc196e4e1670a493",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:7c2c9d274ce07a2498529b8c",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:0dffd3a90a4bdbffa5633a46",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:c774d4d387761a34f7211006",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:55917a35f5d945c239ab1518",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:b5d8a1192f367926b28d764f",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:d0bec9aaa8c85d8e7cb04b0a",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:2915598af126f40c9bd056b5",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:54809a167ec671e69b7756d6",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:794b1a9efda25dac3e6692b0",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:d188df69a0d33363b0c6539c",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:e4efaa6b0213ff4c7ef7b44f",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:0dfab0d0f1dcc43fb957fd39",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:a40484f1999d0407132a5a0d",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:d9280b62e6b58291b3f217f5",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:170caec878230d2240dfd3ac",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:1672dac0f86aecdf77e5199c",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:b81b787f2f4d9c07a974efa4",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:7d7f7c0429a4b18c5d8d4c9b",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:1f39defe98f3b770ace51319",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:1ce32af8d9ab5fb939e2bfc7",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:ab0e56da6558942e67f675a6",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:cfdcf1914c0ca733fdc8f5c6",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:852dece0466d79bdbcce306f",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:172e414713384d83367aa0a5",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:3c0ab0bb42750fc44b05277f",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:ebbd08d2a6af70c3b75bdb28",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:3b47c9f20b7bfbc1d7a3fd6e",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:04a343fe27bfad3242e2a8d2",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:e10885181442706fb3bb6ff7",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:6d077eb40be3891055d56c3e",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:5f6afce795b5c957eea37ae0",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:19b72f17b2a98b9593df4603",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:0b0021052ca861acb8733155",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:2894549d195b5a820c525504",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:f149cd434fe7a108f84f172f",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:3b8f0378452bd025b8d27883",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:a14cbcc9eaa7dfbdb3d9754a",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:3c4c8c7b06c3233235c3ed2e",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:e627daa9a961c69eb401fcd5",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:021312637558d7b7da5ed5fc",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:0194ce7d888c6109a8573fb7",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:942359e166c92475cb9d1b36",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:20a11e58f6795fb5ce7f95f7",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:2ee68d4ab51536901418dfc7",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:4b100e4946dcff1546982d5a",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:6a6b5d17cacf696e7567c53c",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:c009907db1098ec106d2a41a",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:c091b4806ae2d32174dac739",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:6e02d1fa61455aaeefe3bc39",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:8a3500e7dbe857ab384d29de",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:bc5d8aba9880322715c840c8",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:e7f36b93215b6bb5b32b0bbb",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:2b153b7e6e224a9c36299ad5",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:40f7e88663c2f960e7e00cbd",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:6f99b507ca7ef0f6e1b5b2d8",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:5967a6baaac6098775c92a44",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:62f3a76e0b2c3a35377a1892",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:f08c9fa9c5a549df26e404aa",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:305df4a70bae219f6b575ebd",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:b2bc56aaad650ed69e5883f0",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:837bfc0402066bb52669be42",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:9a49d700b2988ddf391398ab",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:080b7bf1db3890283f98e29d",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:002e51e4bff4b913b7f1b52d",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:b86c507c814cbaffa6c2b537",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:24e63a6ef126861a78bf3092",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:24f49d8d1018087722a98ef7",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:a34163a2432c0051422d86a4",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:c2dab3225355085c58ab9ca5",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:4c74394117cc0afba988cd36",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:f102c68c58c16ff01197f8bd",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:a450f6ed4275837bfeab583e",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:1c246596c022e6dbabd905c2",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:e7e40a2a9391b5ab90fe1709",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:fa50c4c59f229ec5473cc3ec",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:d87e4cf89fc9ab995b2199d0",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:30bf0e26b1dd8f082e77acb3",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:5157751745d753cb5993cbc8",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:eab28fea9ffd74d0c2b3e50b",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:3ef87309ee844f37eb6f50f3",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:5be74b82e77c30c9628aa737",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:38e624f8b21d10accebd373b",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:536a1117247a3a41291deba1",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:97c61981859be8c5885acbdc",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:32bf79d6039471ce2d41651e",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:2d6d866b0a0805e05e3db590",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:0e849ce60fe48c8b6ade1137",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:9161ba0b6c7b4c3fc685bcc1",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:7d8851ccf616eb90d9f3ce03",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:1b8df4acafbbb37212e3249a",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:f85d8cefa8276b7d47c5372d",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:cbb3851cfa5f1294bfbee853",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:17f726621b52c5d5e926e0ab",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:2f819e0ba3bbfa60010fecc4",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:1c5a7a4fb4ab5e8405c0bbd1",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:92a75528ac6a88c5e0b17459",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:a93c54a97f01dbe4123758b1",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:22d3005c297b5577acc4a9bc",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:e2370ae834fcaf3523e8b591",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:c32d3fb77f01d159fd130ab5",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:4fdef4abc20c06bff279d867",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:e2d03409edaf1222cb4eebfc",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:ce635401495193068d26389d",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:0ce3d03e29f74840fdbd357d",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:4c91c9954f2d6c0fb69811bd",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:2bbff1bc50d7caf7d7582d70",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:bb67db7ae72aa42496efd59e",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:9e67b40485c0274ba37d0ce1",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:d2e55967f7506d37aa33b883",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:492354e750edaf618ba53c88",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:d197278039271d48c4077adf",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:eddc015723e7fefd6a5698f4",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:89dc1d6596325759f214cd34",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:0be0fd2ff1076480ffb94cfc",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:f9367c1364f286e6777182b7",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:1448a6a86b9fe36654b5f12f",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:43333d41545188a3e7642160",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:e5545015bc81065c5a27a217",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:6b9395dc6e91af6c5f24f1f8",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:1100a512833a0a8b4c72a25f",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:63332c185d1d6d31a15e26a8",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:3f83e8a7c1f951b8762c1e74",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:d371a98f8d78df05fae2a381",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:df14c64beecb6f0c70849652",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:def7a0388ec5d3db7278bab0",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:c085abd4a3b578da27ea33a2",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:c546d7c94e2b98a60ca667c2",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:4f2493075ec0afef16d1345e",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:82d5cd95eb6ff440e7c219e3",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:0b6894e0260ebc8da8d96602",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:b43f889feb967ca2df96f5f5",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:504f93129018fac91a6e49ff",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:43df7edf15d545d8c76955b1",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:437a3353b0585dc9ba2a671c",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:ec66f07c2b765bdcc8ff6444",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:481a17847488a6ffb1906abd",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:fe729f4bb84070c8be44e63d",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:e4e80debe4d596f39b49b84a",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:0df3f004b15dca496988e8b9",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:f623d0737a761f9359fcf623",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:506ff2f71806aba07a52a861",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:56c685c917d91ce2f2aa0a4c",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:a68977442eaa6915f553ba04",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:801375366f353dc8ad14229d",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:8c9f4a6a904988ac1785eac8",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:5b082e4b9f102bb65bc5b1be",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:caa64bfc9deec277786406d3",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:d3dae8f0206e04f936fe4711",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:2cfaeed163a97b85389a2034",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:b54ee106bade0c01f5519a1d",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:a65cfe004a986a5f681408a9",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:80375b9f2b705158afb5e91c",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:53ca289bf6459ef518a413e1",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:entity:8a06824f488936b87f30a546",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:5ccda61706f133d45600fa32",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:7f18030d35e671885d911e5a",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:bf21ef8e0dd8d5657fed00dd",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:ea67b029f857b8a9a6fd52de",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:03e243cfa7da268032e80747",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:951e68078e7e3b1e9b1c2702",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:c7d5d66c173c4b644629c319",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:ac96eea32b43b69a3303c3fa",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:640bcf4cc50c565ebcfe2876",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:9c02623251fd253140cc87bc",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:5a26548f66a078fcf9697e22",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:bbec74f00ae214888cadea57",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:c4322615022fb9e35e1f71fb",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:002ae7b28c39143b0cb886b7",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:0a6cbf7c09bee2c69da87689",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:b4ca3e6185cad0930055085d",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:0c0cdcdba6c949d97d46d7ca",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:43402179f608133f02dd053d",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "works.json:editorial:b2518cca5e64e4642c77ae94",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:6c1e363ba648481dd216de50",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:ee44f48a19d98d20c4ff7247",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:e2ddf8655047cea93b4402a7",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:96ddc74d598aa6bc02656dfa",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:13e6b023c4ce6afd6715b33c",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:bdd2f67e6126e30af27b8ee9",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:24391d911db9ef2d040a2b34",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:52814e642d415f8837a816bd",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:e6b35c37fe8ae05efad06ef5",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:361ed2e677fc23825b4e2b40",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:839e8e7742575cb4e927e80d",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:72cbfbc5ac3575662effc10f",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:f355eb4133f8498369c8228d",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:65a21b896bccaac0c4f9162c",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:448e8df95f466b650f992b72",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:da695d87487c557a80d91297",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:511ba82fd29fb16adbfdcb03",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:bb1038e95ea9b153c6ffdbf5",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:0d813b27839bbda6d6c40a9b",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:471f21b4f48901029da4a23b",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:c88f380a17410eb06f2da052",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:9f41e8ea862f3d69d819acc6",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:4ad5d0f9232e6d674cdc2b78",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:b14b7577a61aedeaa1f1c94f",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:e6f3d1c7541a84b3addd1260",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:5c1bfcc8f84e9bd880d1985a",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:927ee981314d51aede6d903f",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:4e33cd55c2b84854a6e1cbf6",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:5957bf75495cbfe93b234abc",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:84920cdc0282e7d076c940ed",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:6293f1291654600735eda0d7",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:74f81b5bacc337900df9529c",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:b15e115952ce1f54fec4c661",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:2fd6ce0e336a3a100a4ed7d8",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:aa67efd4b5ca90255e0d38f2",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:b8949dee59be2fdf5f76789d",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:8efe50ed1392bc927f14ea64",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:38dc25736e903394578f0ec8",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:89ef3eddcf6090cc04406601",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:c111b54362b8f2b974da7795",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:5828c0d8f87b21e05ca932a6",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:5d8e1fbfedf7802db85eea99",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:c7660de20165b7e39873cafe",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:332c6cbe970edaeff5714a1f",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:c1a8f545346022612a147ffd",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:c2207be2b2f85289fccee6f9",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:afe7c11c95217f459e362631",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:194ae882fd86cf9b3087c826",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:fbafc28db1f2fb8a9c975f81",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:0b05cef050c5df4b0940207a",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:1a32bf9ab89253ff76dec603",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:a3e37f64dbf736864aaef721",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:96031f4d781e338769704bf2",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:5205c3c688beacc03adaa937",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:f8d2dd07e65b15226e7f651a",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:641b5e7b9956f67613739a5c",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:0f560982fd969ee1cddd146a",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:bbe3fc65592caf3d0bbbe6cb",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:555a3be7219b38acb77d0c58",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:82e95a42f4c947a865a3a3ac",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:f2006abd417d6b636d2f1b91",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:290ad42f75f5c849e932530e",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:308c88bded6407213e8fcd49",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:2aa243915d26244f552e331d",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:2cd98100d4dedcc075ce9306",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:93193a26095efba738e2bcd7",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:97fed30e492b7442f4fabb5c",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:602af21c1055142e8fbc6d45",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:f1a3a62c57bd42ce4ff85c56",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:305e93580348fbe247b9efe3",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:b10917ac34fa1f282c8d1718",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:0f424d105c64c2f0a30426dc",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:c86036116a23c5a0eb7de62b",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:b29bd2e777fda1b484de9f5e",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:5144f6c1424532426ddeb612",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:e2630b0a3ca9ef33c0ba1b0b",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:e5d1193588cf2ff02703c212",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:0c8cbe8fe5f668b8fbaa075b",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:dc8bea15a92132950ca1974b",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:d8dc18a55140486f6f9a7672",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:1403b6e14c544b942906a8cc",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:91566c3682a7b1a7deb9e241",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:de0917012ecfaf5dc8c93a06",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:80eb5af68775e97becf2020a",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:d6cbd5c0527190c4dc4dcbac",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:6b2749500def82455456fd1e",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:2fd1f2a17a9341436ae091d7",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:dc769ae56da63fcc6cf32997",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:c75196d06cec0b68c295b647",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:b2774a619c7f17a388d5fb53",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:e52f5e7852ef498a21ae47e6",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:6ec881d0ab5179195007ba1e",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:54eef1008d77161620b446c7",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:bc03dab6fe83fd3b5aa9246e",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:4e3afb0407f09b4850d098c8",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:fe2ffb931a3c3f50ba765814",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:d930017c2ba0b83b2bfee2c0",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:2e0cca1b847c5b079e725176",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:31617027fb2e03d1b468ded6",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:7e263afdd2c89a46b213fb2a",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:dce310851087d2a49885e90c",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:9dd6e399c0cc82449333dc47",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:4de95e834cb38e6a11aff720",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:23234e1cc3bb682e135e2fb4",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:16b063fa507c0d2fab561a15",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:18ba420d7fc1e63ce473a966",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:0b7cce41fbb49a88fc3a4467",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:ff21f2bcd0dd44defc4d5bcc",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:37a5ca4a19f6ee7a55c7e4ba",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:c6fc6922611f29aaae186e8d",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:8c37a04cbf6c72d94e13c977",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:f3635fb522646eb2323e9ede",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:6c1c0f3866ff40447a5ef3cf",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:4f2639b1b847df2244bc43d6",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:5f7e40669883c2a5d2f29407",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:d407ce7f62f73d72eb866d3a",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:e4e1b13922e210ab4efd356d",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:162bf57d544a8b876834bcb2",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:00ae8030b8861dea95ff2b00",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:e79034a3545688c69ba88d10",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:bbcf017ffe8169950b309805",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:7a8e034632765b973a8352fa",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:84f55b1cb457104aec29bd58",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:df46dbe1cbaff7f0206b0e06",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:2b7a5c68262aef5dacf9db99",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:566acb0a1abf1e61a6176ae7",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:e9330bb7df466ff28ecab0d0",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:757571a8a2e7bc311c287939",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:fdb38640ad3c61ead814abcf",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:3809d06bf83d20f4367f2fb3",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:46d52b20a42ddb87eeba262a",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:c1e00cadeeff61037baa958e",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:78b8ec4fb72816e51c6f7984",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:fd442ebe7f6cc14daaa61d7e",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:b3fccb98d8998d6d69ca3c37",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:e9376bad54c58f2a655995c8",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:53f82e60a40b695fd1a3704f",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "characters.json:entity:cb2749889caa73b5d1f84d7a",
+      "before": "needs-review",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:c6a8717926654cb34b2516ed",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:46a94337fd98d5d6f68b7e59",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:fd470e74a509cd69e9b82993",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:967d615256cdb3a23fe4301f",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:2864b392a2a5911cc64408e7",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:2891f4e6aedd88616979f288",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:367f89449ed270d8cb1b85aa",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:bb5b486f20fac9e3fd5334ef",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:fa66db90fdb93a9defce46a6",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:329d25fa9b56f3f78208d123",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:f35ea54b5b2097e06e787f6e",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:2114a35618a3f59d18c7380e",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:0f0a58f4b747eaa8cd579fa1",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:169e5caaa9bc935372390d0a",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:fbe35b560aaf46423a2f9e72",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:5fbd510abae7f32c61f74a86",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:37d2482aa8476578b35e0c00",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:a0046927680f3da7f9c56f03",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:1bc499500b0b6862c7432307",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:30cc68ab8a830dd3ec3f6428",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:538e26f774bd6f782223ded5",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:f32852f7ec553afd78b21921",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:4d6cc985adcc08506eb42d5d",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:2dba93037a4d9c4f76c5aff0",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:90978abd3fd67ad02e988869",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:e3ef2259ee3eb49d83650094",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:ba0dd71fa59de62d33ef1a5e",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:a0072ca89c26da28335531f4",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:d0166aeeff00f5ef6af3792f",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:eca4b72aab86e7f93fc321f3",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:7063a99dc83b51c57cbade44",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:9ae10284f8e39acc8c0c8ada",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:2194d12fc4c9d0494aa12ca4",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:0728fa45f896f7294d87406c",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:42bd9fe601af1402179fa310",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:223f303af85fab42c7c4c2b8",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:8fef310657ff93fb0f76bb3e",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:b42290f74152c39c562ebfca",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:666fb39ce0c6ea150541fdf2",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:2c76840eb9ba2478b7b16630",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:48d2e4e8c08ac5830dadb34b",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:c18e9817a7f7bcb7ff714381",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:9a503316f4ae9067525775b7",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:626cd46da564ab06877cd427",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:86444e0048dc1f04985957b5",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:e4e5f2ac3fa98dbc6a838080",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:729d1c606e0abb8bd9bfd229",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:c721c8708f4964a0b68170bc",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:4b7d9873b2eddeff53e8d10f",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:a9f8f7fe927a3592f5603a57",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:3ac1eb588f8ad5dc75049d23",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:d9a0679059542742500f4ba9",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:d90531aadb5655747b74f9cd",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:d0b6c2bdbbc76d32ebd4de70",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:ecd3c6b761596d608bf09fd9",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:e7cac0484450a73adb7d7090",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:cfa16d31bb68978825cd225d",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:1c159fb5840e106f16ef6cea",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:dd861ffba5338aadfb181815",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:a6af6cb180a8488e069032f7",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:e500f38cb9341fa0f8eb6c0a",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:6feac12f7f5c718a509a08f1",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:b9f53dcaa040d2d953f0a785",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:7c0c1c635efd104525941e67",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:fdd91db82c61e5b7bbe3bf20",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:bc2b137c312c25a309252440",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:d1279698df03e018b79388ba",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:30a96e07d8effc8ba47d107a",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:3a644b1e41ffd5b50b9deec9",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:75ab077adcf31ca444c8eb92",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:d7c8189e8bd32bb0726aa25e",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:78ea3e56a3346f0e1094078b",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:54c8d969c79eb6671a7f8457",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:fb2219c1033aec3029953224",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:f4ec3f0c70eb6a7403ce5115",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:ac42b52ea87df89fe5fa953a",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:f944d2ef8feff90826c08ed1",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:4ca685df2316a93d36080c0b",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:0e53fdb37e65e751e5d68a59",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:f0938c0a5381525ae4a1553e",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:61b0dedc26ccad3d5cfb53cf",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:47956a8953957d353e484ab5",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:e7e72762d130625ae6a533e3",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:265e1c1665512d5629d2c031",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:a4600aa6525934818bc1583e",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:9d26f42b725b29d217c11bf4",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:fde0d2a7e3d5f0e934951c18",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:8c8af270f39e1262f7248cfd",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:926ef4a7a7b75100e0687bf9",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:dff8181ae58b2b73149807e6",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:5a9ee1f2b82033416a1462d0",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:99a636bbf4c8bc6b1d49aa25",
+      "before": "approved",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:c842cad85d0e611ee77e615e",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:f686e62182c92db0bc24e391",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:93c27883c7f374906ac7d22f",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "record-workflow",
+      "id": "adaptations.json:entity:47edea271567741a1c52cda2",
+      "before": "ready",
+      "after": "published"
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:6c1e363ba648481dd216de50",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:bdd2f67e6126e30af27b8ee9",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:52814e642d415f8837a816bd",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:839e8e7742575cb4e927e80d",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:65a21b896bccaac0c4f9162c",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:448e8df95f466b650f992b72",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:bb1038e95ea9b153c6ffdbf5",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:471f21b4f48901029da4a23b",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:0d813b27839bbda6d6c40a9b",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:5c1bfcc8f84e9bd880d1985a",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:e6f3d1c7541a84b3addd1260",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:927ee981314d51aede6d903f",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:4e33cd55c2b84854a6e1cbf6",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:84920cdc0282e7d076c940ed",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:6293f1291654600735eda0d7",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:b15e115952ce1f54fec4c661",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:aa67efd4b5ca90255e0d38f2",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:8efe50ed1392bc927f14ea64",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:89ef3eddcf6090cc04406601",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:c7660de20165b7e39873cafe",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:c1a8f545346022612a147ffd",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:afe7c11c95217f459e362631",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:194ae882fd86cf9b3087c826",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:0b05cef050c5df4b0940207a",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:1a32bf9ab89253ff76dec603",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:a3e37f64dbf736864aaef721",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:96031f4d781e338769704bf2",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:0f560982fd969ee1cddd146a",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:641b5e7b9956f67613739a5c",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:555a3be7219b38acb77d0c58",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:2cd98100d4dedcc075ce9306",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:97fed30e492b7442f4fabb5c",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:602af21c1055142e8fbc6d45",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:f1a3a62c57bd42ce4ff85c56",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:b10917ac34fa1f282c8d1718",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:c86036116a23c5a0eb7de62b",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:0f424d105c64c2f0a30426dc",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:5144f6c1424532426ddeb612",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:e2630b0a3ca9ef33c0ba1b0b",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:e5d1193588cf2ff02703c212",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:d8dc18a55140486f6f9a7672",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:1403b6e14c544b942906a8cc",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:de0917012ecfaf5dc8c93a06",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:d6cbd5c0527190c4dc4dcbac",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:2fd1f2a17a9341436ae091d7",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:b2774a619c7f17a388d5fb53",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:6ec881d0ab5179195007ba1e",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:e52f5e7852ef498a21ae47e6",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:bc03dab6fe83fd3b5aa9246e",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:4e3afb0407f09b4850d098c8",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:fe2ffb931a3c3f50ba765814",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:d930017c2ba0b83b2bfee2c0",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:2e0cca1b847c5b079e725176",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:dce310851087d2a49885e90c",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:23234e1cc3bb682e135e2fb4",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:16b063fa507c0d2fab561a15",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:ff21f2bcd0dd44defc4d5bcc",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:37a5ca4a19f6ee7a55c7e4ba",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:8c37a04cbf6c72d94e13c977",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:6c1c0f3866ff40447a5ef3cf",
+      "before": false,
+      "after": null
+    },
+    {
+      "kind": "unresolved-role",
+      "id": "entity:5f7e40669883c2a5d2f29407",
+      "before": false,
+      "after": null
+    }
+  ],
+  "followUpRuns": [
+    {
+      "checkedAt": "2026-11-13T20:54:21.624Z",
+      "baseline": "archives/data-cleanup-baseline-v1",
+      "baselineFiles": 36,
+      "summary": {
+        "mode": "apply",
+        "works": 291,
+        "characters": 138,
+        "places": 25,
+        "adaptations": 96,
+        "appearances": 166,
+        "sources": 876,
+        "pendingReviews": 632,
+        "changedFiles": [
+          "sources.json"
+        ],
+        "semanticChanges": 0
+      },
+      "files": [
+        {
+          "file": "sources.json",
+          "beforeSha256": "e9cfce4017fe112f52458a16de84303aaec2c6f7fe4d59a8fca69f3bd8205f1c",
+          "afterSha256": "a5a43090faf2e6585ae754f8b604a36497e439226558cd2d2d0fdbf5c6a3679e"
+        }
+      ],
+      "changes": []
+    },
+    {
+      "checkedAt": "2026-11-14T01:05:00.136Z",
+      "baseline": "archives/data-cleanup-baseline-v1",
+      "baselineFiles": 36,
+      "summary": {
+        "mode": "apply",
+        "works": 291,
+        "characters": 138,
+        "places": 25,
+        "adaptations": 96,
+        "appearances": 166,
+        "sources": 876,
+        "pendingReviews": 625,
+        "changedFiles": [
+          "character-appearances.json",
+          "character-claims.json",
+          "sources.json",
+          "review-queue.json"
+        ],
+        "semanticChanges": 0
+      },
+      "files": [
+        {
+          "file": "character-appearances.json",
+          "beforeSha256": "73bdeebabe24f588f80047d283b230df26aa92b375b7334bd770f6e224369ba4",
+          "afterSha256": "be45a5283d432de87fefa1b3e0d417ee56dc25cb5b5fb41a9bfd9e072b61d6e9"
+        },
+        {
+          "file": "character-claims.json",
+          "beforeSha256": "afe2733d8ffc9d585ac79f2d87ececa71469bc55984a4ff381876a8587decea7",
+          "afterSha256": "7a374b64f4ee57d6a472f0bcb5f90013942bb4ec4589075f51d832702d9cf04d"
+        },
+        {
+          "file": "sources.json",
+          "beforeSha256": "a5a43090faf2e6585ae754f8b604a36497e439226558cd2d2d0fdbf5c6a3679e",
+          "afterSha256": "b842238e0431c7cada86a7e63070fcfbaf067fd033276d10809e1529b6689799"
+        },
+        {
+          "file": "review-queue.json",
+          "beforeSha256": "bbd8004fa0f1b8c23cd53f6a77a422931960e61a40539164475d7e12277269eb",
+          "afterSha256": "9ff5f849d8c4de48e624510fee8dfe9667e1d3852163f3bc8f937d2ad29ea4db"
+        }
+      ],
+      "changes": []
+    }
+  ]
+}

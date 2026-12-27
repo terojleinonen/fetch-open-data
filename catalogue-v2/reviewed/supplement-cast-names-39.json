@@ -1,0 +1,790 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-17",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:danny-coughlin",
+        "kind": "character",
+        "label": "Danny Coughlin",
+        "slug": "danny-coughlin"
+      },
+      {
+        "id": "character:franklin-jalbert",
+        "kind": "character",
+        "label": "Franklin Jalbert",
+        "slug": "franklin-jalbert"
+      },
+      {
+        "id": "character:ella-davis",
+        "kind": "character",
+        "label": "Ella Davis",
+        "slug": "ella-davis"
+      },
+      {
+        "id": "character:edgar-ball",
+        "kind": "character",
+        "label": "Edgar Ball",
+        "slug": "edgar-ball"
+      },
+      {
+        "id": "character:yvonne-wicker",
+        "kind": "character",
+        "label": "Yvonne Wicker",
+        "slug": "yvonne-wicker"
+      },
+      {
+        "id": "character:mark-carmody",
+        "kind": "character",
+        "label": "Mark Carmody",
+        "slug": "mark-carmody"
+      },
+      {
+        "id": "character:laird-carmody",
+        "kind": "character",
+        "label": "Laird Carmody",
+        "slug": "laird-carmody"
+      },
+      {
+        "id": "character:david-butch-laverdiere",
+        "kind": "character",
+        "label": "David “Butch” LaVerdiere",
+        "slug": "david-butch-laverdiere"
+      },
+      {
+        "id": "character:ruth-crawford",
+        "kind": "character",
+        "label": "Ruth Crawford",
+        "slug": "ruth-crawford"
+      },
+      {
+        "id": "character:vic-trenton",
+        "kind": "character",
+        "label": "Vic Trenton",
+        "slug": "vic-trenton"
+      },
+      {
+        "id": "character:alita-bell",
+        "kind": "character",
+        "label": "Alita Bell",
+        "slug": "alita-bell"
+      },
+      {
+        "id": "character:jacob-rattlesnakes",
+        "kind": "character",
+        "label": "Jacob (Rattlesnakes)",
+        "slug": "jacob-rattlesnakes"
+      },
+      {
+        "id": "character:joseph-rattlesnakes",
+        "kind": "character",
+        "label": "Joseph (Rattlesnakes)",
+        "slug": "joseph-rattlesnakes"
+      },
+      {
+        "id": "character:mr-ito-rattlesnakes",
+        "kind": "character",
+        "label": "Mr. Ito (Rattlesnakes)",
+        "slug": "mr-ito-rattlesnakes"
+      },
+      {
+        "id": "character:andy-pelley",
+        "kind": "character",
+        "label": "Andy Pelley",
+        "slug": "andy-pelley"
+      },
+      {
+        "id": "character:phil-parker",
+        "kind": "character",
+        "label": "Phil Parker",
+        "slug": "phil-parker"
+      },
+      {
+        "id": "character:answer-man",
+        "kind": "character",
+        "label": "The Answer Man",
+        "slug": "answer-man"
+      },
+      {
+        "id": "character:sally-ann-answer-man",
+        "kind": "character",
+        "label": "Sally Ann (The Answer Man)",
+        "slug": "sally-ann-answer-man"
+      },
+      {
+        "id": "character:jacob-answer-man",
+        "kind": "character",
+        "label": "Jacob (The Answer Man)",
+        "slug": "jacob-answer-man"
+      },
+      {
+        "id": "character:christine-lacasse",
+        "kind": "character",
+        "label": "Christine Lacasse",
+        "slug": "christine-lacasse"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:danny-coughlin",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:franklin-jalbert",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ella-davis",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:edgar-ball",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:yvonne-wicker",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mark-carmody",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:laird-carmody",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:david-butch-laverdiere",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ruth-crawford",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:vic-trenton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:alita-bell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jacob-rattlesnakes",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:joseph-rattlesnakes",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:mr-ito-rattlesnakes",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:andy-pelley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:phil-parker",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:answer-man",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:sally-ann-answer-man",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jacob-answer-man",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:christine-lacasse",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast39:danny-coughlins-bad-dream:danny-coughlin",
+        "subject_id": "character:danny-coughlin",
+        "predicate": "appearance",
+        "object_id": "work:short-story:danny-coughlins-bad-dream",
+        "context_work_id": "work:short-story:danny-coughlins-bad-dream",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:danny-coughlins-bad-dream:franklin-jalbert",
+        "subject_id": "character:franklin-jalbert",
+        "predicate": "appearance",
+        "object_id": "work:short-story:danny-coughlins-bad-dream",
+        "context_work_id": "work:short-story:danny-coughlins-bad-dream",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:danny-coughlins-bad-dream:ella-davis",
+        "subject_id": "character:ella-davis",
+        "predicate": "appearance",
+        "object_id": "work:short-story:danny-coughlins-bad-dream",
+        "context_work_id": "work:short-story:danny-coughlins-bad-dream",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:danny-coughlins-bad-dream:edgar-ball",
+        "subject_id": "character:edgar-ball",
+        "predicate": "appearance",
+        "object_id": "work:short-story:danny-coughlins-bad-dream",
+        "context_work_id": "work:short-story:danny-coughlins-bad-dream",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:danny-coughlins-bad-dream:yvonne-wicker",
+        "subject_id": "character:yvonne-wicker",
+        "predicate": "appearance",
+        "object_id": "work:short-story:danny-coughlins-bad-dream",
+        "context_work_id": "work:short-story:danny-coughlins-bad-dream",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:two-talented-bastids:mark-carmody",
+        "subject_id": "character:mark-carmody",
+        "predicate": "appearance",
+        "object_id": "work:short-story:two-talented-bastids",
+        "context_work_id": "work:short-story:two-talented-bastids",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:two-talented-bastids:laird-carmody",
+        "subject_id": "character:laird-carmody",
+        "predicate": "appearance",
+        "object_id": "work:short-story:two-talented-bastids",
+        "context_work_id": "work:short-story:two-talented-bastids",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:two-talented-bastids:david-butch-laverdiere",
+        "subject_id": "character:david-butch-laverdiere",
+        "predicate": "appearance",
+        "object_id": "work:short-story:two-talented-bastids",
+        "context_work_id": "work:short-story:two-talented-bastids",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:two-talented-bastids:ruth-crawford",
+        "subject_id": "character:ruth-crawford",
+        "predicate": "appearance",
+        "object_id": "work:short-story:two-talented-bastids",
+        "context_work_id": "work:short-story:two-talented-bastids",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:rattlesnakes:vic-trenton",
+        "subject_id": "character:vic-trenton",
+        "predicate": "appearance",
+        "object_id": "work:short-story:rattlesnakes",
+        "context_work_id": "work:short-story:rattlesnakes",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:rattlesnakes:alita-bell",
+        "subject_id": "character:alita-bell",
+        "predicate": "appearance",
+        "object_id": "work:short-story:rattlesnakes",
+        "context_work_id": "work:short-story:rattlesnakes",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:rattlesnakes:jacob-rattlesnakes",
+        "subject_id": "character:jacob-rattlesnakes",
+        "predicate": "appearance",
+        "object_id": "work:short-story:rattlesnakes",
+        "context_work_id": "work:short-story:rattlesnakes",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:rattlesnakes:joseph-rattlesnakes",
+        "subject_id": "character:joseph-rattlesnakes",
+        "predicate": "appearance",
+        "object_id": "work:short-story:rattlesnakes",
+        "context_work_id": "work:short-story:rattlesnakes",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:rattlesnakes:mr-ito-rattlesnakes",
+        "subject_id": "character:mr-ito-rattlesnakes",
+        "predicate": "appearance",
+        "object_id": "work:short-story:rattlesnakes",
+        "context_work_id": "work:short-story:rattlesnakes",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:rattlesnakes:andy-pelley",
+        "subject_id": "character:andy-pelley",
+        "predicate": "appearance",
+        "object_id": "work:short-story:rattlesnakes",
+        "context_work_id": "work:short-story:rattlesnakes",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:answer-man:phil-parker",
+        "subject_id": "character:phil-parker",
+        "predicate": "appearance",
+        "object_id": "work:short-story:answer-man",
+        "context_work_id": "work:short-story:answer-man",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:answer-man:answer-man",
+        "subject_id": "character:answer-man",
+        "predicate": "appearance",
+        "object_id": "work:short-story:answer-man",
+        "context_work_id": "work:short-story:answer-man",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:answer-man:sally-ann-answer-man",
+        "subject_id": "character:sally-ann-answer-man",
+        "predicate": "appearance",
+        "object_id": "work:short-story:answer-man",
+        "context_work_id": "work:short-story:answer-man",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:answer-man:jacob-answer-man",
+        "subject_id": "character:jacob-answer-man",
+        "predicate": "appearance",
+        "object_id": "work:short-story:answer-man",
+        "context_work_id": "work:short-story:answer-man",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast39:answer-man:christine-lacasse",
+        "subject_id": "character:christine-lacasse",
+        "predicate": "appearance",
+        "object_id": "work:short-story:answer-man",
+        "context_work_id": "work:short-story:answer-man",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast39:danny-coughlins-bad-dream:danny-coughlin",
+        "source_id": "source:cast39:danny",
+        "locator": "Literary plot summary: Danny Coughlin",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:danny-coughlins-bad-dream:franklin-jalbert",
+        "source_id": "source:cast39:danny",
+        "locator": "Literary plot summary: Franklin Jalbert",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:danny-coughlins-bad-dream:ella-davis",
+        "source_id": "source:cast39:danny",
+        "locator": "Literary plot summary: Ella Davis",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:danny-coughlins-bad-dream:edgar-ball",
+        "source_id": "source:cast39:danny",
+        "locator": "Literary plot summary: lawyer Edgar Ball",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:danny-coughlins-bad-dream:yvonne-wicker",
+        "source_id": "source:cast39:danny",
+        "locator": "Literary plot summary: Yvonne Wicker",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:two-talented-bastids:mark-carmody",
+        "source_id": "source:cast39:bastids",
+        "locator": "Literary plot summary: Mark Carmody, frame narrator",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:two-talented-bastids:laird-carmody",
+        "source_id": "source:cast39:bastids",
+        "locator": "Literary plot summary: Laird Carmody, present in frame and recounted past",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:two-talented-bastids:david-butch-laverdiere",
+        "source_id": "source:cast39:bastids",
+        "locator": "Literary plot summary: David Butch LaVerdiere in Laird’s recounted past",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:two-talented-bastids:ruth-crawford",
+        "source_id": "source:cast39:bastids",
+        "locator": "Literary plot summary: interviewer Ruth Crawford",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:rattlesnakes:vic-trenton",
+        "source_id": "source:cast39:rattlesnakes",
+        "locator": "Introduction and Relation to other works: Vic Trenton returns from Cujo",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:rattlesnakes:alita-bell",
+        "source_id": "source:cast39:rattlesnakes",
+        "locator": "Literary plot summary: Alita Bell",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:rattlesnakes:jacob-rattlesnakes",
+        "source_id": "source:cast39:rattlesnakes",
+        "locator": "Literary plot summary: twin Jacob",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:rattlesnakes:joseph-rattlesnakes",
+        "source_id": "source:cast39:rattlesnakes",
+        "locator": "Literary plot summary: twin Joseph",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:rattlesnakes:mr-ito-rattlesnakes",
+        "source_id": "source:cast39:rattlesnakes",
+        "locator": "Literary plot summary: caretaker Mr. Ito",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:rattlesnakes:andy-pelley",
+        "source_id": "source:cast39:rattlesnakes",
+        "locator": "Literary plot summary: Andy Pelley",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:answer-man:phil-parker",
+        "source_id": "source:cast39:answer-man",
+        "locator": "Literary plot summary: Phil Parker",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:answer-man:answer-man",
+        "source_id": "source:cast39:answer-man",
+        "locator": "Literary plot summary: Answer Man",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:answer-man:sally-ann-answer-man",
+        "source_id": "source:cast39:answer-man",
+        "locator": "Literary plot summary: Sally Ann",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:answer-man:jacob-answer-man",
+        "source_id": "source:cast39:answer-man",
+        "locator": "Literary plot summary: son Jacob",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast39:answer-man:christine-lacasse",
+        "source_id": "source:cast39:answer-man",
+        "locator": "Literary plot summary: Christine Lacasse",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast39:danny-coughlins-bad-dream:danny-coughlin",
+        "character_id": "character:danny-coughlin",
+        "work_id": "work:short-story:danny-coughlins-bad-dream",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:danny-coughlins-bad-dream:franklin-jalbert",
+        "character_id": "character:franklin-jalbert",
+        "work_id": "work:short-story:danny-coughlins-bad-dream",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:danny-coughlins-bad-dream:ella-davis",
+        "character_id": "character:ella-davis",
+        "work_id": "work:short-story:danny-coughlins-bad-dream",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:danny-coughlins-bad-dream:edgar-ball",
+        "character_id": "character:edgar-ball",
+        "work_id": "work:short-story:danny-coughlins-bad-dream",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:danny-coughlins-bad-dream:yvonne-wicker",
+        "character_id": "character:yvonne-wicker",
+        "work_id": "work:short-story:danny-coughlins-bad-dream",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:two-talented-bastids:mark-carmody",
+        "character_id": "character:mark-carmody",
+        "work_id": "work:short-story:two-talented-bastids",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:two-talented-bastids:laird-carmody",
+        "character_id": "character:laird-carmody",
+        "work_id": "work:short-story:two-talented-bastids",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:two-talented-bastids:david-butch-laverdiere",
+        "character_id": "character:david-butch-laverdiere",
+        "work_id": "work:short-story:two-talented-bastids",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:two-talented-bastids:ruth-crawford",
+        "character_id": "character:ruth-crawford",
+        "work_id": "work:short-story:two-talented-bastids",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:rattlesnakes:vic-trenton",
+        "character_id": "character:vic-trenton",
+        "work_id": "work:short-story:rattlesnakes",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:rattlesnakes:alita-bell",
+        "character_id": "character:alita-bell",
+        "work_id": "work:short-story:rattlesnakes",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:rattlesnakes:jacob-rattlesnakes",
+        "character_id": "character:jacob-rattlesnakes",
+        "work_id": "work:short-story:rattlesnakes",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:rattlesnakes:joseph-rattlesnakes",
+        "character_id": "character:joseph-rattlesnakes",
+        "work_id": "work:short-story:rattlesnakes",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:rattlesnakes:mr-ito-rattlesnakes",
+        "character_id": "character:mr-ito-rattlesnakes",
+        "work_id": "work:short-story:rattlesnakes",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:rattlesnakes:andy-pelley",
+        "character_id": "character:andy-pelley",
+        "work_id": "work:short-story:rattlesnakes",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:answer-man:phil-parker",
+        "character_id": "character:phil-parker",
+        "work_id": "work:short-story:answer-man",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:answer-man:answer-man",
+        "character_id": "character:answer-man",
+        "work_id": "work:short-story:answer-man",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:answer-man:sally-ann-answer-man",
+        "character_id": "character:sally-ann-answer-man",
+        "work_id": "work:short-story:answer-man",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:answer-man:jacob-answer-man",
+        "character_id": "character:jacob-answer-man",
+        "work_id": "work:short-story:answer-man",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast39:answer-man:christine-lacasse",
+        "character_id": "character:christine-lacasse",
+        "work_id": "work:short-story:answer-man",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Vic reuses the established Cujo identity. Butch belongs to the recounted past; Laird also participates in the frame and is not duplicated. Two Jacobs remain distinct. Missing surnames, physical traits, screen identities, revelations and outcomes are not inferred.",
+        "reviewed_on": "2026-11-17"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast39:danny",
+        "url": "https://en.wikipedia.org/wiki/Danny_Coughlin%27s_Bad_Dream",
+        "title": "Wikipedia — Danny Coughlin’s Bad Dream, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast39:bastids",
+        "url": "https://en.wikipedia.org/wiki/Two_Talented_Bastids",
+        "title": "Wikipedia — Two Talented Bastids, literary plot and narrative frame",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast39:rattlesnakes",
+        "url": "https://en.wikipedia.org/wiki/Rattlesnakes_(novella)",
+        "title": "Wikipedia — Rattlesnakes, literary plot and Cujo continuity",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast39:answer-man",
+        "url": "https://en.wikipedia.org/wiki/The_Answer_Man_(novella)",
+        "title": "Wikipedia — The Answer Man, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

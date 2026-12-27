@@ -14,6 +14,7 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "examples/**",
+    "archives/**",
     "next-env.d.ts",
   ]),
   eslint.configs.recommended,

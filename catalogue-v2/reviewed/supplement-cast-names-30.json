@@ -1,0 +1,1830 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-16",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:hal-shelburn",
+        "kind": "character",
+        "label": "Hal Shelburn",
+        "slug": "hal-shelburn"
+      },
+      {
+        "id": "character:terry-shelburn",
+        "kind": "character",
+        "label": "Terry Shelburn",
+        "slug": "terry-shelburn"
+      },
+      {
+        "id": "character:dennis-shelburn",
+        "kind": "character",
+        "label": "Dennis Shelburn",
+        "slug": "dennis-shelburn"
+      },
+      {
+        "id": "character:petey-shelburn",
+        "kind": "character",
+        "label": "Petey Shelburn",
+        "slug": "petey-shelburn"
+      },
+      {
+        "id": "character:bill-shelburn",
+        "kind": "character",
+        "label": "Bill Shelburn",
+        "slug": "bill-shelburn"
+      },
+      {
+        "id": "character:uncle-will-monkey",
+        "kind": "character",
+        "label": "Uncle Will (The Monkey)",
+        "slug": "uncle-will-monkey"
+      },
+      {
+        "id": "character:aunt-ida-monkey",
+        "kind": "character",
+        "label": "Aunt Ida (The Monkey)",
+        "slug": "aunt-ida-monkey"
+      },
+      {
+        "id": "character:beulah-mccaffery",
+        "kind": "character",
+        "label": "Beulah McCaffery",
+        "slug": "beulah-mccaffery"
+      },
+      {
+        "id": "character:monkey-skeleton-crew",
+        "kind": "character",
+        "label": "The Monkey (Skeleton Crew)",
+        "slug": "monkey-skeleton-crew"
+      },
+      {
+        "id": "character:richard-hagstrom",
+        "kind": "character",
+        "label": "Richard Hagstrom",
+        "slug": "richard-hagstrom"
+      },
+      {
+        "id": "character:lina-hagstrom",
+        "kind": "character",
+        "label": "Lina Hagstrom",
+        "slug": "lina-hagstrom"
+      },
+      {
+        "id": "character:jonathan-hagstrom",
+        "kind": "character",
+        "label": "Jonathan Hagstrom",
+        "slug": "jonathan-hagstrom"
+      },
+      {
+        "id": "character:belinda-hagstrom",
+        "kind": "character",
+        "label": "Belinda Hagstrom",
+        "slug": "belinda-hagstrom"
+      },
+      {
+        "id": "character:roger-hagstrom",
+        "kind": "character",
+        "label": "Roger Hagstrom",
+        "slug": "roger-hagstrom"
+      },
+      {
+        "id": "character:seth-hagstrom",
+        "kind": "character",
+        "label": "Seth Hagstrom",
+        "slug": "seth-hagstrom"
+      },
+      {
+        "id": "character:mr-nordhoff",
+        "kind": "character",
+        "label": "Mr. Nordhoff",
+        "slug": "mr-nordhoff"
+      },
+      {
+        "id": "character:george-bruckner",
+        "kind": "character",
+        "label": "George Bruckner",
+        "slug": "george-bruckner"
+      },
+      {
+        "id": "character:gramma-skeleton-crew",
+        "kind": "character",
+        "label": "Gramma (Skeleton Crew)",
+        "slug": "gramma-skeleton-crew"
+      },
+      {
+        "id": "character:ruth-bruckner",
+        "kind": "character",
+        "label": "Ruth Bruckner",
+        "slug": "ruth-bruckner"
+      },
+      {
+        "id": "character:buddy-bruckner",
+        "kind": "character",
+        "label": "Buddy Bruckner",
+        "slug": "buddy-bruckner"
+      },
+      {
+        "id": "character:dr-arlinder",
+        "kind": "character",
+        "label": "Dr. Arlinder",
+        "slug": "dr-arlinder"
+      },
+      {
+        "id": "character:richard-pine",
+        "kind": "character",
+        "label": "Richard Pine",
+        "slug": "richard-pine"
+      },
+      {
+        "id": "character:henry-li-tsu",
+        "kind": "character",
+        "label": "Henry Li Tsu",
+        "slug": "henry-li-tsu"
+      },
+      {
+        "id": "character:solom-ngo",
+        "kind": "character",
+        "label": "Solom Ngo",
+        "slug": "solom-ngo"
+      },
+      {
+        "id": "character:will-hammersmith",
+        "kind": "character",
+        "label": "Will Hammersmith",
+        "slug": "will-hammersmith"
+      },
+      {
+        "id": "character:howie-plotsky",
+        "kind": "character",
+        "label": "Howie Plotsky",
+        "slug": "howie-plotsky"
+      },
+      {
+        "id": "character:rand-beachworld",
+        "kind": "character",
+        "label": "Rand (Beachworld)",
+        "slug": "rand-beachworld"
+      },
+      {
+        "id": "character:bill-shapiro",
+        "kind": "character",
+        "label": "Bill Shapiro",
+        "slug": "bill-shapiro"
+      },
+      {
+        "id": "character:grimes-beachworld",
+        "kind": "character",
+        "label": "Grimes (Beachworld)",
+        "slug": "grimes-beachworld"
+      },
+      {
+        "id": "character:gomez-beachworld",
+        "kind": "character",
+        "label": "Gomez (Beachworld)",
+        "slug": "gomez-beachworld"
+      },
+      {
+        "id": "character:dud-beachworld",
+        "kind": "character",
+        "label": "Dud (Beachworld)",
+        "slug": "dud-beachworld"
+      },
+      {
+        "id": "character:excellent-montoya",
+        "kind": "character",
+        "label": "Excellent Montoya",
+        "slug": "excellent-montoya"
+      },
+      {
+        "id": "character:stella-flanders",
+        "kind": "character",
+        "label": "Stella Flanders",
+        "slug": "stella-flanders"
+      },
+      {
+        "id": "character:bill-flanders",
+        "kind": "character",
+        "label": "Bill Flanders",
+        "slug": "bill-flanders"
+      },
+      {
+        "id": "character:alden-flanders",
+        "kind": "character",
+        "label": "Alden Flanders",
+        "slug": "alden-flanders"
+      },
+      {
+        "id": "character:jane-wakefield",
+        "kind": "character",
+        "label": "Jane Wakefield",
+        "slug": "jane-wakefield"
+      },
+      {
+        "id": "character:lois-perrault",
+        "kind": "character",
+        "label": "Lois Perrault",
+        "slug": "lois-perrault"
+      },
+      {
+        "id": "character:hattie-stoddard",
+        "kind": "character",
+        "label": "Hattie Stoddard",
+        "slug": "hattie-stoddard"
+      },
+      {
+        "id": "character:vera-spruce",
+        "kind": "character",
+        "label": "Vera Spruce",
+        "slug": "vera-spruce"
+      },
+      {
+        "id": "character:prisoner-nona",
+        "kind": "character",
+        "label": "The Prisoner (Nona)",
+        "slug": "prisoner-nona"
+      },
+      {
+        "id": "character:nona-skeleton-crew",
+        "kind": "character",
+        "label": "Nona (Skeleton Crew)",
+        "slug": "nona-skeleton-crew"
+      },
+      {
+        "id": "character:norman-blanchette",
+        "kind": "character",
+        "label": "Norman Blanchette",
+        "slug": "norman-blanchette"
+      },
+      {
+        "id": "character:drake-nona",
+        "kind": "character",
+        "label": "Drake (Nona)",
+        "slug": "drake-nona"
+      },
+      {
+        "id": "character:mr-hollis-nona",
+        "kind": "character",
+        "label": "Mr. Hollis (Nona)",
+        "slug": "mr-hollis-nona"
+      },
+      {
+        "id": "character:mrs-hollis-nona",
+        "kind": "character",
+        "label": "Mrs. Hollis (Nona)",
+        "slug": "mrs-hollis-nona"
+      },
+      {
+        "id": "character:johnson-spangler",
+        "kind": "character",
+        "label": "Johnson Spangler",
+        "slug": "johnson-spangler"
+      },
+      {
+        "id": "character:mr-carlin-reapers-image",
+        "kind": "character",
+        "label": "Mr. Carlin (The Reaper’s Image)",
+        "slug": "mr-carlin-reapers-image"
+      },
+      {
+        "id": "character:samuel-claggert",
+        "kind": "character",
+        "label": "Samuel Claggert",
+        "slug": "samuel-claggert"
+      },
+      {
+        "id": "character:sandra-bates",
+        "kind": "character",
+        "label": "Sandra Bates",
+        "slug": "sandra-bates"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:hal-shelburn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:terry-shelburn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dennis-shelburn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:petey-shelburn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bill-shelburn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:uncle-will-monkey",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:aunt-ida-monkey",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:beulah-mccaffery",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:monkey-skeleton-crew",
+        "character_kind": "object"
+      },
+      {
+        "id": "character:richard-hagstrom",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lina-hagstrom",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jonathan-hagstrom",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:belinda-hagstrom",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:roger-hagstrom",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:seth-hagstrom",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mr-nordhoff",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-bruckner",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gramma-skeleton-crew",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ruth-bruckner",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:buddy-bruckner",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dr-arlinder",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:richard-pine",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:henry-li-tsu",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:solom-ngo",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:will-hammersmith",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:howie-plotsky",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rand-beachworld",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bill-shapiro",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:grimes-beachworld",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gomez-beachworld",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dud-beachworld",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:excellent-montoya",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:stella-flanders",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bill-flanders",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:alden-flanders",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jane-wakefield",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lois-perrault",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:hattie-stoddard",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:vera-spruce",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:prisoner-nona",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:nona-skeleton-crew",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:norman-blanchette",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:drake-nona",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mr-hollis-nona",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mrs-hollis-nona",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:johnson-spangler",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mr-carlin-reapers-image",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:samuel-claggert",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sandra-bates",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast30:monkey:hal-shelburn",
+        "subject_id": "character:hal-shelburn",
+        "predicate": "appearance",
+        "object_id": "work:short-story:monkey",
+        "context_work_id": "work:short-story:monkey",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:monkey:terry-shelburn",
+        "subject_id": "character:terry-shelburn",
+        "predicate": "appearance",
+        "object_id": "work:short-story:monkey",
+        "context_work_id": "work:short-story:monkey",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:monkey:dennis-shelburn",
+        "subject_id": "character:dennis-shelburn",
+        "predicate": "appearance",
+        "object_id": "work:short-story:monkey",
+        "context_work_id": "work:short-story:monkey",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:monkey:petey-shelburn",
+        "subject_id": "character:petey-shelburn",
+        "predicate": "appearance",
+        "object_id": "work:short-story:monkey",
+        "context_work_id": "work:short-story:monkey",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:monkey:bill-shelburn",
+        "subject_id": "character:bill-shelburn",
+        "predicate": "appearance",
+        "object_id": "work:short-story:monkey",
+        "context_work_id": "work:short-story:monkey",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:monkey:uncle-will-monkey",
+        "subject_id": "character:uncle-will-monkey",
+        "predicate": "appearance",
+        "object_id": "work:short-story:monkey",
+        "context_work_id": "work:short-story:monkey",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:monkey:aunt-ida-monkey",
+        "subject_id": "character:aunt-ida-monkey",
+        "predicate": "appearance",
+        "object_id": "work:short-story:monkey",
+        "context_work_id": "work:short-story:monkey",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:monkey:beulah-mccaffery",
+        "subject_id": "character:beulah-mccaffery",
+        "predicate": "appearance",
+        "object_id": "work:short-story:monkey",
+        "context_work_id": "work:short-story:monkey",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:monkey:monkey-skeleton-crew",
+        "subject_id": "character:monkey-skeleton-crew",
+        "predicate": "appearance",
+        "object_id": "work:short-story:monkey",
+        "context_work_id": "work:short-story:monkey",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:word-processor-of-the-gods:richard-hagstrom",
+        "subject_id": "character:richard-hagstrom",
+        "predicate": "appearance",
+        "object_id": "work:short-story:word-processor-of-the-gods",
+        "context_work_id": "work:short-story:word-processor-of-the-gods",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:word-processor-of-the-gods:lina-hagstrom",
+        "subject_id": "character:lina-hagstrom",
+        "predicate": "appearance",
+        "object_id": "work:short-story:word-processor-of-the-gods",
+        "context_work_id": "work:short-story:word-processor-of-the-gods",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:word-processor-of-the-gods:jonathan-hagstrom",
+        "subject_id": "character:jonathan-hagstrom",
+        "predicate": "appearance",
+        "object_id": "work:short-story:word-processor-of-the-gods",
+        "context_work_id": "work:short-story:word-processor-of-the-gods",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:word-processor-of-the-gods:belinda-hagstrom",
+        "subject_id": "character:belinda-hagstrom",
+        "predicate": "appearance",
+        "object_id": "work:short-story:word-processor-of-the-gods",
+        "context_work_id": "work:short-story:word-processor-of-the-gods",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:word-processor-of-the-gods:roger-hagstrom",
+        "subject_id": "character:roger-hagstrom",
+        "predicate": "appearance",
+        "object_id": "work:short-story:word-processor-of-the-gods",
+        "context_work_id": "work:short-story:word-processor-of-the-gods",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:word-processor-of-the-gods:seth-hagstrom",
+        "subject_id": "character:seth-hagstrom",
+        "predicate": "appearance",
+        "object_id": "work:short-story:word-processor-of-the-gods",
+        "context_work_id": "work:short-story:word-processor-of-the-gods",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:word-processor-of-the-gods:mr-nordhoff",
+        "subject_id": "character:mr-nordhoff",
+        "predicate": "appearance",
+        "object_id": "work:short-story:word-processor-of-the-gods",
+        "context_work_id": "work:short-story:word-processor-of-the-gods",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:gramma:george-bruckner",
+        "subject_id": "character:george-bruckner",
+        "predicate": "appearance",
+        "object_id": "work:short-story:gramma",
+        "context_work_id": "work:short-story:gramma",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:gramma:gramma-skeleton-crew",
+        "subject_id": "character:gramma-skeleton-crew",
+        "predicate": "appearance",
+        "object_id": "work:short-story:gramma",
+        "context_work_id": "work:short-story:gramma",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:gramma:ruth-bruckner",
+        "subject_id": "character:ruth-bruckner",
+        "predicate": "appearance",
+        "object_id": "work:short-story:gramma",
+        "context_work_id": "work:short-story:gramma",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:gramma:buddy-bruckner",
+        "subject_id": "character:buddy-bruckner",
+        "predicate": "appearance",
+        "object_id": "work:short-story:gramma",
+        "context_work_id": "work:short-story:gramma",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:gramma:dr-arlinder",
+        "subject_id": "character:dr-arlinder",
+        "predicate": "appearance",
+        "object_id": "work:short-story:gramma",
+        "context_work_id": "work:short-story:gramma",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:survivor-type:richard-pine",
+        "subject_id": "character:richard-pine",
+        "predicate": "appearance",
+        "object_id": "work:short-story:survivor-type",
+        "context_work_id": "work:short-story:survivor-type",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:survivor-type:henry-li-tsu",
+        "subject_id": "character:henry-li-tsu",
+        "predicate": "appearance",
+        "object_id": "work:short-story:survivor-type",
+        "context_work_id": "work:short-story:survivor-type",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:survivor-type:solom-ngo",
+        "subject_id": "character:solom-ngo",
+        "predicate": "appearance",
+        "object_id": "work:short-story:survivor-type",
+        "context_work_id": "work:short-story:survivor-type",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:survivor-type:will-hammersmith",
+        "subject_id": "character:will-hammersmith",
+        "predicate": "appearance",
+        "object_id": "work:short-story:survivor-type",
+        "context_work_id": "work:short-story:survivor-type",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:survivor-type:howie-plotsky",
+        "subject_id": "character:howie-plotsky",
+        "predicate": "appearance",
+        "object_id": "work:short-story:survivor-type",
+        "context_work_id": "work:short-story:survivor-type",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:beachworld:rand-beachworld",
+        "subject_id": "character:rand-beachworld",
+        "predicate": "appearance",
+        "object_id": "work:short-story:beachworld",
+        "context_work_id": "work:short-story:beachworld",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:beachworld:bill-shapiro",
+        "subject_id": "character:bill-shapiro",
+        "predicate": "appearance",
+        "object_id": "work:short-story:beachworld",
+        "context_work_id": "work:short-story:beachworld",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:beachworld:grimes-beachworld",
+        "subject_id": "character:grimes-beachworld",
+        "predicate": "appearance",
+        "object_id": "work:short-story:beachworld",
+        "context_work_id": "work:short-story:beachworld",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:beachworld:gomez-beachworld",
+        "subject_id": "character:gomez-beachworld",
+        "predicate": "appearance",
+        "object_id": "work:short-story:beachworld",
+        "context_work_id": "work:short-story:beachworld",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:beachworld:dud-beachworld",
+        "subject_id": "character:dud-beachworld",
+        "predicate": "appearance",
+        "object_id": "work:short-story:beachworld",
+        "context_work_id": "work:short-story:beachworld",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:beachworld:excellent-montoya",
+        "subject_id": "character:excellent-montoya",
+        "predicate": "appearance",
+        "object_id": "work:short-story:beachworld",
+        "context_work_id": "work:short-story:beachworld",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:reach:stella-flanders",
+        "subject_id": "character:stella-flanders",
+        "predicate": "appearance",
+        "object_id": "work:short-story:reach",
+        "context_work_id": "work:short-story:reach",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:reach:bill-flanders",
+        "subject_id": "character:bill-flanders",
+        "predicate": "appearance",
+        "object_id": "work:short-story:reach",
+        "context_work_id": "work:short-story:reach",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:reach:alden-flanders",
+        "subject_id": "character:alden-flanders",
+        "predicate": "appearance",
+        "object_id": "work:short-story:reach",
+        "context_work_id": "work:short-story:reach",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:reach:jane-wakefield",
+        "subject_id": "character:jane-wakefield",
+        "predicate": "appearance",
+        "object_id": "work:short-story:reach",
+        "context_work_id": "work:short-story:reach",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:reach:lois-perrault",
+        "subject_id": "character:lois-perrault",
+        "predicate": "appearance",
+        "object_id": "work:short-story:reach",
+        "context_work_id": "work:short-story:reach",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:reach:hattie-stoddard",
+        "subject_id": "character:hattie-stoddard",
+        "predicate": "appearance",
+        "object_id": "work:short-story:reach",
+        "context_work_id": "work:short-story:reach",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:reach:vera-spruce",
+        "subject_id": "character:vera-spruce",
+        "predicate": "appearance",
+        "object_id": "work:short-story:reach",
+        "context_work_id": "work:short-story:reach",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:nona:prisoner-nona",
+        "subject_id": "character:prisoner-nona",
+        "predicate": "appearance",
+        "object_id": "work:short-story:nona",
+        "context_work_id": "work:short-story:nona",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:nona:nona-skeleton-crew",
+        "subject_id": "character:nona-skeleton-crew",
+        "predicate": "appearance",
+        "object_id": "work:short-story:nona",
+        "context_work_id": "work:short-story:nona",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:nona:norman-blanchette",
+        "subject_id": "character:norman-blanchette",
+        "predicate": "appearance",
+        "object_id": "work:short-story:nona",
+        "context_work_id": "work:short-story:nona",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:nona:drake-nona",
+        "subject_id": "character:drake-nona",
+        "predicate": "appearance",
+        "object_id": "work:short-story:nona",
+        "context_work_id": "work:short-story:nona",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:nona:mr-hollis-nona",
+        "subject_id": "character:mr-hollis-nona",
+        "predicate": "appearance",
+        "object_id": "work:short-story:nona",
+        "context_work_id": "work:short-story:nona",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:nona:mrs-hollis-nona",
+        "subject_id": "character:mrs-hollis-nona",
+        "predicate": "appearance",
+        "object_id": "work:short-story:nona",
+        "context_work_id": "work:short-story:nona",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:reapers-image:johnson-spangler",
+        "subject_id": "character:johnson-spangler",
+        "predicate": "appearance",
+        "object_id": "work:short-story:reapers-image",
+        "context_work_id": "work:short-story:reapers-image",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:reapers-image:mr-carlin-reapers-image",
+        "subject_id": "character:mr-carlin-reapers-image",
+        "predicate": "appearance",
+        "object_id": "work:short-story:reapers-image",
+        "context_work_id": "work:short-story:reapers-image",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:reapers-image:samuel-claggert",
+        "subject_id": "character:samuel-claggert",
+        "predicate": "appearance",
+        "object_id": "work:short-story:reapers-image",
+        "context_work_id": "work:short-story:reapers-image",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast30:reapers-image:sandra-bates",
+        "subject_id": "character:sandra-bates",
+        "predicate": "appearance",
+        "object_id": "work:short-story:reapers-image",
+        "context_work_id": "work:short-story:reapers-image",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast30:monkey:hal-shelburn",
+        "source_id": "source:short:348038df852fb13251887a98",
+        "locator": "Characters → Shelburn, Hal",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:monkey:terry-shelburn",
+        "source_id": "source:short:348038df852fb13251887a98",
+        "locator": "Characters → Shelburn, Terry",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:monkey:dennis-shelburn",
+        "source_id": "source:short:348038df852fb13251887a98",
+        "locator": "Characters → Shelburn, Dennis",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:monkey:petey-shelburn",
+        "source_id": "source:short:348038df852fb13251887a98",
+        "locator": "Characters → Shelburn, Petey",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:monkey:bill-shelburn",
+        "source_id": "source:short:348038df852fb13251887a98",
+        "locator": "Characters → Shelburn, Bill",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:monkey:uncle-will-monkey",
+        "source_id": "source:short:348038df852fb13251887a98",
+        "locator": "Characters → ?, Will",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:monkey:aunt-ida-monkey",
+        "source_id": "source:short:348038df852fb13251887a98",
+        "locator": "Characters → ?, Ida",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:monkey:beulah-mccaffery",
+        "source_id": "source:short:348038df852fb13251887a98",
+        "locator": "Characters → McCaffery, Beulah",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:monkey:monkey-skeleton-crew",
+        "source_id": "source:short:348038df852fb13251887a98",
+        "locator": "Characters → Monkey, The",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:word-processor-of-the-gods:richard-hagstrom",
+        "source_id": "source:short:742946fd63b98d2c6346ded2",
+        "locator": "Characters → Hagstrom, Richard",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:word-processor-of-the-gods:lina-hagstrom",
+        "source_id": "source:short:742946fd63b98d2c6346ded2",
+        "locator": "Characters → Hagstrom, Adelina Mabel (Lina)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:word-processor-of-the-gods:jonathan-hagstrom",
+        "source_id": "source:short:742946fd63b98d2c6346ded2",
+        "locator": "Characters → Hagstrom, Jonathan",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:word-processor-of-the-gods:belinda-hagstrom",
+        "source_id": "source:short:742946fd63b98d2c6346ded2",
+        "locator": "Characters → Hagstrom, Belinda",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:word-processor-of-the-gods:roger-hagstrom",
+        "source_id": "source:short:742946fd63b98d2c6346ded2",
+        "locator": "Characters → Hagstrom, Roger",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:word-processor-of-the-gods:seth-hagstrom",
+        "source_id": "source:short:742946fd63b98d2c6346ded2",
+        "locator": "Characters → Hagstrom, Seth",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:word-processor-of-the-gods:mr-nordhoff",
+        "source_id": "source:short:742946fd63b98d2c6346ded2",
+        "locator": "Characters → Nordhoff, Mr.",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:gramma:george-bruckner",
+        "source_id": "source:short:55c2921e41a4a2fe7694833c",
+        "locator": "Characters → Bruckner, George",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:gramma:gramma-skeleton-crew",
+        "source_id": "source:short:55c2921e41a4a2fe7694833c",
+        "locator": "Characters → Gramma",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:gramma:ruth-bruckner",
+        "source_id": "source:short:55c2921e41a4a2fe7694833c",
+        "locator": "Characters → Bruckner, Ruth",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:gramma:buddy-bruckner",
+        "source_id": "source:short:55c2921e41a4a2fe7694833c",
+        "locator": "Characters → Bruckner, Buddy",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:gramma:dr-arlinder",
+        "source_id": "source:short:55c2921e41a4a2fe7694833c",
+        "locator": "Characters → Arlinder, Dr.",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:survivor-type:richard-pine",
+        "source_id": "source:short:d4976e5ca4853b5c3dbe382f",
+        "locator": "Characters → Pine, Dr. Richard; Pinzetti, Richard (birth name)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:survivor-type:henry-li-tsu",
+        "source_id": "source:short:d4976e5ca4853b5c3dbe382f",
+        "locator": "Characters → Li Tsu, Henry",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:survivor-type:solom-ngo",
+        "source_id": "source:short:d4976e5ca4853b5c3dbe382f",
+        "locator": "Characters → Ngo, Solom",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:survivor-type:will-hammersmith",
+        "source_id": "source:short:d4976e5ca4853b5c3dbe382f",
+        "locator": "Characters → Hammersmith, Will",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:survivor-type:howie-plotsky",
+        "source_id": "source:short:d4976e5ca4853b5c3dbe382f",
+        "locator": "Characters → Plotsky, Howie",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:beachworld:rand-beachworld",
+        "source_id": "source:short:4aca9c9021eab5355431aa70",
+        "locator": "Characters → Rand",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:beachworld:bill-shapiro",
+        "source_id": "source:short:4aca9c9021eab5355431aa70",
+        "locator": "Characters → Shapiro, Bill",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:beachworld:grimes-beachworld",
+        "source_id": "source:short:4aca9c9021eab5355431aa70",
+        "locator": "Characters → Grimes",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:beachworld:gomez-beachworld",
+        "source_id": "source:short:4aca9c9021eab5355431aa70",
+        "locator": "Characters → Gomez",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:beachworld:dud-beachworld",
+        "source_id": "source:short:4aca9c9021eab5355431aa70",
+        "locator": "Characters → Dud",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:beachworld:excellent-montoya",
+        "source_id": "source:short:4aca9c9021eab5355431aa70",
+        "locator": "Characters → Montoya, Excellent",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:reach:stella-flanders",
+        "source_id": "source:short:f6827977ccd02c33f0b6580e",
+        "locator": "Characters → Flanders, Stella; Godlin, Stella (maiden name)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:reach:bill-flanders",
+        "source_id": "source:short:f6827977ccd02c33f0b6580e",
+        "locator": "Characters → Flanders, Bill",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:reach:alden-flanders",
+        "source_id": "source:short:f6827977ccd02c33f0b6580e",
+        "locator": "Characters → Flanders, Alden",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:reach:jane-wakefield",
+        "source_id": "source:short:f6827977ccd02c33f0b6580e",
+        "locator": "Characters → Wakefield, Jane",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:reach:lois-perrault",
+        "source_id": "source:short:f6827977ccd02c33f0b6580e",
+        "locator": "Characters → Perrault, Lois; Wakefield, Lois (maiden name)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:reach:hattie-stoddard",
+        "source_id": "source:short:f6827977ccd02c33f0b6580e",
+        "locator": "Characters → Stoddard, Hattie",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:reach:vera-spruce",
+        "source_id": "source:short:f6827977ccd02c33f0b6580e",
+        "locator": "Characters → Spruce, Vera",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:nona:prisoner-nona",
+        "source_id": "source:short:7bdc892d2c0792aa9b36a2a8",
+        "locator": "Characters → Prisoner, The",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:nona:nona-skeleton-crew",
+        "source_id": "source:short:7bdc892d2c0792aa9b36a2a8",
+        "locator": "Characters → ?, Nona; Craig, Cheryl (name used)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:nona:norman-blanchette",
+        "source_id": "source:short:7bdc892d2c0792aa9b36a2a8",
+        "locator": "Characters → Blanchette, Norman",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:nona:drake-nona",
+        "source_id": "source:short:7bdc892d2c0792aa9b36a2a8",
+        "locator": "Characters → ?, Drake",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:nona:mr-hollis-nona",
+        "source_id": "source:short:7bdc892d2c0792aa9b36a2a8",
+        "locator": "Characters → Hollis, Mr.",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:nona:mrs-hollis-nona",
+        "source_id": "source:short:7bdc892d2c0792aa9b36a2a8",
+        "locator": "Characters → Hollis, Mrs.",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:reapers-image:johnson-spangler",
+        "source_id": "source:short:941a19e45bb406d129d78e51",
+        "locator": "Characters → Spangler, Johnson",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:reapers-image:mr-carlin-reapers-image",
+        "source_id": "source:short:941a19e45bb406d129d78e51",
+        "locator": "Characters → Carlin, Mr.",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:reapers-image:samuel-claggert",
+        "source_id": "source:short:941a19e45bb406d129d78e51",
+        "locator": "Characters → Claggert, Samuel",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast30:reapers-image:sandra-bates",
+        "source_id": "source:short:941a19e45bb406d129d78e51",
+        "locator": "Characters → Bates, Sandra",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast30:monkey:hal-shelburn",
+        "character_id": "character:hal-shelburn",
+        "work_id": "work:short-story:monkey",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:monkey:terry-shelburn",
+        "character_id": "character:terry-shelburn",
+        "work_id": "work:short-story:monkey",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:monkey:dennis-shelburn",
+        "character_id": "character:dennis-shelburn",
+        "work_id": "work:short-story:monkey",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:monkey:petey-shelburn",
+        "character_id": "character:petey-shelburn",
+        "work_id": "work:short-story:monkey",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:monkey:bill-shelburn",
+        "character_id": "character:bill-shelburn",
+        "work_id": "work:short-story:monkey",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:monkey:uncle-will-monkey",
+        "character_id": "character:uncle-will-monkey",
+        "work_id": "work:short-story:monkey",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:monkey:aunt-ida-monkey",
+        "character_id": "character:aunt-ida-monkey",
+        "work_id": "work:short-story:monkey",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:monkey:beulah-mccaffery",
+        "character_id": "character:beulah-mccaffery",
+        "work_id": "work:short-story:monkey",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:monkey:monkey-skeleton-crew",
+        "character_id": "character:monkey-skeleton-crew",
+        "work_id": "work:short-story:monkey",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:word-processor-of-the-gods:richard-hagstrom",
+        "character_id": "character:richard-hagstrom",
+        "work_id": "work:short-story:word-processor-of-the-gods",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:word-processor-of-the-gods:lina-hagstrom",
+        "character_id": "character:lina-hagstrom",
+        "work_id": "work:short-story:word-processor-of-the-gods",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:word-processor-of-the-gods:jonathan-hagstrom",
+        "character_id": "character:jonathan-hagstrom",
+        "work_id": "work:short-story:word-processor-of-the-gods",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:word-processor-of-the-gods:belinda-hagstrom",
+        "character_id": "character:belinda-hagstrom",
+        "work_id": "work:short-story:word-processor-of-the-gods",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:word-processor-of-the-gods:roger-hagstrom",
+        "character_id": "character:roger-hagstrom",
+        "work_id": "work:short-story:word-processor-of-the-gods",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:word-processor-of-the-gods:seth-hagstrom",
+        "character_id": "character:seth-hagstrom",
+        "work_id": "work:short-story:word-processor-of-the-gods",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:word-processor-of-the-gods:mr-nordhoff",
+        "character_id": "character:mr-nordhoff",
+        "work_id": "work:short-story:word-processor-of-the-gods",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:gramma:george-bruckner",
+        "character_id": "character:george-bruckner",
+        "work_id": "work:short-story:gramma",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:gramma:gramma-skeleton-crew",
+        "character_id": "character:gramma-skeleton-crew",
+        "work_id": "work:short-story:gramma",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:gramma:ruth-bruckner",
+        "character_id": "character:ruth-bruckner",
+        "work_id": "work:short-story:gramma",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:gramma:buddy-bruckner",
+        "character_id": "character:buddy-bruckner",
+        "work_id": "work:short-story:gramma",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:gramma:dr-arlinder",
+        "character_id": "character:dr-arlinder",
+        "work_id": "work:short-story:gramma",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:survivor-type:richard-pine",
+        "character_id": "character:richard-pine",
+        "work_id": "work:short-story:survivor-type",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:survivor-type:henry-li-tsu",
+        "character_id": "character:henry-li-tsu",
+        "work_id": "work:short-story:survivor-type",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:survivor-type:solom-ngo",
+        "character_id": "character:solom-ngo",
+        "work_id": "work:short-story:survivor-type",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:survivor-type:will-hammersmith",
+        "character_id": "character:will-hammersmith",
+        "work_id": "work:short-story:survivor-type",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:survivor-type:howie-plotsky",
+        "character_id": "character:howie-plotsky",
+        "work_id": "work:short-story:survivor-type",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:beachworld:rand-beachworld",
+        "character_id": "character:rand-beachworld",
+        "work_id": "work:short-story:beachworld",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:beachworld:bill-shapiro",
+        "character_id": "character:bill-shapiro",
+        "work_id": "work:short-story:beachworld",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:beachworld:grimes-beachworld",
+        "character_id": "character:grimes-beachworld",
+        "work_id": "work:short-story:beachworld",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:beachworld:gomez-beachworld",
+        "character_id": "character:gomez-beachworld",
+        "work_id": "work:short-story:beachworld",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:beachworld:dud-beachworld",
+        "character_id": "character:dud-beachworld",
+        "work_id": "work:short-story:beachworld",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:beachworld:excellent-montoya",
+        "character_id": "character:excellent-montoya",
+        "work_id": "work:short-story:beachworld",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:reach:stella-flanders",
+        "character_id": "character:stella-flanders",
+        "work_id": "work:short-story:reach",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:reach:bill-flanders",
+        "character_id": "character:bill-flanders",
+        "work_id": "work:short-story:reach",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:reach:alden-flanders",
+        "character_id": "character:alden-flanders",
+        "work_id": "work:short-story:reach",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:reach:jane-wakefield",
+        "character_id": "character:jane-wakefield",
+        "work_id": "work:short-story:reach",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:reach:lois-perrault",
+        "character_id": "character:lois-perrault",
+        "work_id": "work:short-story:reach",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:reach:hattie-stoddard",
+        "character_id": "character:hattie-stoddard",
+        "work_id": "work:short-story:reach",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:reach:vera-spruce",
+        "character_id": "character:vera-spruce",
+        "work_id": "work:short-story:reach",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:nona:prisoner-nona",
+        "character_id": "character:prisoner-nona",
+        "work_id": "work:short-story:nona",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:nona:nona-skeleton-crew",
+        "character_id": "character:nona-skeleton-crew",
+        "work_id": "work:short-story:nona",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:nona:norman-blanchette",
+        "character_id": "character:norman-blanchette",
+        "work_id": "work:short-story:nona",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:nona:drake-nona",
+        "character_id": "character:drake-nona",
+        "work_id": "work:short-story:nona",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:nona:mr-hollis-nona",
+        "character_id": "character:mr-hollis-nona",
+        "work_id": "work:short-story:nona",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:nona:mrs-hollis-nona",
+        "character_id": "character:mrs-hollis-nona",
+        "work_id": "work:short-story:nona",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:reapers-image:johnson-spangler",
+        "character_id": "character:johnson-spangler",
+        "work_id": "work:short-story:reapers-image",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:reapers-image:mr-carlin-reapers-image",
+        "character_id": "character:mr-carlin-reapers-image",
+        "work_id": "work:short-story:reapers-image",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:reapers-image:samuel-claggert",
+        "character_id": "character:samuel-claggert",
+        "work_id": "work:short-story:reapers-image",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast30:reapers-image:sandra-bates",
+        "character_id": "character:sandra-bates",
+        "work_id": "work:short-story:reapers-image",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Remembered people share the story context without implied physical presence. Maiden names and assumed names do not create extra people. Film identities, supernatural explanations and passing literary references are not inferred.",
+        "reviewed_on": "2026-11-16"
+      }
+    ],
+    "source_document": []
+  }
+}

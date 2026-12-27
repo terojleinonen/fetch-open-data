@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "scope": "Partial cast: eight humans and one cat. One new single-category species description; seven other new people lack physical evidence. Dandridge naming ambiguity held for research.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:louis-creed",
+        "kind": "character",
+        "label": "Louis Creed",
+        "slug": "louis-creed"
+      },
+      {
+        "id": "character:rachel-creed",
+        "kind": "character",
+        "label": "Rachel Creed",
+        "slug": "rachel-creed"
+      },
+      {
+        "id": "character:gage-creed",
+        "kind": "character",
+        "label": "Gage Creed",
+        "slug": "gage-creed"
+      },
+      {
+        "id": "character:jud-crandall",
+        "kind": "character",
+        "label": "Jud Crandall",
+        "slug": "jud-crandall"
+      },
+      {
+        "id": "character:norma-crandall",
+        "kind": "character",
+        "label": "Norma Crandall",
+        "slug": "norma-crandall"
+      },
+      {
+        "id": "character:zelda-goldman",
+        "kind": "character",
+        "label": "Zelda Goldman",
+        "slug": "zelda-goldman"
+      },
+      {
+        "id": "character:victor-pascow",
+        "kind": "character",
+        "label": "Victor Pascow",
+        "slug": "victor-pascow"
+      },
+      {
+        "id": "character:church",
+        "kind": "character",
+        "label": "Church",
+        "slug": "church"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:louis-creed",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rachel-creed",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gage-creed",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jud-crandall",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:norma-crandall",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:zelda-goldman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:victor-pascow",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:church",
+        "character_kind": "animal"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast10:louis-creed",
+        "subject_id": "character:louis-creed",
+        "predicate": "appearance",
+        "object_id": "work:novel:pet-sematary",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "Novel-level participation; later events and forms not included.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast10:rachel-creed",
+        "subject_id": "character:rachel-creed",
+        "predicate": "appearance",
+        "object_id": "work:novel:pet-sematary",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "Novel-level participation; later events and forms not included.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast10:gage-creed",
+        "subject_id": "character:gage-creed",
+        "predicate": "appearance",
+        "object_id": "work:novel:pet-sematary",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "Novel-level participation; later events and forms not included.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast10:jud-crandall",
+        "subject_id": "character:jud-crandall",
+        "predicate": "appearance",
+        "object_id": "work:novel:pet-sematary",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "Novel-level participation; later events and forms not included.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast10:norma-crandall",
+        "subject_id": "character:norma-crandall",
+        "predicate": "appearance",
+        "object_id": "work:novel:pet-sematary",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "Novel-level participation; later events and forms not included.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast10:zelda-goldman",
+        "subject_id": "character:zelda-goldman",
+        "predicate": "appearance",
+        "object_id": "work:novel:pet-sematary",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "Novel-level participation; later events and forms not included.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast10:victor-pascow",
+        "subject_id": "character:victor-pascow",
+        "predicate": "appearance",
+        "object_id": "work:novel:pet-sematary",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "Novel-level participation; later events and forms not included.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast10:church",
+        "subject_id": "character:church",
+        "predicate": "appearance",
+        "object_id": "work:novel:pet-sematary",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "The family’s cat before later events.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast10:church:species",
+        "subject_id": "character:church",
+        "predicate": "physical-feature",
+        "value_text": "A domestic cat.",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "The family’s cat before later events.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast10:louis-creed",
+        "source_id": "source:bibliography:93170a0696c23428db238234",
+        "locator": "Characters → Creed, Louis Albert",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; relationships, age and occupation do not substitute for visible features. No later fate, transformed appearance or actor likeness imported."
+      },
+      {
+        "assertion_id": "assertion:cast10:rachel-creed",
+        "source_id": "source:bibliography:93170a0696c23428db238234",
+        "locator": "Characters → Creed, Rachel; Goldman, Rachel",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; relationships, age and occupation do not substitute for visible features. No later fate, transformed appearance or actor likeness imported."
+      },
+      {
+        "assertion_id": "assertion:cast10:gage-creed",
+        "source_id": "source:bibliography:93170a0696c23428db238234",
+        "locator": "Characters → Creed, Gage William",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; relationships, age and occupation do not substitute for visible features. No later fate, transformed appearance or actor likeness imported."
+      },
+      {
+        "assertion_id": "assertion:cast10:jud-crandall",
+        "source_id": "source:bibliography:93170a0696c23428db238234",
+        "locator": "Characters → Crandall, Judson (Jud)",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; relationships, age and occupation do not substitute for visible features. No later fate, transformed appearance or actor likeness imported."
+      },
+      {
+        "assertion_id": "assertion:cast10:norma-crandall",
+        "source_id": "source:bibliography:93170a0696c23428db238234",
+        "locator": "Characters → Crandall, Norma",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; relationships, age and occupation do not substitute for visible features. No later fate, transformed appearance or actor likeness imported."
+      },
+      {
+        "assertion_id": "assertion:cast10:zelda-goldman",
+        "source_id": "source:bibliography:93170a0696c23428db238234",
+        "locator": "Characters → Goldman, Zelda",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; relationships, age and occupation do not substitute for visible features. No later fate, transformed appearance or actor likeness imported."
+      },
+      {
+        "assertion_id": "assertion:cast10:victor-pascow",
+        "source_id": "source:bibliography:93170a0696c23428db238234",
+        "locator": "Characters → Pascow, Victor",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; relationships, age and occupation do not substitute for visible features. No later fate, transformed appearance or actor likeness imported."
+      },
+      {
+        "assertion_id": "assertion:cast10:church",
+        "source_id": "source:bibliography:93170a0696c23428db238234",
+        "locator": "Characters → Winston Churchill (Church)",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; relationships, age and occupation do not substitute for visible features. No later fate, transformed appearance or actor likeness imported."
+      },
+      {
+        "assertion_id": "assertion:cast10:church:species",
+        "source_id": "source:bibliography:93170a0696c23428db238234",
+        "locator": "Characters → Winston Churchill (Church)",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "One limited visible species/form description. Age is excluded, and no fur colour, breed or later bodily state is inferred."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:cast10:church:species",
+        "category": "species"
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast10:louis-creed",
+        "character_id": "character:louis-creed",
+        "work_id": "work:novel:pet-sematary",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a publisher ranking. Family recollections belong to the novel’s outer story, not an embedded fictional book.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast10:rachel-creed",
+        "character_id": "character:rachel-creed",
+        "work_id": "work:novel:pet-sematary",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a publisher ranking. Family recollections belong to the novel’s outer story, not an embedded fictional book.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast10:gage-creed",
+        "character_id": "character:gage-creed",
+        "work_id": "work:novel:pet-sematary",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a publisher ranking. Family recollections belong to the novel’s outer story, not an embedded fictional book.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast10:jud-crandall",
+        "character_id": "character:jud-crandall",
+        "work_id": "work:novel:pet-sematary",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a publisher ranking. Family recollections belong to the novel’s outer story, not an embedded fictional book.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast10:norma-crandall",
+        "character_id": "character:norma-crandall",
+        "work_id": "work:novel:pet-sematary",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a publisher ranking. Family recollections belong to the novel’s outer story, not an embedded fictional book.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast10:zelda-goldman",
+        "character_id": "character:zelda-goldman",
+        "work_id": "work:novel:pet-sematary",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a publisher ranking. Family recollections belong to the novel’s outer story, not an embedded fictional book.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast10:victor-pascow",
+        "character_id": "character:victor-pascow",
+        "work_id": "work:novel:pet-sematary",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a publisher ranking. Family recollections belong to the novel’s outer story, not an embedded fictional book.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast10:church",
+        "character_id": "character:church",
+        "work_id": "work:novel:pet-sematary",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a publisher ranking. Family recollections belong to the novel’s outer story, not an embedded fictional book.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:eileen-creed",
+        "character_id": "character:eileen-creed",
+        "work_id": "work:novel:pet-sematary",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial classification in this partial cast; not complete coverage.",
+        "reviewed_on": "2026-11-14"
+      }
+    ],
+    "name_variant": [
+      {
+        "entity_id": "character:church",
+        "name": "Winston Churchill",
+        "context_work_id": "work:novel:pet-sematary",
+        "note": "Explicit full name of the family cat in the official novel index; not a historical person identity."
+      }
+    ],
+    "research_task": [
+      {
+        "id": "research:pet-sematary:dandridge-name",
+        "entity_id": "work:novel:pet-sematary",
+        "source_id": "source:bibliography:93170a0696c23428db238234",
+        "reason": "character-identity",
+        "detail": "The official index explicitly calls David/Roger Dandridge alternative names for Missy’s husband arising from a book error. Verify the edition context before creating an identity or aliases; do not create two husbands from two index rows."
+      }
+    ]
+  }
+}

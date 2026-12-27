@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "policy": "Existing original paraphrases, source scope, unverified leads and spoiler flags retained without promoting verification.",
+  "characterFacts": {
+    "annie-wilkes": [
+      {
+        "text": "Large-built; a former nurse.",
+        "url": "https://stephenking.com/works/novel/misery.html",
+        "scope": "Jacket description; exact hair and eye colour remain unconfirmed",
+        "source": "StephenKing.com",
+        "spoiler": false,
+        "sourceRef": "source:7df59a0c1a35048152090a08"
+      }
+    ],
+    "leland-gaunt": [
+      {
+        "text": "Proprietor of Needful Things, a newly opened shop in Castle Rock.",
+        "url": "https://stephenking.com/works/novel/needful-things.html",
+        "scope": "Story role; physical features remain unconfirmed",
+        "source": "StephenKing.com",
+        "spoiler": false,
+        "sourceRef": "source:88122904ea7f95c01bedb0b9"
+      }
+    ],
+    "arnie-cunningham": [
+      {
+        "text": "Seventeen years old at the beginning of Christine.",
+        "url": "https://stephenking.com/works/novel/christine.html",
+        "scope": "Official public synopsis",
+        "source": "StephenKing.com",
+        "spoiler": false,
+        "sourceRef": "source:a8d08235f0d65713cf28598e"
+      }
+    ],
+    "christine-car": [
+      {
+        "text": "A 1958 Plymouth Fury with white-over-red two-tone paint.",
+        "url": "https://stephenking.com/works/novel/christine.html",
+        "scope": "Synopsis and jacket description",
+        "source": "StephenKing.com",
+        "spoiler": false,
+        "sourceRef": "source:a8d08235f0d65713cf28598e"
+      }
+    ],
+    "cujo": [
+      {
+        "text": "A Saint Bernard weighing about 200 pounds (91 kilograms).",
+        "url": "https://stephenking.com/works/novel/cujo.html",
+        "scope": "Jacket description",
+        "source": "StephenKing.com",
+        "spoiler": false,
+        "sourceRef": "source:2b1a26fa609948bef2792739"
+      }
+    ],
+    "danny-torrance": [
+      {
+        "text": "Five years old in The Shining. This is a childhood description, not his later appearance in Doctor Sleep.",
+        "url": "https://stephenking.com/works/novel/shining.html",
+        "scope": "Jacket description",
+        "source": "StephenKing.com",
+        "spoiler": false,
+        "sourceRef": "source:7bad28484701cb3f9483bd6b"
+      }
+    ],
+    "roland-deschain": [
+      {
+        "text": "Tall and lean, with dark hair turning grey and pale blue eyes.",
+        "url": "https://www.simonandschuster.net/books/Stephen-Kings-The-Dark-Tower-Concordance/Robin-Furth/The-Dark-Tower/9781451694871",
+        "scope": "Robin Furth’s introduction; published reference, not an edition-level citation",
+        "source": "Simon & Schuster",
+        "spoiler": false,
+        "sourceRef": "source:b5db9e5003ab2ae39ce24773"
+      }
+    ],
+    "eldred-jonas": [
+      {
+        "text": "White hair is identified in the official guide’s description.",
+        "url": "https://stephenking.com/darktower/misc/dark_tower_characters.html",
+        "scope": "Big Coffin Hunters entry",
+        "source": "StephenKing.com",
+        "spoiler": false,
+        "sourceRef": "source:c4d8592aa602f687d8f50449"
+      }
+    ],
+    "winston-church": [
+      {
+        "text": "The Creed family’s cat, listed as five years old. Coat colour and breed are not established here.",
+        "url": "https://stephenking.com/works/novel/pet-sematary.html",
+        "scope": "Official character index",
+        "source": "StephenKing.com",
+        "spoiler": false,
+        "sourceRef": "source:15c14815ea688cec667f2cb7"
+      }
+    ],
+    "little-sisters": [
+      {
+        "text": "Hospitalers wearing habits with a red-rose emblem; the guide also describes their supernatural nature.",
+        "url": "https://stephenking.com/darktower/misc/dark_tower_characters.html",
+        "scope": "Little Sisters of Eluria entry",
+        "source": "StephenKing.com",
+        "spoiler": true,
+        "sourceRef": "source:c4d8592aa602f687d8f50449"
+      }
+    ],
+    "carrie-white": [
+      {
+        "text": "A high-school student whose ill-fitting clothes contribute to her sense of being out of place.",
+        "url": "https://stephenking.com/works/novel/carrie.html",
+        "scope": "Jacket description",
+        "source": "StephenKing.com",
+        "spoiler": false,
+        "sourceRef": "source:e6d21480a930750a18c47931"
+      }
+    ]
+  },
+  "characterLeads": {
+    "margaret-white": {
+      "text": "Existing research notes mention a heavy build, white hair and dark clothing. These details still need a named-edition check.",
+      "url": "https://stephenking.fandom.com/wiki/Margaret_White",
+      "scope": "Unverified reference lead",
+      "source": "Stephen King Wiki",
+      "spoiler": false,
+      "sourceRef": "source:2ebef667be7c1f0f095e43f2"
+    },
+    "henry-bowers": {
+      "text": "Existing research notes describe a strong twelve-year-old with a waxed flattop. This is a childhood lead, pending an edition-level check.",
+      "url": "https://stephenking.fandom.com/wiki/Henry_Bowers",
+      "scope": "Unverified reference lead",
+      "source": "Stephen King Wiki",
+      "spoiler": false,
+      "sourceRef": "source:52f82931a3fd26789634721a"
+    },
+    "charlie-mcgee": {
+      "text": "Existing research notes mention shoulder-length blond hair and blue eyes. A directly checked passage is still needed.",
+      "url": "https://stephenking.fandom.com/wiki/Charlie_McGee",
+      "scope": "Unverified reference lead",
+      "source": "Stephen King Wiki",
+      "spoiler": false,
+      "sourceRef": "source:b4b1ee48c62294c5a35a367f"
+    },
+    "george-stark": {
+      "text": "Existing research notes describe a tall, strongly built man with blond hair and blue eyes. These details remain provisional.",
+      "url": "https://stephenking.fandom.com/wiki/George_Stark",
+      "scope": "Unverified reference lead",
+      "source": "Stephen King Wiki",
+      "spoiler": false,
+      "sourceRef": "source:2bc836543c9d8a6456e5df6c"
+    }
+  },
+  "placeOrientations": {
+    "derry": {
+      "text": "A fictional Maine city with streets above and a network of sewers below. Its everyday neighbourhoods connect childhood memories with the adult city.",
+      "url": "https://stephenking.com/works/novel/it.html",
+      "sourceRef": "source:fad66d719f76d7b66de7fb66"
+    },
+    "castle-rock": {
+      "text": "A small Maine town where a newly opened shop becomes a point of contact between neighbours. Picture a community at town scale, rather than a fixed collection of streets.",
+      "url": "https://stephenking.com/works/novel/needful-things.html",
+      "sourceRef": "source:88122904ea7f95c01bedb0b9"
+    },
+    "jerusalems-lot": {
+      "text": "An isolated hometown in Maine, with a house that remains a powerful landmark in Ben Mears’s memory. The description gives an orientation, not a reconstruction of its buildings.",
+      "url": "https://stephenking.com/works/novel/salems-lot.html",
+      "sourceRef": "source:c6bb9e884896f568f6e56b3b"
+    },
+    "chamberlain": {
+      "text": "A fictional Maine community seen through home and high school: domestic rooms, school routines and the social world around Carrie White.",
+      "url": "https://stephenking.com/works/novel/carrie.html",
+      "sourceRef": "source:e6d21480a930750a18c47931"
+    },
+    "ludlow": {
+      "text": "A rural Maine home beside a busy road, with woods and a children’s pet cemetery nearby. The road, house and tree line provide the basic orientation.",
+      "url": "https://stephenking.com/works/novel/pet-sematary.html",
+      "sourceRef": "source:15c14815ea688cec667f2cb7"
+    },
+    "haven": {
+      "text": "A New England community with woodland close to its homes. Bobbi Anderson’s discovery begins in the woods near her house.",
+      "url": "https://stephenking.com/works/novel/tommyknockers.html",
+      "sourceRef": "source:ec0673548e8ead6a1e3f4da1"
+    },
+    "chesters-mill": {
+      "text": "A Maine town with a hospital, local newspaper and roads connecting it to neighbouring communities. Its sudden separation from the outside world changes the meaning of those ordinary boundaries.",
+      "url": "https://stephenking.com/works/novel/under-the-dome.html",
+      "sourceRef": "source:80d7ed8416467cd182a9f389"
+    },
+    "little-tall-island": {
+      "text": "An island community off Maine’s coast. Water separates the settlement from the mainland; the place record provides no authoritative street plan."
+    },
+    "tarkers-mills": {
+      "text": "A rural fictional Maine community. The record establishes the settlement and its story connection, while individual streets and buildings remain undescribed here."
+    },
+    "harlow": {
+      "text": "A fictional Maine town associated with Jamie Morton’s childhood. This record introduces a remembered home community without assigning a canonical layout."
+    },
+    "shawshank": {
+      "text": "A fictional state prison in Maine. Its institutional setting can be described without borrowing the architecture of a filming location."
+    },
+    "sidewinder": {
+      "text": "A fictional Colorado town near the Overlook Hotel. Treat the town and the isolated resort as separate settings; no precise position is asserted."
+    },
+    "overlook-hotel": {
+      "text": "A large, isolated resort in a Rocky Mountain setting, with empty guest rooms and corridors during its winter closure. The literary hotel and its real-world inspirations remain distinct.",
+      "url": "https://stephenking.com/works/novel/shining.html",
+      "sourceRef": "source:7bad28484701cb3f9483bd6b"
+    },
+    "hemingford-home": {
+      "text": "A fictional Nebraska community associated with Mother Abagail. This is a narrative destination, not a claim about a real town’s buildings or boundaries."
+    },
+    "desperation": {
+      "text": "An isolated Nevada mining town reached from a long desert road. Heat, distance and the mine give a broad sense of the setting.",
+      "url": "https://stephenking.com/works/novel/desperation.html",
+      "sourceRef": "source:bd5b31ccde37a4c9d68d6a70"
+    },
+    "duma-key": {
+      "text": "A Florida island setting associated with Edgar Freemantle’s painting and a coastal retreat. The record does not fix the appearance of individual houses."
+    },
+    "mid-world": {
+      "text": "A world-scale setting along Roland’s journey. A single town plan or a modern geographic coordinate would not describe its scope."
+    },
+    "gilead": {
+      "text": "Roland’s home barony in Mid-World. It belongs to the geography and history of the story rather than a real-world map."
+    },
+    "calla-bryn-sturgis": {
+      "text": "A farming community in Mid-World. The rural settlement is the useful starting point; a detailed map of fields and buildings is not asserted."
+    },
+    "cold-mountain": {
+      "text": "A fictional prison whose death-row block is called the Green Mile. The description identifies an institutional space without importing a screen set."
+    }
+  }
+}

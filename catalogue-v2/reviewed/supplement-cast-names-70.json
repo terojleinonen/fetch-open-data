@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-27",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:dinah-dinahs-hat",
+        "kind": "character",
+        "label": "Dinah (Dinah’s Hat)",
+        "slug": "dinah-dinahs-hat"
+      },
+      {
+        "id": "character:sherry-dinahs-hat",
+        "kind": "character",
+        "label": "Sherry (Dinah’s Hat)",
+        "slug": "sherry-dinahs-hat"
+      },
+      {
+        "id": "character:morris-dinahs-hat",
+        "kind": "character",
+        "label": "Morris (Dinah’s Hat)",
+        "slug": "morris-dinahs-hat"
+      },
+      {
+        "id": "character:colin-dinahs-hat",
+        "kind": "character",
+        "label": "Colin (Dinah’s Hat)",
+        "slug": "colin-dinahs-hat"
+      },
+      {
+        "id": "character:brenda-herman-wouk-is-still-alive",
+        "kind": "character",
+        "label": "Brenda (Herman Wouk Is Still Alive)",
+        "slug": "brenda-herman-wouk-is-still-alive"
+      },
+      {
+        "id": "character:jasmine-herman-wouk-is-still-alive",
+        "kind": "character",
+        "label": "Jasmine (Herman Wouk Is Still Alive)",
+        "slug": "jasmine-herman-wouk-is-still-alive"
+      },
+      {
+        "id": "character:phil-henreid",
+        "kind": "character",
+        "label": "Phil Henreid",
+        "slug": "phil-henreid"
+      },
+      {
+        "id": "character:pauline-enslin",
+        "kind": "character",
+        "label": "Pauline Enslin",
+        "slug": "pauline-enslin"
+      },
+      {
+        "id": "character:william-blakely",
+        "kind": "character",
+        "label": "William “Blockade Billy” Blakely",
+        "slug": "william-blakely"
+      },
+      {
+        "id": "character:granny-grantham",
+        "kind": "character",
+        "label": "Granny Grantham",
+        "slug": "granny-grantham"
+      },
+      {
+        "id": "character:wesley-smith",
+        "kind": "character",
+        "label": "Wesley Smith",
+        "slug": "wesley-smith"
+      },
+      {
+        "id": "character:ellen-silverman",
+        "kind": "character",
+        "label": "Ellen Silverman",
+        "slug": "ellen-silverman"
+      },
+      {
+        "id": "character:don-allman",
+        "kind": "character",
+        "label": "Don Allman",
+        "slug": "don-allman"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:dinah-dinahs-hat",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sherry-dinahs-hat",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:morris-dinahs-hat",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:colin-dinahs-hat",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:brenda-herman-wouk-is-still-alive",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jasmine-herman-wouk-is-still-alive",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:phil-henreid",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:pauline-enslin",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:william-blakely",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:granny-grantham",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:wesley-smith",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ellen-silverman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:don-allman",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast70:dinahs-hat:dinah-dinahs-hat",
+        "subject_id": "character:dinah-dinahs-hat",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dinahs-hat",
+        "context_work_id": "work:short-story:dinahs-hat",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast70:dinahs-hat:sherry-dinahs-hat",
+        "subject_id": "character:sherry-dinahs-hat",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dinahs-hat",
+        "context_work_id": "work:short-story:dinahs-hat",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast70:dinahs-hat:morris-dinahs-hat",
+        "subject_id": "character:morris-dinahs-hat",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dinahs-hat",
+        "context_work_id": "work:short-story:dinahs-hat",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast70:dinahs-hat:colin-dinahs-hat",
+        "subject_id": "character:colin-dinahs-hat",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dinahs-hat",
+        "context_work_id": "work:short-story:dinahs-hat",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast70:herman-wouk-is-still-alive:brenda-herman-wouk-is-still-alive",
+        "subject_id": "character:brenda-herman-wouk-is-still-alive",
+        "predicate": "appearance",
+        "object_id": "work:short-story:herman-wouk-is-still-alive",
+        "context_work_id": "work:short-story:herman-wouk-is-still-alive",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast70:herman-wouk-is-still-alive:jasmine-herman-wouk-is-still-alive",
+        "subject_id": "character:jasmine-herman-wouk-is-still-alive",
+        "predicate": "appearance",
+        "object_id": "work:short-story:herman-wouk-is-still-alive",
+        "context_work_id": "work:short-story:herman-wouk-is-still-alive",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast70:herman-wouk-is-still-alive:phil-henreid",
+        "subject_id": "character:phil-henreid",
+        "predicate": "appearance",
+        "object_id": "work:short-story:herman-wouk-is-still-alive",
+        "context_work_id": "work:short-story:herman-wouk-is-still-alive",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast70:herman-wouk-is-still-alive:pauline-enslin",
+        "subject_id": "character:pauline-enslin",
+        "predicate": "appearance",
+        "object_id": "work:short-story:herman-wouk-is-still-alive",
+        "context_work_id": "work:short-story:herman-wouk-is-still-alive",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast70:blockade-billy:william-blakely",
+        "subject_id": "character:william-blakely",
+        "predicate": "appearance",
+        "object_id": "work:novella:blockade-billy",
+        "context_work_id": "work:novella:blockade-billy",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast70:blockade-billy:granny-grantham",
+        "subject_id": "character:granny-grantham",
+        "predicate": "appearance",
+        "object_id": "work:novella:blockade-billy",
+        "context_work_id": "work:novella:blockade-billy",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast70:ur:wesley-smith",
+        "subject_id": "character:wesley-smith",
+        "predicate": "appearance",
+        "object_id": "work:novella:ur",
+        "context_work_id": "work:novella:ur",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast70:ur:ellen-silverman",
+        "subject_id": "character:ellen-silverman",
+        "predicate": "appearance",
+        "object_id": "work:novella:ur",
+        "context_work_id": "work:novella:ur",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast70:ur:don-allman",
+        "subject_id": "character:don-allman",
+        "predicate": "appearance",
+        "object_id": "work:novella:ur",
+        "context_work_id": "work:novella:ur",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast70:dinahs-hat:dinah-dinahs-hat",
+        "source_id": "source:cast70:dinah",
+        "locator": "Dinah",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast70:dinahs-hat:sherry-dinahs-hat",
+        "source_id": "source:cast70:dinah",
+        "locator": "Sherry",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast70:dinahs-hat:morris-dinahs-hat",
+        "source_id": "source:cast70:dinah",
+        "locator": "Morris",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast70:dinahs-hat:colin-dinahs-hat",
+        "source_id": "source:cast70:dinah",
+        "locator": "Colin",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast70:herman-wouk-is-still-alive:brenda-herman-wouk-is-still-alive",
+        "source_id": "source:cast70:wouk",
+        "locator": "Brenda",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast70:herman-wouk-is-still-alive:jasmine-herman-wouk-is-still-alive",
+        "source_id": "source:cast70:wouk",
+        "locator": "Jasmine",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast70:herman-wouk-is-still-alive:phil-henreid",
+        "source_id": "source:cast70:wouk",
+        "locator": "Phil Henreid",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast70:herman-wouk-is-still-alive:pauline-enslin",
+        "source_id": "source:cast70:wouk",
+        "locator": "Pauline Enslin",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast70:blockade-billy:william-blakely",
+        "source_id": "source:cast70:billy",
+        "locator": "William “Blockade Billy” Blakely",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast70:blockade-billy:granny-grantham",
+        "source_id": "source:cast70:billy",
+        "locator": "Granny Grantham",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast70:ur:wesley-smith",
+        "source_id": "source:bibliography:7cefd337d95793c859e3ebd0",
+        "locator": "Wesley Smith",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast70:ur:ellen-silverman",
+        "source_id": "source:cast70:ur-review",
+        "locator": "Ellen Silverman",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast70:ur:don-allman",
+        "source_id": "source:cast70:ur-review",
+        "locator": "Don Allman",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast70:dinahs-hat:dinah-dinahs-hat",
+        "character_id": "character:dinah-dinahs-hat",
+        "work_id": "work:short-story:dinahs-hat",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast70:dinahs-hat:sherry-dinahs-hat",
+        "character_id": "character:sherry-dinahs-hat",
+        "work_id": "work:short-story:dinahs-hat",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast70:dinahs-hat:morris-dinahs-hat",
+        "character_id": "character:morris-dinahs-hat",
+        "work_id": "work:short-story:dinahs-hat",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast70:dinahs-hat:colin-dinahs-hat",
+        "character_id": "character:colin-dinahs-hat",
+        "work_id": "work:short-story:dinahs-hat",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast70:herman-wouk-is-still-alive:brenda-herman-wouk-is-still-alive",
+        "character_id": "character:brenda-herman-wouk-is-still-alive",
+        "work_id": "work:short-story:herman-wouk-is-still-alive",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast70:herman-wouk-is-still-alive:jasmine-herman-wouk-is-still-alive",
+        "character_id": "character:jasmine-herman-wouk-is-still-alive",
+        "work_id": "work:short-story:herman-wouk-is-still-alive",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast70:herman-wouk-is-still-alive:phil-henreid",
+        "character_id": "character:phil-henreid",
+        "work_id": "work:short-story:herman-wouk-is-still-alive",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast70:herman-wouk-is-still-alive:pauline-enslin",
+        "character_id": "character:pauline-enslin",
+        "work_id": "work:short-story:herman-wouk-is-still-alive",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast70:blockade-billy:william-blakely",
+        "character_id": "character:william-blakely",
+        "work_id": "work:novella:blockade-billy",
+        "role": "primary",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast70:blockade-billy:granny-grantham",
+        "character_id": "character:granny-grantham",
+        "work_id": "work:novella:blockade-billy",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast70:ur:wesley-smith",
+        "character_id": "character:wesley-smith",
+        "work_id": "work:novella:ur",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast70:ur:ellen-silverman",
+        "character_id": "character:ellen-silverman",
+        "work_id": "work:novella:ur",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast70:ur:don-allman",
+        "character_id": "character:don-allman",
+        "work_id": "work:novella:ur",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast70:dinah",
+        "url": "https://www.theatlantic.com/magazine/2026/06/stephen-king-dinahs-hat/686930/",
+        "title": "The Atlantic — Dinah’s Hat",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast70:wouk",
+        "url": "https://www.theatlantic.com/magazine/archive/2011/05/herman-wouk-is-still-alive/308451/",
+        "title": "The Atlantic — Herman Wouk Is Still Alive",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast70:billy",
+        "url": "https://www.cemeterydance.com/blockade-billy.html",
+        "title": "Cemetery Dance Publications — Blockade Billy",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast70:ur-review",
+        "url": "https://georgelthomas.com/2025/06/27/book-review-ur-by-stephen-king/",
+        "title": "George L. Thomas — review of UR",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      }
+    ]
+  }
+}

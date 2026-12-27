@@ -1,0 +1,609 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-09",
+  "scope": "IT — 1986 novel",
+  "methodology": "Seven Losers and their central adversary form our eight main files. Eight supporting entries are a curated selection, not an exhaustive cast or official ranking. Childhood and adulthood belong to the same novel identities. Screen continuities are excluded. Source confidence is separate from editorial prominence.",
+  "groups": [
+    {
+      "id": "children",
+      "label": "The Losers’ Club",
+      "note": "Seven friends · one promise"
+    },
+    {
+      "id": "staff",
+      "label": "The Threats",
+      "note": "The creature and the human gang"
+    },
+    {
+      "id": "outside",
+      "label": "Family & Beyond",
+      "note": "The lives around the seven"
+    }
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "StephenKing.com — IT synopsis & flap",
+      "url": "https://stephenking.com/works/novel/it.html",
+      "level": "Official description",
+      "note": "Public synopsis, character index and flap; no named-edition verification."
+    },
+    {
+      "id": "novel",
+      "title": "Wikipedia — It (novel)",
+      "url": "https://en.wikipedia.org/wiki/It_(novel)",
+      "level": "Secondary reference",
+      "note": "Only novel plot details are used; adaptation sections are excluded."
+    },
+    {
+      "id": "bill",
+      "title": "Wikipedia — Bill Denbrough",
+      "url": "https://en.wikipedia.org/wiki/Bill_Denbrough",
+      "level": "Secondary reference",
+      "note": "Novel biography only; screen dates and casting excluded."
+    },
+    {
+      "id": "beverly",
+      "title": "Wikipedia — Beverly Marsh",
+      "url": "https://en.wikipedia.org/wiki/Beverly_Marsh",
+      "level": "Secondary reference",
+      "note": "Novel relationships only; screen-exclusive descendants and marriage details excluded."
+    }
+  ],
+  "characters": [
+    {
+      "slug": "bill-denbrough",
+      "name": "Bill Denbrough",
+      "level": "main",
+      "group": "children",
+      "role": "A promise to keep",
+      "summary": "Georgie’s older brother.",
+      "facts": [
+        "Childhood · 1958: Losers’ Club.",
+        "Adulthood · 1985: horror novelist."
+      ],
+      "x": 200,
+      "y": 155,
+      "sourceId": "bill",
+      "profileHref": "/characters/bill-denbrough"
+    },
+    {
+      "slug": "beverly-marsh",
+      "name": "Beverly Marsh",
+      "level": "main",
+      "group": "children",
+      "role": "One of the seven",
+      "summary": "A friend within the Losers’ Club.",
+      "facts": [
+        "Childhood · 1958: Losers’ Club.",
+        "Adulthood · 1985: dress designer; also known as Beverly Rogan."
+      ],
+      "x": 200,
+      "y": 305,
+      "sourceId": "beverly",
+      "profileHref": "/characters/beverly-marsh"
+    },
+    {
+      "slug": "ben-hanscom",
+      "name": "Ben Hanscom",
+      "level": "main",
+      "group": "children",
+      "role": "One of the seven",
+      "summary": "A member of the Losers’ Club.",
+      "facts": [
+        "Childhood · 1958: Losers’ Club.",
+        "Adulthood · 1985: architect."
+      ],
+      "x": 200,
+      "y": 455,
+      "sourceId": "official",
+      "profileHref": "/characters/ben-hanscom"
+    },
+    {
+      "slug": "richie-tozier",
+      "name": "Richie Tozier",
+      "level": "main",
+      "group": "children",
+      "role": "One of the seven",
+      "summary": "A member of the Losers’ Club.",
+      "facts": [
+        "Childhood · 1958: Losers’ Club.",
+        "Adulthood · 1985: Los Angeles disc jockey."
+      ],
+      "x": 200,
+      "y": 605,
+      "sourceId": "official",
+      "profileHref": "/characters/richie-tozier"
+    },
+    {
+      "slug": "eddie-kaspbrak",
+      "name": "Eddie Kaspbrak",
+      "level": "main",
+      "group": "children",
+      "role": "One of the seven",
+      "summary": "A member of the Losers’ Club.",
+      "facts": [
+        "Childhood · 1958: Losers’ Club.",
+        "Adulthood · 1985: limousine-company owner."
+      ],
+      "x": 200,
+      "y": 755,
+      "sourceId": "official",
+      "profileHref": "/characters/eddie-kaspbrak"
+    },
+    {
+      "slug": "stanley-uris",
+      "name": "Stanley Uris",
+      "level": "main",
+      "group": "children",
+      "role": "One of the seven",
+      "summary": "Also called Stan Uris.",
+      "facts": [
+        "Childhood · 1958: Losers’ Club.",
+        "Adulthood · 1985: accountant."
+      ],
+      "x": 200,
+      "y": 905,
+      "sourceId": "official",
+      "profileHref": "/characters/stanley-uris"
+    },
+    {
+      "slug": "mike-hanlon",
+      "name": "Mike Hanlon",
+      "level": "main",
+      "group": "children",
+      "role": "The keeper of the call",
+      "summary": "Calls his old friends back to Derry.",
+      "facts": [
+        "Childhood · 1958: Losers’ Club.",
+        "Adulthood · 1985: Derry librarian."
+      ],
+      "x": 200,
+      "y": 1055,
+      "sourceId": "novel",
+      "profileHref": "/characters/mike-hanlon"
+    },
+    {
+      "slug": "it-creature",
+      "name": "It (Creature)",
+      "level": "main",
+      "group": "staff",
+      "role": "The lurking threat",
+      "summary": "A shapeshifter often appearing as Pennywise.",
+      "facts": [
+        "Preys on children in Derry.",
+        "Pennywise is a manifestation, not a separate club member."
+      ],
+      "x": 600,
+      "y": 155,
+      "sourceId": "novel",
+      "profileHref": "/characters/it-creature"
+    },
+    {
+      "slug": "henry-bowers",
+      "name": "Henry Bowers",
+      "level": "supporting",
+      "group": "staff",
+      "role": "The bully",
+      "summary": "Leads a gang that targets the Losers.",
+      "facts": [
+        "Threatens Ben and the other children."
+      ],
+      "x": 600,
+      "y": 305,
+      "sourceId": "novel",
+      "profileHref": "/characters/henry-bowers"
+    },
+    {
+      "slug": "victor-criss",
+      "name": "Victor Criss",
+      "level": "supporting",
+      "group": "staff",
+      "role": "The gang",
+      "summary": "One of Henry’s companions.",
+      "facts": [
+        "Also called Vic."
+      ],
+      "x": 600,
+      "y": 455,
+      "sourceId": "novel",
+      "profileHref": "/characters/victor-criss"
+    },
+    {
+      "slug": "belch-huggins",
+      "name": "Belch Huggins",
+      "level": "supporting",
+      "group": "staff",
+      "role": "The gang",
+      "summary": "One of Henry’s companions.",
+      "facts": [
+        "Also named Reginald Huggins."
+      ],
+      "x": 600,
+      "y": 605,
+      "sourceId": "novel",
+      "profileHref": "/characters/belch-huggins"
+    },
+    {
+      "slug": "patrick-hockstetter",
+      "name": "Patrick Hockstetter",
+      "level": "supporting",
+      "group": "staff",
+      "role": "The gang",
+      "summary": "A boy associated with Bowers’s gang.",
+      "facts": [
+        "Part of the childhood story."
+      ],
+      "x": 600,
+      "y": 755,
+      "sourceId": "novel",
+      "profileHref": "/characters/patrick-hockstetter"
+    },
+    {
+      "slug": "georgie-denbrough",
+      "name": "Georgie Denbrough",
+      "level": "supporting",
+      "group": "outside",
+      "role": "The younger brother",
+      "summary": "Bill’s little brother.",
+      "facts": [
+        "His paper boat reaches a storm drain."
+      ],
+      "x": 1000,
+      "y": 155,
+      "sourceId": "bill",
+      "profileHref": null
+    },
+    {
+      "slug": "audra-phillips",
+      "name": "Audra Phillips",
+      "level": "supporting",
+      "group": "outside",
+      "role": "Beyond Derry",
+      "summary": "Bill’s wife.",
+      "facts": [
+        "An actress in the adult storyline."
+      ],
+      "x": 1000,
+      "y": 305,
+      "sourceId": "bill",
+      "profileHref": null
+    },
+    {
+      "slug": "alvin-marsh",
+      "name": "Alvin Marsh",
+      "level": "supporting",
+      "group": "outside",
+      "role": "At home",
+      "summary": "Beverly’s father.",
+      "facts": [
+        "Part of Beverly’s childhood home life."
+      ],
+      "x": 1000,
+      "y": 455,
+      "sourceId": "beverly",
+      "profileHref": "/characters/alvin-marsh"
+    },
+    {
+      "slug": "tom-rogan",
+      "name": "Tom Rogan",
+      "level": "supporting",
+      "group": "outside",
+      "role": "The adult household",
+      "summary": "Beverly’s husband.",
+      "facts": [
+        "Part of the adult storyline."
+      ],
+      "x": 1000,
+      "y": 605,
+      "sourceId": "beverly",
+      "profileHref": "/characters/tom-rogan"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "it-1",
+      "source": "bill-denbrough",
+      "target": "beverly-marsh",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-2",
+      "source": "bill-denbrough",
+      "target": "ben-hanscom",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-3",
+      "source": "bill-denbrough",
+      "target": "richie-tozier",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-4",
+      "source": "bill-denbrough",
+      "target": "eddie-kaspbrak",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-5",
+      "source": "bill-denbrough",
+      "target": "stanley-uris",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-6",
+      "source": "bill-denbrough",
+      "target": "mike-hanlon",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-7",
+      "source": "beverly-marsh",
+      "target": "ben-hanscom",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-8",
+      "source": "beverly-marsh",
+      "target": "richie-tozier",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-9",
+      "source": "beverly-marsh",
+      "target": "eddie-kaspbrak",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-10",
+      "source": "beverly-marsh",
+      "target": "stanley-uris",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-11",
+      "source": "beverly-marsh",
+      "target": "mike-hanlon",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-12",
+      "source": "ben-hanscom",
+      "target": "richie-tozier",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-13",
+      "source": "ben-hanscom",
+      "target": "eddie-kaspbrak",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-14",
+      "source": "ben-hanscom",
+      "target": "stanley-uris",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-15",
+      "source": "ben-hanscom",
+      "target": "mike-hanlon",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-16",
+      "source": "richie-tozier",
+      "target": "eddie-kaspbrak",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-17",
+      "source": "richie-tozier",
+      "target": "stanley-uris",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-18",
+      "source": "richie-tozier",
+      "target": "mike-hanlon",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-19",
+      "source": "eddie-kaspbrak",
+      "target": "stanley-uris",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-20",
+      "source": "eddie-kaspbrak",
+      "target": "mike-hanlon",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-21",
+      "source": "stanley-uris",
+      "target": "mike-hanlon",
+      "label": "Friends in the Losers’ Club.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-22",
+      "source": "it-creature",
+      "target": "bill-denbrough",
+      "label": "Threatens the Losers.",
+      "sourceId": "official",
+      "spoiler": false
+    },
+    {
+      "id": "it-23",
+      "source": "it-creature",
+      "target": "beverly-marsh",
+      "label": "Threatens the Losers.",
+      "sourceId": "official",
+      "spoiler": false
+    },
+    {
+      "id": "it-24",
+      "source": "it-creature",
+      "target": "ben-hanscom",
+      "label": "Threatens the Losers.",
+      "sourceId": "official",
+      "spoiler": false
+    },
+    {
+      "id": "it-25",
+      "source": "it-creature",
+      "target": "richie-tozier",
+      "label": "Threatens the Losers.",
+      "sourceId": "official",
+      "spoiler": false
+    },
+    {
+      "id": "it-26",
+      "source": "it-creature",
+      "target": "eddie-kaspbrak",
+      "label": "Threatens the Losers.",
+      "sourceId": "official",
+      "spoiler": false
+    },
+    {
+      "id": "it-27",
+      "source": "it-creature",
+      "target": "stanley-uris",
+      "label": "Threatens the Losers.",
+      "sourceId": "official",
+      "spoiler": false
+    },
+    {
+      "id": "it-28",
+      "source": "it-creature",
+      "target": "mike-hanlon",
+      "label": "Threatens the Losers.",
+      "sourceId": "official",
+      "spoiler": false
+    },
+    {
+      "id": "it-29",
+      "source": "henry-bowers",
+      "target": "victor-criss",
+      "label": "Associated with Bowers’s gang.",
+      "sourceId": "novel",
+      "spoiler": false
+    },
+    {
+      "id": "it-30",
+      "source": "henry-bowers",
+      "target": "belch-huggins",
+      "label": "Associated with Bowers’s gang.",
+      "sourceId": "novel",
+      "spoiler": false
+    },
+    {
+      "id": "it-31",
+      "source": "henry-bowers",
+      "target": "patrick-hockstetter",
+      "label": "Associated with Bowers’s gang.",
+      "sourceId": "novel",
+      "spoiler": false
+    },
+    {
+      "id": "it-32",
+      "source": "henry-bowers",
+      "target": "ben-hanscom",
+      "label": "Bullies Ben.",
+      "sourceId": "official",
+      "spoiler": false
+    },
+    {
+      "id": "it-33",
+      "source": "bill-denbrough",
+      "target": "georgie-denbrough",
+      "label": "Older brother.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-34",
+      "source": "bill-denbrough",
+      "target": "audra-phillips",
+      "label": "Husband and wife.",
+      "sourceId": "bill",
+      "spoiler": false
+    },
+    {
+      "id": "it-35",
+      "source": "alvin-marsh",
+      "target": "beverly-marsh",
+      "label": "Father and daughter.",
+      "sourceId": "beverly",
+      "spoiler": false
+    },
+    {
+      "id": "it-36",
+      "source": "tom-rogan",
+      "target": "beverly-marsh",
+      "label": "Husband and wife.",
+      "sourceId": "beverly",
+      "spoiler": false
+    },
+    {
+      "id": "it-37",
+      "source": "ben-hanscom",
+      "target": "beverly-marsh",
+      "label": "Writes her an anonymous love poem.",
+      "sourceId": "beverly",
+      "spoiler": true
+    },
+    {
+      "id": "it-38",
+      "source": "it-creature",
+      "target": "henry-bowers",
+      "label": "Manipulates Henry against the Losers.",
+      "sourceId": "novel",
+      "spoiler": true
+    }
+  ]
+}

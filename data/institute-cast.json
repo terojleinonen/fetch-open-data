@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-09",
+  "scope": "The Institute — 2019 novel",
+  "methodology": "Five main characters are an editorial reading selection, not a publisher-issued ranking. Eight supporting entries form this first curated set. Relationships are scoped to the novel; screen billing and casting are separate. Source support is not named-edition primary verification.",
+  "groups": [
+    {
+      "id": "children",
+      "label": "The Children",
+      "note": "Inside Front Half"
+    },
+    {
+      "id": "staff",
+      "label": "Inside the Institute",
+      "note": "The people running the system"
+    },
+    {
+      "id": "outside",
+      "label": "Beyond the Gates",
+      "note": "DuPray and the world outside"
+    }
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "StephenKing.com — novel synopsis",
+      "url": "https://stephenking.com/works/novel/institute.html",
+      "level": "Official description",
+      "note": "Premise and named children; no chapter/page verification.",
+      "sourceRef": "source:644f32ede71512ed03502d73"
+    },
+    {
+      "id": "reference",
+      "title": "Wikipedia — The Institute (novel)",
+      "url": "https://en.wikipedia.org/wiki/The_Institute_(King_novel)",
+      "level": "Secondary reference",
+      "note": "Novel roles and relationships; full names beyond the official synopsis remain reference-level.",
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "id": "community",
+      "title": "Stephen King Wiki — Gladys Hickson",
+      "url": "https://stephenking.fandom.com/wiki/Gladys_Hickson",
+      "level": "Community-documented",
+      "note": "Community account of her staff role; not independently checked against a named edition.",
+      "sourceRef": "source:573e42781ecfc215e126d02e"
+    }
+  ],
+  "characters": [
+    {
+      "slug": "luke-ellis",
+      "name": "Luke Ellis",
+      "level": "main",
+      "group": "children",
+      "role": "The story’s entry point",
+      "summary": "A gifted child taken to the Institute, where other children are held for their unusual abilities.",
+      "facts": [
+        "Held in Front Half.",
+        "Seeks a way out."
+      ],
+      "x": 200,
+      "y": 155,
+      "sourceId": "official",
+      "profileHref": "/characters/luke-ellis",
+      "sourceRef": "source:644f32ede71512ed03502d73"
+    },
+    {
+      "slug": "kalisha-benson",
+      "name": "Kalisha Benson",
+      "level": "main",
+      "group": "children",
+      "role": "A connection inside",
+      "summary": "One of the children Luke meets at the Institute. Her place in the group makes her a useful guide into its human world.",
+      "facts": [
+        "A Front Half child.",
+        "Named in the official synopsis."
+      ],
+      "x": 200,
+      "y": 280,
+      "sourceId": "official",
+      "profileHref": "/characters/kalisha-benson",
+      "nameSourceId": "reference",
+      "sourceRef": "source:644f32ede71512ed03502d73"
+    },
+    {
+      "slug": "avery-dixon",
+      "name": "Avery Dixon",
+      "level": "main",
+      "group": "children",
+      "role": "A younger arrival",
+      "summary": "A younger child whose arrival changes the group around Luke.",
+      "facts": [
+        "Ten in the official book synopsis.",
+        "Joins the children in Front Half."
+      ],
+      "x": 200,
+      "y": 405,
+      "sourceId": "official",
+      "profileHref": "/characters/avery-dixon",
+      "sourceRef": "source:644f32ede71512ed03502d73"
+    },
+    {
+      "slug": "mrs-sigsby",
+      "name": "Mrs. Sigsby",
+      "level": "main",
+      "group": "staff",
+      "role": "The director",
+      "summary": "The director of the Institute, responsible for a system built around the children’s extraordinary abilities.",
+      "facts": [
+        "Leads the institution.",
+        "Oversees its coercive programme."
+      ],
+      "x": 600,
+      "y": 155,
+      "sourceId": "official",
+      "profileHref": "/characters/mrs-sigsby",
+      "sourceRef": "source:644f32ede71512ed03502d73"
+    },
+    {
+      "slug": "tim-jamieson",
+      "name": "Tim Jamieson",
+      "level": "main",
+      "group": "outside",
+      "role": "A life beyond the gates",
+      "summary": "A former policeman who finds work in DuPray. His storyline begins outside the Institute.",
+      "facts": [
+        "Works as a local patrolman.",
+        "Knows Wendy Gullickson through DuPray."
+      ],
+      "x": 1000,
+      "y": 155,
+      "sourceId": "reference",
+      "profileHref": "/characters/tim-jamieson",
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "slug": "nick-wilholm",
+      "name": "Nick Wilholm",
+      "level": "supporting",
+      "group": "children",
+      "role": "One of the children",
+      "summary": "A member of the circle Luke befriends.",
+      "facts": [
+        "Held at the Institute.",
+        "Known as Nick in the official synopsis."
+      ],
+      "x": 105,
+      "y": 550,
+      "sourceId": "reference",
+      "profileHref": null,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "slug": "george-iles",
+      "name": "George Iles",
+      "level": "supporting",
+      "group": "children",
+      "role": "One of the children",
+      "summary": "Another child in Luke’s Front Half circle.",
+      "facts": [
+        "A fellow captive.",
+        "Named George in the official synopsis."
+      ],
+      "x": 295,
+      "y": 550,
+      "sourceId": "reference",
+      "profileHref": null,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "slug": "iris-stanhope",
+      "name": "Iris Stanhope",
+      "level": "supporting",
+      "group": "children",
+      "role": "One of the children",
+      "summary": "Part of the children’s group around Luke.",
+      "facts": [
+        "Held in Front Half.",
+        "Named Iris in the official synopsis."
+      ],
+      "x": 105,
+      "y": 675,
+      "sourceId": "reference",
+      "profileHref": null,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "slug": "helen-simms",
+      "name": "Helen Simms",
+      "level": "supporting",
+      "group": "children",
+      "role": "One of the children",
+      "summary": "A child included in Luke’s circle in the novel’s reference account.",
+      "facts": [
+        "Held at the Institute."
+      ],
+      "x": 295,
+      "y": 675,
+      "sourceId": "reference",
+      "profileHref": null,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "slug": "trevor-stackhouse",
+      "name": "Trevor Stackhouse",
+      "level": "supporting",
+      "group": "staff",
+      "role": "The second-in-command",
+      "summary": "Sigsby’s second-in-command at the Institute.",
+      "facts": [
+        "Part of the institution’s leadership."
+      ],
+      "x": 600,
+      "y": 330,
+      "sourceId": "reference",
+      "profileHref": null,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "slug": "maureen-alvorson",
+      "name": "Maureen Alvorson",
+      "level": "supporting",
+      "group": "staff",
+      "role": "The housekeeper",
+      "summary": "A housekeeper whose work brings her into contact with Luke.",
+      "facts": [
+        "Works inside the Institute."
+      ],
+      "x": 505,
+      "y": 530,
+      "sourceId": "reference",
+      "profileHref": null,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "slug": "gladys-hickson",
+      "name": "Gladys Hickson",
+      "level": "supporting",
+      "group": "staff",
+      "role": "A member of staff",
+      "summary": "A member of the Institute’s Front Half support staff.",
+      "facts": [
+        "Documented in the community reference."
+      ],
+      "x": 695,
+      "y": 530,
+      "sourceId": "community",
+      "profileHref": "/characters/gladys-hickson",
+      "sourceRef": "source:573e42781ecfc215e126d02e"
+    },
+    {
+      "slug": "wendy-gullickson",
+      "name": "Wendy Gullickson",
+      "level": "supporting",
+      "group": "outside",
+      "role": "A DuPray colleague",
+      "summary": "A deputy in the town where Tim starts a new chapter.",
+      "facts": [
+        "Works alongside Tim."
+      ],
+      "x": 1000,
+      "y": 405,
+      "sourceId": "reference",
+      "profileHref": null,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "luke-ellis--kalisha-benson",
+      "source": "luke-ellis",
+      "target": "kalisha-benson",
+      "label": "Fellow children / friendship",
+      "sourceId": "reference",
+      "spoiler": false,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "id": "luke-ellis--avery-dixon",
+      "source": "luke-ellis",
+      "target": "avery-dixon",
+      "label": "Fellow children / friendship",
+      "sourceId": "reference",
+      "spoiler": false,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "id": "luke-ellis--nick-wilholm",
+      "source": "luke-ellis",
+      "target": "nick-wilholm",
+      "label": "Fellow children / friendship",
+      "sourceId": "reference",
+      "spoiler": false,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "id": "luke-ellis--george-iles",
+      "source": "luke-ellis",
+      "target": "george-iles",
+      "label": "Fellow children / friendship",
+      "sourceId": "reference",
+      "spoiler": false,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "id": "luke-ellis--iris-stanhope",
+      "source": "luke-ellis",
+      "target": "iris-stanhope",
+      "label": "Fellow children / friendship",
+      "sourceId": "reference",
+      "spoiler": false,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "id": "luke-ellis--helen-simms",
+      "source": "luke-ellis",
+      "target": "helen-simms",
+      "label": "Fellow children / friendship",
+      "sourceId": "reference",
+      "spoiler": false,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "id": "mrs-sigsby--luke-ellis",
+      "source": "mrs-sigsby",
+      "target": "luke-ellis",
+      "label": "Director / captive",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:644f32ede71512ed03502d73"
+    },
+    {
+      "id": "mrs-sigsby--trevor-stackhouse",
+      "source": "mrs-sigsby",
+      "target": "trevor-stackhouse",
+      "label": "Director / second-in-command",
+      "sourceId": "reference",
+      "spoiler": false,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "id": "mrs-sigsby--maureen-alvorson",
+      "source": "mrs-sigsby",
+      "target": "maureen-alvorson",
+      "label": "Institute leadership / staff",
+      "sourceId": "reference",
+      "spoiler": false,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "id": "mrs-sigsby--gladys-hickson",
+      "source": "mrs-sigsby",
+      "target": "gladys-hickson",
+      "label": "Same institution",
+      "sourceId": "community",
+      "spoiler": false,
+      "sourceRef": "source:573e42781ecfc215e126d02e"
+    },
+    {
+      "id": "tim-jamieson--wendy-gullickson",
+      "source": "tim-jamieson",
+      "target": "wendy-gullickson",
+      "label": "DuPray colleagues",
+      "sourceId": "reference",
+      "spoiler": false,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "id": "tim-jamieson--luke-ellis",
+      "source": "tim-jamieson",
+      "target": "luke-ellis",
+      "label": "Helps Luke",
+      "sourceId": "reference",
+      "spoiler": true,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "id": "maureen-alvorson--luke-ellis",
+      "source": "maureen-alvorson",
+      "target": "luke-ellis",
+      "label": "Helps Luke leave",
+      "sourceId": "reference",
+      "spoiler": true,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    },
+    {
+      "id": "kalisha-benson--avery-dixon",
+      "source": "kalisha-benson",
+      "target": "avery-dixon",
+      "label": "Telepathic contact",
+      "sourceId": "reference",
+      "spoiler": true,
+      "sourceRef": "source:716938d2e87d0e06da154170"
+    }
+  ]
+}

@@ -1,0 +1,914 @@
+{
+  "reviewedOn": "2026-11-07",
+  "scope": "Official Novels & Novellas and Collections indexes, plus the Bachman omnibus. Excludes nonfiction, anthologies edited by others and limited-only publications not listed in these indexes. Presence is distinct from field-level verification.",
+  "sourceIndexes": [
+    "https://stephenking.com/works/novel/index.html",
+    "https://stephenking.com/works/collection/index.html"
+  ],
+  "additions": [
+    {
+      "id": "editorial:5ccda61706f133d45600fa32",
+      "title": "The Bazaar of Bad Dreams",
+      "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+      "type": "collection"
+    },
+    {
+      "id": "editorial:7f18030d35e671885d911e5a",
+      "title": "Different Seasons",
+      "url": "https://stephenking.com/works/collection/different-seasons.html",
+      "type": "collection"
+    },
+    {
+      "id": "editorial:bf21ef8e0dd8d5657fed00dd",
+      "title": "Everything's Eventual (Collection)",
+      "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+      "type": "collection"
+    },
+    {
+      "id": "editorial:ea67b029f857b8a9a6fd52de",
+      "title": "Four Past Midnight",
+      "url": "https://stephenking.com/works/collection/four-past-midnight.html",
+      "type": "collection"
+    },
+    {
+      "id": "editorial:03e243cfa7da268032e80747",
+      "title": "Full Dark, No Stars",
+      "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+      "type": "collection"
+    },
+    {
+      "id": "editorial:951e68078e7e3b1e9b1c2702",
+      "title": "Hearts in Atlantis (Collection)",
+      "url": "https://stephenking.com/works/collection/hearts-in-atlantis.html",
+      "type": "collection"
+    },
+    {
+      "id": "editorial:c7d5d66c173c4b644629c319",
+      "title": "If It Bleeds (Collection)",
+      "url": "https://stephenking.com/works/collection/if-it-bleeds.html",
+      "type": "collection"
+    },
+    {
+      "id": "editorial:ac96eea32b43b69a3303c3fa",
+      "title": "Just After Sunset",
+      "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+      "type": "collection"
+    },
+    {
+      "id": "editorial:640bcf4cc50c565ebcfe2876",
+      "title": "Night Shift",
+      "url": "https://stephenking.com/works/collection/night-shift.html",
+      "type": "collection"
+    },
+    {
+      "id": "editorial:9c02623251fd253140cc87bc",
+      "title": "Nightmares & Dreamscapes",
+      "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+      "type": "collection"
+    },
+    {
+      "id": "editorial:5a26548f66a078fcf9697e22",
+      "title": "Skeleton Crew",
+      "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+      "type": "collection"
+    },
+    {
+      "id": "editorial:bbec74f00ae214888cadea57",
+      "title": "Stephen King Goes to the Movies",
+      "url": "https://stephenking.com/works/collection/stephen-king-goes-to-the-movies.html",
+      "type": "collection"
+    },
+    {
+      "id": "editorial:c4322615022fb9e35e1f71fb",
+      "title": "You Like It Darker",
+      "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+      "type": "collection"
+    },
+    {
+      "id": "editorial:002ae7b28c39143b0cb886b7",
+      "title": "Fairy Tale",
+      "url": "https://stephenking.com/works/novel/fairy-tale.html",
+      "type": "book"
+    },
+    {
+      "id": "editorial:0a6cbf7c09bee2c69da87689",
+      "title": "Gwendy's Final Task",
+      "url": "https://stephenking.com/works/novel/gwendys-final-task.html",
+      "type": "book"
+    },
+    {
+      "id": "editorial:b4ca3e6185cad0930055085d",
+      "title": "Holly",
+      "url": "https://stephenking.com/works/novel/holly.html",
+      "type": "book"
+    },
+    {
+      "id": "editorial:0c0cdcdba6c949d97d46d7ca",
+      "title": "Never Flinch",
+      "url": "https://stephenking.com/works/novel/never-flinch.html",
+      "type": "book"
+    },
+    {
+      "id": "editorial:43402179f608133f02dd053d",
+      "title": "Other Worlds Than These",
+      "url": "https://stephenking.com/works/novel/other-worlds-than-these.html",
+      "type": "book"
+    },
+    {
+      "id": "editorial:b2518cca5e64e4642c77ae94",
+      "title": "The Bachman Books",
+      "url": "https://stephenking.com/works/novel/bachman-books.html",
+      "type": "collection"
+    }
+  ],
+  "entries": [
+    {
+      "title": "'Salem's Lot Illustrated Edition",
+      "sourceUrl": "https://stephenking.com/works/novel/salems-lot-illustrated-edition.html",
+      "status": "edition-excluded",
+      "note": "Illustrated or revised edition; separate edition work is outside this first-publication pass."
+    },
+    {
+      "title": "'Salem's Lot",
+      "sourceUrl": "https://stephenking.com/works/novel/salems-lot.html",
+      "status": "represented",
+      "workId": "entity:1672dac0f86aecdf77e5199c",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "11/22/63",
+      "sourceUrl": "https://stephenking.com/works/novel/11-22-63.html",
+      "status": "represented",
+      "workId": "entity:474dad31704eff3b96a725b5",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "A Very Tight Place",
+      "sourceUrl": "https://stephenking.com/works/novella/a-very-tight-place.html",
+      "status": "represented",
+      "workId": "entity:0dc3c8a33057b449ff263e24",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Apt Pupil",
+      "sourceUrl": "https://stephenking.com/works/novella/apt-pupil.html",
+      "status": "represented",
+      "workId": "entity:11e73e679052edc02c320de0",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Bachman Books",
+      "sourceUrl": "https://stephenking.com/works/novel/bachman-books.html",
+      "status": "represented",
+      "workId": "editorial:b2518cca5e64e4642c77ae94",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Bag of Bones",
+      "sourceUrl": "https://stephenking.com/works/novel/bag-of-bones.html",
+      "status": "represented",
+      "workId": "entity:eac7b5ca7c3d38aa1f4e572b",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Billy Summers",
+      "sourceUrl": "https://stephenking.com/works/novel/billy-summers.html",
+      "status": "represented",
+      "workId": "entity:ec8ae25cb37297ebaa18a98b",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Black House",
+      "sourceUrl": "https://stephenking.com/works/novel/black-house.html",
+      "status": "represented",
+      "workId": "entity:dfc74cf2cce61063f95cd262",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Blaze",
+      "sourceUrl": "https://stephenking.com/works/novel/blaze.html",
+      "status": "represented",
+      "workId": "entity:bb985166e62749c9183d907b",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Blind Willie",
+      "sourceUrl": "https://stephenking.com/works/novella/blind-willie.html",
+      "status": "represented",
+      "workId": "entity:ad81bb1c0f46b58d36c7083d",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Blockade Billy",
+      "sourceUrl": "https://stephenking.com/works/novella/blockade-billy.html",
+      "status": "represented",
+      "workId": "entity:1865c7e2a0ed928bfd9f2a46",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Body",
+      "sourceUrl": "https://stephenking.com/works/novella/body.html",
+      "status": "represented",
+      "workId": "entity:0194ce7d888c6109a8573fb7",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Breathing Method",
+      "sourceUrl": "https://stephenking.com/works/novella/breathing-method.html",
+      "status": "represented",
+      "workId": "entity:2ee68d4ab51536901418dfc7",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Carrie",
+      "sourceUrl": "https://stephenking.com/works/novel/carrie.html",
+      "status": "represented",
+      "workId": "entity:ff4a17faeb9e2ea7202ee802",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Cell",
+      "sourceUrl": "https://stephenking.com/works/novel/cell.html",
+      "status": "represented",
+      "workId": "entity:f0f6cd515c7afd43e39f419c",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Christine",
+      "sourceUrl": "https://stephenking.com/works/novel/christine.html",
+      "status": "represented",
+      "workId": "entity:6734f2aa1ec9d51c1cf693c7",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Colorado Kid",
+      "sourceUrl": "https://stephenking.com/works/novel/colorado-kid.html",
+      "status": "represented",
+      "workId": "entity:6a6b5d17cacf696e7567c53c",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Cujo",
+      "sourceUrl": "https://stephenking.com/works/novel/cujo.html",
+      "status": "represented",
+      "workId": "entity:26aba612488889cc99914659",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Cycle of the Werewolf",
+      "sourceUrl": "https://stephenking.com/works/novel/cycle-of-the-werewolf.html",
+      "status": "represented",
+      "workId": "entity:4fa5338eac3c8eb485c84041",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Dark Half",
+      "sourceUrl": "https://stephenking.com/works/novel/dark-half.html",
+      "status": "represented",
+      "workId": "entity:6e02d1fa61455aaeefe3bc39",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Dark Tower",
+      "sourceUrl": "https://stephenking.com/works/novel/dark-tower.html",
+      "status": "represented",
+      "workId": "entity:5967a6baaac6098775c92a44",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Dark Tower: Song of Susannah",
+      "sourceUrl": "https://stephenking.com/works/novel/dark-tower-song-of-susannah.html",
+      "status": "represented",
+      "workId": "entity:6f99b507ca7ef0f6e1b5b2d8",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Dark Tower: The Drawing of the Three",
+      "sourceUrl": "https://stephenking.com/works/novel/dark-tower-the-drawing-of-the-three.html",
+      "status": "represented",
+      "workId": "entity:bc5d8aba9880322715c840c8",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Dark Tower: The Gunslinger (Revised)",
+      "sourceUrl": "https://stephenking.com/works/novel/dark-tower-the-gunslinger-(revised).html",
+      "status": "edition-excluded",
+      "note": "Illustrated or revised edition; separate edition work is outside this first-publication pass."
+    },
+    {
+      "title": "The Dark Tower: The Gunslinger",
+      "sourceUrl": "https://stephenking.com/works/novel/dark-tower-the-gunslinger.html",
+      "status": "represented",
+      "workId": "entity:62f3a76e0b2c3a35377a1892",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Dark Tower: The Waste Lands",
+      "sourceUrl": "https://stephenking.com/works/novel/dark-tower-the-waste-lands.html",
+      "status": "represented",
+      "workId": "entity:e7f36b93215b6bb5b32b0bbb",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Dark Tower: The Wind Through the Keyhole",
+      "sourceUrl": "https://stephenking.com/works/novel/dark-tower-the-wind-through-the-keyhole.html",
+      "status": "represented",
+      "workId": "entity:f08c9fa9c5a549df26e404aa",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Dark Tower: Wizard and Glass",
+      "sourceUrl": "https://stephenking.com/works/novel/dark-tower-wizard-and-glass.html",
+      "status": "represented",
+      "workId": "entity:2b153b7e6e224a9c36299ad5",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Dark Tower: Wolves of the Calla",
+      "sourceUrl": "https://stephenking.com/works/novel/dark-tower-wolves-of-the-calla.html",
+      "status": "represented",
+      "workId": "entity:40f7e88663c2f960e7e00cbd",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Dead Zone",
+      "sourceUrl": "https://stephenking.com/works/novel/dead-zone.html",
+      "status": "represented",
+      "workId": "entity:305df4a70bae219f6b575ebd",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Desperation",
+      "sourceUrl": "https://stephenking.com/works/novel/desperation.html",
+      "status": "represented",
+      "workId": "entity:996f7ea1497bb6c495a15456",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Doctor Sleep",
+      "sourceUrl": "https://stephenking.com/works/novel/doctor-sleep.html",
+      "status": "represented",
+      "workId": "entity:3748c07e9fd6e70d855e7047",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Dolores Claiborne",
+      "sourceUrl": "https://stephenking.com/works/novel/dolores-claiborne.html",
+      "status": "represented",
+      "workId": "entity:67f6cbfc9d32f0b89532297f",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Dreamcatcher",
+      "sourceUrl": "https://stephenking.com/works/novel/dreamcatcher.html",
+      "status": "represented",
+      "workId": "entity:3e6fdce4a0d66357a04096d8",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Duma Key",
+      "sourceUrl": "https://stephenking.com/works/novel/duma-key.html",
+      "status": "represented",
+      "workId": "entity:14a52b9bfb178a8f2532b472",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Elevation",
+      "sourceUrl": "https://stephenking.com/works/novella/elevation.html",
+      "status": "represented",
+      "workId": "entity:b5dfafd4d928f9790ea6ea26",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "End of Watch",
+      "sourceUrl": "https://stephenking.com/works/novel/end-of-watch.html",
+      "status": "represented",
+      "workId": "entity:04924cd6b0868f3247e33dd2",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Eyes of the Dragon",
+      "sourceUrl": "https://stephenking.com/works/novel/eyes-of-the-dragon.html",
+      "status": "represented",
+      "workId": "entity:002e51e4bff4b913b7f1b52d",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Fairy Tale",
+      "sourceUrl": "https://stephenking.com/works/novel/fairy-tale.html",
+      "status": "represented",
+      "workId": "editorial:002ae7b28c39143b0cb886b7",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Finders Keepers",
+      "sourceUrl": "https://stephenking.com/works/novel/finders-keepers.html",
+      "status": "represented",
+      "workId": "entity:2aab2e47cf8f43bac037bb51",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Firestarter",
+      "sourceUrl": "https://stephenking.com/works/novel/firestarter.html",
+      "status": "represented",
+      "workId": "entity:fd575488b8a3cab3a867de08",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "From A Buick 8",
+      "sourceUrl": "https://stephenking.com/works/novel/from-a-buick-8.html",
+      "status": "represented",
+      "workId": "entity:82665f19c44e3a426305b0a7",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Gerald's Game",
+      "sourceUrl": "https://stephenking.com/works/novel/geralds-game.html",
+      "status": "represented",
+      "workId": "entity:e9ac75ead8ed1fbd3b578d30",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Girl Who Loved Tom Gordon",
+      "sourceUrl": "https://stephenking.com/works/novel/girl-who-loved-tom-gordon.html",
+      "status": "represented",
+      "workId": "entity:c2dab3225355085c58ab9ca5",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Green Mile: Coffey on the Mile",
+      "sourceUrl": "https://stephenking.com/works/novel/green-mile-coffey-on-the-mile.html",
+      "status": "represented",
+      "workId": "entity:f102c68c58c16ff01197f8bd",
+      "note": "Represented by the serial novel record; installments and the later complete hardcover are distinguished there."
+    },
+    {
+      "title": "The Green Mile: Coffey's Hands",
+      "sourceUrl": "https://stephenking.com/works/novel/green-mile-coffeys-hands.html",
+      "status": "represented",
+      "workId": "entity:f102c68c58c16ff01197f8bd",
+      "note": "Represented by the serial novel record; installments and the later complete hardcover are distinguished there."
+    },
+    {
+      "title": "The Green Mile: Night Journey",
+      "sourceUrl": "https://stephenking.com/works/novel/green-mile-night-journey.html",
+      "status": "represented",
+      "workId": "entity:f102c68c58c16ff01197f8bd",
+      "note": "Represented by the serial novel record; installments and the later complete hardcover are distinguished there."
+    },
+    {
+      "title": "The Green Mile: The Bad Death of Eduard Delacroix",
+      "sourceUrl": "https://stephenking.com/works/novel/green-mile-the-bad-death-of-eduard-delacroix.html",
+      "status": "represented",
+      "workId": "entity:f102c68c58c16ff01197f8bd",
+      "note": "Represented by the serial novel record; installments and the later complete hardcover are distinguished there."
+    },
+    {
+      "title": "The Green Mile: The Complete Serial",
+      "sourceUrl": "https://stephenking.com/works/novel/green-mile-the-complete-serial-novel.html",
+      "status": "represented",
+      "workId": "entity:f102c68c58c16ff01197f8bd",
+      "note": "Represented by the serial novel record; installments and the later complete hardcover are distinguished there."
+    },
+    {
+      "title": "The Green Mile: The Mouse on the Mile",
+      "sourceUrl": "https://stephenking.com/works/novel/green-mile-the-mouse-on-the-mile.html",
+      "status": "represented",
+      "workId": "entity:f102c68c58c16ff01197f8bd",
+      "note": "Represented by the serial novel record; installments and the later complete hardcover are distinguished there."
+    },
+    {
+      "title": "The Green Mile: The Two Dead Girls",
+      "sourceUrl": "https://stephenking.com/works/novel/green-mile-the-two-dead-girls.html",
+      "status": "represented",
+      "workId": "entity:f102c68c58c16ff01197f8bd",
+      "note": "Represented by the serial novel record; installments and the later complete hardcover are distinguished there."
+    },
+    {
+      "title": "Gwendy's Button Box",
+      "sourceUrl": "https://stephenking.com/works/novella/gwendys-button-box.html",
+      "status": "represented",
+      "workId": "entity:774e19cbe3adb80b77b91b24",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Gwendy's Final Task",
+      "sourceUrl": "https://stephenking.com/works/novel/gwendys-final-task.html",
+      "status": "represented",
+      "workId": "editorial:0a6cbf7c09bee2c69da87689",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Hearts in Atlantis",
+      "sourceUrl": "https://stephenking.com/works/novella/hearts-in-atlantis.html",
+      "status": "represented",
+      "workId": "entity:d9bc8cb3015873a018e8c8d6",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Heavenly Shades of Night Are Falling",
+      "sourceUrl": "https://stephenking.com/works/novella/heavenly-shades-of-night-are-falling.html",
+      "status": "represented",
+      "workId": "entity:7039f47fb8ffb87347f0ddc8",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Holly",
+      "sourceUrl": "https://stephenking.com/works/novel/holly.html",
+      "status": "represented",
+      "workId": "editorial:b4ca3e6185cad0930055085d",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "IT",
+      "sourceUrl": "https://stephenking.com/works/novel/it.html",
+      "status": "represented",
+      "workId": "entity:d4ad48e35f3cd14d4b64f643",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "If It Bleeds",
+      "sourceUrl": "https://stephenking.com/works/novella/if-it-bleeds.html",
+      "status": "represented",
+      "workId": "entity:9e8d1440bd902746ac92ca83",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Insomnia",
+      "sourceUrl": "https://stephenking.com/works/novel/insomnia.html",
+      "status": "represented",
+      "workId": "entity:8f9180b5d314e6c8ea96ec15",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Institute",
+      "sourceUrl": "https://stephenking.com/works/novel/institute.html",
+      "status": "represented",
+      "workId": "entity:d87e4cf89fc9ab995b2199d0",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Joyland Illustrated Edition",
+      "sourceUrl": "https://stephenking.com/works/novel/joyland-illustrated-edition.html",
+      "status": "edition-excluded",
+      "note": "Illustrated or revised edition; separate edition work is outside this first-publication pass."
+    },
+    {
+      "title": "Joyland",
+      "sourceUrl": "https://stephenking.com/works/novel/joyland.html",
+      "status": "represented",
+      "workId": "entity:d966fcd3523247e798dfff44",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Langoliers",
+      "sourceUrl": "https://stephenking.com/works/novella/langoliers.html",
+      "status": "represented",
+      "workId": "entity:3ef87309ee844f37eb6f50f3",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Later",
+      "sourceUrl": "https://stephenking.com/works/novel/later.html",
+      "status": "represented",
+      "workId": "entity:c0b9a12ebe0446a0468032d5",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Library Policeman",
+      "sourceUrl": "https://stephenking.com/works/novella/library-policeman.html",
+      "status": "represented",
+      "workId": "entity:97c61981859be8c5885acbdc",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Life of Chuck",
+      "sourceUrl": "https://stephenking.com/works/novella/life-of-chuck.html",
+      "status": "represented",
+      "workId": "entity:32bf79d6039471ce2d41651e",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Lisey's Story",
+      "sourceUrl": "https://stephenking.com/works/novel/liseys-story.html",
+      "status": "represented",
+      "workId": "entity:96233227dee9da01e2b8a534",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Long Walk",
+      "sourceUrl": "https://stephenking.com/works/novel/long-walk.html",
+      "status": "represented",
+      "workId": "entity:9161ba0b6c7b4c3fc685bcc1",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Low Men in Yellow Coats",
+      "sourceUrl": "https://stephenking.com/works/novella/low-men-in-yellow-coats.html",
+      "status": "represented",
+      "workId": "entity:59c63d62a990f63bbec98c01",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Misery",
+      "sourceUrl": "https://stephenking.com/works/novel/misery.html",
+      "status": "represented",
+      "workId": "entity:eeca473c4868f6207fdd1c97",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Mist",
+      "sourceUrl": "https://stephenking.com/works/novella/mist.html",
+      "status": "represented",
+      "workId": "entity:17f726621b52c5d5e926e0ab",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Mr. Harrigan's Phone",
+      "sourceUrl": "https://stephenking.com/works/novella/mr-harrigans-phone.html",
+      "status": "represented",
+      "workId": "entity:0e1373b48c9363be8dcd5544",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Mr. Mercedes",
+      "sourceUrl": "https://stephenking.com/works/novel/mr-mercedes.html",
+      "status": "represented",
+      "workId": "entity:a4dc69348f5e0a93561e038e",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Needful Things",
+      "sourceUrl": "https://stephenking.com/works/novel/needful-things.html",
+      "status": "represented",
+      "workId": "entity:ca3c2a40dcb7956f8702e494",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Never Flinch",
+      "sourceUrl": "https://stephenking.com/works/novel/never-flinch.html",
+      "status": "represented",
+      "workId": "editorial:0c0cdcdba6c949d97d46d7ca",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "N",
+      "sourceUrl": "https://stephenking.com/works/novella/n.html",
+      "status": "represented",
+      "workId": "entity:a993fab32bde775560b45346",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Other Worlds Than These",
+      "sourceUrl": "https://stephenking.com/works/novel/other-worlds-than-these.html",
+      "status": "represented",
+      "workId": "editorial:43402179f608133f02dd053d",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Outsider",
+      "sourceUrl": "https://stephenking.com/works/novel/outsider.html",
+      "status": "represented",
+      "workId": "entity:4c91c9954f2d6c0fb69811bd",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Pet Sematary",
+      "sourceUrl": "https://stephenking.com/works/novel/pet-sematary.html",
+      "status": "represented",
+      "workId": "entity:0dffd3a90a4bdbffa5633a46",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Rage",
+      "sourceUrl": "https://stephenking.com/works/novel/rage.html",
+      "status": "represented",
+      "workId": "entity:d0bec9aaa8c85d8e7cb04b0a",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Rat",
+      "sourceUrl": "https://stephenking.com/works/novella/rat.html",
+      "status": "represented",
+      "workId": "entity:54809a167ec671e69b7756d6",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Regulators",
+      "sourceUrl": "https://stephenking.com/works/novel/regulators.html",
+      "status": "represented",
+      "workId": "entity:492354e750edaf618ba53c88",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Revival",
+      "sourceUrl": "https://stephenking.com/works/novel/revival.html",
+      "status": "represented",
+      "workId": "entity:d188df69a0d33363b0c6539c",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Rita Hayworth and Shawshank Redemption",
+      "sourceUrl": "https://stephenking.com/works/novella/rita-hayworth-and-shawshank-redemption.html",
+      "status": "represented",
+      "workId": "entity:0dfab0d0f1dcc43fb957fd39",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Roadwork",
+      "sourceUrl": "https://stephenking.com/works/novel/roadwork.html",
+      "status": "represented",
+      "workId": "entity:a40484f1999d0407132a5a0d",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Rose Madder",
+      "sourceUrl": "https://stephenking.com/works/novel/rose-madder.html",
+      "status": "represented",
+      "workId": "entity:d9280b62e6b58291b3f217f5",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Running Man",
+      "sourceUrl": "https://stephenking.com/works/novel/running-man.html",
+      "status": "represented",
+      "workId": "entity:43333d41545188a3e7642160",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Secret Window, Secret Garden",
+      "sourceUrl": "https://stephenking.com/works/novella/secret-window-secret-garden.html",
+      "status": "represented",
+      "workId": "entity:b81b787f2f4d9c07a974efa4",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Shining",
+      "sourceUrl": "https://stephenking.com/works/novel/shining.html",
+      "status": "represented",
+      "workId": "entity:e5545015bc81065c5a27a217",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Sleeping Beauties",
+      "sourceUrl": "https://stephenking.com/works/novel/sleeping-beauties.html",
+      "status": "represented",
+      "workId": "entity:cfdcf1914c0ca733fdc8f5c6",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Stand",
+      "sourceUrl": "https://stephenking.com/works/novel/stand.html",
+      "status": "represented",
+      "workId": "entity:1100a512833a0a8b4c72a25f",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Stand: The Complete & Uncut Edition",
+      "sourceUrl": "https://stephenking.com/works/novel/stand-the-complete-uncut-edition.html",
+      "status": "represented",
+      "workId": "entity:63332c185d1d6d31a15e26a8",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Sun Dog",
+      "sourceUrl": "https://stephenking.com/works/novella/sun-dog.html",
+      "status": "represented",
+      "workId": "entity:df14c64beecb6f0c70849652",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Talisman",
+      "sourceUrl": "https://stephenking.com/works/novel/talisman.html",
+      "status": "represented",
+      "workId": "entity:c085abd4a3b578da27ea33a2",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Thinner",
+      "sourceUrl": "https://stephenking.com/works/novel/thinner.html",
+      "status": "represented",
+      "workId": "entity:fe729f4bb84070c8be44e63d",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Tommyknockers",
+      "sourceUrl": "https://stephenking.com/works/novel/tommyknockers.html",
+      "status": "represented",
+      "workId": "entity:0b6894e0260ebc8da8d96602",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "UR",
+      "sourceUrl": "https://stephenking.com/works/novella/ur.html",
+      "status": "represented",
+      "workId": "entity:caa64bfc9deec277786406d3",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Under the Dome",
+      "sourceUrl": "https://stephenking.com/works/novel/under-the-dome.html",
+      "status": "represented",
+      "workId": "entity:8c9f4a6a904988ac1785eac8",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Why We're in Vietnam",
+      "sourceUrl": "https://stephenking.com/works/novella/why-we-re-in-vietnam.html",
+      "status": "represented",
+      "workId": "entity:2cfaeed163a97b85389a2034",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "The Bazaar of Bad Dreams",
+      "sourceUrl": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+      "status": "represented",
+      "workId": "editorial:5ccda61706f133d45600fa32",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Different Seasons",
+      "sourceUrl": "https://stephenking.com/works/collection/different-seasons.html",
+      "status": "represented",
+      "workId": "editorial:7f18030d35e671885d911e5a",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Everything's Eventual",
+      "sourceUrl": "https://stephenking.com/works/collection/everythings-eventual.html",
+      "status": "represented",
+      "workId": "editorial:bf21ef8e0dd8d5657fed00dd",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Four Past Midnight",
+      "sourceUrl": "https://stephenking.com/works/collection/four-past-midnight.html",
+      "status": "represented",
+      "workId": "editorial:ea67b029f857b8a9a6fd52de",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Full Dark, No Stars",
+      "sourceUrl": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+      "status": "represented",
+      "workId": "editorial:03e243cfa7da268032e80747",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Hearts in Atlantis",
+      "sourceUrl": "https://stephenking.com/works/collection/hearts-in-atlantis.html",
+      "status": "represented",
+      "workId": "editorial:951e68078e7e3b1e9b1c2702",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "If It Bleeds",
+      "sourceUrl": "https://stephenking.com/works/collection/if-it-bleeds.html",
+      "status": "represented",
+      "workId": "editorial:c7d5d66c173c4b644629c319",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Just After Sunset",
+      "sourceUrl": "https://stephenking.com/works/collection/just-after-sunset.html",
+      "status": "represented",
+      "workId": "editorial:ac96eea32b43b69a3303c3fa",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Night Shift",
+      "sourceUrl": "https://stephenking.com/works/collection/night-shift.html",
+      "status": "represented",
+      "workId": "editorial:640bcf4cc50c565ebcfe2876",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Nightmares & Dreamscapes",
+      "sourceUrl": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+      "status": "represented",
+      "workId": "editorial:9c02623251fd253140cc87bc",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Skeleton Crew",
+      "sourceUrl": "https://stephenking.com/works/collection/skeleton-crew.html",
+      "status": "represented",
+      "workId": "editorial:5a26548f66a078fcf9697e22",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "Stephen King Goes to the Movies",
+      "sourceUrl": "https://stephenking.com/works/collection/stephen-king-goes-to-the-movies.html",
+      "status": "represented",
+      "workId": "editorial:bbec74f00ae214888cadea57",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    },
+    {
+      "title": "You Like It Darker",
+      "sourceUrl": "https://stephenking.com/works/collection/you-like-it-darker.html",
+      "status": "represented",
+      "workId": "editorial:c4322615022fb9e35e1f71fb",
+      "note": "Presence in catalogue does not verify a story’s first magazine appearance."
+    }
+  ]
+}

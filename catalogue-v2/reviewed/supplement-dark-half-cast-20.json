@@ -1,0 +1,813 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-15",
+  "scope": "Partial Dark Half literary cast: twelve outer-story and two embedded-story identities; five single-category visible descriptions, four scoped to the Portuguese publisher preview. Two limited places. No new work or screen identity.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:thad-beaumont",
+        "kind": "character",
+        "label": "Thad Beaumont",
+        "slug": "thad-beaumont"
+      },
+      {
+        "id": "character:liz-beaumont",
+        "kind": "character",
+        "label": "Liz Beaumont",
+        "slug": "liz-beaumont"
+      },
+      {
+        "id": "character:wendy-beaumont",
+        "kind": "character",
+        "label": "Wendy Beaumont",
+        "slug": "wendy-beaumont"
+      },
+      {
+        "id": "character:william-beaumont",
+        "kind": "character",
+        "label": "William Beaumont",
+        "slug": "william-beaumont"
+      },
+      {
+        "id": "character:alan-pangborn",
+        "kind": "character",
+        "label": "Alan Pangborn",
+        "slug": "alan-pangborn"
+      },
+      {
+        "id": "character:george-stark",
+        "kind": "character",
+        "label": "George Stark",
+        "slug": "george-stark"
+      },
+      {
+        "id": "character:rick-cowley",
+        "kind": "character",
+        "label": "Rick Cowley",
+        "slug": "rick-cowley"
+      },
+      {
+        "id": "character:miriam-cowley",
+        "kind": "character",
+        "label": "Miriam Cowley",
+        "slug": "miriam-cowley"
+      },
+      {
+        "id": "character:rawlie-delesseps",
+        "kind": "character",
+        "label": "Rawlie DeLesseps",
+        "slug": "rawlie-delesseps"
+      },
+      {
+        "id": "character:hugh-pritchard",
+        "kind": "character",
+        "label": "Hugh Pritchard",
+        "slug": "hugh-pritchard"
+      },
+      {
+        "id": "character:lester-albertson",
+        "kind": "character",
+        "label": "Dr. Lester Albertson",
+        "slug": "lester-albertson"
+      },
+      {
+        "id": "character:alexis-machine",
+        "kind": "character",
+        "label": "Alexis Machine",
+        "slug": "alexis-machine"
+      },
+      {
+        "id": "character:jack-rangely",
+        "kind": "character",
+        "label": "Jack Rangely",
+        "slug": "jack-rangely"
+      },
+      {
+        "id": "place:bergenfield-county-hospital",
+        "kind": "place",
+        "label": "Bergenfield County Hospital",
+        "slug": "bergenfield-county-hospital"
+      },
+      {
+        "id": "place:you-sew-and-sew",
+        "kind": "place",
+        "label": "You Sew and Sew",
+        "slug": "you-sew-and-sew"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:thad-beaumont",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:liz-beaumont",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:wendy-beaumont",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:william-beaumont",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:alan-pangborn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-stark",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:rick-cowley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:miriam-cowley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rawlie-delesseps",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:hugh-pritchard",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lester-albertson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:alexis-machine",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jack-rangely",
+        "character_kind": "human"
+      }
+    ],
+    "place": [
+      {
+        "id": "place:bergenfield-county-hospital",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:you-sew-and-sew",
+        "place_kind": "fictional"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast20:suma-dark-half",
+        "url": "https://www.companhiadasletras.com.br/trechos/28000547.pdf",
+        "title": "A metade sombria — Suma publisher preview, translation by Regiane Winarski, 2019",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-15",
+        "license_notice": "Copyright Stephen King 1989; Portuguese edition Editora Schwarcz/Suma 2019. Short original factual paraphrases only. No excerpt prose, scan or artwork redistributed."
+      }
+    ],
+    "work_version": [
+      {
+        "id": "version:novel:dark-half:pt-suma-2019",
+        "work_id": "work:novel:dark-half",
+        "label": "Portuguese translation by Regiane Winarski, Suma 2019 publisher preview; not collated against English",
+        "version_kind": "translation",
+        "assertion_id": "assertion:cast20:publication:suma"
+      }
+    ],
+    "edition": [
+      {
+        "id": "edition:dark-half:suma-9788556510778",
+        "version_id": "version:novel:dark-half:pt-suma-2019",
+        "isbn": "9788556510778",
+        "publisher": "Suma / Editora Schwarcz",
+        "publication_year": 2019,
+        "assertion_id": "assertion:cast20:publication:suma"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast20:publication:suma",
+        "subject_id": "work:novel:dark-half",
+        "predicate": "publication",
+        "context_work_id": "work:novel:dark-half",
+        "context_version_id": "version:novel:dark-half:pt-suma-2019",
+        "value_text": "A metade sombria, translated by Regiane Winarski, Suma, first Portuguese edition 2019, ISBN 9788556510778.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast20:thad-beaumont",
+        "subject_id": "character:thad-beaumont",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-half",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Adult Thad reading the People article at home.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "context_version_id": "version:novel:dark-half:pt-suma-2019"
+      },
+      {
+        "id": "assertion:cast20:liz-beaumont",
+        "subject_id": "character:liz-beaumont",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-half",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Posed cemetery photograph described in the fictional People article.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "context_version_id": "version:novel:dark-half:pt-suma-2019"
+      },
+      {
+        "id": "assertion:cast20:wendy-beaumont",
+        "subject_id": "character:wendy-beaumont",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-half",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Novel-index participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast20:william-beaumont",
+        "subject_id": "character:william-beaumont",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-half",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Novel-index participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast20:alan-pangborn",
+        "subject_id": "character:alan-pangborn",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-half",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Novel-index participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast20:george-stark",
+        "subject_id": "character:george-stark",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-half",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Novel-index participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast20:rick-cowley",
+        "subject_id": "character:rick-cowley",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-half",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Novel-index participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast20:miriam-cowley",
+        "subject_id": "character:miriam-cowley",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-half",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Novel-index participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast20:rawlie-delesseps",
+        "subject_id": "character:rawlie-delesseps",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-half",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Novel-index participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast20:homer-gamache",
+        "subject_id": "character:homer-gamache",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-half",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Novel-index participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast20:hugh-pritchard",
+        "subject_id": "character:hugh-pritchard",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-half",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Novel-index participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast20:lester-albertson",
+        "subject_id": "character:lester-albertson",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-half",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Novel-index participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast20:alexis-machine",
+        "subject_id": "character:alexis-machine",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-half",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Embedded George Stark fiction, The Way to Babylon epigraph.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "context_version_id": "version:novel:dark-half:pt-suma-2019"
+      },
+      {
+        "id": "assertion:cast20:jack-rangely",
+        "subject_id": "character:jack-rangely",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-half",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Embedded George Stark fiction, The Way to Babylon epigraph.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "context_version_id": "version:novel:dark-half:pt-suma-2019"
+      },
+      {
+        "id": "assertion:cast20:physical:thad-beaumont",
+        "subject_id": "character:thad-beaumont",
+        "predicate": "physical-feature",
+        "value_text": "A small white scar high on the forehead.",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Adult Thad reading the People article at home.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "context_version_id": "version:novel:dark-half:pt-suma-2019"
+      },
+      {
+        "id": "assertion:cast20:physical:liz-beaumont",
+        "subject_id": "character:liz-beaumont",
+        "predicate": "physical-feature",
+        "value_text": "Black clothing in the posed cemetery photograph.",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Posed cemetery photograph described in the fictional People article.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "context_version_id": "version:novel:dark-half:pt-suma-2019"
+      },
+      {
+        "id": "assertion:cast20:physical:alexis-machine",
+        "subject_id": "character:alexis-machine",
+        "predicate": "physical-feature",
+        "value_text": "Long, strong fingers.",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Embedded George Stark fiction, The Way to Babylon epigraph.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "context_version_id": "version:novel:dark-half:pt-suma-2019"
+      },
+      {
+        "id": "assertion:cast20:physical:jack-rangely",
+        "subject_id": "character:jack-rangely",
+        "predicate": "physical-feature",
+        "value_text": "Large hands.",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Embedded George Stark fiction, The Way to Babylon epigraph.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "context_version_id": "version:novel:dark-half:pt-suma-2019"
+      },
+      {
+        "id": "assertion:cast20:physical:homer-gamache",
+        "subject_id": "character:homer-gamache",
+        "predicate": "physical-feature",
+        "value_text": "Has a prosthetic arm.",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Novel-index description; later events excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast20:bergenfield-county-hospital:place-appearance",
+        "subject_id": "place:bergenfield-county-hospital",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Prologue hospital setting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:dark-half",
+        "context_version_id": "version:novel:dark-half:pt-suma-2019"
+      },
+      {
+        "id": "assertion:cast20:bergenfield-county-hospital:environment-description",
+        "subject_id": "place:bergenfield-county-hospital",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Prologue hospital setting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A county hospital with an emergency department and an operating room.",
+        "context_version_id": "version:novel:dark-half:pt-suma-2019"
+      },
+      {
+        "id": "assertion:cast20:you-sew-and-sew:place-appearance",
+        "subject_id": "place:you-sew-and-sew",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Novel-index setting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:dark-half"
+      },
+      {
+        "id": "assertion:cast20:you-sew-and-sew:environment-description",
+        "subject_id": "place:you-sew-and-sew",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:dark-half",
+        "story_stage": "Novel-index setting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A shop owned by Patricia “Polly” Chalmers."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast20:publication:suma",
+        "source_id": "source:cast20:suma-dark-half",
+        "locator": "PDF page 6, copyright/CIP panel (zero-based page index 5)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Publication and translation metadata printed in the publisher sample. This creates a version and edition, not another literary work.",
+        "edition_id": "edition:dark-half:suma-9788556510778"
+      },
+      {
+        "assertion_id": "assertion:cast20:thad-beaumont",
+        "source_id": "source:cast20:suma-dark-half",
+        "locator": "Printed p. 26 / PDF page 23",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary participation only. Embedded fiction is not outer-story action; no actor likeness or later fate imported.",
+        "edition_id": "edition:dark-half:suma-9788556510778"
+      },
+      {
+        "assertion_id": "assertion:cast20:liz-beaumont",
+        "source_id": "source:cast20:suma-dark-half",
+        "locator": "Printed p. 28 / PDF page 25",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary participation only. Embedded fiction is not outer-story action; no actor likeness or later fate imported.",
+        "edition_id": "edition:dark-half:suma-9788556510778"
+      },
+      {
+        "assertion_id": "assertion:cast20:wendy-beaumont",
+        "source_id": "source:bibliography:bf8eba740ae3cbacbd315775",
+        "locator": "Characters → Beaumont, Wendy",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary participation only. Embedded fiction is not outer-story action; no actor likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast20:william-beaumont",
+        "source_id": "source:bibliography:bf8eba740ae3cbacbd315775",
+        "locator": "Characters → Beaumont, William",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary participation only. Embedded fiction is not outer-story action; no actor likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast20:alan-pangborn",
+        "source_id": "source:bibliography:bf8eba740ae3cbacbd315775",
+        "locator": "Characters → Pangborn, Alan J.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary participation only. Embedded fiction is not outer-story action; no actor likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast20:george-stark",
+        "source_id": "source:bibliography:bf8eba740ae3cbacbd315775",
+        "locator": "Characters → Stark, George",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary participation only. Embedded fiction is not outer-story action; no actor likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast20:rick-cowley",
+        "source_id": "source:bibliography:bf8eba740ae3cbacbd315775",
+        "locator": "Characters → Cowley, Rick",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary participation only. Embedded fiction is not outer-story action; no actor likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast20:miriam-cowley",
+        "source_id": "source:bibliography:bf8eba740ae3cbacbd315775",
+        "locator": "Characters → Cowley, Miriam",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary participation only. Embedded fiction is not outer-story action; no actor likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast20:rawlie-delesseps",
+        "source_id": "source:bibliography:bf8eba740ae3cbacbd315775",
+        "locator": "Characters → DeLesseps, Rawlie",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary participation only. Embedded fiction is not outer-story action; no actor likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast20:homer-gamache",
+        "source_id": "source:bibliography:bf8eba740ae3cbacbd315775",
+        "locator": "Characters → Gamache, Homer",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary participation only. Embedded fiction is not outer-story action; no actor likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast20:hugh-pritchard",
+        "source_id": "source:bibliography:bf8eba740ae3cbacbd315775",
+        "locator": "Characters → Pritchard, Hugh",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary participation only. Embedded fiction is not outer-story action; no actor likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast20:lester-albertson",
+        "source_id": "source:bibliography:bf8eba740ae3cbacbd315775",
+        "locator": "Characters → Albertson, Dr. Lester",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary participation only. Embedded fiction is not outer-story action; no actor likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast20:alexis-machine",
+        "source_id": "source:cast20:suma-dark-half",
+        "locator": "Printed p. 23 / PDF page 20",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary participation only. Embedded fiction is not outer-story action; no actor likeness or later fate imported.",
+        "edition_id": "edition:dark-half:suma-9788556510778"
+      },
+      {
+        "assertion_id": "assertion:cast20:jack-rangely",
+        "source_id": "source:cast20:suma-dark-half",
+        "locator": "Printed p. 23 / PDF page 20",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary participation only. Embedded fiction is not outer-story action; no actor likeness or later fate imported.",
+        "edition_id": "edition:dark-half:suma-9788556510778"
+      },
+      {
+        "assertion_id": "assertion:cast20:physical:thad-beaumont",
+        "source_id": "source:cast20:suma-dark-half",
+        "locator": "Printed p. 26 / PDF page 23",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "One limited visible feature only, not a complete portrait. Portuguese wording paraphrased without asserting English-edition equivalence. Temporary photo clothing is not an everyday costume. Prosthesis side, cause and diagnosis are not inferred; later violence omitted.",
+        "edition_id": "edition:dark-half:suma-9788556510778"
+      },
+      {
+        "assertion_id": "assertion:cast20:physical:liz-beaumont",
+        "source_id": "source:cast20:suma-dark-half",
+        "locator": "Printed p. 28 / PDF page 25",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "One limited visible feature only, not a complete portrait. Portuguese wording paraphrased without asserting English-edition equivalence. Temporary photo clothing is not an everyday costume. Prosthesis side, cause and diagnosis are not inferred; later violence omitted.",
+        "edition_id": "edition:dark-half:suma-9788556510778"
+      },
+      {
+        "assertion_id": "assertion:cast20:physical:alexis-machine",
+        "source_id": "source:cast20:suma-dark-half",
+        "locator": "Printed p. 23 / PDF page 20",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "One limited visible feature only, not a complete portrait. Portuguese wording paraphrased without asserting English-edition equivalence. Temporary photo clothing is not an everyday costume. Prosthesis side, cause and diagnosis are not inferred; later violence omitted.",
+        "edition_id": "edition:dark-half:suma-9788556510778"
+      },
+      {
+        "assertion_id": "assertion:cast20:physical:jack-rangely",
+        "source_id": "source:cast20:suma-dark-half",
+        "locator": "Printed p. 23 / PDF page 20",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "One limited visible feature only, not a complete portrait. Portuguese wording paraphrased without asserting English-edition equivalence. Temporary photo clothing is not an everyday costume. Prosthesis side, cause and diagnosis are not inferred; later violence omitted.",
+        "edition_id": "edition:dark-half:suma-9788556510778"
+      },
+      {
+        "assertion_id": "assertion:cast20:physical:homer-gamache",
+        "source_id": "source:bibliography:bf8eba740ae3cbacbd315775",
+        "locator": "Characters → Gamache, Homer",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "One limited visible feature only, not a complete portrait. Portuguese wording paraphrased without asserting English-edition equivalence. Temporary photo clothing is not an everyday costume. Prosthesis side, cause and diagnosis are not inferred; later violence omitted."
+      },
+      {
+        "assertion_id": "assertion:cast20:bergenfield-county-hospital:place-appearance",
+        "source_id": "source:cast20:suma-dark-half",
+        "locator": "Printed pp. 16–19 / PDF pages 12–15, prologue hospital and operation scenes",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited functional orientation only; no architecture, address, coordinates or real-world hospital identity inferred. Shop merchandise is not inferred from its name.",
+        "edition_id": "edition:dark-half:suma-9788556510778"
+      },
+      {
+        "assertion_id": "assertion:cast20:bergenfield-county-hospital:environment-description",
+        "source_id": "source:cast20:suma-dark-half",
+        "locator": "Printed pp. 16–19 / PDF pages 12–15, prologue hospital and operation scenes",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited functional orientation only; no architecture, address, coordinates or real-world hospital identity inferred. Shop merchandise is not inferred from its name.",
+        "edition_id": "edition:dark-half:suma-9788556510778"
+      },
+      {
+        "assertion_id": "assertion:cast20:you-sew-and-sew:place-appearance",
+        "source_id": "source:bibliography:bf8eba740ae3cbacbd315775",
+        "locator": "Characters → Chalmers, Patricia (Polly)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited functional orientation only; no architecture, address, coordinates or real-world hospital identity inferred. Shop merchandise is not inferred from its name."
+      },
+      {
+        "assertion_id": "assertion:cast20:you-sew-and-sew:environment-description",
+        "source_id": "source:bibliography:bf8eba740ae3cbacbd315775",
+        "locator": "Characters → Chalmers, Patricia (Polly)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited functional orientation only; no architecture, address, coordinates or real-world hospital identity inferred. Shop merchandise is not inferred from its name."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:cast20:physical:thad-beaumont",
+        "category": "markings"
+      },
+      {
+        "assertion_id": "assertion:cast20:physical:liz-beaumont",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:cast20:physical:alexis-machine",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:cast20:physical:jack-rangely",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:cast20:physical:homer-gamache",
+        "category": "other-visible"
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast20:thad-beaumont",
+        "character_id": "character:thad-beaumont",
+        "work_id": "work:novel:dark-half",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. George Stark is separately embodied in the outer story, not simply merged into the author as an alias.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast20:liz-beaumont",
+        "character_id": "character:liz-beaumont",
+        "work_id": "work:novel:dark-half",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. George Stark is separately embodied in the outer story, not simply merged into the author as an alias.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast20:wendy-beaumont",
+        "character_id": "character:wendy-beaumont",
+        "work_id": "work:novel:dark-half",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. George Stark is separately embodied in the outer story, not simply merged into the author as an alias.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast20:william-beaumont",
+        "character_id": "character:william-beaumont",
+        "work_id": "work:novel:dark-half",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. George Stark is separately embodied in the outer story, not simply merged into the author as an alias.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast20:alan-pangborn",
+        "character_id": "character:alan-pangborn",
+        "work_id": "work:novel:dark-half",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. George Stark is separately embodied in the outer story, not simply merged into the author as an alias.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast20:george-stark",
+        "character_id": "character:george-stark",
+        "work_id": "work:novel:dark-half",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. George Stark is separately embodied in the outer story, not simply merged into the author as an alias.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast20:rick-cowley",
+        "character_id": "character:rick-cowley",
+        "work_id": "work:novel:dark-half",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. George Stark is separately embodied in the outer story, not simply merged into the author as an alias.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast20:miriam-cowley",
+        "character_id": "character:miriam-cowley",
+        "work_id": "work:novel:dark-half",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. George Stark is separately embodied in the outer story, not simply merged into the author as an alias.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast20:rawlie-delesseps",
+        "character_id": "character:rawlie-delesseps",
+        "work_id": "work:novel:dark-half",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. George Stark is separately embodied in the outer story, not simply merged into the author as an alias.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast20:homer-gamache",
+        "character_id": "character:homer-gamache",
+        "work_id": "work:novel:dark-half",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. George Stark is separately embodied in the outer story, not simply merged into the author as an alias.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast20:hugh-pritchard",
+        "character_id": "character:hugh-pritchard",
+        "work_id": "work:novel:dark-half",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. George Stark is separately embodied in the outer story, not simply merged into the author as an alias.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast20:lester-albertson",
+        "character_id": "character:lester-albertson",
+        "work_id": "work:novel:dark-half",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. George Stark is separately embodied in the outer story, not simply merged into the author as an alias.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast20:alexis-machine",
+        "character_id": "character:alexis-machine",
+        "work_id": "work:novel:dark-half",
+        "role": "unclassified",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Editorial selection in a partial literary cast. George Stark is separately embodied in the outer story, not simply merged into the author as an alias.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast20:jack-rangely",
+        "character_id": "character:jack-rangely",
+        "work_id": "work:novel:dark-half",
+        "role": "unclassified",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Editorial selection in a partial literary cast. George Stark is separately embodied in the outer story, not simply merged into the author as an alias.",
+        "reviewed_on": "2026-11-15"
+      }
+    ],
+    "name_variant": [
+      {
+        "entity_id": "character:thad-beaumont",
+        "name": "Thaddeus Beaumont",
+        "context_work_id": "work:novel:dark-half",
+        "note": "Expanded name in the official index."
+      },
+      {
+        "entity_id": "character:liz-beaumont",
+        "name": "Elizabeth Stevens",
+        "context_work_id": "work:novel:dark-half",
+        "note": "Explicit maiden name in the official index."
+      }
+    ]
+  }
+}

@@ -1,0 +1,523 @@
+{
+  "sourceCount": 18,
+  "sourceBytes": 40753698,
+  "outputCount": 72,
+  "outputBytes": 4512526,
+  "desktopBudgetBytes": 180000,
+  "mobileBudgetBytes": 65000,
+  "losslessComparison": {
+    "scene": "home-light",
+    "dimensions": [
+      1536,
+      864
+    ],
+    "losslessWebpBytes": 1438510,
+    "jpegQuality80Bytes": 210443
+  },
+  "files": [
+    {
+      "file": "home-light-desktop.avif",
+      "bytes": 88082,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "home-light-desktop.webp",
+      "bytes": 126384,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "home-light-mobile.avif",
+      "bytes": 29426,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "home-light-mobile.webp",
+      "bytes": 44586,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "home-dark-desktop.avif",
+      "bytes": 76697,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "home-dark-desktop.webp",
+      "bytes": 95378,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "home-dark-mobile.avif",
+      "bytes": 24200,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "home-dark-mobile.webp",
+      "bytes": 31704,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "works-light-desktop.avif",
+      "bytes": 88207,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "works-light-desktop.webp",
+      "bytes": 126450,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "works-light-mobile.avif",
+      "bytes": 29148,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "works-light-mobile.webp",
+      "bytes": 44502,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "works-dark-desktop.avif",
+      "bytes": 74763,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "works-dark-desktop.webp",
+      "bytes": 90160,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "works-dark-mobile.avif",
+      "bytes": 23554,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "works-dark-mobile.webp",
+      "bytes": 28896,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "characters-light-desktop.avif",
+      "bytes": 92443,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "characters-light-desktop.webp",
+      "bytes": 123694,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "characters-light-mobile.avif",
+      "bytes": 28889,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "characters-light-mobile.webp",
+      "bytes": 42370,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "characters-dark-desktop.avif",
+      "bytes": 76450,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "characters-dark-desktop.webp",
+      "bytes": 87652,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "characters-dark-mobile.avif",
+      "bytes": 22510,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "characters-dark-mobile.webp",
+      "bytes": 27908,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "places-light-desktop.avif",
+      "bytes": 101241,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "places-light-desktop.webp",
+      "bytes": 135344,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "places-light-mobile.avif",
+      "bytes": 31186,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "places-light-mobile.webp",
+      "bytes": 46546,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "places-dark-desktop.avif",
+      "bytes": 98200,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "places-dark-desktop.webp",
+      "bytes": 122428,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "places-dark-mobile.avif",
+      "bytes": 27569,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "places-dark-mobile.webp",
+      "bytes": 35428,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "adaptations-light-desktop.avif",
+      "bytes": 74988,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "adaptations-light-desktop.webp",
+      "bytes": 108318,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "adaptations-light-mobile.avif",
+      "bytes": 25039,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "adaptations-light-mobile.webp",
+      "bytes": 38048,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "adaptations-dark-desktop.avif",
+      "bytes": 50813,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "adaptations-dark-desktop.webp",
+      "bytes": 59206,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "adaptations-dark-mobile.avif",
+      "bytes": 16477,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "adaptations-dark-mobile.webp",
+      "bytes": 19810,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "desk-light-desktop.avif",
+      "bytes": 83742,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "desk-light-desktop.webp",
+      "bytes": 110496,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "desk-light-mobile.avif",
+      "bytes": 28245,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "desk-light-mobile.webp",
+      "bytes": 41334,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "desk-dark-desktop.avif",
+      "bytes": 61160,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "desk-dark-desktop.webp",
+      "bytes": 68966,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "desk-dark-mobile.avif",
+      "bytes": 20131,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "desk-dark-mobile.webp",
+      "bytes": 23674,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "trails-light-desktop.avif",
+      "bytes": 97596,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "trails-light-desktop.webp",
+      "bytes": 130190,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "trails-light-mobile.avif",
+      "bytes": 31116,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "trails-light-mobile.webp",
+      "bytes": 45230,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "trails-dark-desktop.avif",
+      "bytes": 79320,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "trails-dark-desktop.webp",
+      "bytes": 90934,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "trails-dark-mobile.avif",
+      "bytes": 23232,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "trails-dark-mobile.webp",
+      "bytes": 27370,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "multiverse-light-desktop.avif",
+      "bytes": 96235,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "multiverse-light-desktop.webp",
+      "bytes": 132272,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "multiverse-light-mobile.avif",
+      "bytes": 30696,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "multiverse-light-mobile.webp",
+      "bytes": 46660,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "multiverse-dark-desktop.avif",
+      "bytes": 85884,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "multiverse-dark-desktop.webp",
+      "bytes": 107270,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "multiverse-dark-mobile.avif",
+      "bytes": 26510,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "multiverse-dark-mobile.webp",
+      "bytes": 35176,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "sources-light-desktop.avif",
+      "bytes": 96353,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "sources-light-desktop.webp",
+      "bytes": 132240,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "sources-light-mobile.avif",
+      "bytes": 32223,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "sources-light-mobile.webp",
+      "bytes": 47104,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    },
+    {
+      "file": "sources-dark-desktop.avif",
+      "bytes": 59554,
+      "width": 1536,
+      "height": 864,
+      "quality": 57
+    },
+    {
+      "file": "sources-dark-desktop.webp",
+      "bytes": 67292,
+      "width": 1536,
+      "height": 864,
+      "quality": 78
+    },
+    {
+      "file": "sources-dark-mobile.avif",
+      "bytes": 18285,
+      "width": 768,
+      "height": 432,
+      "quality": 57
+    },
+    {
+      "file": "sources-dark-mobile.webp",
+      "bytes": 21342,
+      "width": 768,
+      "height": 432,
+      "quality": 78
+    }
+  ]
+}

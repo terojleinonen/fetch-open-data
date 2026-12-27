@@ -7,13 +7,15 @@
       "characterId": "entity:6c1e363ba648481dd216de50",
       "displayName": "Alvin Marsh",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:ee44f48a19d98d20c4ff7247": {
       "characterId": "entity:ee44f48a19d98d20c4ff7247",
@@ -23,9 +25,11 @@
       "evidence": {
         "provider": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Annie_Wilkes",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:ca04a7e446f39fa50b265631"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:96ddc74d598aa6bc02656dfa": {
       "characterId": "entity:96ddc74d598aa6bc02656dfa",
@@ -35,9 +39,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Belch_Huggins",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:e4307c4f6a04d1111ba2e329"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:e2ddf8655047cea93b4402a7": {
       "characterId": "entity:e2ddf8655047cea93b4402a7",
@@ -47,9 +53,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Arnie_Cunningham",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:ae40d08e29d72411da9120fa"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:13e6b023c4ce6afd6715b33c": {
       "characterId": "entity:13e6b023c4ce6afd6715b33c",
@@ -59,21 +67,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Billy_Nolan",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:7564dbd9af74979c44928454"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:bdd2f67e6126e30af27b8ee9": {
       "characterId": "entity:bdd2f67e6126e30af27b8ee9",
       "displayName": "Billy deLois",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:24391d911db9ef2d040a2b34": {
       "characterId": "entity:24391d911db9ef2d040a2b34",
@@ -83,21 +95,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Blaine_the_Mono",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:aca20e5b8d92eb93e1ac9457"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:52814e642d415f8837a816bd": {
       "characterId": "entity:52814e642d415f8837a816bd",
       "displayName": "Bob Anderson",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:e6b35c37fe8ae05efad06ef5": {
       "characterId": "entity:e6b35c37fe8ae05efad06ef5",
@@ -107,9 +123,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Bogs_Diamond",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:8efabf6ea71843fc30e1b3c8"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:361ed2e677fc23825b4e2b40": {
       "characterId": "entity:361ed2e677fc23825b4e2b40",
@@ -119,21 +137,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Brady_Hartsfield",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:f18d33cb669e2a6720360d26"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:839e8e7742575cb4e927e80d": {
       "characterId": "entity:839e8e7742575cb4e927e80d",
       "displayName": "Brian Lippy",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:72cbfbc5ac3575662effc10f": {
       "characterId": "entity:72cbfbc5ac3575662effc10f",
@@ -143,9 +165,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Butch_Bowers",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:8aa3aa5d6c7dd86fbfc70117"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:f355eb4133f8498369c8228d": {
       "characterId": "entity:f355eb4133f8498369c8228d",
@@ -155,21 +179,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Byron_Hadley",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:da3e6d463bc561e71a46efc2"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:65a21b896bccaac0c4f9162c": {
       "characterId": "entity:65a21b896bccaac0c4f9162c",
       "displayName": "Carter Thibodeau",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:da695d87487c557a80d91297": {
       "characterId": "entity:da695d87487c557a80d91297",
@@ -179,21 +207,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Christine_%28car%29",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:a8b15a6b8ec1534c8ebc15f4"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:448e8df95f466b650f992b72": {
       "characterId": "entity:448e8df95f466b650f992b72",
       "displayName": "Charlie McGee",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:511ba82fd29fb16adbfdcb03": {
       "characterId": "entity:511ba82fd29fb16adbfdcb03",
@@ -203,45 +235,53 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Christine_Hargensen",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:7979f83e429cef6edacbb9eb"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:bb1038e95ea9b153c6ffdbf5": {
       "characterId": "entity:bb1038e95ea9b153c6ffdbf5",
       "displayName": "Christopher Unwin",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:471f21b4f48901029da4a23b": {
       "characterId": "entity:471f21b4f48901029da4a23b",
       "displayName": "Cordelia Delgado",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:0d813b27839bbda6d6c40a9b": {
       "characterId": "entity:0d813b27839bbda6d6c40a9b",
       "displayName": "Cindi",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:c88f380a17410eb06f2da052": {
       "characterId": "entity:c88f380a17410eb06f2da052",
@@ -251,9 +291,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Craig_Toomey",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:cd7549eaef473da4f1450300"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:9f41e8ea862f3d69d819acc6": {
       "characterId": "entity:9f41e8ea862f3d69d819acc6",
@@ -263,9 +305,11 @@
       "evidence": {
         "provider": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Crimson_King",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:3303eee56a1e3629ce1ce194"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:4ad5d0f9232e6d674cdc2b78": {
       "characterId": "entity:4ad5d0f9232e6d674cdc2b78",
@@ -275,9 +319,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Cujo",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:5fc9e4077cbae3e3c542a821"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:b14b7577a61aedeaa1f1c94f": {
       "characterId": "entity:b14b7577a61aedeaa1f1c94f",
@@ -287,57 +333,67 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Damon_Killian",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:794c83184848b76a7027ad96"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:5c1bfcc8f84e9bd880d1985a": {
       "characterId": "entity:5c1bfcc8f84e9bd880d1985a",
       "displayName": "Delbert Grady",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:e6f3d1c7541a84b3addd1260": {
       "characterId": "entity:e6f3d1c7541a84b3addd1260",
       "displayName": "Dandelo",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:927ee981314d51aede6d903f": {
       "characterId": "entity:927ee981314d51aede6d903f",
       "displayName": "Donald Merwin Elbert",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:4e33cd55c2b84854a6e1cbf6": {
       "characterId": "entity:4e33cd55c2b84854a6e1cbf6",
       "displayName": "Donna and Mary Lila Grace Thibodeau",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:5957bf75495cbfe93b234abc": {
       "characterId": "entity:5957bf75495cbfe93b234abc",
@@ -347,33 +403,39 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Eldred_Jonas",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:361766c176cd75eb3666cdbe"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:84920cdc0282e7d076c940ed": {
       "characterId": "entity:84920cdc0282e7d076c940ed",
       "displayName": "Elenor Richmond",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:6293f1291654600735eda0d7": {
       "characterId": "entity:6293f1291654600735eda0d7",
       "displayName": "Frank Dodd",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:74f81b5bacc337900df9529c": {
       "characterId": "entity:74f81b5bacc337900df9529c",
@@ -383,21 +445,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Gage_Creed",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:7116fff17cccb04bee155b18"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:b15e115952ce1f54fec4c661": {
       "characterId": "entity:b15e115952ce1f54fec4c661",
       "displayName": "George Stark",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:2fd6ce0e336a3a100a4ed7d8": {
       "characterId": "entity:2fd6ce0e336a3a100a4ed7d8",
@@ -407,21 +473,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Gerald_Burlingame",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:052bf5c4cc11718bdd512efa"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:aa67efd4b5ca90255e0d38f2": {
       "characterId": "entity:aa67efd4b5ca90255e0d38f2",
       "displayName": "Gladys Hickson",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:b8949dee59be2fdf5f76789d": {
       "characterId": "entity:b8949dee59be2fdf5f76789d",
@@ -431,21 +501,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Greg_Stillson",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:3a35c1633f7b4c97d891ca68"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:8efe50ed1392bc927f14ea64": {
       "characterId": "entity:8efe50ed1392bc927f14ea64",
       "displayName": "Greta Bowie",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:38dc25736e903394578f0ec8": {
       "characterId": "entity:38dc25736e903394578f0ec8",
@@ -455,21 +529,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Harold_Lauder",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:6a08149834a8a2a170c3a622"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:89ef3eddcf6090cc04406601": {
       "characterId": "entity:89ef3eddcf6090cc04406601",
       "displayName": "Henrietta Dodd",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:c111b54362b8f2b974da7795": {
       "characterId": "entity:c111b54362b8f2b974da7795",
@@ -479,9 +557,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Henry_Bowers",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:52f82931a3fd26789634721a"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:5828c0d8f87b21e05ca932a6": {
       "characterId": "entity:5828c0d8f87b21e05ca932a6",
@@ -491,9 +571,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Henry_James",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:2fea87bb1a835fd93931546d"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:5d8e1fbfedf7802db85eea99": {
       "characterId": "entity:5d8e1fbfedf7802db85eea99",
@@ -503,33 +585,39 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Horace_M._Derwent",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:0298dbd66c1221e85e90437b"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:c7660de20165b7e39873cafe": {
       "characterId": "entity:c7660de20165b7e39873cafe",
       "displayName": "Isaac Chroner",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:c1a8f545346022612a147ffd": {
       "characterId": "entity:c1a8f545346022612a147ffd",
       "displayName": "Jack Mort",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:332c6cbe970edaeff5714a1f": {
       "characterId": "entity:332c6cbe970edaeff5714a1f",
@@ -539,9 +627,11 @@
       "evidence": {
         "provider": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pennywise",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:093097d0a6d7219467db5471"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:c2207be2b2f85289fccee6f9": {
       "characterId": "entity:c2207be2b2f85289fccee6f9",
@@ -551,33 +641,39 @@
       "evidence": {
         "provider": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jack_Torrance",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:c47d75bdcc829d6a7e2cc027"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:afe7c11c95217f459e362631": {
       "characterId": "entity:afe7c11c95217f459e362631",
       "displayName": "Jackie Talbot",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:194ae882fd86cf9b3087c826": {
       "characterId": "entity:194ae882fd86cf9b3087c826",
       "displayName": "James Boon",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:fbafc28db1f2fb8a9c975f81": {
       "characterId": "entity:fbafc28db1f2fb8a9c975f81",
@@ -587,57 +683,67 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/James_Hollister",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:b0c80c23fa68bccb2de6c7f4"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:0b05cef050c5df4b0940207a": {
       "characterId": "entity:0b05cef050c5df4b0940207a",
       "displayName": "Jessica Upshaw",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:1a32bf9ab89253ff76dec603": {
       "characterId": "entity:1a32bf9ab89253ff76dec603",
       "displayName": "Jim Rennie",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:a3e37f64dbf736864aaef721": {
       "characterId": "entity:a3e37f64dbf736864aaef721",
       "displayName": "Jim Rennie, Jr.",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:96031f4d781e338769704bf2": {
       "characterId": "entity:96031f4d781e338769704bf2",
       "displayName": "Joe St. George",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:f8d2dd07e65b15226e7f651a": {
       "characterId": "entity:f8d2dd07e65b15226e7f651a",
@@ -647,9 +753,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/John_Farson",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:cca96c8a60d0b3384808d290"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:5205c3c688beacc03adaa937": {
       "characterId": "entity:5205c3c688beacc03adaa937",
@@ -659,33 +767,39 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/John_%22Ace%22_Merrill",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:a15b336806198f4999de9af4"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:0f560982fd969ee1cddd146a": {
       "characterId": "entity:0f560982fd969ee1cddd146a",
       "displayName": "John Halston",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:641b5e7b9956f67613739a5c": {
       "characterId": "entity:641b5e7b9956f67613739a5c",
       "displayName": "John Garton",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:bbe3fc65592caf3d0bbbe6cb": {
       "characterId": "entity:bbe3fc65592caf3d0bbbe6cb",
@@ -695,21 +809,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/John_Rainbird",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:b30f71557ea115d24fa101f8"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:555a3be7219b38acb77d0c58": {
       "characterId": "entity:555a3be7219b38acb77d0c58",
       "displayName": "Kenny Garson",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:82e95a42f4c947a865a3a3ac": {
       "characterId": "entity:82e95a42f4c947a865a3a3ac",
@@ -719,9 +837,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Kurt_Barlow",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:12c9fe9970d6253ccc2e2c8f"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:f2006abd417d6b636d2f1b91": {
       "characterId": "entity:f2006abd417d6b636d2f1b91",
@@ -731,9 +851,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Kurt_Dussander",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:6dd924a45c049c66111a763c"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:290ad42f75f5c849e932530e": {
       "characterId": "entity:290ad42f75f5c849e932530e",
@@ -743,9 +865,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Lane_Hardy",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:3f37b5037a34d5a50d40d7af"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:308c88bded6407213e8fcd49": {
       "characterId": "entity:308c88bded6407213e8fcd49",
@@ -755,9 +879,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Leland_Gaunt",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:74391fb121bd9ae882594b2b"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:2aa243915d26244f552e331d": {
       "characterId": "entity:2aa243915d26244f552e331d",
@@ -767,21 +893,25 @@
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains/11",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:792c57c9e3028ce89aa9a871"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:2cd98100d4dedcc075ce9306": {
       "characterId": "entity:2cd98100d4dedcc075ce9306",
       "displayName": "Little Sisters",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:93193a26095efba738e2bcd7": {
       "characterId": "entity:93193a26095efba738e2bcd7",
@@ -791,45 +921,53 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Lloyd_Henreid",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:0cfdd45ea9a5864818bb8835"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:97fed30e492b7442f4fabb5c": {
       "characterId": "entity:97fed30e492b7442f4fabb5c",
       "displayName": "Malachai Boardman",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:602af21c1055142e8fbc6d45": {
       "characterId": "entity:602af21c1055142e8fbc6d45",
       "displayName": "Malcolm Janus",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:f1a3a62c57bd42ce4ff85c56": {
       "characterId": "entity:f1a3a62c57bd42ce4ff85c56",
       "displayName": "Marcia Fadden",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:305e93580348fbe247b9efe3": {
       "characterId": "entity:305e93580348fbe247b9efe3",
@@ -839,45 +977,53 @@
       "evidence": {
         "provider": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Margaret_White_(Carrie)",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:6a7ec3428ea7c8ab9158ab20"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:b10917ac34fa1f282c8d1718": {
       "characterId": "entity:b10917ac34fa1f282c8d1718",
       "displayName": "Marten Broadcloak",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:c86036116a23c5a0eb7de62b": {
       "characterId": "entity:c86036116a23c5a0eb7de62b",
       "displayName": "Mordred Deschain",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:0f424d105c64c2f0a30426dc": {
       "characterId": "entity:0f424d105c64c2f0a30426dc",
       "displayName": "Mary Lila Grace",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:b29bd2e777fda1b484de9f5e": {
       "characterId": "entity:b29bd2e777fda1b484de9f5e",
@@ -887,45 +1033,53 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Mother_of_the_Null",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:9705d38fd3451d784d9a57e8"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:5144f6c1424532426ddeb612": {
       "characterId": "entity:5144f6c1424532426ddeb612",
       "displayName": "Myra Crewes",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:e2630b0a3ca9ef33c0ba1b0b": {
       "characterId": "entity:e2630b0a3ca9ef33c0ba1b0b",
       "displayName": "Norma Watson",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:e5d1193588cf2ff02703c212": {
       "characterId": "entity:e5d1193588cf2ff02703c212",
       "displayName": "Norman Daniels",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:0c8cbe8fe5f668b8fbaa075b": {
       "characterId": "entity:0c8cbe8fe5f668b8fbaa075b",
@@ -935,9 +1089,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Patrick_Hockstetter",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:6a91f6e7992f10671fc1dffe"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:dc8bea15a92132950ca1974b": {
       "characterId": "entity:dc8bea15a92132950ca1974b",
@@ -947,33 +1103,39 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Percy_Wetmore",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:1433cc6019635502ee39bbcd"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:d8dc18a55140486f6f9a7672": {
       "characterId": "entity:d8dc18a55140486f6f9a7672",
       "displayName": "Peter Gordon",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:1403b6e14c544b942906a8cc": {
       "characterId": "entity:1403b6e14c544b942906a8cc",
       "displayName": "Rachel Spies",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:91566c3682a7b1a7deb9e241": {
       "characterId": "entity:91566c3682a7b1a7deb9e241",
@@ -983,21 +1145,25 @@
       "evidence": {
         "provider": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Randall_Flagg",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:dd61bbd2b504e895c1bbba2c"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:de0917012ecfaf5dc8c93a06": {
       "characterId": "entity:de0917012ecfaf5dc8c93a06",
       "displayName": "Rat Man",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:80eb5af68775e97becf2020a": {
       "characterId": "entity:80eb5af68775e97becf2020a",
@@ -1007,21 +1173,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Raymond_Andrew_Joubert",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:e1fdc5275f359c53ffd8e0ca"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:d6cbd5c0527190c4dc4dcbac": {
       "characterId": "entity:d6cbd5c0527190c4dc4dcbac",
       "displayName": "Rhea Dubativo",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:6b2749500def82455456fd1e": {
       "characterId": "entity:6b2749500def82455456fd1e",
@@ -1031,21 +1201,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Richard_Lawson",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:dd985a9962f1a28b65104730"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:2fd1f2a17a9341436ae091d7": {
       "characterId": "entity:2fd1f2a17a9341436ae091d7",
       "displayName": "Richard P. Macklin",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:dc769ae56da63fcc6cf32997": {
       "characterId": "entity:dc769ae56da63fcc6cf32997",
@@ -1055,9 +1229,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Richard_Straker",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:4223f036eecb16f1b0b2e372"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:c75196d06cec0b68c295b647": {
       "characterId": "entity:c75196d06cec0b68c295b647",
@@ -1067,45 +1243,53 @@
       "evidence": {
         "provider": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Rose_the_Hat",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:d4ca27cfd9a536b47c20e19b"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:b2774a619c7f17a388d5fb53": {
       "characterId": "entity:b2774a619c7f17a388d5fb53",
       "displayName": "Ross Humboldt",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:6ec881d0ab5179195007ba1e": {
       "characterId": "entity:6ec881d0ab5179195007ba1e",
       "displayName": "Sam (cat)",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:e52f5e7852ef498a21ae47e6": {
       "characterId": "entity:e52f5e7852ef498a21ae47e6",
       "displayName": "Sally Mueller",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:54eef1008d77161620b446c7": {
       "characterId": "entity:54eef1008d77161620b446c7",
@@ -1115,69 +1299,81 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Samuel_Norton",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:32067c569bfd9bccce66460b"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:bc03dab6fe83fd3b5aa9246e": {
       "characterId": "entity:bc03dab6fe83fd3b5aa9246e",
       "displayName": "Sonny Elliman",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:4e3afb0407f09b4850d098c8": {
       "characterId": "entity:4e3afb0407f09b4850d098c8",
       "displayName": "Susan Day",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:fe2ffb931a3c3f50ba765814": {
       "characterId": "entity:fe2ffb931a3c3f50ba765814",
       "displayName": "Sylvia Pittston",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:d930017c2ba0b83b2bfee2c0": {
       "characterId": "entity:d930017c2ba0b83b2bfee2c0",
       "displayName": "The Devil's Dozen",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:2e0cca1b847c5b079e725176": {
       "characterId": "entity:2e0cca1b847c5b079e725176",
       "displayName": "The Gladiators",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:31617027fb2e03d1b468ded6": {
       "characterId": "entity:31617027fb2e03d1b468ded6",
@@ -1187,9 +1383,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/The_Kid",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:6e66fab2bd793e9e45759eab"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:7e263afdd2c89a46b213fb2a": {
       "characterId": "entity:7e263afdd2c89a46b213fb2a",
@@ -1199,21 +1397,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/The_Major",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:2598bf6efd677df5dfa2b7cb"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:dce310851087d2a49885e90c": {
       "characterId": "entity:dce310851087d2a49885e90c",
       "displayName": "The Mortimer Snerds",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:9dd6e399c0cc82449333dc47": {
       "characterId": "entity:9dd6e399c0cc82449333dc47",
@@ -1223,9 +1425,11 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/The_Outsider_(Creature)",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:da0e96fecb1234ee3ac6de40"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:4de95e834cb38e6a11aff720": {
       "characterId": "entity:4de95e834cb38e6a11aff720",
@@ -1235,21 +1439,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/The_Raggedy_Man",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:f9223460a22d16be12ff15e1"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:23234e1cc3bb682e135e2fb4": {
       "characterId": "entity:23234e1cc3bb682e135e2fb4",
       "displayName": "Tim Youngblood",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:18ba420d7fc1e63ce473a966": {
       "characterId": "entity:18ba420d7fc1e63ce473a966",
@@ -1259,21 +1467,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Tom_Mahout",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:61624594de0eb00286d2f4a1"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:16b063fa507c0d2fab561a15": {
       "characterId": "entity:16b063fa507c0d2fab561a15",
       "displayName": "Tina Blake",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:0b7cce41fbb49a88fc3a4467": {
       "characterId": "entity:0b7cce41fbb49a88fc3a4467",
@@ -1283,33 +1495,39 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Tom_Rogan",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:0c9e33791900b38405cb3549"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:ff21f2bcd0dd44defc4d5bcc": {
       "characterId": "entity:ff21f2bcd0dd44defc4d5bcc",
       "displayName": "Tommyknockers",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:37a5ca4a19f6ee7a55c7e4ba": {
       "characterId": "entity:37a5ca4a19f6ee7a55c7e4ba",
       "displayName": "Vic Mooney",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:c6fc6922611f29aaae186e8d": {
       "characterId": "entity:c6fc6922611f29aaae186e8d",
@@ -1319,21 +1537,25 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/Victor_Criss",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:49793f2a4511d619dabec43e"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:8c37a04cbf6c72d94e13c977": {
       "characterId": "entity:8c37a04cbf6c72d94e13c977",
       "displayName": "Victor Pascow",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:f3635fb522646eb2323e9ede": {
       "characterId": "entity:f3635fb522646eb2323e9ede",
@@ -1343,21 +1565,25 @@
       "evidence": {
         "provider": "StephenKing.com",
         "url": "https://stephenking.com/works/novel/pet-sematary.html",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:15c14815ea688cec667f2cb7"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:6c1c0f3866ff40447a5ef3cf": {
       "characterId": "entity:6c1c0f3866ff40447a5ef3cf",
       "displayName": "Wilfred James",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
     },
     "entity:4f2639b1b847df2244bc43d6": {
       "characterId": "entity:4f2639b1b847df2244bc43d6",
@@ -1367,21 +1593,347 @@
       "evidence": {
         "provider": "Stephen King Wiki / Fandom",
         "url": "https://stephenking.fandom.com/wiki/William_Wharton",
-        "note": "Narrative role is explicitly identified in the linked description or role claim."
+        "note": "Narrative role is explicitly identified in the linked description or role claim.",
+        "sourceRef": "source:95fd2ee06d05282c64d04161"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "antagonist"
     },
     "entity:5f7e40669883c2a5d2f29407": {
       "characterId": "entity:5f7e40669883c2a5d2f29407",
       "displayName": "Winston Church",
       "status": "candidate",
-      "isAntagonist": false,
+      "isAntagonist": null,
       "evidence": {
         "provider": "Free Stephen King API",
         "url": "https://stephen-king-api.onrender.com/api/villains",
-        "note": "Candidate only; the API provides no record-level original citation."
+        "note": "Candidate only; the API provides no record-level original citation.",
+        "sourceRef": "source:c988bfde4d0b1ae7b2332858"
       },
-      "retrievedAt": "2026-08-13T18:55:31.206Z"
+      "retrievedAt": "2026-08-13T18:55:31.206Z",
+      "classification": "unresolved"
+    },
+    "entity:d407ce7f62f73d72eb866d3a": {
+      "characterId": "entity:d407ce7f62f73d72eb866d3a",
+      "displayName": "Danny Torrance",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "StephenKing.com",
+        "url": "https://stephenking.com/works/novel/shining.html",
+        "note": "Added as a central character, not assigned an antagonist classification.",
+        "sourceRef": "source:7bad28484701cb3f9483bd6b"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:e4e1b13922e210ab4efd356d": {
+      "characterId": "entity:e4e1b13922e210ab4efd356d",
+      "displayName": "Roland Deschain",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "StephenKing.com",
+        "url": "https://stephenking.com/darktower/misc/dark_tower_characters.html",
+        "note": "Added as a central character, not assigned an antagonist classification.",
+        "sourceRef": "source:c4d8592aa602f687d8f50449"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:162bf57d544a8b876834bcb2": {
+      "characterId": "entity:162bf57d544a8b876834bcb2",
+      "displayName": "Luke Ellis",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "StephenKing.com — novel synopsis",
+        "url": "https://stephenking.com/works/novel/institute.html",
+        "note": "Novel role; separate from editorial prominence and television billing.",
+        "sourceRef": "source:644f32ede71512ed03502d73"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:00ae8030b8861dea95ff2b00": {
+      "characterId": "entity:00ae8030b8861dea95ff2b00",
+      "displayName": "Kalisha Benson",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "StephenKing.com — novel synopsis",
+        "url": "https://stephenking.com/works/novel/institute.html",
+        "note": "Novel role; separate from editorial prominence and television billing.",
+        "sourceRef": "source:644f32ede71512ed03502d73"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:e79034a3545688c69ba88d10": {
+      "characterId": "entity:e79034a3545688c69ba88d10",
+      "displayName": "Avery Dixon",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "StephenKing.com — novel synopsis",
+        "url": "https://stephenking.com/works/novel/institute.html",
+        "note": "Novel role; separate from editorial prominence and television billing.",
+        "sourceRef": "source:644f32ede71512ed03502d73"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:bbcf017ffe8169950b309805": {
+      "characterId": "entity:bbcf017ffe8169950b309805",
+      "displayName": "Mrs. Sigsby",
+      "status": "reviewed-reference",
+      "isAntagonist": true,
+      "evidence": {
+        "provider": "StephenKing.com — novel synopsis",
+        "url": "https://stephenking.com/works/novel/institute.html",
+        "note": "Novel role; separate from editorial prominence and television billing.",
+        "sourceRef": "source:644f32ede71512ed03502d73"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "antagonist"
+    },
+    "entity:7a8e034632765b973a8352fa": {
+      "characterId": "entity:7a8e034632765b973a8352fa",
+      "displayName": "Tim Jamieson",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "Wikipedia — The Institute (novel)",
+        "url": "https://en.wikipedia.org/wiki/The_Institute_(King_novel)",
+        "note": "Novel role; separate from editorial prominence and television billing.",
+        "sourceRef": "source:716938d2e87d0e06da154170"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:84f55b1cb457104aec29bd58": {
+      "characterId": "entity:84f55b1cb457104aec29bd58",
+      "displayName": "Bill Denbrough",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "Wikipedia — Bill Denbrough",
+        "url": "https://en.wikipedia.org/wiki/Bill_Denbrough",
+        "note": "Original concise paraphrase; novel scope. Editorial prominence is not primary-text verification.",
+        "sourceRef": "source:59b881ecde9d69d96c272609"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:df46dbe1cbaff7f0206b0e06": {
+      "characterId": "entity:df46dbe1cbaff7f0206b0e06",
+      "displayName": "Beverly Marsh",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "Wikipedia — Beverly Marsh",
+        "url": "https://en.wikipedia.org/wiki/Beverly_Marsh",
+        "note": "Original concise paraphrase; novel scope. Editorial prominence is not primary-text verification.",
+        "sourceRef": "source:d5c11aa677c20dabf45b502b"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:2b7a5c68262aef5dacf9db99": {
+      "characterId": "entity:2b7a5c68262aef5dacf9db99",
+      "displayName": "Ben Hanscom",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "StephenKing.com — IT synopsis & flap",
+        "url": "https://stephenking.com/works/novel/it.html",
+        "note": "Original concise paraphrase; novel scope. Editorial prominence is not primary-text verification.",
+        "sourceRef": "source:fad66d719f76d7b66de7fb66"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:566acb0a1abf1e61a6176ae7": {
+      "characterId": "entity:566acb0a1abf1e61a6176ae7",
+      "displayName": "Richie Tozier",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "StephenKing.com — IT synopsis & flap",
+        "url": "https://stephenking.com/works/novel/it.html",
+        "note": "Original concise paraphrase; novel scope. Editorial prominence is not primary-text verification.",
+        "sourceRef": "source:fad66d719f76d7b66de7fb66"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:e9330bb7df466ff28ecab0d0": {
+      "characterId": "entity:e9330bb7df466ff28ecab0d0",
+      "displayName": "Eddie Kaspbrak",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "StephenKing.com — IT synopsis & flap",
+        "url": "https://stephenking.com/works/novel/it.html",
+        "note": "Original concise paraphrase; novel scope. Editorial prominence is not primary-text verification.",
+        "sourceRef": "source:fad66d719f76d7b66de7fb66"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:757571a8a2e7bc311c287939": {
+      "characterId": "entity:757571a8a2e7bc311c287939",
+      "displayName": "Stanley Uris",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "StephenKing.com — IT synopsis & flap",
+        "url": "https://stephenking.com/works/novel/it.html",
+        "note": "Original concise paraphrase; novel scope. Editorial prominence is not primary-text verification.",
+        "sourceRef": "source:fad66d719f76d7b66de7fb66"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:fdb38640ad3c61ead814abcf": {
+      "characterId": "entity:fdb38640ad3c61ead814abcf",
+      "displayName": "Mike Hanlon",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "Wikipedia — It (novel)",
+        "url": "https://en.wikipedia.org/wiki/It_(novel)",
+        "note": "Original concise paraphrase; novel scope. Editorial prominence is not primary-text verification.",
+        "sourceRef": "source:28a039294abc383a45105e91"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:3809d06bf83d20f4367f2fb3": {
+      "characterId": "entity:3809d06bf83d20f4367f2fb3",
+      "displayName": "Stu Redman",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "SuperSummary — public character analysis",
+        "url": "https://www.supersummary.com/the-stand/major-character-analysis/",
+        "note": "Original short editorial paraphrase. Novel role supported by public reference; no named-edition chapter/page verification. Main-character tier is an editorial choice.",
+        "sourceRef": "source:e1110674b80004583f3e2843"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:46d52b20a42ddb87eeba262a": {
+      "characterId": "entity:46d52b20a42ddb87eeba262a",
+      "displayName": "Frannie Goldsmith",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "SuperSummary — public character analysis",
+        "url": "https://www.supersummary.com/the-stand/major-character-analysis/",
+        "note": "Original short editorial paraphrase. Novel role supported by public reference; no named-edition chapter/page verification. Main-character tier is an editorial choice.",
+        "sourceRef": "source:e1110674b80004583f3e2843"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:c1e00cadeeff61037baa958e": {
+      "characterId": "entity:c1e00cadeeff61037baa958e",
+      "displayName": "Larry Underwood",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "SuperSummary — public character analysis",
+        "url": "https://www.supersummary.com/the-stand/major-character-analysis/",
+        "note": "Original short editorial paraphrase. Novel role supported by public reference; no named-edition chapter/page verification. Main-character tier is an editorial choice.",
+        "sourceRef": "source:e1110674b80004583f3e2843"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:78b8ec4fb72816e51c6f7984": {
+      "characterId": "entity:78b8ec4fb72816e51c6f7984",
+      "displayName": "Nick Andros",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "SuperSummary — public character analysis",
+        "url": "https://www.supersummary.com/the-stand/major-character-analysis/",
+        "note": "Original short editorial paraphrase. Novel role supported by public reference; no named-edition chapter/page verification. Main-character tier is an editorial choice.",
+        "sourceRef": "source:e1110674b80004583f3e2843"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:fd442ebe7f6cc14daaa61d7e": {
+      "characterId": "entity:fd442ebe7f6cc14daaa61d7e",
+      "displayName": "Mother Abagail",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "SuperSummary — public character analysis",
+        "url": "https://www.supersummary.com/the-stand/major-character-analysis/",
+        "note": "Original short editorial paraphrase. Novel role supported by public reference; no named-edition chapter/page verification. Main-character tier is an editorial choice.",
+        "sourceRef": "source:e1110674b80004583f3e2843"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:b3fccb98d8998d6d69ca3c37": {
+      "characterId": "entity:b3fccb98d8998d6d69ca3c37",
+      "displayName": "Tom Cullen",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "SuperSummary — public character list",
+        "url": "https://www.supersummary.com/the-stand/character-list/",
+        "note": "Original short editorial paraphrase. Novel role supported by public reference; no named-edition chapter/page verification. Main-character tier is an editorial choice.",
+        "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:e9376bad54c58f2a655995c8": {
+      "characterId": "entity:e9376bad54c58f2a655995c8",
+      "displayName": "Glen Bateman",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "SuperSummary — public character list",
+        "url": "https://www.supersummary.com/the-stand/character-list/",
+        "note": "Original short editorial paraphrase. Novel role supported by public reference; no named-edition chapter/page verification. Main-character tier is an editorial choice.",
+        "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:53f82e60a40b695fd1a3704f": {
+      "characterId": "entity:53f82e60a40b695fd1a3704f",
+      "displayName": "Ralph Brentner",
+      "status": "reviewed-reference",
+      "isAntagonist": false,
+      "evidence": {
+        "provider": "Wikipedia — list of The Stand characters",
+        "url": "https://en.wikipedia.org/wiki/List_of_The_Stand_characters",
+        "note": "Original short editorial paraphrase. Novel role supported by public reference; no named-edition chapter/page verification. Main-character tier is an editorial choice.",
+        "sourceRef": "source:8c630bd831ed5de746cb43fa"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "not-assigned"
+    },
+    "entity:cb2749889caa73b5d1f84d7a": {
+      "characterId": "entity:cb2749889caa73b5d1f84d7a",
+      "displayName": "Nadine Cross",
+      "status": "reviewed-reference",
+      "isAntagonist": true,
+      "evidence": {
+        "provider": "SuperSummary — public character list",
+        "url": "https://www.supersummary.com/the-stand/character-list/",
+        "note": "Original short editorial paraphrase. Novel role supported by public reference; no named-edition chapter/page verification. Main-character tier is an editorial choice.",
+        "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+      },
+      "retrievedAt": "2026-11-09",
+      "classification": "antagonist"
     }
   }
 }

@@ -1,0 +1,626 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-15",
+  "scope": "Partial Dead Zone cast: twelve new human identities and one existing Castle Rock sheriff; one visible mobility aid and two limited setting orientations. No adaptation appearance imported.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:johnny-smith",
+        "kind": "character",
+        "label": "Johnny Smith",
+        "slug": "johnny-smith"
+      },
+      {
+        "id": "character:sarah-hazlett",
+        "kind": "character",
+        "label": "Sarah Hazlett",
+        "slug": "sarah-hazlett"
+      },
+      {
+        "id": "character:greg-stillson",
+        "kind": "character",
+        "label": "Greg Stillson",
+        "slug": "greg-stillson"
+      },
+      {
+        "id": "character:herbert-smith",
+        "kind": "character",
+        "label": "Herbert Smith",
+        "slug": "herbert-smith"
+      },
+      {
+        "id": "character:vera-smith",
+        "kind": "character",
+        "label": "Vera Helen Smith",
+        "slug": "vera-smith"
+      },
+      {
+        "id": "character:sam-weizak",
+        "kind": "character",
+        "label": "Dr. Sam Weizak",
+        "slug": "sam-weizak"
+      },
+      {
+        "id": "character:frank-dodd",
+        "kind": "character",
+        "label": "Frank Dodd",
+        "slug": "frank-dodd"
+      },
+      {
+        "id": "character:henrietta-dodd",
+        "kind": "character",
+        "label": "Henrietta Dodd",
+        "slug": "henrietta-dodd"
+      },
+      {
+        "id": "character:chuck-chatsworth",
+        "kind": "character",
+        "label": "Chuck Chatsworth",
+        "slug": "chuck-chatsworth"
+      },
+      {
+        "id": "character:roger-chatsworth",
+        "kind": "character",
+        "label": "Roger Chatsworth",
+        "slug": "roger-chatsworth"
+      },
+      {
+        "id": "character:marie-michaud",
+        "kind": "character",
+        "label": "Marie Michaud",
+        "slug": "marie-michaud"
+      },
+      {
+        "id": "character:mrs-sylvester-dead-zone",
+        "kind": "character",
+        "label": "Mrs. Sylvester (The Dead Zone)",
+        "slug": "mrs-sylvester-dead-zone"
+      },
+      {
+        "id": "place:the-bucket-dead-zone",
+        "kind": "place",
+        "label": "The Bucket",
+        "slug": "the-bucket-dead-zone"
+      },
+      {
+        "id": "place:cathys-roadhouse",
+        "kind": "place",
+        "label": "Cathy’s Roadhouse",
+        "slug": "cathys-roadhouse"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:johnny-smith",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sarah-hazlett",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:greg-stillson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:herbert-smith",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:vera-smith",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sam-weizak",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:frank-dodd",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:henrietta-dodd",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:chuck-chatsworth",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:roger-chatsworth",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:marie-michaud",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mrs-sylvester-dead-zone",
+        "character_kind": "human"
+      }
+    ],
+    "place": [
+      {
+        "id": "place:the-bucket-dead-zone",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:cathys-roadhouse",
+        "place_kind": "fictional"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast19:johnny-smith",
+        "subject_id": "character:johnny-smith",
+        "predicate": "appearance",
+        "object_id": "work:novel:dead-zone",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast19:sarah-hazlett",
+        "subject_id": "character:sarah-hazlett",
+        "predicate": "appearance",
+        "object_id": "work:novel:dead-zone",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast19:greg-stillson",
+        "subject_id": "character:greg-stillson",
+        "predicate": "appearance",
+        "object_id": "work:novel:dead-zone",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast19:herbert-smith",
+        "subject_id": "character:herbert-smith",
+        "predicate": "appearance",
+        "object_id": "work:novel:dead-zone",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast19:vera-smith",
+        "subject_id": "character:vera-smith",
+        "predicate": "appearance",
+        "object_id": "work:novel:dead-zone",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast19:sam-weizak",
+        "subject_id": "character:sam-weizak",
+        "predicate": "appearance",
+        "object_id": "work:novel:dead-zone",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast19:frank-dodd",
+        "subject_id": "character:frank-dodd",
+        "predicate": "appearance",
+        "object_id": "work:novel:dead-zone",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast19:henrietta-dodd",
+        "subject_id": "character:henrietta-dodd",
+        "predicate": "appearance",
+        "object_id": "work:novel:dead-zone",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast19:chuck-chatsworth",
+        "subject_id": "character:chuck-chatsworth",
+        "predicate": "appearance",
+        "object_id": "work:novel:dead-zone",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast19:roger-chatsworth",
+        "subject_id": "character:roger-chatsworth",
+        "predicate": "appearance",
+        "object_id": "work:novel:dead-zone",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast19:marie-michaud",
+        "subject_id": "character:marie-michaud",
+        "predicate": "appearance",
+        "object_id": "work:novel:dead-zone",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast19:mrs-sylvester-dead-zone",
+        "subject_id": "character:mrs-sylvester-dead-zone",
+        "predicate": "appearance",
+        "object_id": "work:novel:dead-zone",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast19:george-bannerman",
+        "subject_id": "character:george-bannerman",
+        "predicate": "appearance",
+        "object_id": "work:novel:dead-zone",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel participation; later fates and screen adaptations excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast19:physical:sylvester:walker",
+        "subject_id": "character:mrs-sylvester-dead-zone",
+        "predicate": "physical-feature",
+        "value_text": "Uses a walker.",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel-index description; individual scene and duration unspecified.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast19:the-bucket-dead-zone:place-appearance",
+        "subject_id": "place:the-bucket-dead-zone",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel-index setting; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:dead-zone"
+      },
+      {
+        "id": "assertion:cast19:the-bucket-dead-zone:environment-description",
+        "subject_id": "place:the-bucket-dead-zone",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel-index setting; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A tavern run by Henry Burke."
+      },
+      {
+        "id": "assertion:cast19:cathys-roadhouse:place-appearance",
+        "subject_id": "place:cathys-roadhouse",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel-index setting; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:dead-zone"
+      },
+      {
+        "id": "assertion:cast19:cathys-roadhouse:environment-description",
+        "subject_id": "place:cathys-roadhouse",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:dead-zone",
+        "story_stage": "Novel-index setting; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A roadhouse owned by Bruce Carrick."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast19:johnny-smith",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Smith, John",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary index identity only. Bannerman is the Castle Rock sheriff already recorded for Cujo; no traits transferred between books. No screen likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast19:sarah-hazlett",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Bracknell, Sarah",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary index identity only. Bannerman is the Castle Rock sheriff already recorded for Cujo; no traits transferred between books. No screen likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast19:greg-stillson",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Stillson, Gregory Ammas",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary index identity only. Bannerman is the Castle Rock sheriff already recorded for Cujo; no traits transferred between books. No screen likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast19:herbert-smith",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Smith, Herbert",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary index identity only. Bannerman is the Castle Rock sheriff already recorded for Cujo; no traits transferred between books. No screen likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast19:vera-smith",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Smith, Vera Helen",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary index identity only. Bannerman is the Castle Rock sheriff already recorded for Cujo; no traits transferred between books. No screen likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast19:sam-weizak",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Weizak, Dr. Sam",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary index identity only. Bannerman is the Castle Rock sheriff already recorded for Cujo; no traits transferred between books. No screen likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast19:frank-dodd",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Dodd, Frank",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary index identity only. Bannerman is the Castle Rock sheriff already recorded for Cujo; no traits transferred between books. No screen likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast19:henrietta-dodd",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Dodd, Henrietta",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary index identity only. Bannerman is the Castle Rock sheriff already recorded for Cujo; no traits transferred between books. No screen likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast19:chuck-chatsworth",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Chatsworth, Chuck Murphy",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary index identity only. Bannerman is the Castle Rock sheriff already recorded for Cujo; no traits transferred between books. No screen likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast19:roger-chatsworth",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Chatsworth, Roger",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary index identity only. Bannerman is the Castle Rock sheriff already recorded for Cujo; no traits transferred between books. No screen likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast19:marie-michaud",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Michaud, Marie",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary index identity only. Bannerman is the Castle Rock sheriff already recorded for Cujo; no traits transferred between books. No screen likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast19:mrs-sylvester-dead-zone",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Sylvester, Mrs.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary index identity only. Bannerman is the Castle Rock sheriff already recorded for Cujo; no traits transferred between books. No screen likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast19:george-bannerman",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Bannerman, George F.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary index identity only. Bannerman is the Castle Rock sheriff already recorded for Cujo; no traits transferred between books. No screen likeness or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast19:physical:sylvester:walker",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Sylvester, Mrs.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Visible mobility aid only. No age, diagnosis, permanent disability, body shape or actor likeness inferred. This is a limited single-feature record, not a complete physical portrait."
+      },
+      {
+        "assertion_id": "assertion:cast19:the-bucket-dead-zone:place-appearance",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Burke, Henry",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited functional setting orientation only; architecture, address and filming locations not inferred. Later events excluded."
+      },
+      {
+        "assertion_id": "assertion:cast19:the-bucket-dead-zone:environment-description",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Burke, Henry",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited functional setting orientation only; architecture, address and filming locations not inferred. Later events excluded."
+      },
+      {
+        "assertion_id": "assertion:cast19:cathys-roadhouse:place-appearance",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Carrick, Bruce",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited functional setting orientation only; architecture, address and filming locations not inferred. Later events excluded."
+      },
+      {
+        "assertion_id": "assertion:cast19:cathys-roadhouse:environment-description",
+        "source_id": "source:bibliography:c92baaf9bd6099703c7eee3c",
+        "locator": "Characters → Carrick, Bruce",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited functional setting orientation only; architecture, address and filming locations not inferred. Later events excluded."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:cast19:physical:sylvester:walker",
+        "category": "other-visible"
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast19:johnny-smith",
+        "character_id": "character:johnny-smith",
+        "work_id": "work:novel:dead-zone",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast, not an exhaustive source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast19:sarah-hazlett",
+        "character_id": "character:sarah-hazlett",
+        "work_id": "work:novel:dead-zone",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast, not an exhaustive source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast19:greg-stillson",
+        "character_id": "character:greg-stillson",
+        "work_id": "work:novel:dead-zone",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast, not an exhaustive source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast19:herbert-smith",
+        "character_id": "character:herbert-smith",
+        "work_id": "work:novel:dead-zone",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast, not an exhaustive source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast19:vera-smith",
+        "character_id": "character:vera-smith",
+        "work_id": "work:novel:dead-zone",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast, not an exhaustive source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast19:sam-weizak",
+        "character_id": "character:sam-weizak",
+        "work_id": "work:novel:dead-zone",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast, not an exhaustive source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast19:frank-dodd",
+        "character_id": "character:frank-dodd",
+        "work_id": "work:novel:dead-zone",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast, not an exhaustive source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast19:henrietta-dodd",
+        "character_id": "character:henrietta-dodd",
+        "work_id": "work:novel:dead-zone",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast, not an exhaustive source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast19:chuck-chatsworth",
+        "character_id": "character:chuck-chatsworth",
+        "work_id": "work:novel:dead-zone",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast, not an exhaustive source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast19:roger-chatsworth",
+        "character_id": "character:roger-chatsworth",
+        "work_id": "work:novel:dead-zone",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast, not an exhaustive source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast19:marie-michaud",
+        "character_id": "character:marie-michaud",
+        "work_id": "work:novel:dead-zone",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast, not an exhaustive source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast19:mrs-sylvester-dead-zone",
+        "character_id": "character:mrs-sylvester-dead-zone",
+        "work_id": "work:novel:dead-zone",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast, not an exhaustive source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast19:george-bannerman",
+        "character_id": "character:george-bannerman",
+        "work_id": "work:novel:dead-zone",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast, not an exhaustive source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      }
+    ],
+    "name_variant": [
+      {
+        "entity_id": "character:johnny-smith",
+        "name": "John Smith",
+        "context_work_id": "work:novel:dead-zone",
+        "note": "Official index name or explicit student nickname; not a separate identity or a crossover with the Frankenstein character."
+      },
+      {
+        "entity_id": "character:johnny-smith",
+        "name": "Frankenstein",
+        "context_work_id": "work:novel:dead-zone",
+        "note": "Official index name or explicit student nickname; not a separate identity or a crossover with the Frankenstein character."
+      },
+      {
+        "entity_id": "character:sarah-hazlett",
+        "name": "Sarah Bracknell",
+        "context_work_id": "work:novel:dead-zone",
+        "note": "Official index explicitly identifies this as Sarah Hazlett’s maiden name."
+      }
+    ]
+  }
+}

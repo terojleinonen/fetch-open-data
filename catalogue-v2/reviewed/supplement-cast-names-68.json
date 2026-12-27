@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-27",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:cal-demuth",
+        "kind": "character",
+        "label": "Cal DeMuth",
+        "slug": "cal-demuth"
+      },
+      {
+        "id": "character:becky-demuth",
+        "kind": "character",
+        "label": "Becky DeMuth",
+        "slug": "becky-demuth"
+      },
+      {
+        "id": "character:tobin-tall-grass",
+        "kind": "character",
+        "label": "Tobin (In the Tall Grass)",
+        "slug": "tobin-tall-grass"
+      },
+      {
+        "id": "character:ross-tall-grass",
+        "kind": "character",
+        "label": "Ross (In the Tall Grass)",
+        "slug": "ross-tall-grass"
+      },
+      {
+        "id": "character:vince-adamson",
+        "kind": "character",
+        "label": "Vince Adamson",
+        "slug": "vince-adamson"
+      },
+      {
+        "id": "character:john-race-adamson",
+        "kind": "character",
+        "label": "John “Race” Adamson",
+        "slug": "john-race-adamson"
+      },
+      {
+        "id": "character:lemmy-chapman",
+        "kind": "character",
+        "label": "Lemmy Chapman",
+        "slug": "lemmy-chapman"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:cal-demuth",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:becky-demuth",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tobin-tall-grass",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ross-tall-grass",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:vince-adamson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:john-race-adamson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lemmy-chapman",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast68:in-the-tall-grass:cal-demuth",
+        "subject_id": "character:cal-demuth",
+        "predicate": "appearance",
+        "object_id": "work:short-story:in-the-tall-grass",
+        "context_work_id": "work:short-story:in-the-tall-grass",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast68:in-the-tall-grass:becky-demuth",
+        "subject_id": "character:becky-demuth",
+        "predicate": "appearance",
+        "object_id": "work:short-story:in-the-tall-grass",
+        "context_work_id": "work:short-story:in-the-tall-grass",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast68:in-the-tall-grass:tobin-tall-grass",
+        "subject_id": "character:tobin-tall-grass",
+        "predicate": "appearance",
+        "object_id": "work:short-story:in-the-tall-grass",
+        "context_work_id": "work:short-story:in-the-tall-grass",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast68:in-the-tall-grass:ross-tall-grass",
+        "subject_id": "character:ross-tall-grass",
+        "predicate": "appearance",
+        "object_id": "work:short-story:in-the-tall-grass",
+        "context_work_id": "work:short-story:in-the-tall-grass",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast68:throttle:vince-adamson",
+        "subject_id": "character:vince-adamson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:throttle",
+        "context_work_id": "work:short-story:throttle",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast68:throttle:john-race-adamson",
+        "subject_id": "character:john-race-adamson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:throttle",
+        "context_work_id": "work:short-story:throttle",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast68:throttle:lemmy-chapman",
+        "subject_id": "character:lemmy-chapman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:throttle",
+        "context_work_id": "work:short-story:throttle",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast68:in-the-tall-grass:cal-demuth",
+        "source_id": "source:cast68:tall-grass",
+        "locator": "Literary plot: Cal DeMuth",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast68:in-the-tall-grass:becky-demuth",
+        "source_id": "source:cast68:tall-grass",
+        "locator": "Literary plot: Becky DeMuth",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast68:in-the-tall-grass:tobin-tall-grass",
+        "source_id": "source:cast68:tall-grass",
+        "locator": "Literary plot: Tobin",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast68:in-the-tall-grass:ross-tall-grass",
+        "source_id": "source:cast68:tall-grass",
+        "locator": "Literary plot: Ross",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast68:throttle:vince-adamson",
+        "source_id": "source:cast68:throttle",
+        "locator": "Character entry: Vince Adamson",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast68:throttle:john-race-adamson",
+        "source_id": "source:cast68:throttle",
+        "locator": "Character entry: John Race Adamson",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast68:throttle:lemmy-chapman",
+        "source_id": "source:cast68:throttle",
+        "locator": "Character entry: Lemmy Chapman",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast68:in-the-tall-grass:cal-demuth",
+        "character_id": "character:cal-demuth",
+        "work_id": "work:short-story:in-the-tall-grass",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast68:in-the-tall-grass:becky-demuth",
+        "character_id": "character:becky-demuth",
+        "work_id": "work:short-story:in-the-tall-grass",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast68:in-the-tall-grass:tobin-tall-grass",
+        "character_id": "character:tobin-tall-grass",
+        "work_id": "work:short-story:in-the-tall-grass",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast68:in-the-tall-grass:ross-tall-grass",
+        "character_id": "character:ross-tall-grass",
+        "work_id": "work:short-story:in-the-tall-grass",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast68:throttle:vince-adamson",
+        "character_id": "character:vince-adamson",
+        "work_id": "work:short-story:throttle",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast68:throttle:john-race-adamson",
+        "character_id": "character:john-race-adamson",
+        "work_id": "work:short-story:throttle",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast68:throttle:lemmy-chapman",
+        "character_id": "character:lemmy-chapman",
+        "work_id": "work:short-story:throttle",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast68:tall-grass",
+        "url": "https://en.wikipedia.org/wiki/In_the_Tall_Grass",
+        "title": "Wikipedia — In the Tall Grass, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast68:throttle",
+        "url": "https://thekingatlas.com/single-book-characters/story-throttle/",
+        "title": "The King Atlas — Throttle, literary character index",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

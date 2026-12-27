@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "scope": "Two multi-category human descriptions and one fictional place from the publisher excerpt. Scale readings do not substitute for visible build.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:scott-carey",
+        "kind": "character",
+        "label": "Scott Carey",
+        "slug": "scott-carey"
+      },
+      {
+        "id": "character:bob-ellis",
+        "kind": "character",
+        "label": "Bob Ellis",
+        "slug": "bob-ellis"
+      },
+      {
+        "id": "place:highland-acres",
+        "kind": "place",
+        "label": "Highland Acres",
+        "slug": "highland-acres"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:scott-carey",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bob-ellis",
+        "character_kind": "human"
+      }
+    ],
+    "place": [
+      {
+        "id": "place:highland-acres",
+        "place_kind": "fictional"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:elevation-excerpt-20261114",
+        "url": "https://www.simonandschuster.com/books/Elevation/Stephen-King/9781982102326",
+        "title": "Elevation — Simon & Schuster, chapter 1 public excerpt",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-14"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:elevation05:scott-carey:appearance",
+        "subject_id": "character:scott-carey",
+        "predicate": "appearance",
+        "context_work_id": "work:novella:elevation",
+        "story_stage": "Opening visit to Bob Ellis in early October.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novella:elevation"
+      },
+      {
+        "id": "assertion:elevation05:scott-carey:physical-feature:height",
+        "subject_id": "character:scott-carey",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:elevation",
+        "story_stage": "Opening visit to Bob Ellis in early October.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "6 feet 4 inches tall without shoes."
+      },
+      {
+        "id": "assertion:elevation05:scott-carey:physical-feature:build",
+        "subject_id": "character:scott-carey",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:elevation",
+        "story_stage": "Opening visit to Bob Ellis in early October.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Large frame, broad chest and a visible belly."
+      },
+      {
+        "id": "assertion:elevation05:scott-carey:physical-feature:clothing",
+        "subject_id": "character:scott-carey",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:elevation",
+        "story_stage": "Opening visit to Bob Ellis in early October.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Jeans, a flannel shirt and worn work boots during the visit."
+      },
+      {
+        "id": "assertion:elevation05:bob-ellis:appearance",
+        "subject_id": "character:bob-ellis",
+        "predicate": "appearance",
+        "context_work_id": "work:novella:elevation",
+        "story_stage": "Opening visit to Bob Ellis in early October.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novella:elevation"
+      },
+      {
+        "id": "assertion:elevation05:bob-ellis:physical-feature:hair",
+        "subject_id": "character:bob-ellis",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:elevation",
+        "story_stage": "Opening visit to Bob Ellis in early October.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Thinning silver hair."
+      },
+      {
+        "id": "assertion:elevation05:bob-ellis:physical-feature:other-visible",
+        "subject_id": "character:bob-ellis",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:elevation",
+        "story_stage": "Opening visit to Bob Ellis in early October.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A slight limp."
+      },
+      {
+        "id": "assertion:elevation05:highland-acres:place-appearance",
+        "subject_id": "place:highland-acres",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novella:elevation",
+        "story_stage": "Opening visit to Bob Ellis in early October.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novella:elevation"
+      },
+      {
+        "id": "assertion:elevation05:highland-acres:environment-description",
+        "subject_id": "place:highland-acres",
+        "predicate": "environment-description",
+        "context_work_id": "work:novella:elevation",
+        "story_stage": "Opening visit to Bob Ellis in early October.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A gated Castle Rock residential community with a golf course; the Ellis living-room bay window overlooks its fourteenth green."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:elevation05:scott-carey:appearance",
+        "source_id": "source:elevation-excerpt-20261114",
+        "locator": "Chapter 1, Losing Weight: opening visit, physical descriptions and living-room window",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Public literary excerpt, reference-reviewed rather than full-book or named-edition verification. Visible build is distinct from the anomalous scale reading; no later body change, medical diagnosis, actor appearance or exact address inferred."
+      },
+      {
+        "assertion_id": "assertion:elevation05:scott-carey:physical-feature:height",
+        "source_id": "source:elevation-excerpt-20261114",
+        "locator": "Chapter 1, Losing Weight: opening visit, physical descriptions and living-room window",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Public literary excerpt, reference-reviewed rather than full-book or named-edition verification. Visible build is distinct from the anomalous scale reading; no later body change, medical diagnosis, actor appearance or exact address inferred."
+      },
+      {
+        "assertion_id": "assertion:elevation05:scott-carey:physical-feature:build",
+        "source_id": "source:elevation-excerpt-20261114",
+        "locator": "Chapter 1, Losing Weight: opening visit, physical descriptions and living-room window",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Public literary excerpt, reference-reviewed rather than full-book or named-edition verification. Visible build is distinct from the anomalous scale reading; no later body change, medical diagnosis, actor appearance or exact address inferred."
+      },
+      {
+        "assertion_id": "assertion:elevation05:scott-carey:physical-feature:clothing",
+        "source_id": "source:elevation-excerpt-20261114",
+        "locator": "Chapter 1, Losing Weight: opening visit, physical descriptions and living-room window",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Public literary excerpt, reference-reviewed rather than full-book or named-edition verification. Visible build is distinct from the anomalous scale reading; no later body change, medical diagnosis, actor appearance or exact address inferred."
+      },
+      {
+        "assertion_id": "assertion:elevation05:bob-ellis:appearance",
+        "source_id": "source:elevation-excerpt-20261114",
+        "locator": "Chapter 1, Losing Weight: opening visit, physical descriptions and living-room window",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Public literary excerpt, reference-reviewed rather than full-book or named-edition verification. Visible build is distinct from the anomalous scale reading; no later body change, medical diagnosis, actor appearance or exact address inferred."
+      },
+      {
+        "assertion_id": "assertion:elevation05:bob-ellis:physical-feature:hair",
+        "source_id": "source:elevation-excerpt-20261114",
+        "locator": "Chapter 1, Losing Weight: opening visit, physical descriptions and living-room window",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Public literary excerpt, reference-reviewed rather than full-book or named-edition verification. Visible build is distinct from the anomalous scale reading; no later body change, medical diagnosis, actor appearance or exact address inferred."
+      },
+      {
+        "assertion_id": "assertion:elevation05:bob-ellis:physical-feature:other-visible",
+        "source_id": "source:elevation-excerpt-20261114",
+        "locator": "Chapter 1, Losing Weight: opening visit, physical descriptions and living-room window",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Public literary excerpt, reference-reviewed rather than full-book or named-edition verification. Visible build is distinct from the anomalous scale reading; no later body change, medical diagnosis, actor appearance or exact address inferred."
+      },
+      {
+        "assertion_id": "assertion:elevation05:highland-acres:place-appearance",
+        "source_id": "source:elevation-excerpt-20261114",
+        "locator": "Chapter 1, Losing Weight: opening visit, physical descriptions and living-room window",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Public literary excerpt, reference-reviewed rather than full-book or named-edition verification. Visible build is distinct from the anomalous scale reading; no later body change, medical diagnosis, actor appearance or exact address inferred."
+      },
+      {
+        "assertion_id": "assertion:elevation05:highland-acres:environment-description",
+        "source_id": "source:elevation-excerpt-20261114",
+        "locator": "Chapter 1, Losing Weight: opening visit, physical descriptions and living-room window",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Public literary excerpt, reference-reviewed rather than full-book or named-edition verification. Visible build is distinct from the anomalous scale reading; no later body change, medical diagnosis, actor appearance or exact address inferred."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:elevation05:scott-carey:physical-feature:height",
+        "category": "height"
+      },
+      {
+        "assertion_id": "assertion:elevation05:scott-carey:physical-feature:build",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:elevation05:scott-carey:physical-feature:clothing",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:elevation05:bob-ellis:physical-feature:hair",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:elevation05:bob-ellis:physical-feature:other-visible",
+        "category": "other-visible"
+      }
+    ]
+  }
+}

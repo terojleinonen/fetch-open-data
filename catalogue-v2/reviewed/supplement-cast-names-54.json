@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:harvey-beecher",
+        "kind": "character",
+        "label": "Harvey Beecher",
+        "slug": "harvey-beecher"
+      },
+      {
+        "id": "character:anthony-wayland",
+        "kind": "character",
+        "label": "Anthony Wayland",
+        "slug": "anthony-wayland"
+      },
+      {
+        "id": "character:alden-mccausland",
+        "kind": "character",
+        "label": "Alden McCausland",
+        "slug": "alden-mccausland"
+      },
+      {
+        "id": "character:ma-mccausland",
+        "kind": "character",
+        "label": "Ma McCausland",
+        "slug": "ma-mccausland"
+      },
+      {
+        "id": "character:massimo-family",
+        "kind": "character",
+        "label": "The Massimo Family",
+        "slug": "massimo-family"
+      },
+      {
+        "id": "character:andy-clutterbuck-drunken-fireworks",
+        "kind": "character",
+        "label": "Andy Clutterbuck (Drunken Fireworks)",
+        "slug": "andy-clutterbuck-drunken-fireworks"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:harvey-beecher",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:anthony-wayland",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:alden-mccausland",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ma-mccausland",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:massimo-family",
+        "character_kind": "collective"
+      },
+      {
+        "id": "character:andy-clutterbuck-drunken-fireworks",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast54:dune:harvey-beecher",
+        "subject_id": "character:harvey-beecher",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dune",
+        "context_work_id": "work:short-story:dune",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast54:dune:anthony-wayland",
+        "subject_id": "character:anthony-wayland",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dune",
+        "context_work_id": "work:short-story:dune",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast54:drunken-fireworks:alden-mccausland",
+        "subject_id": "character:alden-mccausland",
+        "predicate": "appearance",
+        "object_id": "work:short-story:drunken-fireworks",
+        "context_work_id": "work:short-story:drunken-fireworks",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast54:drunken-fireworks:ma-mccausland",
+        "subject_id": "character:ma-mccausland",
+        "predicate": "appearance",
+        "object_id": "work:short-story:drunken-fireworks",
+        "context_work_id": "work:short-story:drunken-fireworks",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast54:drunken-fireworks:massimo-family",
+        "subject_id": "character:massimo-family",
+        "predicate": "appearance",
+        "object_id": "work:short-story:drunken-fireworks",
+        "context_work_id": "work:short-story:drunken-fireworks",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast54:drunken-fireworks:andy-clutterbuck-drunken-fireworks",
+        "subject_id": "character:andy-clutterbuck-drunken-fireworks",
+        "predicate": "appearance",
+        "object_id": "work:short-story:drunken-fireworks",
+        "context_work_id": "work:short-story:drunken-fireworks",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast54:dune:harvey-beecher",
+        "source_id": "source:cast54:dune",
+        "locator": "Opening conversation: Harvey Beecher",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast54:dune:anthony-wayland",
+        "source_id": "source:cast54:dune",
+        "locator": "Opening conversation: Anthony Wayland",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast54:drunken-fireworks:alden-mccausland",
+        "source_id": "source:cast54:promotion",
+        "locator": "Author’s promotion: Alden McCausland",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast54:drunken-fireworks:ma-mccausland",
+        "source_id": "source:cast54:promotion",
+        "locator": "Author’s promotion: Alden’s mother, Ma",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast54:drunken-fireworks:massimo-family",
+        "source_id": "source:cast54:fireworks",
+        "locator": "Literary summary: Massimo family",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast54:drunken-fireworks:andy-clutterbuck-drunken-fireworks",
+        "source_id": "source:cast54:fireworks",
+        "locator": "Literary summary: police chief Andy Clutterbuck in the frame",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast54:dune:harvey-beecher",
+        "character_id": "character:harvey-beecher",
+        "work_id": "work:short-story:dune",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast54:dune:anthony-wayland",
+        "character_id": "character:anthony-wayland",
+        "work_id": "work:short-story:dune",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast54:drunken-fireworks:alden-mccausland",
+        "character_id": "character:alden-mccausland",
+        "work_id": "work:short-story:drunken-fireworks",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast54:drunken-fireworks:ma-mccausland",
+        "character_id": "character:ma-mccausland",
+        "work_id": "work:short-story:drunken-fireworks",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast54:drunken-fireworks:massimo-family",
+        "character_id": "character:massimo-family",
+        "work_id": "work:short-story:drunken-fireworks",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast54:drunken-fireworks:andy-clutterbuck-drunken-fireworks",
+        "character_id": "character:andy-clutterbuck-drunken-fireworks",
+        "work_id": "work:short-story:drunken-fireworks",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast54:dune",
+        "url": "https://granta.com/the-dune/",
+        "title": "Stephen King — The Dune, Granta",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast54:fireworks",
+        "url": "https://en.wikipedia.org/wiki/Drunken_Fireworks",
+        "title": "Wikipedia — Drunken Fireworks, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast54:promotion",
+        "url": "https://stephenking.com/promo/drunken-fireworks/",
+        "title": "StephenKing.com — Drunken Fireworks, official synopsis",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

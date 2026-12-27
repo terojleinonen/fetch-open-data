@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { useMemo, useState } from "react";
 import type { Place, PlaceKind } from "@/lib/places";
 import type { CSSProperties } from "react";

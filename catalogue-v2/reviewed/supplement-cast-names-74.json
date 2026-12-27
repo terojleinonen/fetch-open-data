@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-27",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:jordy-verrill",
+        "kind": "character",
+        "label": "Jordy Verrill",
+        "slug": "jordy-verrill"
+      },
+      {
+        "id": "character:gerald-nately",
+        "kind": "character",
+        "label": "Gerald Nately",
+        "slug": "gerald-nately"
+      },
+      {
+        "id": "character:mrs-leighton-blue-air-compressor",
+        "kind": "character",
+        "label": "Mrs. Leighton",
+        "slug": "mrs-leighton-blue-air-compressor"
+      },
+      {
+        "id": "character:mike-anderson-storm-of-the-century",
+        "kind": "character",
+        "label": "Michael “Mike” Anderson",
+        "slug": "mike-anderson-storm-of-the-century"
+      },
+      {
+        "id": "character:andre-linoge",
+        "kind": "character",
+        "label": "Andre Linoge",
+        "slug": "andre-linoge"
+      },
+      {
+        "id": "character:molly-anderson-storm-of-the-century",
+        "kind": "character",
+        "label": "Molly Anderson",
+        "slug": "molly-anderson-storm-of-the-century"
+      },
+      {
+        "id": "character:martha-clarendon",
+        "kind": "character",
+        "label": "Martha Clarendon",
+        "slug": "martha-clarendon"
+      },
+      {
+        "id": "character:davey-hopewell",
+        "kind": "character",
+        "label": "Davey Hopewell",
+        "slug": "davey-hopewell"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:jordy-verrill",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gerald-nately",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mrs-leighton-blue-air-compressor",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mike-anderson-storm-of-the-century",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:andre-linoge",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:molly-anderson-storm-of-the-century",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:martha-clarendon",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:davey-hopewell",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast74:weeds:jordy-verrill",
+        "subject_id": "character:jordy-verrill",
+        "predicate": "appearance",
+        "object_id": "work:short-story:weeds",
+        "context_work_id": "work:short-story:weeds",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast74:blue-air-compressor:gerald-nately",
+        "subject_id": "character:gerald-nately",
+        "predicate": "appearance",
+        "object_id": "work:short-story:blue-air-compressor",
+        "context_work_id": "work:short-story:blue-air-compressor",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast74:blue-air-compressor:mrs-leighton-blue-air-compressor",
+        "subject_id": "character:mrs-leighton-blue-air-compressor",
+        "predicate": "appearance",
+        "object_id": "work:short-story:blue-air-compressor",
+        "context_work_id": "work:short-story:blue-air-compressor",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast74:memory:edgar-freemantle",
+        "subject_id": "character:edgar-freemantle",
+        "predicate": "appearance",
+        "object_id": "work:short-story:memory",
+        "context_work_id": "work:short-story:memory",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast74:memory:dr-kamen-duma-key",
+        "subject_id": "character:dr-kamen-duma-key",
+        "predicate": "appearance",
+        "object_id": "work:short-story:memory",
+        "context_work_id": "work:short-story:memory",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast74:storm-of-the-century:mike-anderson-storm-of-the-century",
+        "subject_id": "character:mike-anderson-storm-of-the-century",
+        "predicate": "appearance",
+        "object_id": "work:screenplay:storm-of-the-century",
+        "context_work_id": "work:screenplay:storm-of-the-century",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast74:storm-of-the-century:andre-linoge",
+        "subject_id": "character:andre-linoge",
+        "predicate": "appearance",
+        "object_id": "work:screenplay:storm-of-the-century",
+        "context_work_id": "work:screenplay:storm-of-the-century",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast74:storm-of-the-century:molly-anderson-storm-of-the-century",
+        "subject_id": "character:molly-anderson-storm-of-the-century",
+        "predicate": "appearance",
+        "object_id": "work:screenplay:storm-of-the-century",
+        "context_work_id": "work:screenplay:storm-of-the-century",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast74:storm-of-the-century:martha-clarendon",
+        "subject_id": "character:martha-clarendon",
+        "predicate": "appearance",
+        "object_id": "work:screenplay:storm-of-the-century",
+        "context_work_id": "work:screenplay:storm-of-the-century",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast74:storm-of-the-century:davey-hopewell",
+        "subject_id": "character:davey-hopewell",
+        "predicate": "appearance",
+        "object_id": "work:screenplay:storm-of-the-century",
+        "context_work_id": "work:screenplay:storm-of-the-century",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast74:weeds:jordy-verrill",
+        "source_id": "source:short:52c417ff138946c174f93a7b",
+        "locator": "Jordy Verrill",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast74:blue-air-compressor:gerald-nately",
+        "source_id": "source:cast74:blue-air-compressor",
+        "locator": "Gerald Nately",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast74:blue-air-compressor:mrs-leighton-blue-air-compressor",
+        "source_id": "source:cast74:blue-air-compressor",
+        "locator": "Mrs. Leighton",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast74:memory:edgar-freemantle",
+        "source_id": "source:cast74:memory",
+        "locator": "Edgar Freemantle",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast74:memory:dr-kamen-duma-key",
+        "source_id": "source:cast74:memory",
+        "locator": "Dr. Xander Kamen",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast74:storm-of-the-century:mike-anderson-storm-of-the-century",
+        "source_id": "source:cast74:storm-of-the-century",
+        "locator": "Michael “Mike” Anderson",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast74:storm-of-the-century:andre-linoge",
+        "source_id": "source:cast74:storm-of-the-century",
+        "locator": "Andre Linoge",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast74:storm-of-the-century:molly-anderson-storm-of-the-century",
+        "source_id": "source:cast74:storm-of-the-century",
+        "locator": "Molly Anderson",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast74:storm-of-the-century:martha-clarendon",
+        "source_id": "source:cast74:storm-of-the-century",
+        "locator": "Martha Clarendon",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast74:storm-of-the-century:davey-hopewell",
+        "source_id": "source:cast74:storm-of-the-century",
+        "locator": "Davey Hopewell",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast74:weeds:jordy-verrill",
+        "character_id": "character:jordy-verrill",
+        "work_id": "work:short-story:weeds",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast74:blue-air-compressor:gerald-nately",
+        "character_id": "character:gerald-nately",
+        "work_id": "work:short-story:blue-air-compressor",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast74:blue-air-compressor:mrs-leighton-blue-air-compressor",
+        "character_id": "character:mrs-leighton-blue-air-compressor",
+        "work_id": "work:short-story:blue-air-compressor",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast74:memory:edgar-freemantle",
+        "character_id": "character:edgar-freemantle",
+        "work_id": "work:short-story:memory",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast74:memory:dr-kamen-duma-key",
+        "character_id": "character:dr-kamen-duma-key",
+        "work_id": "work:short-story:memory",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast74:storm-of-the-century:mike-anderson-storm-of-the-century",
+        "character_id": "character:mike-anderson-storm-of-the-century",
+        "work_id": "work:screenplay:storm-of-the-century",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast74:storm-of-the-century:andre-linoge",
+        "character_id": "character:andre-linoge",
+        "work_id": "work:screenplay:storm-of-the-century",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast74:storm-of-the-century:molly-anderson-storm-of-the-century",
+        "character_id": "character:molly-anderson-storm-of-the-century",
+        "work_id": "work:screenplay:storm-of-the-century",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast74:storm-of-the-century:martha-clarendon",
+        "character_id": "character:martha-clarendon",
+        "work_id": "work:screenplay:storm-of-the-century",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast74:storm-of-the-century:davey-hopewell",
+        "character_id": "character:davey-hopewell",
+        "work_id": "work:screenplay:storm-of-the-century",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast74:blue-air-compressor",
+        "url": "https://shininginthedarkanthology.com/us/page.php?id=1",
+        "title": "Shining in the Dark — The Blue Air Compressor",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast74:memory",
+        "url": "https://en.wikipedia.org/wiki/Memory_%28Stephen_King%29",
+        "title": "Wikipedia — Memory, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast74:storm-of-the-century",
+        "url": "https://www.simonandschuster.com/books/Storm-of-the-Century/Stephen-King/9780671032647",
+        "title": "Simon & Schuster — Storm of the Century, screenplay excerpt",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      }
+    ]
+  }
+}

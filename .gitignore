@@ -41,3 +41,25 @@ next-env.d.ts
 env.local
 
 public/*.jpeg
+# Generated hero masters and experimental encodes stay outside the repository.
+/hero-originals/
+/tmp/hero-images/
+/public/art/heroes/*.png
+/public/art/heroes/*.jpg
+/public/art/heroes/*.jpeg
+
+__pycache__/
+
+# Character portrait masters never belong in web delivery.
+/public/art/character-studies/*.png
+/public/art/character-studies/*.jpg
+/public/art/character-studies/*.jpeg
+
+# Local design reviews and generated files
+!/public/og.jpeg
+/artifacts/
+/docs/**/*.png
+/docs/**/*.jpg
+/docs/**/*.jpeg
+.pnpm-store/
+*.tmp

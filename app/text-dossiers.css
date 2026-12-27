@@ -1,0 +1,41 @@
+/* Words replace individual portraits and place illustrations; the shared scene still fades. */
+body .sk-text-record { grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr); }
+.text-dossier {
+ min-width: 0; width: 100%; padding: clamp(24px,3vw,38px);
+ background: var(--read-surface); color: var(--read-ink); border: 1px solid var(--read-line);
+ border-top: 4px solid var(--read-accent); border-radius: var(--read-radius); box-shadow: var(--read-shadow);
+}
+body .text-dossier h2 { font: 500 clamp(27px,2.7vw,38px)/1.2 var(--font-display),Georgia,serif; color: var(--read-ink); margin: 16px 0 24px; letter-spacing: -.02em; }
+body .text-dossier :is(p,small) { font: 400 16px/1.75 var(--font-sans),sans-serif; color: var(--read-ink); max-width: 62ch; }
+body .text-dossier .text-dossier-orientation { font-family: var(--font-serif),Georgia,serif; font-size: 20px; line-height: 1.65; }
+body .text-dossier-fact { border-top: 1px solid var(--read-line); padding-block: 16px; }
+body .text-dossier-fact p { margin: 0 0 8px; }
+body .text-dossier a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--read-accent); text-decoration: underline; text-underline-offset: .2em; font-size: 14px; overflow-wrap: anywhere; }
+body .text-dossier small { display: block; font-size: 13px; color: var(--read-muted); }
+body .text-dossier :is(.text-dossier-note,.text-dossier-unresolved) { color: var(--read-muted); }
+body .text-dossier .text-dossier-note { border-top: 1px solid var(--read-line); padding-top: 20px; margin: 20px 0 0; font-size: 14px; }
+body .text-dossier details { border-top: 1px solid var(--read-line); margin-top: 18px; }
+body .text-dossier summary { min-height: 44px; padding-block: 14px; color: var(--read-accent); font-size: 15px; cursor: pointer; line-height: 1.6; }
+body .text-dossier :is(a,summary):focus-visible { outline: 3px solid #fff; outline-offset: 3px; box-shadow: 0 0 0 6px #152a38; }
+body .sk-record-grid.sk-text-record-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+body .sk-text-record-grid .sk-record { border-top: 3px solid var(--read-accent); }
+body .sk-text-record-grid .sk-record-copy { padding: 26px; }
+body .sk-text-record-grid .sk-record-copy h3 { font-size: clamp(26px,2.5vw,34px); }
+body .sk-text-record-grid .sk-record-copy>p { flex: 1; }
+body .sk-text-personnel .sk-archive-open { padding: 24px; }
+body .sk-text-personnel .sk-archive-card-copy { padding: 12px 0 0; }
+body .sk-text-personnel .sk-archive-card-copy p { min-height: 0; font: 16px/1.75 var(--font-sans),sans-serif; }
+body .sk-text-personnel .sk-archive-tab { font-size: 12px; }
+body .sk-text-personnel>header>small { font: 14px/1.75 var(--font-sans),sans-serif; color: var(--read-muted); }
+body .sk-text-personnel .sk-archive-action { font-size: 13px; }
+body .sk-text-personnel .sk-personnel-file { background: var(--read-surface); }
+body .sk-text-personnel .sk-personnel-file .text-dossier { box-shadow: none; }
+body .sk-text-personnel .sk-archive-view-options button { min-height: 44px; font-size: 14px; background: var(--read-surface); color: var(--read-ink); }
+@media(max-width:1000px) { body .sk-record-grid.sk-text-record-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width:700px) {
+ body .sk-record-grid.sk-text-record-grid { grid-template-columns: minmax(0,1fr); }
+ body .sk-text-personnel>.sk-archive-wall { grid-template-columns: minmax(0,1fr); }
+ body .sk-text-personnel .sk-personnel-file { display: block; padding: 24px; }
+ body .sk-text-personnel .sk-personnel-file .text-dossier { margin-top: 24px; padding: 24px; }
+ body .text-dossier h2 { font-size: 30px; }
+}

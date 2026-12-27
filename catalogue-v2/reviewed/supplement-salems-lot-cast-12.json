@@ -1,0 +1,656 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "scope": "Partial cast: fourteen outer-story characters and one embedded character. Thirteen new identities, two single-category physical descriptions and two places. Existing community-only Dud Rogers feature stays pending.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:ben-mears",
+        "kind": "character",
+        "label": "Ben Mears",
+        "slug": "ben-mears"
+      },
+      {
+        "id": "character:mark-petrie",
+        "kind": "character",
+        "label": "Mark Petrie",
+        "slug": "mark-petrie"
+      },
+      {
+        "id": "character:donald-callahan",
+        "kind": "character",
+        "label": "Father Donald Callahan",
+        "slug": "donald-callahan"
+      },
+      {
+        "id": "character:matt-burke",
+        "kind": "character",
+        "label": "Matt Burke",
+        "slug": "matt-burke"
+      },
+      {
+        "id": "character:jimmy-cody",
+        "kind": "character",
+        "label": "Jimmy Cody",
+        "slug": "jimmy-cody"
+      },
+      {
+        "id": "character:kurt-barlow",
+        "kind": "character",
+        "label": "Kurt Barlow",
+        "slug": "kurt-barlow"
+      },
+      {
+        "id": "character:richard-straker",
+        "kind": "character",
+        "label": "Richard Straker",
+        "slug": "richard-straker"
+      },
+      {
+        "id": "character:eva-miller",
+        "kind": "character",
+        "label": "Eva Miller",
+        "slug": "eva-miller"
+      },
+      {
+        "id": "character:danny-glick",
+        "kind": "character",
+        "label": "Danny Glick",
+        "slug": "danny-glick"
+      },
+      {
+        "id": "character:ralphie-glick",
+        "kind": "character",
+        "label": "Ralphie Glick",
+        "slug": "ralphie-glick"
+      },
+      {
+        "id": "character:mike-ryerson",
+        "kind": "character",
+        "label": "Mike Ryerson",
+        "slug": "mike-ryerson"
+      },
+      {
+        "id": "character:mabel-werts",
+        "kind": "character",
+        "label": "Mabel Werts",
+        "slug": "mabel-werts"
+      },
+      {
+        "id": "character:frank-buzzey",
+        "kind": "character",
+        "label": "Frank Buzzey",
+        "slug": "frank-buzzey"
+      },
+      {
+        "id": "place:salems-lot-town-park",
+        "kind": "place",
+        "label": "Town park (Salem’s Lot)",
+        "slug": "salems-lot-town-park"
+      },
+      {
+        "id": "place:eva-millers-boarding-house",
+        "kind": "place",
+        "label": "Eva Miller’s boarding house",
+        "slug": "eva-millers-boarding-house"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:ben-mears",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mark-petrie",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:donald-callahan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:matt-burke",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jimmy-cody",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:kurt-barlow",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:richard-straker",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:eva-miller",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:danny-glick",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ralphie-glick",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mike-ryerson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mabel-werts",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:frank-buzzey",
+        "character_kind": "human"
+      }
+    ],
+    "place": [
+      {
+        "id": "place:salems-lot-town-park",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:eva-millers-boarding-house",
+        "place_kind": "fictional"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast12:ben-mears",
+        "subject_id": "character:ben-mears",
+        "predicate": "appearance",
+        "object_id": "work:novel:salems-lot",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Novel participation; later transformations and outcomes not described.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast12:mark-petrie",
+        "subject_id": "character:mark-petrie",
+        "predicate": "appearance",
+        "object_id": "work:novel:salems-lot",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Novel participation; later transformations and outcomes not described.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast12:donald-callahan",
+        "subject_id": "character:donald-callahan",
+        "predicate": "appearance",
+        "object_id": "work:novel:salems-lot",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Novel participation; later transformations and outcomes not described.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast12:matt-burke",
+        "subject_id": "character:matt-burke",
+        "predicate": "appearance",
+        "object_id": "work:novel:salems-lot",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Novel participation; later transformations and outcomes not described.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast12:jimmy-cody",
+        "subject_id": "character:jimmy-cody",
+        "predicate": "appearance",
+        "object_id": "work:novel:salems-lot",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Novel participation; later transformations and outcomes not described.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast12:kurt-barlow",
+        "subject_id": "character:kurt-barlow",
+        "predicate": "appearance",
+        "object_id": "work:novel:salems-lot",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Novel participation; later transformations and outcomes not described.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast12:richard-straker",
+        "subject_id": "character:richard-straker",
+        "predicate": "appearance",
+        "object_id": "work:novel:salems-lot",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Novel participation; later transformations and outcomes not described.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast12:eva-miller",
+        "subject_id": "character:eva-miller",
+        "predicate": "appearance",
+        "object_id": "work:novel:salems-lot",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Novel participation; later transformations and outcomes not described.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast12:danny-glick",
+        "subject_id": "character:danny-glick",
+        "predicate": "appearance",
+        "object_id": "work:novel:salems-lot",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Novel participation; later transformations and outcomes not described.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast12:ralphie-glick",
+        "subject_id": "character:ralphie-glick",
+        "predicate": "appearance",
+        "object_id": "work:novel:salems-lot",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Novel participation; later transformations and outcomes not described.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast12:mike-ryerson",
+        "subject_id": "character:mike-ryerson",
+        "predicate": "appearance",
+        "object_id": "work:novel:salems-lot",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Novel participation; later transformations and outcomes not described.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast12:mabel-werts",
+        "subject_id": "character:mabel-werts",
+        "predicate": "appearance",
+        "object_id": "work:novel:salems-lot",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Novel participation; later transformations and outcomes not described.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast12:frank-buzzey",
+        "subject_id": "character:frank-buzzey",
+        "predicate": "appearance",
+        "object_id": "work:novel:salems-lot",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Character in Ben’s novel Air Dance.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast12:physical:ben-mears",
+        "subject_id": "character:ben-mears",
+        "predicate": "physical-feature",
+        "value_text": "Wears a sweater.",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "First park meeting with Susan.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast12:physical:mabel-werts",
+        "subject_id": "character:mabel-werts",
+        "predicate": "physical-feature",
+        "value_text": "A heavy build.",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Novel-index description; individual scene not identified.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast12:salems-lot-town-park:place-appearance",
+        "subject_id": "place:salems-lot-town-park",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "First park meeting with Susan.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:salems-lot"
+      },
+      {
+        "id": "assertion:cast12:salems-lot-town-park:environment-description",
+        "subject_id": "place:salems-lot-town-park",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "First park meeting with Susan.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A public park with shaded seating, an old elm, a war memorial, swings and a shallow children’s pool."
+      },
+      {
+        "id": "assertion:cast12:eva-millers-boarding-house:place-appearance",
+        "subject_id": "place:eva-millers-boarding-house",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Novel-level lodging described in the official index.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:salems-lot"
+      },
+      {
+        "id": "assertion:cast12:eva-millers-boarding-house:environment-description",
+        "subject_id": "place:eva-millers-boarding-house",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Novel-level lodging described in the official index.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A boarding house in Salem’s Lot where Ben Mears lodges."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast12:ben-mears",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Mears, Benjaman",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; no actor likeness, later bodily transformation or outcome imported. Historical and other-author name mentions excluded."
+      },
+      {
+        "assertion_id": "assertion:cast12:mark-petrie",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Petrie, Mark",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; no actor likeness, later bodily transformation or outcome imported. Historical and other-author name mentions excluded."
+      },
+      {
+        "assertion_id": "assertion:cast12:donald-callahan",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Callahan, Donald",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; no actor likeness, later bodily transformation or outcome imported. Historical and other-author name mentions excluded."
+      },
+      {
+        "assertion_id": "assertion:cast12:matt-burke",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Burke, Matthew (Matt)",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; no actor likeness, later bodily transformation or outcome imported. Historical and other-author name mentions excluded."
+      },
+      {
+        "assertion_id": "assertion:cast12:jimmy-cody",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Cody, Jimmy",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; no actor likeness, later bodily transformation or outcome imported. Historical and other-author name mentions excluded."
+      },
+      {
+        "assertion_id": "assertion:cast12:kurt-barlow",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Barlow, Kurt",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; no actor likeness, later bodily transformation or outcome imported. Historical and other-author name mentions excluded."
+      },
+      {
+        "assertion_id": "assertion:cast12:richard-straker",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Straker, Richard Throckett",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; no actor likeness, later bodily transformation or outcome imported. Historical and other-author name mentions excluded."
+      },
+      {
+        "assertion_id": "assertion:cast12:eva-miller",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Miller, Eva",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; no actor likeness, later bodily transformation or outcome imported. Historical and other-author name mentions excluded."
+      },
+      {
+        "assertion_id": "assertion:cast12:danny-glick",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Glick, Daniel Francis",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; no actor likeness, later bodily transformation or outcome imported. Historical and other-author name mentions excluded."
+      },
+      {
+        "assertion_id": "assertion:cast12:ralphie-glick",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Glick, Ralphie",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; no actor likeness, later bodily transformation or outcome imported. Historical and other-author name mentions excluded."
+      },
+      {
+        "assertion_id": "assertion:cast12:mike-ryerson",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Ryerson, Michael Corey",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; no actor likeness, later bodily transformation or outcome imported. Historical and other-author name mentions excluded."
+      },
+      {
+        "assertion_id": "assertion:cast12:mabel-werts",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Werts, Mabel",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; no actor likeness, later bodily transformation or outcome imported. Historical and other-author name mentions excluded."
+      },
+      {
+        "assertion_id": "assertion:cast12:frank-buzzey",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Buzzey, Frank",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only; no actor likeness, later bodily transformation or outcome imported. Historical and other-author name mentions excluded."
+      },
+      {
+        "assertion_id": "assertion:cast12:physical:ben-mears",
+        "source_id": "source:people-places-02:a0bf750eb114a09075e6",
+        "locator": "Excerpt, chapter 2: Ben takes a pencil from his sweater pocket.",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "One limited clothing fact, not a complete portrait. Jacket-photo eyes are metaphorical and do not establish iris colour."
+      },
+      {
+        "assertion_id": "assertion:cast12:physical:mabel-werts",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Werts, Mabel",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Neutral factual paraphrase of explicit body-build description. Age and church activity are not physical features."
+      },
+      {
+        "assertion_id": "assertion:cast12:salems-lot-town-park:place-appearance",
+        "source_id": "source:people-places-02:a0bf750eb114a09075e6",
+        "locator": "Excerpt, chapter 2: Ben and Susan meet in the park.",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited literary setting orientation. Descriptive label is not claimed to be an official proper name. No street address, architecture or filming location inferred."
+      },
+      {
+        "assertion_id": "assertion:cast12:salems-lot-town-park:environment-description",
+        "source_id": "source:people-places-02:a0bf750eb114a09075e6",
+        "locator": "Excerpt, chapter 2: Ben and Susan meet in the park.",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited literary setting orientation. Descriptive label is not claimed to be an official proper name. No street address, architecture or filming location inferred."
+      },
+      {
+        "assertion_id": "assertion:cast12:eva-millers-boarding-house:place-appearance",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Miller, Eva",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited literary setting orientation. Descriptive label is not claimed to be an official proper name. No street address, architecture or filming location inferred."
+      },
+      {
+        "assertion_id": "assertion:cast12:eva-millers-boarding-house:environment-description",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Miller, Eva",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited literary setting orientation. Descriptive label is not claimed to be an official proper name. No street address, architecture or filming location inferred."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:cast12:physical:ben-mears",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:cast12:physical:mabel-werts",
+        "category": "build"
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast12:ben-mears",
+        "character_id": "character:ben-mears",
+        "work_id": "work:novel:salems-lot",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a source ranking. Embedded Air Dance is not a separate real-world King work.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast12:mark-petrie",
+        "character_id": "character:mark-petrie",
+        "work_id": "work:novel:salems-lot",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a source ranking. Embedded Air Dance is not a separate real-world King work.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast12:donald-callahan",
+        "character_id": "character:donald-callahan",
+        "work_id": "work:novel:salems-lot",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a source ranking. Embedded Air Dance is not a separate real-world King work.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast12:matt-burke",
+        "character_id": "character:matt-burke",
+        "work_id": "work:novel:salems-lot",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a source ranking. Embedded Air Dance is not a separate real-world King work.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast12:jimmy-cody",
+        "character_id": "character:jimmy-cody",
+        "work_id": "work:novel:salems-lot",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a source ranking. Embedded Air Dance is not a separate real-world King work.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast12:kurt-barlow",
+        "character_id": "character:kurt-barlow",
+        "work_id": "work:novel:salems-lot",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a source ranking. Embedded Air Dance is not a separate real-world King work.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast12:richard-straker",
+        "character_id": "character:richard-straker",
+        "work_id": "work:novel:salems-lot",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a source ranking. Embedded Air Dance is not a separate real-world King work.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast12:eva-miller",
+        "character_id": "character:eva-miller",
+        "work_id": "work:novel:salems-lot",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a source ranking. Embedded Air Dance is not a separate real-world King work.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast12:danny-glick",
+        "character_id": "character:danny-glick",
+        "work_id": "work:novel:salems-lot",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a source ranking. Embedded Air Dance is not a separate real-world King work.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast12:ralphie-glick",
+        "character_id": "character:ralphie-glick",
+        "work_id": "work:novel:salems-lot",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a source ranking. Embedded Air Dance is not a separate real-world King work.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast12:mike-ryerson",
+        "character_id": "character:mike-ryerson",
+        "work_id": "work:novel:salems-lot",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a source ranking. Embedded Air Dance is not a separate real-world King work.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast12:mabel-werts",
+        "character_id": "character:mabel-werts",
+        "work_id": "work:novel:salems-lot",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a source ranking. Embedded Air Dance is not a separate real-world King work.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast12:frank-buzzey",
+        "character_id": "character:frank-buzzey",
+        "work_id": "work:novel:salems-lot",
+        "role": "unclassified",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Editorial prominence in this partial literary selection, not a source ranking. Embedded Air Dance is not a separate real-world King work.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:susan-norton",
+        "character_id": "character:susan-norton",
+        "work_id": "work:novel:salems-lot",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial editorial cast selection; pending physical evidence stays pending.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp:appearance:dud-rogers",
+        "character_id": "character:dud-rogers",
+        "work_id": "work:novel:salems-lot",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial editorial cast selection; pending physical evidence stays pending.",
+        "reviewed_on": "2026-11-14"
+      }
+    ]
+  }
+}

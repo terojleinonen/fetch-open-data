@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "scope": "Three limited single-category descriptions and three literary places; no complete portraits or Farris/Flagg identity merge.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:terry-maitland",
+        "kind": "character",
+        "label": "Terry Maitland",
+        "slug": "terry-maitland"
+      },
+      {
+        "id": "character:baibir-patel",
+        "kind": "character",
+        "label": "Baibir Patel",
+        "slug": "baibir-patel"
+      },
+      {
+        "id": "place:estelle-barga-field",
+        "kind": "place",
+        "label": "Estelle Barga Field",
+        "slug": "estelle-barga-field"
+      },
+      {
+        "id": "character:richard-farris",
+        "kind": "character",
+        "label": "Richard Farris",
+        "slug": "richard-farris"
+      },
+      {
+        "id": "place:castle-view",
+        "kind": "place",
+        "label": "Castle View",
+        "slug": "castle-view"
+      },
+      {
+        "id": "place:suicide-stairs",
+        "kind": "place",
+        "label": "Suicide Stairs",
+        "slug": "suicide-stairs"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:terry-maitland",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:baibir-patel",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:richard-farris",
+        "character_kind": "unknown"
+      }
+    ],
+    "place": [
+      {
+        "id": "place:estelle-barga-field",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:castle-view",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:suicide-stairs",
+        "place_kind": "fictional"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:content04:0",
+        "url": "https://www.simonandschuster.net/books/The-Outsider/Stephen-King/9781501180989",
+        "title": "The Outsider — publisher excerpt",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-14"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:content04:terry-maitland:appearance",
+        "subject_id": "character:terry-maitland",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:outsider",
+        "story_stage": "Opening baseball-game arrest.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:outsider"
+      },
+      {
+        "id": "assertion:content04:terry-maitland:physical-feature",
+        "subject_id": "character:terry-maitland",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:outsider",
+        "story_stage": "Opening baseball-game arrest.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A Golden Dragons baseball cap."
+      },
+      {
+        "id": "assertion:content04:baibir-patel:appearance",
+        "subject_id": "character:baibir-patel",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:outsider",
+        "story_stage": "Opening baseball game, after removing his helmet.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:outsider"
+      },
+      {
+        "id": "assertion:content04:baibir-patel:physical-feature",
+        "subject_id": "character:baibir-patel",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:outsider",
+        "story_stage": "Opening baseball game, after removing his helmet.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Black hair, flattened with sweat in this scene."
+      },
+      {
+        "id": "assertion:content04:estelle-barga-field:place-appearance",
+        "subject_id": "place:estelle-barga-field",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:outsider",
+        "story_stage": "Opening City League tournament.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:outsider"
+      },
+      {
+        "id": "assertion:content04:estelle-barga-field:environment-description",
+        "subject_id": "place:estelle-barga-field",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:outsider",
+        "story_stage": "Opening City League tournament.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A baseball ground equipped for night games, with spectator areas, a dugout and a nearby snack shack."
+      },
+      {
+        "id": "assertion:content04:richard-farris:appearance",
+        "subject_id": "character:richard-farris",
+        "predicate": "appearance",
+        "context_work_id": "work:novella:gwendys-button-box",
+        "story_stage": "The bench encounter in summer 1974.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novella:gwendys-button-box"
+      },
+      {
+        "id": "assertion:content04:richard-farris:physical-feature",
+        "subject_id": "character:richard-farris",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:gwendys-button-box",
+        "story_stage": "The bench encounter in summer 1974.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Black jeans and jacket, an open-necked white shirt and a small black hat."
+      },
+      {
+        "id": "assertion:content04:castle-view:place-appearance",
+        "subject_id": "place:castle-view",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novella:gwendys-button-box",
+        "story_stage": "Summer 1974.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novella:gwendys-button-box"
+      },
+      {
+        "id": "assertion:content04:castle-view:environment-description",
+        "subject_id": "place:castle-view",
+        "predicate": "environment-description",
+        "context_work_id": "work:novella:gwendys-button-box",
+        "story_stage": "Summer 1974.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A cliff-top destination above Castle Rock, with a playground, baseball practice nearby and a shaded bench."
+      },
+      {
+        "id": "assertion:content04:suicide-stairs:place-appearance",
+        "subject_id": "place:suicide-stairs",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novella:gwendys-button-box",
+        "story_stage": "Summer 1974.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novella:gwendys-button-box"
+      },
+      {
+        "id": "assertion:content04:suicide-stairs:environment-description",
+        "subject_id": "place:suicide-stairs",
+        "predicate": "environment-description",
+        "context_work_id": "work:novella:gwendys-button-box",
+        "story_stage": "Summer 1974.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A stairway zigzagging up the cliff, secured by iron bolts showing rust."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:content04:terry-maitland:appearance",
+        "source_id": "source:content04:0",
+        "locator": "Opening baseball arrest scene",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited public literary reference. Scene-specific clothing or hair detail only; no complete portrait, actor likeness, permanent appearance or cross-book transfer inferred."
+      },
+      {
+        "assertion_id": "assertion:content04:terry-maitland:physical-feature",
+        "source_id": "source:content04:0",
+        "locator": "Opening baseball arrest scene",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited public literary reference. Scene-specific clothing or hair detail only; no complete portrait, actor likeness, permanent appearance or cross-book transfer inferred."
+      },
+      {
+        "assertion_id": "assertion:content04:baibir-patel:appearance",
+        "source_id": "source:content04:0",
+        "locator": "Opening baseball arrest scene",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited public literary reference. Scene-specific clothing or hair detail only; no complete portrait, actor likeness, permanent appearance or cross-book transfer inferred."
+      },
+      {
+        "assertion_id": "assertion:content04:baibir-patel:physical-feature",
+        "source_id": "source:content04:0",
+        "locator": "Opening baseball arrest scene",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited public literary reference. Scene-specific clothing or hair detail only; no complete portrait, actor likeness, permanent appearance or cross-book transfer inferred."
+      },
+      {
+        "assertion_id": "assertion:content04:estelle-barga-field:place-appearance",
+        "source_id": "source:content04:0",
+        "locator": "Opening baseball arrest scene",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited public literary reference. Scene-specific clothing or hair detail only; no complete portrait, actor likeness, permanent appearance or cross-book transfer inferred."
+      },
+      {
+        "assertion_id": "assertion:content04:estelle-barga-field:environment-description",
+        "source_id": "source:content04:0",
+        "locator": "Opening baseball arrest scene",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited public literary reference. Scene-specific clothing or hair detail only; no complete portrait, actor likeness, permanent appearance or cross-book transfer inferred."
+      },
+      {
+        "assertion_id": "assertion:content04:richard-farris:appearance",
+        "source_id": "source:bibliography:dd32bd4d9c3e31bb7a85efd3",
+        "locator": "Synopsis: summer 1974 stairs and bench encounter",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited public literary reference. Scene-specific clothing or hair detail only; no complete portrait, actor likeness, permanent appearance or cross-book transfer inferred."
+      },
+      {
+        "assertion_id": "assertion:content04:richard-farris:physical-feature",
+        "source_id": "source:bibliography:dd32bd4d9c3e31bb7a85efd3",
+        "locator": "Synopsis: summer 1974 stairs and bench encounter",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited public literary reference. Scene-specific clothing or hair detail only; no complete portrait, actor likeness, permanent appearance or cross-book transfer inferred."
+      },
+      {
+        "assertion_id": "assertion:content04:richard-farris:appearance",
+        "source_id": "source:bibliography:0a6cbf7c09bee2c69da87689",
+        "locator": "Synopsis: Richard Farris gives twelve-year-old Gwendy the box",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Explicit retrospective naming identifies the earlier stranger. His species and any proposed Flagg identity remain unverified."
+      },
+      {
+        "assertion_id": "assertion:content04:castle-view:place-appearance",
+        "source_id": "source:bibliography:dd32bd4d9c3e31bb7a85efd3",
+        "locator": "Synopsis: summer 1974 stairs and bench encounter",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited public literary reference. Scene-specific clothing or hair detail only; no complete portrait, actor likeness, permanent appearance or cross-book transfer inferred."
+      },
+      {
+        "assertion_id": "assertion:content04:castle-view:environment-description",
+        "source_id": "source:bibliography:dd32bd4d9c3e31bb7a85efd3",
+        "locator": "Synopsis: summer 1974 stairs and bench encounter",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited public literary reference. Scene-specific clothing or hair detail only; no complete portrait, actor likeness, permanent appearance or cross-book transfer inferred."
+      },
+      {
+        "assertion_id": "assertion:content04:suicide-stairs:place-appearance",
+        "source_id": "source:bibliography:dd32bd4d9c3e31bb7a85efd3",
+        "locator": "Synopsis: summer 1974 stairs and bench encounter",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited public literary reference. Scene-specific clothing or hair detail only; no complete portrait, actor likeness, permanent appearance or cross-book transfer inferred."
+      },
+      {
+        "assertion_id": "assertion:content04:suicide-stairs:environment-description",
+        "source_id": "source:bibliography:dd32bd4d9c3e31bb7a85efd3",
+        "locator": "Synopsis: summer 1974 stairs and bench encounter",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited public literary reference. Scene-specific clothing or hair detail only; no complete portrait, actor likeness, permanent appearance or cross-book transfer inferred."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:content04:terry-maitland:physical-feature",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:content04:baibir-patel:physical-feature",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:content04:richard-farris:physical-feature",
+        "category": "clothing"
+      }
+    ]
+  }
+}

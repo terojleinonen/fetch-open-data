@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "scope": "Small freshly checked proof of the clean model, not an import of the old catalogue. Appearance and visible-feature evidence are distinct. No named edition/page verification.",
+  "tables": {
+    "entity": [
+      {
+        "id": "work:misery",
+        "kind": "work",
+        "label": "Misery",
+        "slug": "misery"
+      },
+      {
+        "id": "work:cujo",
+        "kind": "work",
+        "label": "Cujo",
+        "slug": "cujo"
+      },
+      {
+        "id": "work:christine",
+        "kind": "work",
+        "label": "Christine",
+        "slug": "christine"
+      },
+      {
+        "id": "work:the-shining",
+        "kind": "work",
+        "label": "The Shining",
+        "slug": "the-shining"
+      },
+      {
+        "id": "character:annie-wilkes",
+        "kind": "character",
+        "label": "Annie Wilkes",
+        "slug": "annie-wilkes"
+      },
+      {
+        "id": "character:cujo",
+        "kind": "character",
+        "label": "Cujo",
+        "slug": "cujo"
+      },
+      {
+        "id": "character:christine",
+        "kind": "character",
+        "label": "Christine",
+        "slug": "christine"
+      },
+      {
+        "id": "place:overlook-hotel",
+        "kind": "place",
+        "label": "Overlook Hotel",
+        "slug": "overlook-hotel"
+      },
+      {
+        "id": "place:annie-wilkes-farmhouse",
+        "kind": "place",
+        "label": "Annie Wilkes’s farmhouse",
+        "slug": "annie-wilkes-farmhouse"
+      }
+    ],
+    "work": [
+      {
+        "id": "work:misery",
+        "form": "novel",
+        "publication_state": "published"
+      },
+      {
+        "id": "work:cujo",
+        "form": "novel",
+        "publication_state": "published"
+      },
+      {
+        "id": "work:christine",
+        "form": "novel",
+        "publication_state": "published"
+      },
+      {
+        "id": "work:the-shining",
+        "form": "novel",
+        "publication_state": "published"
+      }
+    ],
+    "work_identifier": [
+      {
+        "namespace": "stephenking-work-url",
+        "value": "https://stephenking.com/works/novel/misery.html",
+        "work_id": "work:misery"
+      },
+      {
+        "namespace": "stephenking-work-url",
+        "value": "https://stephenking.com/works/novel/cujo.html",
+        "work_id": "work:cujo"
+      },
+      {
+        "namespace": "stephenking-work-url",
+        "value": "https://stephenking.com/works/novel/christine.html",
+        "work_id": "work:christine"
+      },
+      {
+        "namespace": "stephenking-work-url",
+        "value": "https://stephenking.com/works/novel/shining.html",
+        "work_id": "work:the-shining"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:misery",
+        "url": "https://stephenking.com/works/novel/misery.html",
+        "title": "Stephen King | Misery",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-14"
+      },
+      {
+        "id": "source:cujo",
+        "url": "https://stephenking.com/works/novel/cujo.html",
+        "title": "Stephen King | Cujo",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-14"
+      },
+      {
+        "id": "source:christine",
+        "url": "https://stephenking.com/works/novel/christine.html",
+        "title": "Stephen King | Christine",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-14"
+      },
+      {
+        "id": "source:the-shining",
+        "url": "https://stephenking.com/works/novel/shining.html",
+        "title": "Stephen King | The Shining",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-14"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:identity:misery",
+        "subject_id": "work:misery",
+        "predicate": "work-identity",
+        "value_text": "Misery",
+        "context_work_id": "work:misery",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:year:misery",
+        "subject_id": "work:misery",
+        "predicate": "publication",
+        "value_text": "1987",
+        "context_work_id": "work:misery",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:identity:cujo",
+        "subject_id": "work:cujo",
+        "predicate": "work-identity",
+        "value_text": "Cujo",
+        "context_work_id": "work:cujo",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:year:cujo",
+        "subject_id": "work:cujo",
+        "predicate": "publication",
+        "value_text": "1981",
+        "context_work_id": "work:cujo",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:identity:christine",
+        "subject_id": "work:christine",
+        "predicate": "work-identity",
+        "value_text": "Christine",
+        "context_work_id": "work:christine",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:year:christine",
+        "subject_id": "work:christine",
+        "predicate": "publication",
+        "value_text": "1983",
+        "context_work_id": "work:christine",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:identity:the-shining",
+        "subject_id": "work:the-shining",
+        "predicate": "work-identity",
+        "value_text": "The Shining",
+        "context_work_id": "work:the-shining",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:year:the-shining",
+        "subject_id": "work:the-shining",
+        "predicate": "publication",
+        "value_text": "1977",
+        "context_work_id": "work:the-shining",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:appearance:annie-wilkes",
+        "subject_id": "character:annie-wilkes",
+        "predicate": "appearance",
+        "object_id": "work:misery",
+        "context_work_id": "work:misery",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:physical:annie-wilkes",
+        "subject_id": "character:annie-wilkes",
+        "predicate": "physical-feature",
+        "value_text": "Large-built.",
+        "context_work_id": "work:misery",
+        "story_stage": "As described in the original novel’s public synopsis/jacket reference; later story stages are not inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:appearance:cujo",
+        "subject_id": "character:cujo",
+        "predicate": "appearance",
+        "object_id": "work:cujo",
+        "context_work_id": "work:cujo",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:physical:cujo",
+        "subject_id": "character:cujo",
+        "predicate": "physical-feature",
+        "value_text": "A Saint Bernard weighing approximately 200 pounds.",
+        "context_work_id": "work:cujo",
+        "story_stage": "As described in the original novel’s public synopsis/jacket reference; later story stages are not inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:appearance:christine",
+        "subject_id": "character:christine",
+        "predicate": "appearance",
+        "object_id": "work:christine",
+        "context_work_id": "work:christine",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:physical:christine",
+        "subject_id": "character:christine",
+        "predicate": "physical-feature",
+        "value_text": "A 1958 Plymouth Fury, white over red.",
+        "context_work_id": "work:christine",
+        "story_stage": "As described in the original novel’s public synopsis/jacket reference; later story stages are not inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:setting:overlook-hotel",
+        "subject_id": "place:overlook-hotel",
+        "predicate": "place-appearance",
+        "object_id": "work:the-shining",
+        "context_work_id": "work:the-shining",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:environment:overlook-hotel",
+        "subject_id": "place:overlook-hotel",
+        "predicate": "environment-description",
+        "value_text": "A hotel shut away from ordinary contact during the winter, with 110 empty rooms.",
+        "context_work_id": "work:the-shining",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:setting:annie-wilkes-farmhouse",
+        "subject_id": "place:annie-wilkes-farmhouse",
+        "predicate": "place-appearance",
+        "object_id": "work:misery",
+        "context_work_id": "work:misery",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:environment:annie-wilkes-farmhouse",
+        "subject_id": "place:annie-wilkes-farmhouse",
+        "predicate": "environment-description",
+        "value_text": "An isolated farmhouse in Colorado, with a room where Paul Sheldon is kept.",
+        "context_work_id": "work:misery",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:identity:misery",
+        "source_id": "source:misery",
+        "locator": "Work heading and publication panel",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official public reference, not a named edition/page. No adaptation facts inferred."
+      },
+      {
+        "assertion_id": "assertion:year:misery",
+        "source_id": "source:misery",
+        "locator": "Released — publication panel",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Year of the original novel as listed by the official work page; edition specifications are not established."
+      },
+      {
+        "assertion_id": "assertion:identity:cujo",
+        "source_id": "source:cujo",
+        "locator": "Work heading and publication panel",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official public reference, not a named edition/page. No adaptation facts inferred."
+      },
+      {
+        "assertion_id": "assertion:year:cujo",
+        "source_id": "source:cujo",
+        "locator": "Released — publication panel",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Year of the original novel as listed by the official work page; edition specifications are not established."
+      },
+      {
+        "assertion_id": "assertion:identity:christine",
+        "source_id": "source:christine",
+        "locator": "Work heading and publication panel",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official public reference, not a named edition/page. No adaptation facts inferred."
+      },
+      {
+        "assertion_id": "assertion:year:christine",
+        "source_id": "source:christine",
+        "locator": "Released — publication panel",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Year of the original novel as listed by the official work page; edition specifications are not established."
+      },
+      {
+        "assertion_id": "assertion:identity:the-shining",
+        "source_id": "source:the-shining",
+        "locator": "Work heading and publication panel",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official public reference, not a named edition/page. No adaptation facts inferred."
+      },
+      {
+        "assertion_id": "assertion:year:the-shining",
+        "source_id": "source:the-shining",
+        "locator": "Released — publication panel",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Year of the original novel as listed by the official work page; edition specifications are not established."
+      },
+      {
+        "assertion_id": "assertion:appearance:annie-wilkes",
+        "source_id": "source:misery",
+        "locator": "Synopsis; From the Flap",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official public reference, not a named edition/page. No adaptation facts inferred."
+      },
+      {
+        "assertion_id": "assertion:physical:annie-wilkes",
+        "source_id": "source:misery",
+        "locator": "From the Flap — Annie Wilkes",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official public reference, not a named edition/page. No adaptation facts inferred."
+      },
+      {
+        "assertion_id": "assertion:appearance:cujo",
+        "source_id": "source:cujo",
+        "locator": "Synopsis; From the Flap",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official public reference, not a named edition/page. No adaptation facts inferred."
+      },
+      {
+        "assertion_id": "assertion:physical:cujo",
+        "source_id": "source:cujo",
+        "locator": "From the Flap — opening factual description",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official public reference, not a named edition/page. No adaptation facts inferred."
+      },
+      {
+        "assertion_id": "assertion:appearance:christine",
+        "source_id": "source:christine",
+        "locator": "Synopsis; From the Flap",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official public reference, not a named edition/page. No adaptation facts inferred."
+      },
+      {
+        "assertion_id": "assertion:physical:christine",
+        "source_id": "source:christine",
+        "locator": "Synopsis; From the Flap — vehicle description",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official public reference, not a named edition/page. No adaptation facts inferred."
+      },
+      {
+        "assertion_id": "assertion:setting:overlook-hotel",
+        "source_id": "source:the-shining",
+        "locator": "Synopsis; From the Flap",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary setting only. Real hotels and filming locations are separate identities; their architecture is not imported."
+      },
+      {
+        "assertion_id": "assertion:environment:overlook-hotel",
+        "source_id": "source:the-shining",
+        "locator": "Synopsis; From the Flap",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary setting only. Real hotels and filming locations are separate identities; their architecture is not imported."
+      },
+      {
+        "assertion_id": "assertion:setting:annie-wilkes-farmhouse",
+        "source_id": "source:misery",
+        "locator": "Synopsis; From the Flap",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "The place label is editorial, not a canonical proper name. Original paraphrase of the public reference; no exact address or film set layout inferred."
+      },
+      {
+        "assertion_id": "assertion:environment:annie-wilkes-farmhouse",
+        "source_id": "source:misery",
+        "locator": "Synopsis; From the Flap",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "The place label is editorial, not a canonical proper name. Original paraphrase of the public reference; no exact address or film set layout inferred."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:physical:annie-wilkes",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:physical:cujo",
+        "category": "species"
+      },
+      {
+        "assertion_id": "assertion:physical:christine",
+        "category": "object-form"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:annie-wilkes",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:cujo",
+        "character_kind": "animal"
+      },
+      {
+        "id": "character:christine",
+        "character_kind": "object"
+      }
+    ],
+    "place": [
+      {
+        "id": "place:overlook-hotel",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:annie-wilkes-farmhouse",
+        "place_kind": "fictional"
+      }
+    ]
+  }
+}

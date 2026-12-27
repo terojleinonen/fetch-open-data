@@ -1,0 +1,3432 @@
+{
+  "retrievedOn": "2026-11-14",
+  "scope": "Factual title/header observations and explicit Available In links only; no copied synopsis, character text or automatic publication-date verification.",
+  "records": [
+    {
+      "url": "https://stephenking.com/works/essay/a-new-introduction-to-john-fowless-the-collector.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/a-new-introduction-to-john-fowless-the-collector.html",
+      "title": "A New Introduction to John Fowles's The Collector",
+      "headerFields": {
+        "Released": "2000"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/nonfiction/secret-windows-essays-and-fiction-on-the-craft-of-writing.html",
+          "title": "Secret Windows: Essays and Fiction on the Craft of Writing"
+        }
+      ],
+      "htmlSha256": "6570b91adac4f38a074318e601448291d75585fd7856edb3691b85f1b4396799",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/best-book-you-can-t-read.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/best-book-you-can-t-read.html",
+      "title": "The Best Book You Can't Read",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "b5229e3899988d45f91c4ab506e840b7b57a0c02d04d497d1bf9ebd55cb259c9",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/book-banners-adventure-in-censorship-is-stranger-than-fiction.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/book-banners-adventure-in-censorship-is-stranger-than-fiction.html",
+      "title": "The Book-Banners: Adventure in Censorship is Stranger Than Fiction",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "a3c556bdead169fad678472dfbc0c10d5a5e13c3d85fe2849ce18c03bfe66af4",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/ever-et-raw-meat-and-other-weird-questions.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/ever-et-raw-meat-and-other-weird-questions.html",
+      "title": "Ever Et Raw Meat? and Other Weird Questions",
+      "headerFields": {
+        "Released": "2000"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/nonfiction/secret-windows-essays-and-fiction-on-the-craft-of-writing.html",
+          "title": "Secret Windows: Essays and Fiction on the Craft of Writing"
+        }
+      ],
+      "htmlSha256": "b2e6093570a1548776109ab3ffd669714f81f40cd6224a3481b03382bda4f7f2",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/fenway-and-the-great-white-whale.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/fenway-and-the-great-white-whale.html",
+      "title": "Fenway and the Great White Whale",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "b04cf0899dbdb2ea40e79467251886d517c7c69530806bf5c1753252ac393f54",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/five-to-one-one-in-five.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/five-to-one-one-in-five.html",
+      "title": "Five to One, One in Five",
+      "headerFields": {
+        "Released": "November 2016"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/hearts-in-suspension.html",
+          "title": "Hearts in Suspension"
+        }
+      ],
+      "htmlSha256": "2d14cf4fc9af28aa0c3407e4e6d1468f29b1d112cb4847fa4849e547c82f7bee",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/foreword-to-night-shift.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/foreword-to-night-shift.html",
+      "title": "Foreword to Night Shift",
+      "headerFields": {
+        "Released": "2000"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/nonfiction/secret-windows-essays-and-fiction-on-the-craft-of-writing.html",
+          "title": "Secret Windows: Essays and Fiction on the Craft of Writing"
+        }
+      ],
+      "htmlSha256": "f678df1c87f6c4afdc862bfded0e54e0bb5b8191eabc89b297dc2b0b98a7ca50",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/genius-of-the-tell-tale-heart.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/genius-of-the-tell-tale-heart.html",
+      "title": "The Genius of \"The Tell-Tale Heart\"",
+      "headerFields": {
+        "Released": "2009"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/in-the-shadow-of-the-master.html",
+          "title": "In the Shadow of the Master"
+        }
+      ],
+      "htmlSha256": "91ef1965c1f5c4635079bda3691c1ed90b11cb10dc4259445dcf5618f110f4f0",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/great-hookers-i-have-known.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/great-hookers-i-have-known.html",
+      "title": "Great Hookers I Have Known",
+      "headerFields": {
+        "Released": "2000"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/nonfiction/secret-windows-essays-and-fiction-on-the-craft-of-writing.html",
+          "title": "Secret Windows: Essays and Fiction on the Craft of Writing"
+        }
+      ],
+      "htmlSha256": "d7dc81a5d6708b0ec6f71bc2dfd53a736f0ef5b9d4ef29000d15d6e681451bf2",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/head-down.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/head-down.html",
+      "title": "Head Down",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/best-american-sports-writing-1991.html",
+          "title": "Best American Sports Writing, 1991"
+        }
+      ],
+      "htmlSha256": "24ed6b17b5e50d6c91676475559dd8662a32484ccc1eb2cf301fa9ec59da91c7",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/horror-fiction-from-danse-macabre.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/horror-fiction-from-danse-macabre.html",
+      "title": "Horror Fiction: from Danse Macabre",
+      "headerFields": {
+        "Released": "2000"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/nonfiction/secret-windows-essays-and-fiction-on-the-craft-of-writing.html",
+          "title": "Secret Windows: Essays and Fiction on the Craft of Writing"
+        }
+      ],
+      "htmlSha256": "f6faf3fcf8c906af415c7584ead416295ddb6e9842563d9e4128decc6f55321f",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/horror-market-writer-and-the-ten-bears-a-true-story.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/horror-market-writer-and-the-ten-bears-a-true-story.html",
+      "title": "The Horror Market Writer and the Ten Bears: A True Story",
+      "headerFields": {
+        "Released": "2000"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/nonfiction/secret-windows-essays-and-fiction-on-the-craft-of-writing.html",
+          "title": "Secret Windows: Essays and Fiction on the Craft of Writing"
+        }
+      ],
+      "htmlSha256": "f588b9c19824973f44c3e40f42a162e9eb2339724b79b37731d0f8a237688c82",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/how-it-happened.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/how-it-happened.html",
+      "title": "How IT Happened",
+      "headerFields": {
+        "Released": "2000"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/nonfiction/secret-windows-essays-and-fiction-on-the-craft-of-writing.html",
+          "title": "Secret Windows: Essays and Fiction on the Craft of Writing"
+        }
+      ],
+      "htmlSha256": "7613e6be90ab985e0fbcdbf252b6ff550037a0f9d428018689a12052ec5daa4c",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/introduction-to-jack-ketchums-the-girl-next-door.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/introduction-to-jack-ketchums-the-girl-next-door.html",
+      "title": "Introduction to Jack Ketchum's The Girl Next Door",
+      "headerFields": {
+        "Released": "2000"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/nonfiction/secret-windows-essays-and-fiction-on-the-craft-of-writing.html",
+          "title": "Secret Windows: Essays and Fiction on the Craft of Writing"
+        }
+      ],
+      "htmlSha256": "e5c6fa6f487670baa75353bbc5c2a208be8930bc2df7b7338510fd977436d0e9",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/just-a-little-talent.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/just-a-little-talent.html",
+      "title": "Just A Little Talent",
+      "headerFields": {
+        "Released": "June 2013"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/hard-listening.html",
+          "title": "Hard Listening"
+        }
+      ],
+      "htmlSha256": "3d933babcaa3eaf5c1877cf87e4be789f6eecfc16d2c3823a1c5c99afb498901",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/most-overrated-rock-band.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/most-overrated-rock-band.html",
+      "title": "Most Overrated Rock Band",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "cafd147975e02e6cd2a6b032e4419549e2657acdccea924e39bfd722eb9ab2c3",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/on-becoming-a-brand-name.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/on-becoming-a-brand-name.html",
+      "title": "On Becoming a Brand Name",
+      "headerFields": {
+        "Released": "June 1984"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/fear-itself.html",
+          "title": "Fear Itself"
+        },
+        {
+          "url": "https://stephenking.com/works/nonfiction/secret-windows-essays-and-fiction-on-the-craft-of-writing.html",
+          "title": "Secret Windows: Essays and Fiction on the Craft of Writing"
+        }
+      ],
+      "htmlSha256": "64510f437f328104f0997c42854a2324ecc37cc9506b8f9bfb35ed6e52cfdeb7",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/on-the-shining-and-other-perpetrations.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/on-the-shining-and-other-perpetrations.html",
+      "title": "On The Shining and Other Perpetrations",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "6404fec39dbaa4b27146bf7035487493391a2e2e3a06fa78872e681c29055361",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/peter-straub-an-informal-appreciation.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/peter-straub-an-informal-appreciation.html",
+      "title": "Peter Straub: An Informal Appreciation",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "30daa55ddf3fa57741c1b0d35d21d3ac1b16661e24eb49e2a7caec6e9b461e87",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/ring.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/ring.html",
+      "title": "The Ring",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "643cafbc0bb889566389f626bce040712a1a091e3508161e735ff1894a1ade4d",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/special-makeup-effects-and-the-writer.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/special-makeup-effects-and-the-writer.html",
+      "title": "Special Makeup Effects and the Writer",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "12b113012f64832b35688e81774b634831bf81702393c83afed4786e90832b2e",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/turning-the-thumbscrews-on-the-reader.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/turning-the-thumbscrews-on-the-reader.html",
+      "title": "Turning the Thumbscrews on the Reader",
+      "headerFields": {
+        "Released": "2000"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/nonfiction/secret-windows-essays-and-fiction-on-the-craft-of-writing.html",
+          "title": "Secret Windows: Essays and Fiction on the Craft of Writing"
+        }
+      ],
+      "htmlSha256": "32bb49f2aa986951aea243db75ee56bf3399f91b2064d63e25b2cdf02129b4de",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/two-past-midnight-a-note-on-secret-window-secret-garden.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/two-past-midnight-a-note-on-secret-window-secret-garden.html",
+      "title": "Two Past Midnight: A Note on Secret Window, Secret Garden",
+      "headerFields": {
+        "Released": "2000"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/nonfiction/secret-windows-essays-and-fiction-on-the-craft-of-writing.html",
+          "title": "Secret Windows: Essays and Fiction on the Craft of Writing"
+        }
+      ],
+      "htmlSha256": "38885f22d0fbacf2e17339bc00b046e809c3cd6679665480cf5a66148d06fcac",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/weapon.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/weapon.html",
+      "title": "The Weapon",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "3de311f1461b682b5ac47d7f9548fc12c1ee8ff49ebe4921f4c97ed4dc9390a6",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/what-stephen-king-does-for-love.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/what-stephen-king-does-for-love.html",
+      "title": "What Stephen King Does for Love",
+      "headerFields": {
+        "Released": "2000"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/nonfiction/secret-windows-essays-and-fiction-on-the-craft-of-writing.html",
+          "title": "Secret Windows: Essays and Fiction on the Craft of Writing"
+        }
+      ],
+      "htmlSha256": "53c4ab605b2bff2c664ddfdc369ccaa3df7afe559729c3ca5ff52383176faec9",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/essay/whats-scary.html",
+      "resolvedUrl": "https://stephenking.com/works/essay/whats-scary.html",
+      "title": "What's Scary",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "bc2f32cae91b59c2d9ed41d1e8704fd4c01f403d9778bcd5b0fdc5d27d5ee224",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/poem/bone-church.html",
+      "resolvedUrl": "https://stephenking.com/works/poem/bone-church.html",
+      "title": "The Bone Church",
+      "headerFields": {
+        "Released": "November 2015"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "fdf024c2ad8ecdedacb24d59b03ab5d4b9a0298f315248a0fcb974ff2f7d9dd1",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/poem/brooklyn-august.html",
+      "resolvedUrl": "https://stephenking.com/works/poem/brooklyn-august.html",
+      "title": "Brooklyn August",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        }
+      ],
+      "htmlSha256": "38b6f3db0fd48c5c67802391c86334a29cb66f7e2e9ee27259099b8d7791f0b9",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/poem/dark-man.html",
+      "resolvedUrl": "https://stephenking.com/works/poem/dark-man.html",
+      "title": "The Dark Man",
+      "headerFields": {
+        "Released": "April 2004"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/devils-wine.html",
+          "title": "The Devil's Wine"
+        }
+      ],
+      "htmlSha256": "232181cf29af87ce533603ee08c7b09fa5fd5826d8abefae7aafa1d41aa190cd",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/poem/donovans-brain.html",
+      "resolvedUrl": "https://stephenking.com/works/poem/donovans-brain.html",
+      "title": "Donovan's Brain",
+      "headerFields": {
+        "Released": "April 2004"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/devils-wine.html",
+          "title": "The Devil's Wine"
+        }
+      ],
+      "htmlSha256": "fba45cf707c258ee548dc0b98df48cf87c5e20bff688c48edc30350bf2262cf5",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/poem/for-owen.html",
+      "resolvedUrl": "https://stephenking.com/works/poem/for-owen.html",
+      "title": "For Owen",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        }
+      ],
+      "htmlSha256": "4fcec8eb964615cc2385288dcbbc91faa4041db95b0303aad98dfdd1f886ad9b",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/poem/hardcase-speaks.html",
+      "resolvedUrl": "https://stephenking.com/works/poem/hardcase-speaks.html",
+      "title": "The Hardcase Speaks",
+      "headerFields": {
+        "Released": "April 2004"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/devils-wine.html",
+          "title": "The Devil's Wine"
+        }
+      ],
+      "htmlSha256": "069561fec917ce8f70663b6b915d5c793bb26c2a8c2b87b627916ee825e39fd9",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/poem/harrison-state-park-68.html",
+      "resolvedUrl": "https://stephenking.com/works/poem/harrison-state-park-68.html",
+      "title": "Harrison State Park '68",
+      "headerFields": {
+        "Released": "April 2004"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/devils-wine.html",
+          "title": "The Devil's Wine"
+        }
+      ],
+      "htmlSha256": "4edd3cae305fac47f82955e91adcb052314a19ea3d600d4935a0b71526d35a5a",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/poem/in-the-key-chords-of-dawn.html",
+      "resolvedUrl": "https://stephenking.com/works/poem/in-the-key-chords-of-dawn.html",
+      "title": "In the Key-Chords of Dawn",
+      "headerFields": {
+        "Released": "April 2004"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/devils-wine.html",
+          "title": "The Devil's Wine"
+        }
+      ],
+      "htmlSha256": "5ff8955f95d21716705b02711009d1aac43d11df381b72279c511410127055bc",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/poem/mostly-old-men.html",
+      "resolvedUrl": "https://stephenking.com/works/poem/mostly-old-men.html",
+      "title": "Mostly Old Men",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "d74b50c4dc49b3d5290d1e07507019e1913e3921cfe4f471e80133dee15ff820",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/poem/paranoid-a-chant.html",
+      "resolvedUrl": "https://stephenking.com/works/poem/paranoid-a-chant.html",
+      "title": "Paranoid: A Chant",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        }
+      ],
+      "htmlSha256": "1016e16ea4c83cc2aca4457515296246b12d54b35a4cc46495a8e3bc72405409",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/poem/silence.html",
+      "resolvedUrl": "https://stephenking.com/works/poem/silence.html",
+      "title": "Silence",
+      "headerFields": {
+        "Released": "April 2004"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/devils-wine.html",
+          "title": "The Devil's Wine"
+        }
+      ],
+      "htmlSha256": "395919ca6b906918745be007f9222c65004958002017eee81f4d8204f50ccf74",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/poem/tommy.html",
+      "resolvedUrl": "https://stephenking.com/works/poem/tommy.html",
+      "title": "Tommy",
+      "headerFields": {
+        "Released": "November 2015"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "c0639c5f684ff1bb3eea3553e7f42061340c0e7fd270a10a1007c101b4d2f657",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/screenplay/sorry-right-number.html",
+      "resolvedUrl": "https://stephenking.com/works/screenplay/sorry-right-number.html",
+      "title": "Sorry, Right Number",
+      "headerFields": {
+        "Released": "October 1993",
+        "Available Format(s)": "Not Available in Print",
+        "Publisher": "Viking Press"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        }
+      ],
+      "htmlSha256": "3be846f5d5088e726ec7f918de393edc0dc7226db5e9981d332653a4d691552e",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/screenplay/storm-of-the-century.html",
+      "resolvedUrl": "https://stephenking.com/works/screenplay/storm-of-the-century.html",
+      "title": "Storm of the Century",
+      "headerFields": {
+        "Released": "February 1999",
+        "Available Format(s)": "Paperback",
+        "Publisher": "Pocket Books"
+      },
+      "availableIn": [],
+      "htmlSha256": "ab3bc11f86d22755676396c222696bd51ed21fbeb9c0c324417f7ca4a747404c",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/1408.html",
+      "resolvedUrl": "https://stephenking.com/works/short/1408.html",
+      "title": "1408",
+      "headerFields": {
+        "Released": "March 2002"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+          "title": "Everything's Eventual"
+        }
+      ],
+      "htmlSha256": "c810a5964570a3fffd22180f6a5b50d608340e16ff12684029c6636880f16746",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/1922.html",
+      "resolvedUrl": "https://stephenking.com/works/short/1922.html",
+      "title": "1922",
+      "headerFields": {
+        "Released": "November 2010"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+          "title": "Full Dark, No Stars"
+        }
+      ],
+      "htmlSha256": "07895fe7ba75c9bedd4abcb018cb57d54fdf69cd62192c855cb84e7b1603fa22",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/a-death.html",
+      "resolvedUrl": "https://stephenking.com/works/short/a-death.html",
+      "title": "A Death",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "aeb3b97aedfe315d2072a712fe11ebf559c59c56c7a06959adc46e1a9b3f0763",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/a-face-in-the-crowd.html",
+      "resolvedUrl": "https://stephenking.com/works/short/a-face-in-the-crowd.html",
+      "title": "A Face in the Crowd",
+      "headerFields": {
+        "Released": "Unreleased",
+        "Written With": "Stewart O'Nan"
+      },
+      "availableIn": [],
+      "htmlSha256": "e64f3d9be653e8a6bb403d447ff5b5d9a9779d7e0d18f5fc0b6d28f6faa76563",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/a-good-marriage.html",
+      "resolvedUrl": "https://stephenking.com/works/short/a-good-marriage.html",
+      "title": "A Good Marriage",
+      "headerFields": {
+        "Released": "November 2010"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+          "title": "Full Dark, No Stars"
+        }
+      ],
+      "htmlSha256": "77c5b5fc3b8b6f44ba8e5939d8416ac055369df70250825d5e294b145de2f549",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/afterlife.html",
+      "resolvedUrl": "https://stephenking.com/works/short/afterlife.html",
+      "title": "Afterlife",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "d535df23993993de923b35b9006ddcc9d4bb9e79ec3bea7add942f9716f09a04",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/all-that-you-love-will-be-carried-away.html",
+      "resolvedUrl": "https://stephenking.com/works/short/all-that-you-love-will-be-carried-away.html",
+      "title": "All That You Love Will Be Carried Away",
+      "headerFields": {
+        "Released": "March 2002"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+          "title": "Everything's Eventual"
+        }
+      ],
+      "htmlSha256": "2953fb21d92c52a2599361db35989e7868aaaa63ef92e47cf7b69d39920f300d",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/answer-man.html",
+      "resolvedUrl": "https://stephenking.com/works/short/answer-man.html",
+      "title": "The Answer Man",
+      "headerFields": {
+        "Released": "May 2024"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+          "title": "You Like It Darker"
+        }
+      ],
+      "htmlSha256": "2d08d3b9b15e6abe9fd4872f34ce56995acdfff9a0bdccb2a58f9e9fee1f8108",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/autopsy-room-four.html",
+      "resolvedUrl": "https://stephenking.com/works/short/autopsy-room-four.html",
+      "title": "Autopsy Room Four",
+      "headerFields": {
+        "Released": "March 2002"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+          "title": "Everything's Eventual"
+        }
+      ],
+      "htmlSha256": "0d4d728dc11e214b6bb0bd45e2b464655e0ca947e588c2a2041ec59c0de4a3ef",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/ayana.html",
+      "resolvedUrl": "https://stephenking.com/works/short/ayana.html",
+      "title": "Ayana",
+      "headerFields": {
+        "Released": "November 2008"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+          "title": "Just After Sunset"
+        }
+      ],
+      "htmlSha256": "8e8e08c75294bef6d35d2dfd817cdc77eaece7b93ff1877e2554a95ee04acfe7",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/bad-little-kid.html",
+      "resolvedUrl": "https://stephenking.com/works/short/bad-little-kid.html",
+      "title": "Bad Little Kid",
+      "headerFields": {
+        "Released": "November 2015"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "62755a24954b1ad551ed2df592bca502b11855b4198279837e90a249b853c934",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/ballad-of-the-flexible-bullet.html",
+      "resolvedUrl": "https://stephenking.com/works/short/ballad-of-the-flexible-bullet.html",
+      "title": "The Ballad of the Flexible Bullet",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        }
+      ],
+      "htmlSha256": "81d34ed095b2b5ce60aa3bc2a2d609130f71b5bdf32d56d399640e7e813495fb",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/batman-and-robin-have-an-altercation.html",
+      "resolvedUrl": "https://stephenking.com/works/short/batman-and-robin-have-an-altercation.html",
+      "title": "Batman and Robin Have An Altercation",
+      "headerFields": {
+        "Released": "November 2015"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "b52ae18473d6fbbc99f7c4f0ecb34b0d35843bf689e68c0345fddc70aaef9cfb",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/battleground.html",
+      "resolvedUrl": "https://stephenking.com/works/short/battleground.html",
+      "title": "Battleground",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        }
+      ],
+      "htmlSha256": "b3296b37f7e005dcaf329d167246bb055d4dc86902615fe3253abb2742924301",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/beachworld.html",
+      "resolvedUrl": "https://stephenking.com/works/short/beachworld.html",
+      "title": "Beachworld",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/light-speed-year-one.html",
+          "title": "Light Speed: Year One"
+        }
+      ],
+      "htmlSha256": "7170219513502796b295dfdb3912d58fe78e48a7e9ac41ef624ef09545ab60c0",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/before-the-play.html",
+      "resolvedUrl": "https://stephenking.com/works/short/before-the-play.html",
+      "title": "Before the Play",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "14ab9b12d4b6f05d9aac04f6e579080395c542da5a0375bef160c6c4d4fc2acd",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/big-driver.html",
+      "resolvedUrl": "https://stephenking.com/works/short/big-driver.html",
+      "title": "Big Driver",
+      "headerFields": {
+        "Released": "November 2010"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+          "title": "Full Dark, No Stars"
+        }
+      ],
+      "htmlSha256": "7bcd8143880af3ffa0cd7d6b6f31cbbdbf3f817a1e9daa2efba263130e26f8b7",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/big-wheels-a-tale-of-the-laundry-game-(milkman-2).html",
+      "resolvedUrl": "https://stephenking.com/works/short/big-wheels-a-tale-of-the-laundry-game-(milkman-2).html",
+      "title": "Big Wheels: A Tale of the Laundry Game (Milkman #2)",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/new-terrors-omnibus.html",
+          "title": "New Terrors Omnibus"
+        }
+      ],
+      "htmlSha256": "a4f63e48cb31f0cec32f7205f60d1937bb67985899619be82775dfa607bec05d",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/blue-air-compressor.html",
+      "resolvedUrl": "https://stephenking.com/works/short/blue-air-compressor.html",
+      "title": "The Blue Air Compressor",
+      "headerFields": {
+        "Released": "March 2018"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/shining-in-the-dark.html",
+          "title": "Shining in the Dark"
+        }
+      ],
+      "htmlSha256": "36100cb0de899d05d07330dbc478f1a003451266527bb7fd28ff70df509f1382",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/boogeyman.html",
+      "resolvedUrl": "https://stephenking.com/works/short/boogeyman.html",
+      "title": "The Boogeyman",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        }
+      ],
+      "htmlSha256": "ba93413ede5200596c926aeb67cbfe2b333ffab4364aac9567a08608dce48843",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/cain-rose-up.html",
+      "resolvedUrl": "https://stephenking.com/works/short/cain-rose-up.html",
+      "title": "Cain Rose Up",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        }
+      ],
+      "htmlSha256": "2514de94fb90f5cec9922feb6e1bf93f3c3e0349ab7b287a6b0562164cd5397c",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/cat-from-hell.html",
+      "resolvedUrl": "https://stephenking.com/works/short/cat-from-hell.html",
+      "title": "The Cat from Hell",
+      "headerFields": {
+        "Released": "November 2008"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+          "title": "Just After Sunset"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/magicats.html",
+          "title": "Magicats"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/tales-of-unknown-horror.html",
+          "title": "Tales of Unknown Horror"
+        }
+      ],
+      "htmlSha256": "1527a48812e100cdfffac2a99ec3719b5aa93cd2b5218e6a78b6b22097acdb44",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/chattery-teeth.html",
+      "resolvedUrl": "https://stephenking.com/works/short/chattery-teeth.html",
+      "title": "Chattery Teeth",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/darkness.html",
+          "title": "Darkness"
+        }
+      ],
+      "htmlSha256": "16fdbc0e96922c97e4db69d49dbb87692f64539ef9ec0db6908a6662c2f9ac3d",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/children-of-the-corn.html",
+      "resolvedUrl": "https://stephenking.com/works/short/children-of-the-corn.html",
+      "title": "Children of the Corn",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/cults-an-anthology-of-secret-societies-sects-and-the-supernatural.html",
+          "title": "Cults: An Anthology of Secret Societies, Sects and the Supernatural"
+        }
+      ],
+      "htmlSha256": "298af1cd3223f968ee4e604c61eb2ed88c5b1f4b609d90bb15947d612f5ec347",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/cookie-jar.html",
+      "resolvedUrl": "https://stephenking.com/works/short/cookie-jar.html",
+      "title": "Cookie Jar",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "79c1147ddcf982ca8e9871d8063a89efe5f4cabc5a3be4597603cef0673f535f",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/crate.html",
+      "resolvedUrl": "https://stephenking.com/works/short/crate.html",
+      "title": "The Crate",
+      "headerFields": {
+        "Released": "1981"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/arbor-house-treasury-of-horror-the-supernatural.html",
+          "title": "Arbor House Treasury of Horror & the Supernatural"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/fantasy-annual-iii.html",
+          "title": "Fantasy Annual III"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/shivers-vi.html",
+          "title": "Shivers VI"
+        }
+      ],
+      "htmlSha256": "ecaa9129590067c97d36c6e6ad2fb46aa9833628a8b258a71c5da7396f7541b3",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/crouch-end.html",
+      "resolvedUrl": "https://stephenking.com/works/short/crouch-end.html",
+      "title": "Crouch End",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/new-tales-of-the-cthulhu-mythos.html",
+          "title": "New Tales of the Cthulhu Mythos"
+        }
+      ],
+      "htmlSha256": "e8777b10ce79eb509fd029d7cd9eca25032ccd8d2e9cb97f8a7db8da6cde1b37",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/danny-coughlins-bad-dream.html",
+      "resolvedUrl": "https://stephenking.com/works/short/danny-coughlins-bad-dream.html",
+      "title": "Danny Coughlin's Bad Dream",
+      "headerFields": {
+        "Released": "May 2024"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+          "title": "You Like It Darker"
+        }
+      ],
+      "htmlSha256": "1e6d17f74f587b9b59898e1f9ff05fac9f6e815574d7d67133cc3cd821063e11",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/death-of-jack-hamilton.html",
+      "resolvedUrl": "https://stephenking.com/works/short/death-of-jack-hamilton.html",
+      "title": "The Death of Jack Hamilton",
+      "headerFields": {
+        "Released": "March 2002"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+          "title": "Everything's Eventual"
+        }
+      ],
+      "htmlSha256": "a5fae239c88d9103124d3a2961722974187d52f104cd4f4afe36d20cfd708ffb",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/dedication.html",
+      "resolvedUrl": "https://stephenking.com/works/short/dedication.html",
+      "title": "Dedication",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/night-visions-5.html",
+          "title": "Night Visions 5"
+        }
+      ],
+      "htmlSha256": "ecc765654847c33f92d9281eb2a6c0c25222a9f941531e5a4822bc0bc0c83e23",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/dinahs-hat.html",
+      "resolvedUrl": "https://stephenking.com/works/short/dinahs-hat.html",
+      "title": "Dinah's Hat",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "9ead94bcbcee556c6cff91c9637035b7eea0cb0b7f2b17918fb8f842d7eddf9c",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/doctors-case.html",
+      "resolvedUrl": "https://stephenking.com/works/short/doctors-case.html",
+      "title": "The Doctor's Case",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/new-adventures-of-sherlock-holmes.html",
+          "title": "New Adventures of Sherlock Holmes"
+        }
+      ],
+      "htmlSha256": "c7d0a0f4ceb76b042176ed6f20e0d6a45b832bd87025a57f6d96b6322b5d1a3a",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/dolans-cadillac.html",
+      "resolvedUrl": "https://stephenking.com/works/short/dolans-cadillac.html",
+      "title": "Dolan's Cadillac",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        }
+      ],
+      "htmlSha256": "b922a9f7da1769eabf74071b17418b61a85307aa634d0c2b99fd5a0c0eba0765",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/dreamers.html",
+      "resolvedUrl": "https://stephenking.com/works/short/dreamers.html",
+      "title": "The Dreamers",
+      "headerFields": {
+        "Released": "May 2024"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+          "title": "You Like It Darker"
+        }
+      ],
+      "htmlSha256": "128f6247c06fea995aaaf4c806175de268b905936ff8ff697df134a2f62d4823",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/drunken-fireworks.html",
+      "resolvedUrl": "https://stephenking.com/works/short/drunken-fireworks.html",
+      "title": "Drunken Fireworks",
+      "headerFields": {
+        "Released": "November 2015"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "696caa857c451d18ac11125bcbedcbde2ce42b72b42eacad696d053162b990d7",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/dune.html",
+      "resolvedUrl": "https://stephenking.com/works/short/dune.html",
+      "title": "The Dune",
+      "headerFields": {
+        "Released": "November 2015"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "4d262f9348a9cbed56863309f43d3c0b80a682607c7c3e11c4898406af88017a",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/end-of-the-whole-mess.html",
+      "resolvedUrl": "https://stephenking.com/works/short/end-of-the-whole-mess.html",
+      "title": "The End of the Whole Mess",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        }
+      ],
+      "htmlSha256": "9128b62c502896063e4620e868e8e4bbf695d9f3819846534a911975fd8b4500",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/everythings-eventual.html",
+      "resolvedUrl": "https://stephenking.com/works/short/everythings-eventual.html",
+      "title": "Everything's Eventual",
+      "headerFields": {
+        "Released": "March 2002"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+          "title": "Everything's Eventual"
+        }
+      ],
+      "htmlSha256": "80c2fbb37ed6871ad43418df5ef837735299b862056453b877281fc03e2bc53a",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/extra-hour.html",
+      "resolvedUrl": "https://stephenking.com/works/short/extra-hour.html",
+      "title": "The Extra Hour",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "66cc1aae7e479ce1d9d6dd38101ef667a1827c004cde5bf34150134abc68bcde",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/fair-extension.html",
+      "resolvedUrl": "https://stephenking.com/works/short/fair-extension.html",
+      "title": "Fair Extension",
+      "headerFields": {
+        "Released": "November 2010"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+          "title": "Full Dark, No Stars"
+        }
+      ],
+      "htmlSha256": "e387094e424f3dc6011c9c14e63dd10dd7c8678c5bb4ee3ab7f94362b45ff081",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/fathers-day.html",
+      "resolvedUrl": "https://stephenking.com/works/short/fathers-day.html",
+      "title": "Father's Day",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "9fd5d97fe04b7ab73e8a664541086c9e3baf79d3f01b60b94a5c0901305bca3b",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/fifth-quarter.html",
+      "resolvedUrl": "https://stephenking.com/works/short/fifth-quarter.html",
+      "title": "The Fifth Quarter",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        }
+      ],
+      "htmlSha256": "577f9997f301899119d4db463846ad8917cbd1b3b631a18f61396d62c83dc1e6",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/fifth-step.html",
+      "resolvedUrl": "https://stephenking.com/works/short/fifth-step.html",
+      "title": "The Fifth Step",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+          "title": "You Like It Darker"
+        }
+      ],
+      "htmlSha256": "6c5c1bc0097834ef011556cbf94147f5c37199af5b399de0053685cac6429fcc",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/finn.html",
+      "resolvedUrl": "https://stephenking.com/works/short/finn.html",
+      "title": "Finn",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+          "title": "You Like It Darker"
+        }
+      ],
+      "htmlSha256": "0f12b7b6f90a9b2ad5f09100f260002b30da332286ab3df80ed992f2faf5ea59",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/gingerbread-girl.html",
+      "resolvedUrl": "https://stephenking.com/works/short/gingerbread-girl.html",
+      "title": "The Gingerbread Girl",
+      "headerFields": {
+        "Released": "November 2008"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+          "title": "Just After Sunset"
+        }
+      ],
+      "htmlSha256": "fb47d61434e8ed2427f3f377b18c17ccbc83c099daed5ad7cd063643ae862826",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/glass-floor.html",
+      "resolvedUrl": "https://stephenking.com/works/short/glass-floor.html",
+      "title": "The Glass Floor",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "483b4f0a286a9cb8d8ee8e40de1a5fe2215099a9fa76fa917ea9d6767eda36c0",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/graduation-afternoon.html",
+      "resolvedUrl": "https://stephenking.com/works/short/graduation-afternoon.html",
+      "title": "Graduation Afternoon",
+      "headerFields": {
+        "Released": "November 2008"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+          "title": "Just After Sunset"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/postscripts.html",
+          "title": "PostScripts"
+        }
+      ],
+      "htmlSha256": "0a4e7acd7aeb29738b67984d060fbe6e577995693431935fef1bcd84c2e0ab5b",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/gramma.html",
+      "resolvedUrl": "https://stephenking.com/works/short/gramma.html",
+      "title": "Gramma",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        }
+      ],
+      "htmlSha256": "a99723f362f4c8a94c27383f2eee1530c365a4164cd62976030aeffd4acea485",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/graveyard-shift.html",
+      "resolvedUrl": "https://stephenking.com/works/short/graveyard-shift.html",
+      "title": "Graveyard Shift",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/21st-pan-book-of-horror-stories.html",
+          "title": "The 21st Pan Book of Horror Stories"
+        }
+      ],
+      "htmlSha256": "d6030cb0505ab810a83c026c9a1e8dcc15d4072ad50c6f449c267cf189172a1c",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/grey-matter.html",
+      "resolvedUrl": "https://stephenking.com/works/short/grey-matter.html",
+      "title": "Grey Matter",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/arbor-house-necropolis.html",
+          "title": "Arbor House Necropolis"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/tales-of-the-dead.html",
+          "title": "Tales of the Dead"
+        }
+      ],
+      "htmlSha256": "38b7ad5bb9f0eccf6f64a97c378fa7c5e523be96c6e1a9b453ab75a532311c24",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/harveys-dream.html",
+      "resolvedUrl": "https://stephenking.com/works/short/harveys-dream.html",
+      "title": "Harvey's Dream",
+      "headerFields": {
+        "Released": "November 2008"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+          "title": "Just After Sunset"
+        }
+      ],
+      "htmlSha256": "26a6457dfda9e463762c689cd0aae9cee9b8dca83e03e8ea515a6bab43ea0168",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/here-there-be-tygers.html",
+      "resolvedUrl": "https://stephenking.com/works/short/here-there-be-tygers.html",
+      "title": "Here There Be Tygers",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        }
+      ],
+      "htmlSha256": "b4963ee7da3f12b2deae113bb968589e4065f1ad1596cb1e7a4fba75760cfb53",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/herman-wouk-is-still-alive.html",
+      "resolvedUrl": "https://stephenking.com/works/short/herman-wouk-is-still-alive.html",
+      "title": "Herman Wouk is Still Alive",
+      "headerFields": {
+        "Released": "November 2015"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "6d9a3ac381e225f0c6d0a06f35bda3999f28c1db634e29337b7c9f3d948bfa63",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/home-delivery.html",
+      "resolvedUrl": "https://stephenking.com/works/short/home-delivery.html",
+      "title": "Home Delivery",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/book-of-the-dead.html",
+          "title": "The Book of the Dead"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/zombies!-zombies!-zombies!.html",
+          "title": "Zombies! Zombies! Zombies!"
+        }
+      ],
+      "htmlSha256": "9abd63dd8492e1e6e62db3bc643f3d41c7dc45615c6df9d28e6aa20f375e0f60",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/house-on-maple-street.html",
+      "resolvedUrl": "https://stephenking.com/works/short/house-on-maple-street.html",
+      "title": "The House on Maple Street",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/chronicles-of-harris-burdick.html",
+          "title": "The Chronicles of Harris Burdick"
+        }
+      ],
+      "htmlSha256": "2a70f514bb58546fca1929591bd102334c1269e63fb6e96638c81196bada43a5",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/i-am-the-doorway.html",
+      "resolvedUrl": "https://stephenking.com/works/short/i-am-the-doorway.html",
+      "title": "I Am the Doorway",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/thrilling-chilling-tales-of-alien-encounters.html",
+          "title": "Thrilling, Chilling Tales of Alien Encounters"
+        }
+      ],
+      "htmlSha256": "9980927094d1d30b85af9f1ac8f9d4588ce089c4a5fcf09b197c49086612abb4",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/i-know-what-you-need.html",
+      "resolvedUrl": "https://stephenking.com/works/short/i-know-what-you-need.html",
+      "title": "I Know What You Need",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/isaac-asimovs-magical-world-of-fantasy-4.html",
+          "title": "Isaac Asimov's Magical World of Fantasy #4"
+        }
+      ],
+      "htmlSha256": "fc4062ddaa8fc3e89f9c8bc36b519e8d3ffe9a20306bf9e388ae479de3fa9317",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/in-the-deathroom.html",
+      "resolvedUrl": "https://stephenking.com/works/short/in-the-deathroom.html",
+      "title": "In the Deathroom",
+      "headerFields": {
+        "Released": "March 2002"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+          "title": "Everything's Eventual"
+        }
+      ],
+      "htmlSha256": "6593b30bf562b98ebdbf1aaf590cfd82b7396809782ff1de3140b24440663a0c",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/in-the-tall-grass.html",
+      "resolvedUrl": "https://stephenking.com/works/short/in-the-tall-grass.html",
+      "title": "In the Tall Grass",
+      "headerFields": {
+        "Released": "Unreleased",
+        "Written With": "Joe Hill"
+      },
+      "availableIn": [],
+      "htmlSha256": "f549445ffd9e2131ef3217bff50bc0ba64678b73401326389795ddda35031fdb",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/it-grows-on-you.html",
+      "resolvedUrl": "https://stephenking.com/works/short/it-grows-on-you.html",
+      "title": "It Grows on You",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/death.html",
+          "title": "Death"
+        }
+      ],
+      "htmlSha256": "6ebb23478d94cf624618ec8903cebc5886b6df795a42df75ce61d18d3de34696",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/jaunt.html",
+      "resolvedUrl": "https://stephenking.com/works/short/jaunt.html",
+      "title": "The Jaunt",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/qualia-nous.html",
+          "title": "Qualia Nous"
+        }
+      ],
+      "htmlSha256": "d03d5b82b36c2bc201bef1b71d628a4edd71d47d7fe2e343605015561f9d9cb9",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/jerusalems-lot.html",
+      "resolvedUrl": "https://stephenking.com/works/short/jerusalems-lot.html",
+      "title": "Jerusalem's Lot",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        }
+      ],
+      "htmlSha256": "8e2d2ca2a9424e772019e66fece5bdff04a463ba526b4b5600cad8d86be9fb29",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/jumper.html",
+      "resolvedUrl": "https://stephenking.com/works/short/jumper.html",
+      "title": "Jumper",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "4efd5af95a58cdd2a6c03fbb290394b6ab34b5b642df3572bb06dfd2a5cbd92f",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/last-rung-on-the-ladder.html",
+      "resolvedUrl": "https://stephenking.com/works/short/last-rung-on-the-ladder.html",
+      "title": "The Last Rung on the Ladder",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/chiral-mad.html",
+          "title": "Chiral Mad"
+        }
+      ],
+      "htmlSha256": "d84efbee505f25ebf23c53d54a87a8f99382ea459f138ef922e2ca758d9b20be",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/laurie.html",
+      "resolvedUrl": "https://stephenking.com/works/short/laurie.html",
+      "title": "Laurie",
+      "headerFields": {
+        "Released": "May 2024"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+          "title": "You Like It Darker"
+        }
+      ],
+      "htmlSha256": "461b19e6eb4bee626375b7d13dc6f9a017b9c7e3740683ad176abb7588f660f1",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/lawnmower-man.html",
+      "resolvedUrl": "https://stephenking.com/works/short/lawnmower-man.html",
+      "title": "The Lawnmower Man",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/garden-of-reading.html",
+          "title": "The Garden of Reading"
+        }
+      ],
+      "htmlSha256": "cedcbaf07ec199b50d0774d175a028f6062f0121901902e19973f6cc7b56a389",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/ledge.html",
+      "resolvedUrl": "https://stephenking.com/works/short/ledge.html",
+      "title": "The Ledge",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        }
+      ],
+      "htmlSha256": "d47c9e515e41ab3b8603265ee435ba7cb9570524ca112a58014fff656fb45147",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/little-green-god-of-agony.html",
+      "resolvedUrl": "https://stephenking.com/works/short/little-green-god-of-agony.html",
+      "title": "Little Green God of Agony",
+      "headerFields": {
+        "Released": "November 2015"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/a-book-of-horrors.html",
+          "title": "A Book of Horrors"
+        }
+      ],
+      "htmlSha256": "9ca84c8ba06a6638a89515ffba55b4e44a46e509bb4d6bb6260220ab9e140ee2",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/little-sisters-of-eluria.html",
+      "resolvedUrl": "https://stephenking.com/works/short/little-sisters-of-eluria.html",
+      "title": "The Little Sisters of Eluria",
+      "headerFields": {
+        "Released": "March 2002"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+          "title": "Everything's Eventual"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/legends.html",
+          "title": "Legends"
+        }
+      ],
+      "htmlSha256": "0b9fd03187876f8abd1aae7474eb9f35db8b101a42ea57e1f6fe5d59c06779b6",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/lonesome-death-of-jordy-verrill.html",
+      "resolvedUrl": "https://stephenking.com/works/short/lonesome-death-of-jordy-verrill.html",
+      "title": "The Lonesome Death of Jordy Verrill",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "ca600686f0b59de2a61878f9119619db1e3ae01b016846e9cb9b031ed37d6da7",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/lts-theory-of-pets.html",
+      "resolvedUrl": "https://stephenking.com/works/short/lts-theory-of-pets.html",
+      "title": "L.T.'s Theory of Pets",
+      "headerFields": {
+        "Released": "March 2002"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+          "title": "Everything's Eventual"
+        }
+      ],
+      "htmlSha256": "b838fb6c6db9d7badf60d5b753796cddb38ca704db78ffcf0b9009ca314a6b95",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/luckey-quarter.html",
+      "resolvedUrl": "https://stephenking.com/works/short/luckey-quarter.html",
+      "title": "Luckey Quarter",
+      "headerFields": {
+        "Released": "March 2002"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+          "title": "Everything's Eventual"
+        }
+      ],
+      "htmlSha256": "c16f62244db857560275f091f6930237f0cce453d77336422a8ff05adbdf8c8e",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/lunch-at-the-gotham-cafe.html",
+      "resolvedUrl": "https://stephenking.com/works/short/lunch-at-the-gotham-cafe.html",
+      "title": "Lunch at the Gotham Cafe",
+      "headerFields": {
+        "Released": "March 2002"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+          "title": "Everything's Eventual"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/dark-love.html",
+          "title": "Dark Love"
+        }
+      ],
+      "htmlSha256": "9f88ddba0d99ef3d33d3cc0bf380539d4bf5c2fd9ae11cba2840474b7f3e24a6",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/man-in-the-black-suit.html",
+      "resolvedUrl": "https://stephenking.com/works/short/man-in-the-black-suit.html",
+      "title": "The Man in the Black Suit",
+      "headerFields": {
+        "Released": "March 2002"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+          "title": "Everything's Eventual"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/years-best-fantasy-horror.html",
+          "title": "Year's Best Fantasy & Horror"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/weird.html",
+          "title": "The Weird"
+        }
+      ],
+      "htmlSha256": "f147d979576e5eaa20dadca44996074b1238bb6a6be9d26e9ce4394152a322ea",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/man-who-loved-flowers.html",
+      "resolvedUrl": "https://stephenking.com/works/short/man-who-loved-flowers.html",
+      "title": "The Man Who Loved Flowers",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        }
+      ],
+      "htmlSha256": "5035c0cb38ba7792130dba2529300b55035ac48db67747d546b1e6075d15c685",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/man-who-would-not-shake-hands.html",
+      "resolvedUrl": "https://stephenking.com/works/short/man-who-would-not-shake-hands.html",
+      "title": "The Man Who Would Not Shake Hands",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/shadows-4.html",
+          "title": "Shadows 4"
+        }
+      ],
+      "htmlSha256": "8ebfcf00146c03b4466c0507b89e62cf5d2d9f22686bd4ff42949f1d84da6fc3",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/man-with-a-belly.html",
+      "resolvedUrl": "https://stephenking.com/works/short/man-with-a-belly.html",
+      "title": "Man With a Belly",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/killer-crimes.html",
+          "title": "Killer Crimes"
+        }
+      ],
+      "htmlSha256": "937923eecdf121c3ecc653bb10a6d8357b6a0b90bd64c01a822536c7b2b8c591",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/mangler.html",
+      "resolvedUrl": "https://stephenking.com/works/short/mangler.html",
+      "title": "The Mangler",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/arbor-house-celebrity-book-of-horror-stories.html",
+          "title": "Arbor House Celebrity Book of Horror Stories"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/demons.html",
+          "title": "Demons"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/21st-pan-book-of-horror-stories.html",
+          "title": "The 21st Pan Book of Horror Stories"
+        }
+      ],
+      "htmlSha256": "c6d008d8110f41e6f0a6db2fb9565dd73df86c7eec2ef9a8986e60dd1f78d72e",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/memory.html",
+      "resolvedUrl": "https://stephenking.com/works/short/memory.html",
+      "title": "Memory",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "51d0a168e3072e731a2393d031ea428254ce98cd8224f1f0238848b16c8efdcb",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/mile-81.html",
+      "resolvedUrl": "https://stephenking.com/works/short/mile-81.html",
+      "title": "Mile 81",
+      "headerFields": {
+        "Released": "November 2015"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "0b5f55e1a9396111706031fb98df8d2322ce35a14a3e23f3076028a032fcf2c9",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/mister-yummy.html",
+      "resolvedUrl": "https://stephenking.com/works/short/mister-yummy.html",
+      "title": "Mister Yummy",
+      "headerFields": {
+        "Released": "November 2015"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "8dcdedcaa4cec86e3b949abb8e4f307237bc32f351df3fca508653f20dfc4747",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/monkey.html",
+      "resolvedUrl": "https://stephenking.com/works/short/monkey.html",
+      "title": "The Monkey",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/fantasy-annual-iv.html",
+          "title": "Fantasy Annual IV"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/horrors.html",
+          "title": "Horrors"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/modern-masters-of-horror.html",
+          "title": "Modern Masters of Horror"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/years-best-horror-stories-series-ix.html",
+          "title": "Year's Best Horror Stories - Series IX"
+        }
+      ],
+      "htmlSha256": "e2910e74d68e44a88a5ee40e1c9c79803903df88862acc20ff17f640abc6ea02",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/morality.html",
+      "resolvedUrl": "https://stephenking.com/works/short/morality.html",
+      "title": "Morality",
+      "headerFields": {
+        "Released": "November 2015"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "67d7e8abd9943bc5b166ed04b39e2841776b548a7631b60482794954f6ca21d9",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/morning-deliveries-(milkman-1).html",
+      "resolvedUrl": "https://stephenking.com/works/short/morning-deliveries-(milkman-1).html",
+      "title": "Morning Deliveries (Milkman #1)",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        }
+      ],
+      "htmlSha256": "f1fa90b0f752d667bcb601cd66740792ecef148c1e45e3f77820480892da584c",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/moving-finger.html",
+      "resolvedUrl": "https://stephenking.com/works/short/moving-finger.html",
+      "title": "The Moving Finger",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        }
+      ],
+      "htmlSha256": "5b64245cbdeba011e51c56c43736851dcfaee4175266fb43172fc042af6398d3",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/mrs-todds-shortcut.html",
+      "resolvedUrl": "https://stephenking.com/works/short/mrs-todds-shortcut.html",
+      "title": "Mrs. Todd's Shortcut",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        }
+      ],
+      "htmlSha256": "c920c33d06575acb4e27679a8a39e9a7dc5cb8db6ec500784b6fe4448a93b1ef",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/music-room.html",
+      "resolvedUrl": "https://stephenking.com/works/short/music-room.html",
+      "title": "The Music Room",
+      "headerFields": {
+        "Released": "December 2016"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/in-sunlight-or-in-shadow-stories-inspired-by-the-paintings-of-edward-hopper.html",
+          "title": "In Sunlight or in Shadow: Stories Inspired by the Paintings of Edward Hopper"
+        }
+      ],
+      "htmlSha256": "a8cdd552094a101f3bca44122768c548fc098ce260786a990185eb889157cb1c",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/mute.html",
+      "resolvedUrl": "https://stephenking.com/works/short/mute.html",
+      "title": "Mute",
+      "headerFields": {
+        "Released": "November 2008"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+          "title": "Just After Sunset"
+        }
+      ],
+      "htmlSha256": "542cfbc25113fcc782c163f9864fe4e2d1c42516d6bda21c9f1957de4e5e55aa",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/my-pretty-pony.html",
+      "resolvedUrl": "https://stephenking.com/works/short/my-pretty-pony.html",
+      "title": "My Pretty Pony",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        }
+      ],
+      "htmlSha256": "aa9b9e5cc236be41614aaf73c96a17332c1c287cd6ea6d426e77fcb5ec50f8d8",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/n.html",
+      "resolvedUrl": "https://stephenking.com/works/short/n.html",
+      "title": "N.",
+      "headerFields": {
+        "Released": "November 2008"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+          "title": "Just After Sunset"
+        }
+      ],
+      "htmlSha256": "71974baf181101c15841d23eb3b9a93da8154e449fff4fee1543cfc9e91f0e01",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/new-york-times-at-special-bargain-rates.html",
+      "resolvedUrl": "https://stephenking.com/works/short/new-york-times-at-special-bargain-rates.html",
+      "title": "The New York Times at Special Bargain Rates",
+      "headerFields": {
+        "Released": "November 2008"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+          "title": "Just After Sunset"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/best-science-fiction-and-fantasy-of-the-year.html",
+          "title": "Best Science Fiction and Fantasy of the Year, The"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/very-best-of-best-new-horror.html",
+          "title": "The Very Best of Best New Horror"
+        }
+      ],
+      "htmlSha256": "c52f2c0f6ea0b39933804ae65d758e65c50e582316a1c7771b897a5ce630cd8e",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/night-flier.html",
+      "resolvedUrl": "https://stephenking.com/works/short/night-flier.html",
+      "title": "The Night Flier",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/prime-evil.html",
+          "title": "Prime Evil"
+        }
+      ],
+      "htmlSha256": "d076fbe3f6c18b62baa7e779bdf9f2c6a1218b7cccda7ca0da0bd71a40397d99",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/night-of-the-tiger.html",
+      "resolvedUrl": "https://stephenking.com/works/short/night-of-the-tiger.html",
+      "title": "The Night of the Tiger",
+      "headerFields": {
+        "Released": "1979"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/more-tales-of-unknown-horror.html",
+          "title": "More Tales of Unknown Horror"
+        }
+      ],
+      "htmlSha256": "5bd4dd07f28e3777a9feeb9dd5f30e1944756665d79a30e1673678e8df383b32",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/night-surf.html",
+      "resolvedUrl": "https://stephenking.com/works/short/night-surf.html",
+      "title": "Night Surf",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        }
+      ],
+      "htmlSha256": "3a1558da3694f9f98327f6f6c03bb70ce6067d6bce4d618a0530fbd36fefd11e",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/nona.html",
+      "resolvedUrl": "https://stephenking.com/works/short/nona.html",
+      "title": "Nona",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/shadows.html",
+          "title": "Shadows"
+        }
+      ],
+      "htmlSha256": "d4976d5fc0260f0e3cfc98febb873c7a48bf6889ac082a7f7b8383c837d0b508",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/obits.html",
+      "resolvedUrl": "https://stephenking.com/works/short/obits.html",
+      "title": "Obits",
+      "headerFields": {
+        "Released": "November 2015"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "9f908fdf22d150be445621b79b84e816ece7b39f8b83ff9b77d6c96f608d8d20",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/old-dudes-ticker.html",
+      "resolvedUrl": "https://stephenking.com/works/short/old-dudes-ticker.html",
+      "title": "The Old Dude's Ticker",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "ff79d28cedeb06d7b2d5ba2e820260576fdb91bba9b8f757c26fb13d92de684e",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/on-slide-inn-road.html",
+      "resolvedUrl": "https://stephenking.com/works/short/on-slide-inn-road.html",
+      "title": "On Slide Inn Road",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+          "title": "You Like It Darker"
+        }
+      ],
+      "htmlSha256": "a3d6973d18a804bf870fe9569d2f7f1cdddf5f531df3ec2468efb12e704cae1e",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/one-for-the-road.html",
+      "resolvedUrl": "https://stephenking.com/works/short/one-for-the-road.html",
+      "title": "One for the Road",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/strange-maine.html",
+          "title": "Strange Maine"
+        }
+      ],
+      "htmlSha256": "685427642d6f133d47aa310de241b82add7ee7744b5c917a777914c9fccbeed2",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/popsy.html",
+      "resolvedUrl": "https://stephenking.com/works/short/popsy.html",
+      "title": "Popsy",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/masques-ii.html",
+          "title": "Masques II"
+        }
+      ],
+      "htmlSha256": "a28abe486a2a6cd93423abbb0d23dbb33a6d4f4584ced2b4a1a3a97bd55ad350",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/premium-harmony.html",
+      "resolvedUrl": "https://stephenking.com/works/short/premium-harmony.html",
+      "title": "Premium Harmony",
+      "headerFields": {
+        "Released": "November 2015"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "708f87e11eacf3a491f36cc454c6fe0e229ecb20525d11905ffaaf538ad1c1c9",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/quitters-inc.html",
+      "resolvedUrl": "https://stephenking.com/works/short/quitters-inc.html",
+      "title": "Quitters Inc.",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/best-detective-stories-of-the-year.html",
+          "title": "Best Detective Stories of the Year"
+        }
+      ],
+      "htmlSha256": "3c1ab34fe618aa18d2f52f691f52fb369ee83da7c63e05deef12e68a911d6698",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/raft.html",
+      "resolvedUrl": "https://stephenking.com/works/short/raft.html",
+      "title": "The Raft",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        }
+      ],
+      "htmlSha256": "95103db72db67132064c0d34d85d431491815aa23cbe4c44872d9d874566868f",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/rainy-season.html",
+      "resolvedUrl": "https://stephenking.com/works/short/rainy-season.html",
+      "title": "Rainy Season",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/midnight-graffiti.html",
+          "title": "Midnight Graffiti"
+        }
+      ],
+      "htmlSha256": "c5e4f858fe98669cfa70c06559ab32d75120d35a416f1769ff9b11ee071b0d2e",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/rattlesnakes.html",
+      "resolvedUrl": "https://stephenking.com/works/short/rattlesnakes.html",
+      "title": "Rattlesnakes",
+      "headerFields": {
+        "Released": "May 2024"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+          "title": "You Like It Darker"
+        }
+      ],
+      "htmlSha256": "45afca177a2c1f53228103ba4a19c397722b0b603b50b0f3d95348cbaa61b570",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/reach.html",
+      "resolvedUrl": "https://stephenking.com/works/short/reach.html",
+      "title": "The Reach",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/color-of-evil-(dark-descent).html",
+          "title": "The Color of Evil (Dark Descent)"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/contemporary-maine-fiction.html",
+          "title": "Contemporary Maine Fiction"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/centurys-best-horror-fiction-volume-two.html",
+          "title": "The Century's Best Horror Fiction Volume Two"
+        }
+      ],
+      "htmlSha256": "ed944c5cb44306b878193a1a65e7e4ad2dfbe8767992e414134dddaba81aa40a",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/reapers-image.html",
+      "resolvedUrl": "https://stephenking.com/works/short/reapers-image.html",
+      "title": "The Reaper's Image",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        }
+      ],
+      "htmlSha256": "1550c3c09783f832440f7f48e70933f7013acb5077906ef63d5cfd289fd6f209",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/red-screen.html",
+      "resolvedUrl": "https://stephenking.com/works/short/red-screen.html",
+      "title": "Red Screen",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+          "title": "You Like It Darker"
+        }
+      ],
+      "htmlSha256": "8841f34fa56cdce28a761104ef931af5be27d1e5a74d0423e58e97661a1f2caf",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/reploids.html",
+      "resolvedUrl": "https://stephenking.com/works/short/reploids.html",
+      "title": "The Reploids",
+      "headerFields": {
+        "Released": "1988"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/night-visions-5.html",
+          "title": "Night Visions 5"
+        }
+      ],
+      "htmlSha256": "8a58258704ae5e0966d2cc94e432cba09992ddbad3b76f3075dcc0008c9f4990",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/rest-stop.html",
+      "resolvedUrl": "https://stephenking.com/works/short/rest-stop.html",
+      "title": "Rest Stop",
+      "headerFields": {
+        "Released": "November 2008"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+          "title": "Just After Sunset"
+        }
+      ],
+      "htmlSha256": "a70934087e3947d6158cb3bb0bf71fb341bf2e59d80ee9add791e24cc5cbbb18",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/revelations-of-becka-paulson.html",
+      "resolvedUrl": "https://stephenking.com/works/short/revelations-of-becka-paulson.html",
+      "title": "The Revelations of 'Becka Paulson",
+      "headerFields": {
+        "Released": "1991"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/i-shudder-at-your-touch.html",
+          "title": "I Shudder At Your Touch"
+        }
+      ],
+      "htmlSha256": "68f81173c1e5cfc50c0614bd423a98824915d428e4228023d84028554d2b2ef1",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/riding-the-bullet.html",
+      "resolvedUrl": "https://stephenking.com/works/short/riding-the-bullet.html",
+      "title": "Riding the Bullet",
+      "headerFields": {
+        "Released": "March 2002"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+          "title": "Everything's Eventual"
+        }
+      ],
+      "htmlSha256": "8cc3ebcdbaee5db7005503c9a27e65da56b687a04040b8df893f51c67707043b",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/road-virus-heads-north.html",
+      "resolvedUrl": "https://stephenking.com/works/short/road-virus-heads-north.html",
+      "title": "The Road Virus Heads North",
+      "headerFields": {
+        "Released": "March 2002"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+          "title": "Everything's Eventual"
+        }
+      ],
+      "htmlSha256": "5dc42a25061ca6f2ddeb4913144e361e7689e57d8ed1ce8c02b217bb59d0f371",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/rush-call.html",
+      "resolvedUrl": "https://stephenking.com/works/short/rush-call.html",
+      "title": "Rush Call",
+      "headerFields": {
+        "Released": "2000"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/nonfiction/secret-windows-essays-and-fiction-on-the-craft-of-writing.html",
+          "title": "Secret Windows: Essays and Fiction on the Craft of Writing"
+        }
+      ],
+      "htmlSha256": "dc950e48a946ac261dbbdfcabb5cfc136dbd2ec152cc61fa758ec33b251343c0",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/sneakers.html",
+      "resolvedUrl": "https://stephenking.com/works/short/sneakers.html",
+      "title": "Sneakers",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/night-visions-5.html",
+          "title": "Night Visions 5"
+        }
+      ],
+      "htmlSha256": "a36810ef9703181ee06c7f75a06c762075be86730edb6e28f5ab52f9709c1d2d",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/something-to-tide-you-over.html",
+      "resolvedUrl": "https://stephenking.com/works/short/something-to-tide-you-over.html",
+      "title": "Something to Tide You Over",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "de05cee0316ffaa8b7d5e85dad6ca5e6b104698ae59d88bf3abf99c0d2b031db",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/sometimes-they-come-back.html",
+      "resolvedUrl": "https://stephenking.com/works/short/sometimes-they-come-back.html",
+      "title": "Sometimes They Come Back",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        }
+      ],
+      "htmlSha256": "4ee57477b469bd3e4e9175e3116aed000b6c37d069c93eaf789da24d759b60bc",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/stationary-bike.html",
+      "resolvedUrl": "https://stephenking.com/works/short/stationary-bike.html",
+      "title": "Stationary Bike",
+      "headerFields": {
+        "Released": "November 2008"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+          "title": "Just After Sunset"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/borderlands-5.html",
+          "title": "Borderlands 5"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/from-the-borderlands.html",
+          "title": "From the Borderlands"
+        }
+      ],
+      "htmlSha256": "0f7e4df2cab53e06417e95e3d87ff89bfdfbceba32d32367c5d4ce2de083d55f",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/strawberry-spring.html",
+      "resolvedUrl": "https://stephenking.com/works/short/strawberry-spring.html",
+      "title": "Strawberry Spring",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/an-international-treasury-of-mystery-and-suspense.html",
+          "title": "An International Treasury of Mystery and Suspense"
+        }
+      ],
+      "htmlSha256": "c890ec32beb3a6fe2b7d39671bd20f58c4cf4ae877a42b572af360538ca76728",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/suffer-the-little-children.html",
+      "resolvedUrl": "https://stephenking.com/works/short/suffer-the-little-children.html",
+      "title": "Suffer the Little Children",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/evil-image-two-centuries-of-gothic-short-fiction-and-poetry.html",
+          "title": "The Evil Image: Two Centuries of Gothic Short Fiction and Poetry"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/nightmares.html",
+          "title": "Nightmares"
+        }
+      ],
+      "htmlSha256": "4ecad65c66166b600d97a924b8f18650dad98da61764c040cab82c17f6a1b72c",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/summer-thunder.html",
+      "resolvedUrl": "https://stephenking.com/works/short/summer-thunder.html",
+      "title": "Summer Thunder",
+      "headerFields": {
+        "Released": "November 2015"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "fb191189c3d34f735acb67041f7da6e999120a94075148f59f38f977b0a3f27a",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/survivor-type.html",
+      "resolvedUrl": "https://stephenking.com/works/short/survivor-type.html",
+      "title": "Survivor Type",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/terrors.html",
+          "title": "Terrors"
+        }
+      ],
+      "htmlSha256": "806e4427f2c1cc4e6f5e26edab2ad62f93343dc7e86a19c9d9c53954b5089b57",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/tale-of-gray-dick.html",
+      "resolvedUrl": "https://stephenking.com/works/short/tale-of-gray-dick.html",
+      "title": "The Tale of Gray Dick",
+      "headerFields": {
+        "Released": "March 2003"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/mcsweeneys-mammoth-treasury-of-thrilling-tales.html",
+          "title": "McSweeney's Mammoth Treasury of Thrilling Tales"
+        }
+      ],
+      "htmlSha256": "685821e18fb952c2b64639f24c3a83d1f792966fc520a6a378fb374e6f0eb911",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/ten-o-clock-people.html",
+      "resolvedUrl": "https://stephenking.com/works/short/ten-o-clock-people.html",
+      "title": "The Ten O'Clock People",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        }
+      ],
+      "htmlSha256": "36e4546c8fa1e6493f35d656ae3540de9e3ba5c134492279c8aca238584a7df5",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/that-bus-is-another-world.html",
+      "resolvedUrl": "https://stephenking.com/works/short/that-bus-is-another-world.html",
+      "title": "That Bus Is Another World",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "1f4bd76c9def2c86261fc19d500950ef72415882772cf3b1ce230a6949c1d426",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/that-feeling-you-can-only-say-what-it-is-in-french.html",
+      "resolvedUrl": "https://stephenking.com/works/short/that-feeling-you-can-only-say-what-it-is-in-french.html",
+      "title": "That Feeling, You Can Only Say What It Is in French",
+      "headerFields": {
+        "Released": "March 2002"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/everythings-eventual.html",
+          "title": "Everything's Eventual"
+        }
+      ],
+      "htmlSha256": "4adf4fd74523897e8111ee2f9e26414c1c81f7698a6ab1ff09dd12bc13fbfa1c",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/they-re-creeping-up-on-you.html",
+      "resolvedUrl": "https://stephenking.com/works/short/they-re-creeping-up-on-you.html",
+      "title": "They're Creeping Up on You",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "c808ddc1cdf7f2405e92c03c0893b67acb5ac038dc788a8fccd0ed7037f27edc",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/thin-scenery.html",
+      "resolvedUrl": "https://stephenking.com/works/short/thin-scenery.html",
+      "title": "Thin Scenery",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [],
+      "htmlSha256": "fd4802799d0e66b53ff7788c8d366fe30edbba522bd6624ac9bae4e7c7bdfae9",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/things-they-left-behind.html",
+      "resolvedUrl": "https://stephenking.com/works/short/things-they-left-behind.html",
+      "title": "The Things They Left Behind",
+      "headerFields": {
+        "Released": "November 2008"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+          "title": "Just After Sunset"
+        }
+      ],
+      "htmlSha256": "9324f324c5a2e0c3bbad4ccacbf830f1c6c21f1182a19f58f9f2e5b4882755d4",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/throttle.html",
+      "resolvedUrl": "https://stephenking.com/works/short/throttle.html",
+      "title": "Throttle",
+      "headerFields": {
+        "Released": "March 2009",
+        "Written With": "Joe Hill"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/he-is-legend.html",
+          "title": "He is Legend"
+        }
+      ],
+      "htmlSha256": "06a14b765b3153e192b715c9eb2f7577c247517008d59e11a4b438cb01dbf89a",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/trucks.html",
+      "resolvedUrl": "https://stephenking.com/works/short/trucks.html",
+      "title": "Trucks",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        }
+      ],
+      "htmlSha256": "3ea864f7d2a7308b3025a4deb706cff3ad0169c9f05fc00f4406790ac63d6db1",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/turbulence-expert.html",
+      "resolvedUrl": "https://stephenking.com/works/short/turbulence-expert.html",
+      "title": "The Turbulence Expert",
+      "headerFields": {
+        "Released": "May 2024"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+          "title": "You Like It Darker"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/flight-or-fright.html",
+          "title": "Flight or Fright"
+        }
+      ],
+      "htmlSha256": "3b123763a4d63c8be89c93350dd8d74ec8c035e2ac67a42e841b7590688f7aab",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/two-talented-bastids.html",
+      "resolvedUrl": "https://stephenking.com/works/short/two-talented-bastids.html",
+      "title": "Two Talented Bastids",
+      "headerFields": {
+        "Released": "May 2024"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+          "title": "You Like It Darker"
+        }
+      ],
+      "htmlSha256": "79d4ec4e25dc11572de591ecc64b87b3883a1374449fa206bbdba8481e9ec026",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/umneys-last-case.html",
+      "resolvedUrl": "https://stephenking.com/works/short/umneys-last-case.html",
+      "title": "Umney's Last Case",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        }
+      ],
+      "htmlSha256": "aa4b174e55bea7b191e7cdf887a5b6bfcaf2591ab554be2e26ed85c0d33c38d3",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/uncle-ottos-truck.html",
+      "resolvedUrl": "https://stephenking.com/works/short/uncle-ottos-truck.html",
+      "title": "Uncle Otto's Truck",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        }
+      ],
+      "htmlSha256": "c1288d59d0a29a80a9c76b741dd5060acfdec92d068daea1d2c773bb0708fce6",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/under-the-weather.html",
+      "resolvedUrl": "https://stephenking.com/works/short/under-the-weather.html",
+      "title": "Under the Weather",
+      "headerFields": {
+        "Released": "November 2015"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+          "title": "The Bazaar of Bad Dreams"
+        }
+      ],
+      "htmlSha256": "d4c7f0c59169901d52e689490c5e8acc2b6f93ea824baf71e764a3701d5ffa94",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/wedding-gig.html",
+      "resolvedUrl": "https://stephenking.com/works/short/wedding-gig.html",
+      "title": "The Wedding Gig",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        }
+      ],
+      "htmlSha256": "4eb2e5a8a3c359bd68aa89da7e6828d7c32e706bd6a9e7fb905da868dc186cb1",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/weeds.html",
+      "resolvedUrl": "https://stephenking.com/works/short/weeds.html",
+      "title": "Weeds",
+      "headerFields": {
+        "Released": "December 2014"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/anthology/dark-screams-volume-one.html",
+          "title": "Dark Screams: Volume One"
+        }
+      ],
+      "htmlSha256": "48dc4d3ce62de37e1daacacc4fd6182f9ce9e3d1df7dd44a59e0853cf37279ca",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/willa.html",
+      "resolvedUrl": "https://stephenking.com/works/short/willa.html",
+      "title": "Willa",
+      "headerFields": {
+        "Released": "November 2008"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/just-after-sunset.html",
+          "title": "Just After Sunset"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/woman-an-anthology.html",
+          "title": "Woman - An Anthology"
+        }
+      ],
+      "htmlSha256": "9d9a1ba6444d30e2fbd3d17f1692f933696d206d619421f45ba71a4e4d5af710",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/willie-the-weirdo.html",
+      "resolvedUrl": "https://stephenking.com/works/short/willie-the-weirdo.html",
+      "title": "Willie the Weirdo",
+      "headerFields": {
+        "Released": "Unreleased"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/you-like-it-darker.html",
+          "title": "You Like It Darker"
+        }
+      ],
+      "htmlSha256": "8248aec0aee473dc6ffe5ff417d039ef556a37ebfb9f1c10fa66737c6b12d4a0",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/woman-in-the-room.html",
+      "resolvedUrl": "https://stephenking.com/works/short/woman-in-the-room.html",
+      "title": "The Woman in the Room",
+      "headerFields": {
+        "Released": "February 1978"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/night-shift.html",
+          "title": "Night Shift"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/complete-masters-of-darkness.html",
+          "title": "The Complete Masters of Darkness"
+        }
+      ],
+      "htmlSha256": "8de12a3d44f6fc5ff86d58b7d3a866a8d7a839b3852f0dff0d84298709ad8d2f",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/word-processor-of-the-gods.html",
+      "resolvedUrl": "https://stephenking.com/works/short/word-processor-of-the-gods.html",
+      "title": "Word Processor of the Gods",
+      "headerFields": {
+        "Released": "June 1985"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/skeleton-crew.html",
+          "title": "Skeleton Crew"
+        }
+      ],
+      "htmlSha256": "8464d0bf4e8b344ffa76993b3c8b668ccb0cfde00696fd735f1c132ab4cc1f64",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/short/you-know-they-got-a-hell-of-a-band.html",
+      "resolvedUrl": "https://stephenking.com/works/short/you-know-they-got-a-hell-of-a-band.html",
+      "title": "You Know They Got a Hell of a Band",
+      "headerFields": {
+        "Released": "October 1993"
+      },
+      "availableIn": [
+        {
+          "url": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+          "title": "Nightmares & Dreamscapes"
+        },
+        {
+          "url": "https://stephenking.com/works/anthology/shock-rock.html",
+          "title": "Shock Rock"
+        }
+      ],
+      "htmlSha256": "1e3448c3c9e17b31e9ec7a237ca8edf6b86f7504456338de2dd9e5d60b1d20f7",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    },
+    {
+      "url": "https://stephenking.com/works/uncollected/glass-floor.html",
+      "resolvedUrl": "https://stephenking.com/works/uncollected/glass-floor.html",
+      "title": "The Glass Floor",
+      "headerFields": {
+        "Released": "September 2121, 1990",
+        "Type": "Short Story",
+        "Publisher": "Weird Tales",
+        "Medium": "Magazine"
+      },
+      "availableIn": [],
+      "htmlSha256": "41f63993d5e23f53e831cab07d02575d5c45d23839aee5f9fa291f1b3f578aac",
+      "encoding": "utf-8",
+      "retrievedOn": "2026-11-14",
+      "result": "observed"
+    }
+  ]
+}

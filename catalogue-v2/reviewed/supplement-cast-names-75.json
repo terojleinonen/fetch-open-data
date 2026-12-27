@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-27",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:jack-torrance",
+        "kind": "character",
+        "label": "Jack Torrance",
+        "slug": "jack-torrance"
+      },
+      {
+        "id": "character:horace-derwent",
+        "kind": "character",
+        "label": "Horace Derwent",
+        "slug": "horace-derwent"
+      },
+      {
+        "id": "character:lottie-kilgallon",
+        "kind": "character",
+        "label": "Lottie Kilgallon",
+        "slug": "lottie-kilgallon"
+      },
+      {
+        "id": "character:richard-drogan",
+        "kind": "character",
+        "label": "Richard Drogan",
+        "slug": "richard-drogan"
+      },
+      {
+        "id": "character:old-dude-old-dudes-ticker",
+        "kind": "character",
+        "label": "Old Dude (The Old Dude’s Ticker)",
+        "slug": "old-dude-old-dudes-ticker"
+      },
+      {
+        "id": "character:wilson-that-bus-is-another-world",
+        "kind": "character",
+        "label": "Wilson (That Bus Is Another World)",
+        "slug": "wilson-that-bus-is-another-world"
+      },
+      {
+        "id": "character:katie-weiderman",
+        "kind": "character",
+        "label": "Katie Weiderman",
+        "slug": "katie-weiderman"
+      },
+      {
+        "id": "character:bill-weiderman",
+        "kind": "character",
+        "label": "Bill Weiderman",
+        "slug": "bill-weiderman"
+      },
+      {
+        "id": "character:dawn-sorry-right-number",
+        "kind": "character",
+        "label": "Dawn (Sorry, Right Number)",
+        "slug": "dawn-sorry-right-number"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:jack-torrance",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:horace-derwent",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lottie-kilgallon",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:richard-drogan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:old-dude-old-dudes-ticker",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:wilson-that-bus-is-another-world",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:katie-weiderman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bill-weiderman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dawn-sorry-right-number",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast75:before-the-play:jack-torrance",
+        "subject_id": "character:jack-torrance",
+        "predicate": "appearance",
+        "object_id": "work:short-story:before-the-play",
+        "context_work_id": "work:short-story:before-the-play",
+        "story_stage": "Scene IV",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast75:before-the-play:horace-derwent",
+        "subject_id": "character:horace-derwent",
+        "predicate": "appearance",
+        "object_id": "work:short-story:before-the-play",
+        "context_work_id": "work:short-story:before-the-play",
+        "story_stage": "Scene III",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast75:before-the-play:lottie-kilgallon",
+        "subject_id": "character:lottie-kilgallon",
+        "predicate": "appearance",
+        "object_id": "work:short-story:before-the-play",
+        "context_work_id": "work:short-story:before-the-play",
+        "story_stage": "Scene II",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast75:old-dudes-ticker:richard-drogan",
+        "subject_id": "character:richard-drogan",
+        "predicate": "appearance",
+        "object_id": "work:short-story:old-dudes-ticker",
+        "context_work_id": "work:short-story:old-dudes-ticker",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast75:old-dudes-ticker:old-dude-old-dudes-ticker",
+        "subject_id": "character:old-dude-old-dudes-ticker",
+        "predicate": "appearance",
+        "object_id": "work:short-story:old-dudes-ticker",
+        "context_work_id": "work:short-story:old-dudes-ticker",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast75:that-bus-is-another-world:wilson-that-bus-is-another-world",
+        "subject_id": "character:wilson-that-bus-is-another-world",
+        "predicate": "appearance",
+        "object_id": "work:short-story:that-bus-is-another-world",
+        "context_work_id": "work:short-story:that-bus-is-another-world",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast75:sorry-right-number:katie-weiderman",
+        "subject_id": "character:katie-weiderman",
+        "predicate": "appearance",
+        "object_id": "work:teleplay:sorry-right-number",
+        "context_work_id": "work:teleplay:sorry-right-number",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast75:sorry-right-number:bill-weiderman",
+        "subject_id": "character:bill-weiderman",
+        "predicate": "appearance",
+        "object_id": "work:teleplay:sorry-right-number",
+        "context_work_id": "work:teleplay:sorry-right-number",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast75:sorry-right-number:dawn-sorry-right-number",
+        "subject_id": "character:dawn-sorry-right-number",
+        "predicate": "appearance",
+        "object_id": "work:teleplay:sorry-right-number",
+        "context_work_id": "work:teleplay:sorry-right-number",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast75:before-the-play:jack-torrance",
+        "source_id": "source:cast75:before-the-play",
+        "locator": "Scene IV",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast75:before-the-play:horace-derwent",
+        "source_id": "source:cast75:before-the-play",
+        "locator": "Scene III",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast75:before-the-play:lottie-kilgallon",
+        "source_id": "source:cast75:before-the-play",
+        "locator": "Scene II",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast75:old-dudes-ticker:richard-drogan",
+        "source_id": "source:short:34661a4f710a3c8ad3893276",
+        "locator": "Synopsis: Richard Drogan",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast75:old-dudes-ticker:old-dude-old-dudes-ticker",
+        "source_id": "source:short:34661a4f710a3c8ad3893276",
+        "locator": "Synopsis: the Old Dude",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast75:that-bus-is-another-world:wilson-that-bus-is-another-world",
+        "source_id": "source:cast75:that-bus-is-another-world",
+        "locator": "Summary: Wilson",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast75:sorry-right-number:katie-weiderman",
+        "source_id": "source:cast75:sorry-right-number",
+        "locator": "Opening scene: Katie Weiderman",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast75:sorry-right-number:bill-weiderman",
+        "source_id": "source:cast75:sorry-right-number",
+        "locator": "Opening scene: Bill Weiderman",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast75:sorry-right-number:dawn-sorry-right-number",
+        "source_id": "source:cast75:sorry-right-number",
+        "locator": "Dawn’s apartment scene",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast75:before-the-play:jack-torrance",
+        "character_id": "character:jack-torrance",
+        "work_id": "work:short-story:before-the-play",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Prologue leads are scoped to their own scenes.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast75:before-the-play:horace-derwent",
+        "character_id": "character:horace-derwent",
+        "work_id": "work:short-story:before-the-play",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Prologue leads are scoped to their own scenes.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast75:before-the-play:lottie-kilgallon",
+        "character_id": "character:lottie-kilgallon",
+        "work_id": "work:short-story:before-the-play",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Prologue leads are scoped to their own scenes.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast75:old-dudes-ticker:richard-drogan",
+        "character_id": "character:richard-drogan",
+        "work_id": "work:short-story:old-dudes-ticker",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast75:old-dudes-ticker:old-dude-old-dudes-ticker",
+        "character_id": "character:old-dude-old-dudes-ticker",
+        "work_id": "work:short-story:old-dudes-ticker",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast75:that-bus-is-another-world:wilson-that-bus-is-another-world",
+        "character_id": "character:wilson-that-bus-is-another-world",
+        "work_id": "work:short-story:that-bus-is-another-world",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast75:sorry-right-number:katie-weiderman",
+        "character_id": "character:katie-weiderman",
+        "work_id": "work:teleplay:sorry-right-number",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast75:sorry-right-number:bill-weiderman",
+        "character_id": "character:bill-weiderman",
+        "work_id": "work:teleplay:sorry-right-number",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast75:sorry-right-number:dawn-sorry-right-number",
+        "character_id": "character:dawn-sorry-right-number",
+        "work_id": "work:teleplay:sorry-right-number",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast75:before-the-play",
+        "url": "https://exploringkingsmaine.com/2024/03/12/road-trip-mapping-the-shining/",
+        "title": "Exploring Stephen King’s Maine — Before the Play, scene summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast75:that-bus-is-another-world",
+        "url": "https://www.bookrags.com/studyguide-the-bazaar-of-bad-dreams/chapanal018.html",
+        "title": "BookRags — That Bus Is Another World, summary and analysis",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast75:sorry-right-number",
+        "url": "https://www.thescriptsavant.com/movies/Sorry_Right_Number.pdf",
+        "title": "Sorry, Right Number — teleplay",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      }
+    ]
+  }
+}

@@ -1,0 +1,696 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-15",
+  "scope": "Partial Firestarter cast: fourteen outer-story characters, including the existing Charlie McGee and Necromancer. Twelve new humans, four sourced Rainbird traits and two limited place orientations. No work, edition or production duplicates.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:andy-mcgee",
+        "kind": "character",
+        "label": "Andy McGee",
+        "slug": "andy-mcgee"
+      },
+      {
+        "id": "character:vicky-mcgee",
+        "kind": "character",
+        "label": "Vicky McGee",
+        "slug": "vicky-mcgee"
+      },
+      {
+        "id": "character:john-rainbird",
+        "kind": "character",
+        "label": "John Rainbird",
+        "slug": "john-rainbird"
+      },
+      {
+        "id": "character:cap-hollister",
+        "kind": "character",
+        "label": "Cap Hollister",
+        "slug": "cap-hollister"
+      },
+      {
+        "id": "character:irv-manders",
+        "kind": "character",
+        "label": "Irv Manders",
+        "slug": "irv-manders"
+      },
+      {
+        "id": "character:norma-manders",
+        "kind": "character",
+        "label": "Norma Manders",
+        "slug": "norma-manders"
+      },
+      {
+        "id": "character:herman-pynchot",
+        "kind": "character",
+        "label": "Dr. Herman Pynchot",
+        "slug": "herman-pynchot"
+      },
+      {
+        "id": "character:joseph-wanless",
+        "kind": "character",
+        "label": "Dr. Joseph Wanless",
+        "slug": "joseph-wanless"
+      },
+      {
+        "id": "character:albert-steinowitz",
+        "kind": "character",
+        "label": "Albert Steinowitz",
+        "slug": "albert-steinowitz"
+      },
+      {
+        "id": "character:patrick-hockstetter-firestarter",
+        "kind": "character",
+        "label": "Patrick Hockstetter (Firestarter)",
+        "slug": "patrick-hockstetter-firestarter"
+      },
+      {
+        "id": "character:ralph-baxter",
+        "kind": "character",
+        "label": "Ralph Baxter",
+        "slug": "ralph-baxter"
+      },
+      {
+        "id": "character:peter-drabble",
+        "kind": "character",
+        "label": "Peter Drabble",
+        "slug": "peter-drabble"
+      },
+      {
+        "id": "place:slumberland-motel",
+        "kind": "place",
+        "label": "Slumberland Motel",
+        "slug": "slumberland-motel"
+      },
+      {
+        "id": "place:bradford-general-store",
+        "kind": "place",
+        "label": "Bradford General Store",
+        "slug": "bradford-general-store"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:andy-mcgee",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:vicky-mcgee",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:john-rainbird",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:cap-hollister",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:irv-manders",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:norma-manders",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:herman-pynchot",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:joseph-wanless",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:albert-steinowitz",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:patrick-hockstetter-firestarter",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ralph-baxter",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:peter-drabble",
+        "character_kind": "human"
+      }
+    ],
+    "place": [
+      {
+        "id": "place:slumberland-motel",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:bradford-general-store",
+        "place_kind": "fictional"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast18:winter-firestarter",
+        "url": "https://fanac.org/fanzines/Fantasy_Newsletter/fantasy_newsletter_30.pdf",
+        "title": "Douglas E. Winter — Shadowings, Fantasy Newsletter 30, November 1980, p. 28",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-15",
+        "license_notice": "Signed literary criticism preserved in the FANAC scan archive. Short original factual paraphrases only; no review prose, book passage or artwork redistributed."
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast18:andy-mcgee",
+        "subject_id": "character:andy-mcgee",
+        "predicate": "appearance",
+        "object_id": "work:novel:firestarter",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel participation; later fates, adaptations and other books excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:vicky-mcgee",
+        "subject_id": "character:vicky-mcgee",
+        "predicate": "appearance",
+        "object_id": "work:novel:firestarter",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel participation; later fates, adaptations and other books excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:john-rainbird",
+        "subject_id": "character:john-rainbird",
+        "predicate": "appearance",
+        "object_id": "work:novel:firestarter",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel participation; later fates, adaptations and other books excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:cap-hollister",
+        "subject_id": "character:cap-hollister",
+        "predicate": "appearance",
+        "object_id": "work:novel:firestarter",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel participation; later fates, adaptations and other books excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:irv-manders",
+        "subject_id": "character:irv-manders",
+        "predicate": "appearance",
+        "object_id": "work:novel:firestarter",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel participation; later fates, adaptations and other books excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:norma-manders",
+        "subject_id": "character:norma-manders",
+        "predicate": "appearance",
+        "object_id": "work:novel:firestarter",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel participation; later fates, adaptations and other books excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:herman-pynchot",
+        "subject_id": "character:herman-pynchot",
+        "predicate": "appearance",
+        "object_id": "work:novel:firestarter",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel participation; later fates, adaptations and other books excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:joseph-wanless",
+        "subject_id": "character:joseph-wanless",
+        "predicate": "appearance",
+        "object_id": "work:novel:firestarter",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel participation; later fates, adaptations and other books excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:albert-steinowitz",
+        "subject_id": "character:albert-steinowitz",
+        "predicate": "appearance",
+        "object_id": "work:novel:firestarter",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel participation; later fates, adaptations and other books excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:patrick-hockstetter-firestarter",
+        "subject_id": "character:patrick-hockstetter-firestarter",
+        "predicate": "appearance",
+        "object_id": "work:novel:firestarter",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel participation; later fates, adaptations and other books excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:ralph-baxter",
+        "subject_id": "character:ralph-baxter",
+        "predicate": "appearance",
+        "object_id": "work:novel:firestarter",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel participation; later fates, adaptations and other books excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:peter-drabble",
+        "subject_id": "character:peter-drabble",
+        "predicate": "appearance",
+        "object_id": "work:novel:firestarter",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel participation; later fates, adaptations and other books excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:physical:john-rainbird:height",
+        "subject_id": "character:john-rainbird",
+        "predicate": "physical-feature",
+        "value_text": "Height: 6 feet 10 inches.",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Rainbird’s established appearance quoted in the 1980 novel review; later story changes excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:physical:john-rainbird:hair",
+        "subject_id": "character:john-rainbird",
+        "predicate": "physical-feature",
+        "value_text": "Black hair tied back in a short ponytail.",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Rainbird’s established appearance quoted in the 1980 novel review; later story changes excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:physical:john-rainbird:face",
+        "subject_id": "character:john-rainbird",
+        "predicate": "physical-feature",
+        "value_text": "Extensive facial scarring.",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Rainbird’s established appearance quoted in the 1980 novel review; later story changes excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:physical:john-rainbird:eyes",
+        "subject_id": "character:john-rainbird",
+        "predicate": "physical-feature",
+        "value_text": "Left eye absent.",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Rainbird’s established appearance quoted in the 1980 novel review; later story changes excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast18:slumberland-motel:place-appearance",
+        "subject_id": "place:slumberland-motel",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel-index setting; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:firestarter"
+      },
+      {
+        "id": "assertion:cast18:slumberland-motel:environment-description",
+        "subject_id": "place:slumberland-motel",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel-index setting; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A motel owned by Lena and Sam Cunningham."
+      },
+      {
+        "id": "assertion:cast18:bradford-general-store:place-appearance",
+        "subject_id": "place:bradford-general-store",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel-index setting; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:firestarter"
+      },
+      {
+        "id": "assertion:cast18:bradford-general-store:environment-description",
+        "subject_id": "place:bradford-general-store",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:firestarter",
+        "story_stage": "Novel-index setting; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A general store owned by Jake Rowley."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast18:andy-mcgee",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → McGee, Andrew (Andy)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. The Firestarter psychologist is not merged with a same-named IT character; Cap Hollister is not inferred to be an Institute character. No actor likeness, later fate or unstated physical trait imported."
+      },
+      {
+        "assertion_id": "assertion:cast18:vicky-mcgee",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → McGee, Vicky; Tomlinson, Vicky",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. The Firestarter psychologist is not merged with a same-named IT character; Cap Hollister is not inferred to be an Institute character. No actor likeness, later fate or unstated physical trait imported."
+      },
+      {
+        "assertion_id": "assertion:cast18:john-rainbird",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Rainbird, John",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. The Firestarter psychologist is not merged with a same-named IT character; Cap Hollister is not inferred to be an Institute character. No actor likeness, later fate or unstated physical trait imported."
+      },
+      {
+        "assertion_id": "assertion:cast18:cap-hollister",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Hollister, Captain (Cap)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. The Firestarter psychologist is not merged with a same-named IT character; Cap Hollister is not inferred to be an Institute character. No actor likeness, later fate or unstated physical trait imported."
+      },
+      {
+        "assertion_id": "assertion:cast18:irv-manders",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Manders, Irv",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. The Firestarter psychologist is not merged with a same-named IT character; Cap Hollister is not inferred to be an Institute character. No actor likeness, later fate or unstated physical trait imported."
+      },
+      {
+        "assertion_id": "assertion:cast18:norma-manders",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Manders, Norma; Breedlove, Norma",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. The Firestarter psychologist is not merged with a same-named IT character; Cap Hollister is not inferred to be an Institute character. No actor likeness, later fate or unstated physical trait imported."
+      },
+      {
+        "assertion_id": "assertion:cast18:herman-pynchot",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Pynchot, Dr. Herman",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. The Firestarter psychologist is not merged with a same-named IT character; Cap Hollister is not inferred to be an Institute character. No actor likeness, later fate or unstated physical trait imported."
+      },
+      {
+        "assertion_id": "assertion:cast18:joseph-wanless",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Wanless, Dr. Joseph",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. The Firestarter psychologist is not merged with a same-named IT character; Cap Hollister is not inferred to be an Institute character. No actor likeness, later fate or unstated physical trait imported."
+      },
+      {
+        "assertion_id": "assertion:cast18:albert-steinowitz",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Steinowitz, Albert",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. The Firestarter psychologist is not merged with a same-named IT character; Cap Hollister is not inferred to be an Institute character. No actor likeness, later fate or unstated physical trait imported."
+      },
+      {
+        "assertion_id": "assertion:cast18:patrick-hockstetter-firestarter",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Hockstetter, Patrick",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. The Firestarter psychologist is not merged with a same-named IT character; Cap Hollister is not inferred to be an Institute character. No actor likeness, later fate or unstated physical trait imported."
+      },
+      {
+        "assertion_id": "assertion:cast18:ralph-baxter",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Baxter, Ralph",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. The Firestarter psychologist is not merged with a same-named IT character; Cap Hollister is not inferred to be an Institute character. No actor likeness, later fate or unstated physical trait imported."
+      },
+      {
+        "assertion_id": "assertion:cast18:peter-drabble",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Drabble, Peter",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. The Firestarter psychologist is not merged with a same-named IT character; Cap Hollister is not inferred to be an Institute character. No actor likeness, later fate or unstated physical trait imported."
+      },
+      {
+        "assertion_id": "assertion:cast18:physical:john-rainbird:height",
+        "source_id": "source:cast18:winter-firestarter",
+        "locator": "Printed p. 28 (PDF page 28), Shadowings: Rainbird description reproduced from the novel.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Signed criticism by Douglas E. Winter quotes the literary description. The review, not the hosting archive, is the source. Reference review only: no complete named-edition/page verification or screen likeness. Injury cause and ethnicity are not inferred from appearance."
+      },
+      {
+        "assertion_id": "assertion:cast18:physical:john-rainbird:hair",
+        "source_id": "source:cast18:winter-firestarter",
+        "locator": "Printed p. 28 (PDF page 28), Shadowings: Rainbird description reproduced from the novel.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Signed criticism by Douglas E. Winter quotes the literary description. The review, not the hosting archive, is the source. Reference review only: no complete named-edition/page verification or screen likeness. Injury cause and ethnicity are not inferred from appearance."
+      },
+      {
+        "assertion_id": "assertion:cast18:physical:john-rainbird:face",
+        "source_id": "source:cast18:winter-firestarter",
+        "locator": "Printed p. 28 (PDF page 28), Shadowings: Rainbird description reproduced from the novel.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Signed criticism by Douglas E. Winter quotes the literary description. The review, not the hosting archive, is the source. Reference review only: no complete named-edition/page verification or screen likeness. Injury cause and ethnicity are not inferred from appearance."
+      },
+      {
+        "assertion_id": "assertion:cast18:physical:john-rainbird:eyes",
+        "source_id": "source:cast18:winter-firestarter",
+        "locator": "Printed p. 28 (PDF page 28), Shadowings: Rainbird description reproduced from the novel.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Signed criticism by Douglas E. Winter quotes the literary description. The review, not the hosting archive, is the source. Reference review only: no complete named-edition/page verification or screen likeness. Injury cause and ethnicity are not inferred from appearance."
+      },
+      {
+        "assertion_id": "assertion:cast18:slumberland-motel:place-appearance",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Cunningham, Lena; Cunningham, Sam",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited functional setting orientation only. No address, architecture, filming location or exact geographic coordinates inferred."
+      },
+      {
+        "assertion_id": "assertion:cast18:slumberland-motel:environment-description",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Cunningham, Lena; Cunningham, Sam",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited functional setting orientation only. No address, architecture, filming location or exact geographic coordinates inferred."
+      },
+      {
+        "assertion_id": "assertion:cast18:bradford-general-store:place-appearance",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Rowley, Jake",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited functional setting orientation only. No address, architecture, filming location or exact geographic coordinates inferred."
+      },
+      {
+        "assertion_id": "assertion:cast18:bradford-general-store:environment-description",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Rowley, Jake",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited functional setting orientation only. No address, architecture, filming location or exact geographic coordinates inferred."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:cast18:physical:john-rainbird:height",
+        "category": "height"
+      },
+      {
+        "assertion_id": "assertion:cast18:physical:john-rainbird:hair",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:cast18:physical:john-rainbird:face",
+        "category": "face"
+      },
+      {
+        "assertion_id": "assertion:cast18:physical:john-rainbird:eyes",
+        "category": "eyes"
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast18:andy-mcgee",
+        "character_id": "character:andy-mcgee",
+        "work_id": "work:novel:firestarter",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence within a partial literary selection, not a source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast18:vicky-mcgee",
+        "character_id": "character:vicky-mcgee",
+        "work_id": "work:novel:firestarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence within a partial literary selection, not a source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast18:john-rainbird",
+        "character_id": "character:john-rainbird",
+        "work_id": "work:novel:firestarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence within a partial literary selection, not a source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast18:cap-hollister",
+        "character_id": "character:cap-hollister",
+        "work_id": "work:novel:firestarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence within a partial literary selection, not a source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast18:irv-manders",
+        "character_id": "character:irv-manders",
+        "work_id": "work:novel:firestarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence within a partial literary selection, not a source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast18:norma-manders",
+        "character_id": "character:norma-manders",
+        "work_id": "work:novel:firestarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence within a partial literary selection, not a source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast18:herman-pynchot",
+        "character_id": "character:herman-pynchot",
+        "work_id": "work:novel:firestarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence within a partial literary selection, not a source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast18:joseph-wanless",
+        "character_id": "character:joseph-wanless",
+        "work_id": "work:novel:firestarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence within a partial literary selection, not a source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast18:albert-steinowitz",
+        "character_id": "character:albert-steinowitz",
+        "work_id": "work:novel:firestarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence within a partial literary selection, not a source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast18:patrick-hockstetter-firestarter",
+        "character_id": "character:patrick-hockstetter-firestarter",
+        "work_id": "work:novel:firestarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence within a partial literary selection, not a source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast18:ralph-baxter",
+        "character_id": "character:ralph-baxter",
+        "work_id": "work:novel:firestarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence within a partial literary selection, not a source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast18:peter-drabble",
+        "character_id": "character:peter-drabble",
+        "work_id": "work:novel:firestarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence within a partial literary selection, not a source-issued ranking.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp:appearance:charlie-mcgee",
+        "character_id": "character:charlie-mcgee",
+        "work_id": "work:novel:firestarter",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial classification in a partial cast. The horse remains an animal character; existing work/stage-specific traits remain separate.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp:appearance:necromancer",
+        "character_id": "character:necromancer",
+        "work_id": "work:novel:firestarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial classification in a partial cast. The horse remains an animal character; existing work/stage-specific traits remain separate.",
+        "reviewed_on": "2026-11-15"
+      }
+    ],
+    "name_variant": [
+      {
+        "entity_id": "character:vicky-mcgee",
+        "name": "Vicky Tomlinson",
+        "context_work_id": "work:novel:firestarter",
+        "note": "Explicit maiden name in the novel index. Same person; not another identity."
+      },
+      {
+        "entity_id": "character:norma-manders",
+        "name": "Norma Breedlove",
+        "context_work_id": "work:novel:firestarter",
+        "note": "Explicit maiden name in the novel index. Same person; not another identity."
+      }
+    ],
+    "research_task": [
+      {
+        "id": "research:firestarter:charlie-age",
+        "entity_id": "character:charlie-mcgee",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "reason": "age-conflict",
+        "detail": "The official From the Flap calls Charlie eight, while Characters calls her seven. Review narrative stage and edition context before asserting an age; do not use age as a visible feature or transfer screen ages."
+      }
+    ]
+  }
+}

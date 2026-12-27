@@ -10,12 +10,23 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "test": "pnpm run build && node --test tests/release.test.mjs",
+    "test": "pnpm run data:check && pnpm run build && node --test tests/*.test.mjs",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "enrich:google-books": "node --env-file=.env.local scripts/enrich-google-books.mjs",
     "enrich:tmdb": "node --env-file=.env.local scripts/enrich-screen-tmdb.mjs",
     "research:index": "node scripts/build-research-index.mjs",
-    "audit:covers": "node scripts/audit-openlibrary-covers.mjs"
+    "audit:covers": "node scripts/audit-openlibrary-covers.mjs",
+    "data:check": "node scripts/clean-catalogue.mjs --check",
+    "data:preview": "node scripts/clean-catalogue.mjs",
+    "data:clean": "node scripts/clean-catalogue.mjs --apply",
+    "catalogue:v2:prepare": "node catalogue-v2/scripts/prepare-local.mjs",
+    "catalogue:v2:test": "node --test tests/catalogue-v2.test.mjs",
+    "catalogue:v2:report:people": "node catalogue-v2/scripts/report-people-places.mjs",
+    "catalogue:v2:export": "node catalogue-v2/scripts/ensure-site.mjs",
+    "predev": "pnpm catalogue:v2:export",
+    "prebuild": "pnpm catalogue:v2:export",
+    "catalogue:v2:check-site": "node catalogue-v2/scripts/check-site.mjs",
+    "catalogue:v2:refresh": "node catalogue-v2/scripts/ensure-site.mjs --force"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
@@ -24,6 +35,7 @@
     "react-dom": "19.2.6"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "^0.5.16",
     "@eslint/js": "9.39.4",
     "@next/eslint-plugin-next": "16.2.6",
     "@tailwindcss/postcss": "4.2.1",

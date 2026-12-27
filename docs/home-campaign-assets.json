@@ -1,0 +1,50 @@
+[
+  {
+    "filename": "public/art/heroes/home-campaign-v2-light-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 173372
+  },
+  {
+    "filename": "public/art/heroes/home-campaign-v2-light-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 309960
+  },
+  {
+    "filename": "public/art/heroes/home-campaign-v2-light-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 81341
+  },
+  {
+    "filename": "public/art/heroes/home-campaign-v2-light-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 143820
+  },
+  {
+    "filename": "public/art/heroes/home-campaign-v2-dark-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 109511
+  },
+  {
+    "filename": "public/art/heroes/home-campaign-v2-dark-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 153256
+  },
+  {
+    "filename": "public/art/heroes/home-campaign-v2-dark-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 58854
+  },
+  {
+    "filename": "public/art/heroes/home-campaign-v2-dark-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 83376
+  }
+]

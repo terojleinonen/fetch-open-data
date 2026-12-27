@@ -1,0 +1,7 @@
+import type {CSSProperties} from 'react';
+import {characterPortraits,portraitImageSet,type CharacterPortraitSlug} from '@/lib/character-portraits';
+export function CharacterPortrait({slug,name,large=false,caption}:{slug:CharacterPortraitSlug;name:string;large?:boolean;caption?:string}){
+ const p=characterPortraits.find(p=>p.slug===slug);const kind=p&&'visualKind' in p?p.visualKind:'portrait';
+ const style={'--portrait-light-large':portraitImageSet(slug,'light','large'),'--portrait-dark-large':portraitImageSet(slug,'dark','large'),'--portrait-light-small':portraitImageSet(slug,'light','small'),'--portrait-dark-small':portraitImageSet(slug,'dark','small')} as CSSProperties;
+ return <><div className={`sk-record-image sk-image-portraits sk-character-study ${large?'sk-character-study-large':''}`} data-character-study={slug} data-visual-kind={kind} style={style}><div className="sk-character-study-image" role="img" aria-label={`${name} — ${kind==='manuscript'?'imagined manuscript illustration':kind==='abstract'?'abstract artistic interpretation':kind==='technical'?'imagined technical illustration':'original character interpretation'}`}/><span className="sk-character-file-tag">{kind==='manuscript'?'IMAGINED MANUSCRIPT':kind==='abstract'?'SYMBOLIC INTERPRETATION':kind==='technical'?'IMAGINED ENGINEERING PLATE':'FICTIONAL ARCHIVE STUDY'}</span></div>{caption&&<div className="sk-art-caption"><small>{caption}</small></div>}</>;
+}

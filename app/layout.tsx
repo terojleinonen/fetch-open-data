@@ -1,3 +1,5 @@
+import { Analytics } from "@vercel/analytics/next";
+import {HeroBackdrop} from '@/components/redesign/HeroBackdrop';
 import type { Metadata } from "next";
 import {
   Bodoni_Moda,
@@ -5,9 +7,12 @@ import {
   Geist_Mono,
   Source_Serif_4,
 } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
 import { Header, Footer } from "@/components/SiteChrome";
 import "./globals.css";
+import "./institute-cast.css";
+import "./stand-cast.css";
+import "./tower-trail.css";
+
 import "./covers.css";
 import "./connections.css";
 import "./archive-explorer.css";
@@ -17,6 +22,21 @@ import "./timeline.css";
 import "./catalogues.css";
 import "./generated-art.css";
 import "./responsive.css";
+import "./library/library.css";
+import "./home-library.css";
+import "./library-collections.css";
+import "./redesign.css";
+import "./cinematic-hero.css";
+import "./hero-gallery.css";
+import "./character-studies.css";
+import "./home-campaign.css";
+import "./site-header.css";
+import "./section-heroes.css";
+import "./reading-surfaces.css";
+import "./hero-transition.css";
+import "./detail-heroes.css";
+import "./navigation-accessibility.css";
+import "./text-dossiers.css";
 
 const sans = Geist({ variable: "--font-sans", subsets: ["latin"] });
 const mono = Geist_Mono({ variable: "--font-mono", subsets: ["latin"] });
@@ -55,10 +75,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" data-theme="noir" suppressHydrationWarning>
+    <html lang="en" data-scroll-behavior="smooth" data-theme="noir" suppressHydrationWarning>
+      <head><script dangerouslySetInnerHTML={{__html:"try{document.documentElement.dataset.theme=localStorage.getItem('sku-theme')==='ivory'?'ivory':'noir'}catch(e){}"}}/></head>
       <body
+        data-catalogue-source="catalogue-v2-postgresql"
         className={`${sans.variable} ${mono.variable} ${display.variable} ${serif.variable}`}
       >
+        <HeroBackdrop/>
         <Header />
         <span id="primary-content" className="skip-target" tabIndex={-1} />
         {children}

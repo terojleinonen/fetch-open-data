@@ -1,0 +1,1189 @@
+{
+  "importedOn": "2026-11-14",
+  "covers": [
+    {
+      "legacyId": "entity:7295e78097bc2177100b5e13",
+      "workId": "work:novel:11-22-63",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781451627282-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:ec3988fa63d9858a727956ec",
+      "workId": "work:novel:bag-of-bones",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780684853505-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:7453078cc68ab63a45b8dedd",
+      "workId": "work:novel:billy-summers",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781982173616-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:7a1654df9afe8800c42ccf01",
+      "workId": "work:novel:black-house",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780375504396-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:fd440393b14dcbdeb3b813dc",
+      "workId": "work:novel:blaze",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781416554844-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:66b2c0e92fee21d1263e2f3a",
+      "workId": "work:novel:carrie",
+      "imageUrl": "https://covers.openlibrary.org/b/id/238186-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:5a77d444465560ccb9afa551",
+      "workId": "work:novel:cell",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780743292337-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:727d93b9c374b5d73138af9c",
+      "workId": "work:cujo",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780670451937-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:fe5ec6803b7a27f412eccd8f",
+      "workId": "work:novel:cycle-of-the-werewolf",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780960382828-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:dbc170181030a216e80d9f78",
+      "workId": "work:novel:desperation",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780670868360-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:419261eaed8a62674971e5a4",
+      "workId": "work:novel:doctor-sleep",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781476727653-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:8aa003dc21b457a9f52b07fc",
+      "workId": "work:novel:dolores-claiborne",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780670844524-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:ebe27583cc903b02e7711fec",
+      "workId": "work:novel:dreamcatcher",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780743211383-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:cbe42c7fd05e880e1d01eaee",
+      "workId": "work:novel:duma-key",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781416552512-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:4bf4bb101c43997bc750d617",
+      "workId": "work:novella:elevation",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781982102319-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:6af9b64d81e5738bc2027127",
+      "workId": "work:novel:end-of-watch",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781501129742-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:10a7c5782fe841adb9704dea",
+      "workId": "work:novel:finders-keepers",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781501100079-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:2049d4933ddea861ccf6f5ab",
+      "workId": "work:novel:firestarter",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780670315413-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:c038658002d3c56b7b0a926e",
+      "workId": "work:novel:from-a-buick-8",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780743211376-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:0eaea6e4f62cf7e135c59ee5",
+      "workId": "work:novel:geralds-game",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780670846504-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:2504bf3bfcbc1ef9ccd39a8e",
+      "workId": "work:novella:gwendys-button-box",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781587676109-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:47c16d3655155d86732b9ee5",
+      "workId": "work:novel:insomnia",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780670855032-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:6693f7877e71242290977eda",
+      "workId": "work:novel:it",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780670813025-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:af937b3ba36327b48b5142cb",
+      "workId": "work:novel:joyland",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781781162644-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:0c91c18582535495fbff1833",
+      "workId": "work:novel:later",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781789096491-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:73a3e7b4569ef4e367de8603",
+      "workId": "work:novel:liseys-story",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780743289412-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:c82b747a93f2bc2e60069926",
+      "workId": "work:misery",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780670813643-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:ac80ba5ccfca6005e51a34de",
+      "workId": "work:novel:mr-mercedes",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781476754451-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:1e9121d8187f53d47d8af3cd",
+      "workId": "work:novel:needful-things",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780670839537-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:1db9b714a41a212aa0fbacaa",
+      "workId": "work:novel:pet-sematary",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780385182447-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:f52710bbdbc966d2b9521f6e",
+      "workId": "work:novel:rage",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780451076458-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:3b666b3cf810092ef6bd0d85",
+      "workId": "work:novel:revival",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781476770383-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:2dbc45659a4e0f4d1a304978",
+      "workId": "work:novel:rose-madder",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780670858699-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:1f919d4cdc2336ca1fcd6e6d",
+      "workId": "work:novel:salems-lot",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780385007511-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:e90743e421788cbacdfd5228",
+      "workId": "work:novel:sleeping-beauties",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781501163401-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:81517a9b19c0b4ed07427210",
+      "workId": "work:novel:colorado-kid",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780843955842-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:7cebc70780d2f554cc4a4a53",
+      "workId": "work:novel:dark-half",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780670829828-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:f6d2cc1ed4c3608bd02d9d2d",
+      "workId": "work:novel:dark-tower-the-drawing-of-the-three",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780937986905-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:b2927e1d88f48a0f2521d68d",
+      "workId": "work:novel:dark-tower-the-waste-lands",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780937986172-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:8a53ef3c0df2396cde5ca027",
+      "workId": "work:novel:dark-tower-wizard-and-glass",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781880418383-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:617e16933a268097ad0fa2b2",
+      "workId": "work:novel:dark-tower-wolves-of-the-calla",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781880418567-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:fe5e8916131837ca65ee4c9e",
+      "workId": "work:novel:dark-tower-song-of-susannah",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781880418598-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:36ce89fc8ef9c445fa03fced",
+      "workId": "work:novel:dark-tower-the-gunslinger",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780937986509-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:6e3f6911dfe149336e955dc5",
+      "workId": "work:novel:dead-zone",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780670260775-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:f6b33348966e0569e79221a9",
+      "workId": "work:novel:eyes-of-the-dragon",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780670814589-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:15852063eea6ca0e73d7b5e6",
+      "workId": "work:novel:girl-who-loved-tom-gordon",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780684867625-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:ee61cd9561ed21fb5eac8d72",
+      "workId": "work:novel:institute",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781982110567-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:eb4b21edd5ba486c11d13f4e",
+      "workId": "work:novel:long-walk",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780451087546-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:0b6670c48b2ce2c6420b32ac",
+      "workId": "work:novel:outsider",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781501180989-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:9f677bfc6acd0b58347644ba",
+      "workId": "work:novel:regulators",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780525941903-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:aa116a4111cd45689e839fc7",
+      "workId": "work:novel:running-man",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780451115089-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:2fc2bfc8f2b67c39df10ec46",
+      "workId": "work:the-shining",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780385121675-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:b3f6f77660b8d38ecfd2853e",
+      "workId": "work:novel:stand",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780385199575-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:ff7cc255856a1353457b2ce6",
+      "workId": "work:novel:talisman",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780670691999-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:a07e9e94428d25e95c0915db",
+      "workId": "work:novel:tommyknockers",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780399133145-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:1afebf28d81eb85938e96d9e",
+      "workId": "work:novel:thinner",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9780453004688-L.jpg?default=false"
+    },
+    {
+      "legacyId": "entity:933837205fea0cb6cbe04c0c",
+      "workId": "work:novel:under-the-dome",
+      "imageUrl": "https://covers.openlibrary.org/b/isbn/9781439148501-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:d4bb1b97b1b423f9059db3c7",
+      "workId": "work:short-story:1922",
+      "imageUrl": "https://covers.openlibrary.org/b/id/14655282-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:6f3850e9fed4585aafaa03e2",
+      "workId": "work:short-story:1408",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8586090-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:b5b7ef0c8bcddd504f02e1c9",
+      "workId": "work:short-story:a-good-marriage",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8588024-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:cc240f920a745be8d628da2d",
+      "workId": "work:short-story:all-that-you-love-will-be-carried-away",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8586183-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:92685f661c8a2b6e546f9498",
+      "workId": "work:short-story:autopsy-room-four",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8586835-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:11e73e679052edc02c320de0",
+      "workId": "work:novella:apt-pupil",
+      "imageUrl": "https://covers.openlibrary.org/b/id/14655189-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:c5dea91578f769407fcd7de5",
+      "workId": "work:short-story:big-driver",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8588032-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:1865c7e2a0ed928bfd9f2a46",
+      "workId": "work:novella:blockade-billy",
+      "imageUrl": "https://covers.openlibrary.org/b/id/9324873-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:6734f2aa1ec9d51c1cf693c7",
+      "workId": "work:christine",
+      "imageUrl": "https://covers.openlibrary.org/b/id/14655985-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:3f4dd0cf4bb2cd54b68b7de5",
+      "workId": "work:short-story:children-of-the-corn",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8595626-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:99120bab8e650a0cf9387320",
+      "workId": "work:short-story:crouch-end",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8566413-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:3270e1eaa91592e2c35a6786",
+      "workId": "work:novel:cycle-of-the-werewolf",
+      "imageUrl": "https://covers.openlibrary.org/b/id/14651552-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:0b8cf368f990c7fa38fd44de",
+      "workId": "work:short-story:dedication",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8566425-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:f28f012f4444cbfd9b31bbce",
+      "workId": "work:short-story:dolans-cadillac",
+      "imageUrl": "https://covers.openlibrary.org/b/id/10710279-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:b5dfafd4d928f9790ea6ea26",
+      "workId": "work:novella:elevation",
+      "imageUrl": "https://covers.openlibrary.org/b/id/12376066-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:887baf82654aa88b42c732d0",
+      "workId": "work:short-story:drunken-fireworks",
+      "imageUrl": "https://covers.openlibrary.org/b/id/10531247-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:833a52d6cd5750643c4c628f",
+      "workId": "work:short-story:gramma",
+      "imageUrl": "https://covers.openlibrary.org/b/id/13299906-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:774e19cbe3adb80b77b91b24",
+      "workId": "work:novella:gwendys-button-box",
+      "imageUrl": "https://covers.openlibrary.org/b/id/9325640-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:d9bc8cb3015873a018e8c8d6",
+      "workId": "work:novella:hearts-in-atlantis",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8536326-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:9e8d1440bd902746ac92ca83",
+      "workId": "work:novella:if-it-bleeds",
+      "imageUrl": "https://covers.openlibrary.org/b/id/14654512-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:1e384e13b5bc270b642a7807",
+      "workId": "work:short-story:in-the-deathroom",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8587450-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:3f443e31a7b0e709c9a1b49e",
+      "workId": "work:short-story:in-the-tall-grass",
+      "imageUrl": "https://covers.openlibrary.org/b/id/10460598-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:c474f5751aa9cd6a55dd6972",
+      "workId": "work:short-story:jerusalems-lot",
+      "imageUrl": "https://covers.openlibrary.org/b/id/3256644-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:0a73e17b615dd73de4503d9c",
+      "workId": "work:short-story:lts-theory-of-pets",
+      "imageUrl": "https://covers.openlibrary.org/b/id/480143-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:c1c275469f583e884e4d3750",
+      "workId": "work:short-story:laurie",
+      "imageUrl": "https://covers.openlibrary.org/b/id/15135339-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:feadd355e68012b2ddd56d0a",
+      "workId": "work:short-story:lunch-at-the-gotham-cafe",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8587757-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:560f10d209d9dcf96280161b",
+      "workId": "work:short-story:mile-81",
+      "imageUrl": "https://covers.openlibrary.org/b/id/6941729-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:561e4e7f5ece5141c825b29b",
+      "workId": "work:short-story:mrs-todds-shortcut",
+      "imageUrl": "https://covers.openlibrary.org/b/id/9330664-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:8d82ca57c2d53c3643c90a10",
+      "workId": "work:short-story:my-pretty-pony",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8406193-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:a993fab32bde775560b45346",
+      "workId": "work:novella:n",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8567073-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:53c8ecc0bba38d4c3600f75a",
+      "workId": "work:short-story:nona",
+      "imageUrl": "https://covers.openlibrary.org/b/id/9334019-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:71d725cbcc196e4e1670a493",
+      "workId": "work:short-story:one-for-the-road",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8595641-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:b5d8a1192f367926b28d764f",
+      "workId": "work:short-story:quitters-inc",
+      "imageUrl": "https://covers.openlibrary.org/b/id/1480217-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:e4efaa6b0213ff4c7ef7b44f",
+      "workId": "work:short-story:riding-the-bullet",
+      "imageUrl": "https://covers.openlibrary.org/b/id/10713065-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:0dfab0d0f1dcc43fb957fd39",
+      "workId": "work:novella:rita-hayworth-and-shawshank-redemption",
+      "imageUrl": "https://covers.openlibrary.org/b/id/14653969-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:a40484f1999d0407132a5a0d",
+      "workId": "work:novel:roadwork",
+      "imageUrl": "https://covers.openlibrary.org/b/id/14651941-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:b81b787f2f4d9c07a974efa4",
+      "workId": "work:novella:secret-window-secret-garden",
+      "imageUrl": "https://covers.openlibrary.org/b/id/297589-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:3b47c9f20b7bfbc1d7a3fd6e",
+      "workId": "work:short-story:stationary-bike",
+      "imageUrl": "https://covers.openlibrary.org/b/id/481253-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:0194ce7d888c6109a8573fb7",
+      "workId": "work:novella:body",
+      "imageUrl": "https://covers.openlibrary.org/b/id/14655703-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:2ee68d4ab51536901418dfc7",
+      "workId": "work:novella:breathing-method",
+      "imageUrl": "https://covers.openlibrary.org/b/id/14655051-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:837bfc0402066bb52669be42",
+      "workId": "work:short-story:doctors-case",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8566387-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:a34163a2432c0051422d86a4",
+      "workId": "work:short-story:gingerbread-girl",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8289065-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:f102c68c58c16ff01197f8bd",
+      "workId": "work:novel:green-mile-the-complete-serial-novel",
+      "imageUrl": "https://covers.openlibrary.org/b/id/9334567-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:fa50c4c59f229ec5473cc3ec",
+      "workId": "work:short-story:house-on-maple-street",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8566519-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:30bf0e26b1dd8f082e77acb3",
+      "workId": "work:short-story:jaunt",
+      "imageUrl": "https://covers.openlibrary.org/b/id/9330670-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:3ef87309ee844f37eb6f50f3",
+      "workId": "work:novella:langoliers",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8565901-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:97c61981859be8c5885acbdc",
+      "workId": "work:novella:library-policeman",
+      "imageUrl": "https://covers.openlibrary.org/b/id/297590-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:32bf79d6039471ce2d41651e",
+      "workId": "work:novella:life-of-chuck",
+      "imageUrl": "https://covers.openlibrary.org/b/id/15138572-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:0e849ce60fe48c8b6ade1137",
+      "workId": "work:short-story:little-sisters-of-eluria",
+      "imageUrl": "https://covers.openlibrary.org/b/id/7029831-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:f85d8cefa8276b7d47c5372d",
+      "workId": "work:short-story:man-in-the-black-suit",
+      "imageUrl": "https://covers.openlibrary.org/b/id/480345-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:17f726621b52c5d5e926e0ab",
+      "workId": "work:novella:mist",
+      "imageUrl": "https://covers.openlibrary.org/b/id/9330636-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:92a75528ac6a88c5e0b17459",
+      "workId": "work:short-story:moving-finger",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8566505-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:c32d3fb77f01d159fd130ab5",
+      "workId": "work:short-story:night-flier",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8566466-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:f9367c1364f286e6777182b7",
+      "workId": "work:short-story:road-virus-heads-north",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8587761-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:1100a512833a0a8b4c72a25f",
+      "workId": "work:novel:stand",
+      "imageUrl": "https://covers.openlibrary.org/b/id/9255992-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:df14c64beecb6f0c70849652",
+      "workId": "work:novella:sun-dog",
+      "imageUrl": "https://covers.openlibrary.org/b/id/14655214-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:82d5cd95eb6ff440e7c219e3",
+      "workId": "work:short-story:things-they-left-behind",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8567090-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:c546d7c94e2b98a60ca667c2",
+      "workId": "work:short-story:ten-o-clock-people",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8566437-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:0df3f004b15dca496988e8b9",
+      "workId": "work:short-story:throttle",
+      "imageUrl": "https://covers.openlibrary.org/b/id/14655558-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:a68977442eaa6915f553ba04",
+      "workId": "work:short-story:umneys-last-case",
+      "imageUrl": "https://covers.openlibrary.org/b/id/14651352-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:caa64bfc9deec277786406d3",
+      "workId": "work:novella:ur",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8536417-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:53ca289bf6459ef518a413e1",
+      "workId": "work:short-story:word-processor-of-the-gods",
+      "imageUrl": "https://covers.openlibrary.org/b/id/9333895-L.jpg?default=false"
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:8a06824f488936b87f30a546",
+      "workId": "work:short-story:you-know-they-got-a-hell-of-a-band",
+      "imageUrl": "https://covers.openlibrary.org/b/id/8566527-L.jpg?default=false"
+    }
+  ],
+  "screens": [
+    {
+      "legacyId": "entity:c6a8717926654cb34b2516ed",
+      "productionId": "production:tmdb:movie:748230",
+      "title": "'Salem's Lot (2024 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:46a94337fd98d5d6f68b7e59",
+      "productionId": "production:tmdb:tv:64464",
+      "title": "11.22.63 (miniseries)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:fd470e74a509cd69e9b82993",
+      "productionId": "production:tmdb:movie:3021",
+      "title": "1408 (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:967d615256cdb3a23fe4301f",
+      "productionId": "production:tmdb:movie:452507",
+      "title": "1922 (2017 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:2864b392a2a5911cc64408e7",
+      "productionId": "production:tmdb:movie:288281",
+      "title": "A Good Marriage (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:2891f4e6aedd88616979f288",
+      "productionId": "production:tmdb:movie:9445",
+      "title": "Apt Pupil (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:367f89449ed270d8cb1b85aa",
+      "productionId": "production:tmdb:tv:39758",
+      "title": "Bag of Bones (miniseries)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:bb5b486f20fac9e3fd5334ef",
+      "productionId": "production:tmdb:movie:297961",
+      "title": "Big Driver (TV film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:329d25fa9b56f3f78208d123",
+      "productionId": "production:tmdb:movie:7340",
+      "title": "Carrie (1976 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:f35ea54b5b2097e06e787f6e",
+      "productionId": "production:tmdb:movie:7342",
+      "title": "Carrie (2002 TV film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:2114a35618a3f59d18c7380e",
+      "productionId": "production:tmdb:movie:133805",
+      "title": "Carrie (2013 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:169e5caaa9bc935372390d0a",
+      "productionId": "production:tmdb:movie:10552",
+      "title": "Cat's Eye",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:fbe35b560aaf46423a2f9e72",
+      "productionId": "production:tmdb:movie:168098",
+      "title": "Cell (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:5fbd510abae7f32c61f74a86",
+      "productionId": "production:tmdb:tv:126118",
+      "title": "Chapelwaite",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:37d2482aa8476578b35e0c00",
+      "productionId": "production:tmdb:movie:10823",
+      "title": "Children of the Corn (1984 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:a0046927680f3da7f9c56f03",
+      "productionId": "production:tmdb:movie:25754",
+      "title": "Children of the Corn (2009 TV film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:1bc499500b0b6862c7432307",
+      "productionId": "production:tmdb:movie:701121",
+      "title": "Children of the Corn (2020 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:30cc68ab8a830dd3ec3f6428",
+      "productionId": "production:tmdb:movie:8769",
+      "title": "Christine (1983 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:538e26f774bd6f782223ded5",
+      "productionId": "production:tmdb:movie:16281",
+      "title": "Creepshow",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:f32852f7ec553afd78b21921",
+      "productionId": "production:tmdb:tv:86686",
+      "title": "Creepshow (TV series)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:4d6cc985adcc08506eb42d5d",
+      "productionId": "production:tmdb:movie:16288",
+      "title": "Creepshow 2",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:2dba93037a4d9c4f76c5aff0",
+      "productionId": "production:tmdb:movie:10489",
+      "title": "Cujo (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:90978abd3fd67ad02e988869",
+      "productionId": "production:tmdb:movie:10004",
+      "title": "Desperation (TV film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:e3ef2259ee3eb49d83650094",
+      "productionId": "production:tmdb:movie:501170",
+      "title": "Doctor Sleep (2019 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:ba0dd71fa59de62d33ef1a5e",
+      "productionId": "production:tmdb:movie:19823",
+      "title": "Dolan's Cadillac (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:a0072ca89c26da28335531f4",
+      "productionId": "production:tmdb:movie:11929",
+      "title": "Dolores Claiborne (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:d0166aeeff00f5ef6af3792f",
+      "productionId": "production:tmdb:movie:6171",
+      "title": "Dreamcatcher (2003 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:7063a99dc83b51c57cbade44",
+      "productionId": "production:tmdb:movie:11495",
+      "title": "Firestarter (1984 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:9ae10284f8e39acc8c0c8ada",
+      "productionId": "production:tmdb:movie:532710",
+      "title": "Firestarter (2022 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:2194d12fc4c9d0494aa12ca4",
+      "productionId": "production:tmdb:movie:343674",
+      "title": "Gerald's Game (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:42bd9fe601af1402179fa310",
+      "productionId": "production:tmdb:movie:19158",
+      "title": "Graveyard Shift (1990 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:223f303af85fab42c7c4c2b8",
+      "productionId": "production:tmdb:tv:33001",
+      "title": "Haven (TV series)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:b42290f74152c39c562ebfca",
+      "productionId": "production:tmdb:movie:11313",
+      "title": "Hearts in Atlantis (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:666fb39ce0c6ea150541fdf2",
+      "productionId": "production:tmdb:movie:523139",
+      "title": "In the Tall Grass (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:2c76840eb9ba2478b7b16630",
+      "productionId": "production:tmdb:movie:346364",
+      "title": "It (2017 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:48d2e4e8c08ac5830dadb34b",
+      "productionId": "production:tmdb:tv:19614",
+      "title": "It (miniseries)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:c18e9817a7f7bcb7ff714381",
+      "productionId": "production:tmdb:movie:474350",
+      "title": "It Chapter Two",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:9a503316f4ae9067525775b7",
+      "productionId": "production:tmdb:tv:95839",
+      "title": "Lisey's Story (miniseries)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:626cd46da564ab06877cd427",
+      "productionId": "production:tmdb:movie:9980",
+      "title": "Maximum Overdrive",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:86444e0048dc1f04985957b5",
+      "productionId": "production:tmdb:movie:180305",
+      "title": "Mercy (2014 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:e4e5f2ac3fa98dbc6a838080",
+      "productionId": "production:tmdb:movie:1700",
+      "title": "Misery (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:729d1c606e0abb8bd9bfd229",
+      "productionId": "production:tmdb:movie:723419",
+      "title": "Mr. Harrigan's Phone (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:c721c8708f4964a0b68170bc",
+      "productionId": "production:tmdb:tv:70485",
+      "title": "Mr. Mercedes (TV series)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:4b7d9873b2eddeff53e8d10f",
+      "productionId": "production:tmdb:movie:10657",
+      "title": "Needful Things (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:a9f8f7fe927a3592f5603a57",
+      "productionId": "production:tmdb:tv:4340",
+      "title": "Nightmares & Dreamscapes: From the Stories of Stephen King",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:3ac1eb588f8ad5dc75049d23",
+      "productionId": "production:tmdb:movie:36204",
+      "title": "No Smoking (2007 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:d90531aadb5655747b74f9cd",
+      "productionId": "production:tmdb:movie:8913",
+      "title": "Pet Sematary (1989 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:d0b6c2bdbbc76d32ebd4de70",
+      "productionId": "production:tmdb:movie:157433",
+      "title": "Pet Sematary (2019 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:ecd3c6b761596d608bf09fd9",
+      "productionId": "production:tmdb:tv:48972",
+      "title": "Quicksilver Highway",
+      "poster": false
+    },
+    {
+      "legacyId": "entity:e7cac0484450a73adb7d7090",
+      "productionId": "production:tmdb:movie:12483",
+      "title": "Riding the Bullet (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:cfa16d31bb68978825cd225d",
+      "productionId": "production:tmdb:tv:16118",
+      "title": "Salem's Lot (1979 miniseries)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:1c159fb5840e106f16ef6cea",
+      "productionId": "production:tmdb:tv:19531",
+      "title": "Salem's Lot (2004 miniseries)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:dd861ffba5338aadfb181815",
+      "productionId": "production:tmdb:movie:1586",
+      "title": "Secret Window",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:a6af6cb180a8488e069032f7",
+      "productionId": "production:tmdb:movie:17898",
+      "title": "Silver Bullet",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:e500f38cb9341fa0f8eb6c0a",
+      "productionId": "production:tmdb:movie:27769",
+      "title": "Sometimes They Come Back (TV film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:6feac12f7f5c718a509a08f1",
+      "productionId": "production:tmdb:movie:235",
+      "title": "Stand by Me (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:b9f53dcaa040d2d953f0a785",
+      "productionId": "production:tmdb:movie:20701",
+      "title": "Tales from the Darkside: The Movie",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:7c0c1c635efd104525941e67",
+      "productionId": "production:tmdb:movie:532408",
+      "title": "The Boogeyman (2023 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:bc2b137c312c25a309252440",
+      "productionId": "production:tmdb:movie:10349",
+      "title": "The Dark Half (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:d1279698df03e018b79388ba",
+      "productionId": "production:tmdb:movie:353491",
+      "title": "The Dark Tower (2017 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:30a96e07d8effc8ba47d107a",
+      "productionId": "production:tmdb:tv:1475",
+      "title": "The Dead Zone (TV series)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:3a644b1e41ffd5b50b9deec9",
+      "productionId": "production:tmdb:movie:11336",
+      "title": "The Dead Zone (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:75ab077adcf31ca444c8eb92",
+      "productionId": "production:tmdb:movie:497",
+      "title": "The Green Mile (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:78ea3e56a3346f0e1094078b",
+      "productionId": "production:tmdb:tv:253372",
+      "title": "The Institute (TV series)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:54c8d969c79eb6671a7f8457",
+      "productionId": "production:tmdb:tv:18197",
+      "title": "The Langoliers (miniseries)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:fb2219c1033aec3029953224",
+      "productionId": "production:tmdb:movie:842924",
+      "title": "The Life of Chuck (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:f4ec3f0c70eb6a7403ce5115",
+      "productionId": "production:tmdb:movie:604079",
+      "title": "The Long Walk (2025 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:ac42b52ea87df89fe5fa953a",
+      "productionId": "production:tmdb:movie:13559",
+      "title": "The Mangler (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:f944d2ef8feff90826c08ed1",
+      "productionId": "production:tmdb:tv:68315",
+      "title": "The Mist (TV series)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:4ca685df2316a93d36080c0b",
+      "productionId": "production:tmdb:movie:5876",
+      "title": "The Mist (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:0e53fdb37e65e751e5d68a59",
+      "productionId": "production:tmdb:movie:1124620",
+      "title": "The Monkey (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:61b0dedc26ccad3d5cfb53cf",
+      "productionId": "production:tmdb:movie:12238",
+      "title": "The Night Flier (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:47956a8953957d353e484ab5",
+      "productionId": "production:tmdb:tv:84661",
+      "title": "The Outsider (miniseries)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:265e1c1665512d5629d2c031",
+      "productionId": "production:tmdb:movie:865",
+      "title": "The Running Man (1987 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:a4600aa6525934818bc1583e",
+      "productionId": "production:tmdb:movie:798645",
+      "title": "The Running Man (2025 film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:9d26f42b725b29d217c11bf4",
+      "productionId": "production:tmdb:movie:278",
+      "title": "The Shawshank Redemption",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:fde0d2a7e3d5f0e934951c18",
+      "productionId": "production:tmdb:movie:694",
+      "title": "The Shining (film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:8c8af270f39e1262f7248cfd",
+      "productionId": "production:tmdb:tv:1867",
+      "title": "The Shining (miniseries)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:926ef4a7a7b75100e0687bf9",
+      "productionId": "production:tmdb:tv:9045",
+      "title": "The Stand (1994 miniseries)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:5a9ee1f2b82033416a1462d0",
+      "productionId": "production:tmdb:tv:16089",
+      "title": "The Tommyknockers (miniseries)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:c842cad85d0e611ee77e615e",
+      "productionId": "production:tmdb:movie:10280",
+      "title": "Thinner",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:f686e62182c92db0bc24e391",
+      "productionId": "production:tmdb:movie:17100",
+      "title": "Trucks (TV film)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:93c27883c7f374906ac7d22f",
+      "productionId": "production:tmdb:tv:46331",
+      "title": "Under the Dome (TV series)",
+      "poster": true
+    },
+    {
+      "legacyId": "entity:47edea271567741a1c52cda2",
+      "productionId": "production:tmdb:tv:212526",
+      "title": "Woh",
+      "poster": true
+    }
+  ],
+  "unmatchedCovers": [
+    {
+      "legacyId": "edition:openlibrary-cover:a450f6ed4275837bfeab583e",
+      "title": "The Gunslinger — Open Library cover record",
+      "reason": "No unique official-URL work match."
+    },
+    {
+      "legacyId": "edition:openlibrary-cover:43df7edf15d545d8c76955b1",
+      "title": "The Way Station — Open Library cover record",
+      "reason": "No unique official-URL work match."
+    }
+  ],
+  "excludedScreens": [
+    {
+      "legacyId": "entity:fa66db90fdb93a9defce46a6",
+      "title": "Billy Summers (film)",
+      "reason": "No cached TMDB match."
+    },
+    {
+      "legacyId": "entity:0f0a58f4b747eaa8cd579fa1",
+      "title": "Carrie (upcoming TV series)",
+      "reason": "No cached TMDB match."
+    },
+    {
+      "legacyId": "entity:eca4b72aab86e7f93fc321f3",
+      "title": "Fairy Tale (TV series)",
+      "reason": "Unverified same-title TV match; not established as King adaptation."
+    },
+    {
+      "legacyId": "entity:0728fa45f896f7294d87406c",
+      "title": "Gramma (The Twilight Zone episode)",
+      "reason": "No cached TMDB match."
+    },
+    {
+      "legacyId": "entity:8fef310657ff93fb0f76bb3e",
+      "title": "Heads Will Roll (Under the Dome episode)",
+      "reason": "No cached TMDB match."
+    },
+    {
+      "legacyId": "entity:d9a0679059542742500f4ba9",
+      "title": "People in the Rain (Mr. Mercedes episode)",
+      "reason": "No cached TMDB match."
+    },
+    {
+      "legacyId": "entity:fdd91db82c61e5b7bbe3bf20",
+      "title": "The Circle Closes (The Stand episode)",
+      "reason": "No cached TMDB match."
+    },
+    {
+      "legacyId": "entity:d7c8189e8bd32bb0726aa25e",
+      "title": "The House of the Dead (The Stand episode)",
+      "reason": "No cached TMDB match."
+    },
+    {
+      "legacyId": "entity:f0938c0a5381525ae4a1553e",
+      "title": "The Moving Finger (Monsters episode)",
+      "reason": "No cached TMDB match."
+    },
+    {
+      "legacyId": "entity:e7e72762d130625ae6a533e3",
+      "title": "The Revelations of 'Becka Paulson (The Outer Limits episode)",
+      "reason": "No cached TMDB match."
+    },
+    {
+      "legacyId": "entity:dff8181ae58b2b73149807e6",
+      "title": "The Stand (2020 miniseries)",
+      "reason": "Release-year mismatch between catalogue identity and TMDB match."
+    },
+    {
+      "legacyId": "entity:99a636bbf4c8bc6b1d49aa25",
+      "title": "The Word Processor of the Gods (Tales from the Darkside episode)",
+      "reason": "No cached TMDB match."
+    }
+  ],
+  "notes": [
+    "Only imagery and cached TMDB screen records are migrated. Literary identities and descriptions remain v2.",
+    "Cached screen metadata is not a fresh remote verification. Original-work links remain pending."
+  ]
+}

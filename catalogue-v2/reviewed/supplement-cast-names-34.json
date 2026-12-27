@@ -1,0 +1,1107 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-16",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:roland-deschain",
+        "kind": "character",
+        "label": "Roland Deschain",
+        "slug": "roland-deschain"
+      },
+      {
+        "id": "character:jake-chambers",
+        "kind": "character",
+        "label": "Jake Chambers",
+        "slug": "jake-chambers"
+      },
+      {
+        "id": "character:randall-flagg",
+        "kind": "character",
+        "label": "Randall Flagg",
+        "slug": "randall-flagg"
+      },
+      {
+        "id": "character:alice-gunslinger",
+        "kind": "character",
+        "label": "Alice (The Gunslinger)",
+        "slug": "alice-gunslinger"
+      },
+      {
+        "id": "character:eddie-dean",
+        "kind": "character",
+        "label": "Eddie Dean",
+        "slug": "eddie-dean"
+      },
+      {
+        "id": "character:susannah-dean",
+        "kind": "character",
+        "label": "Susannah Dean",
+        "slug": "susannah-dean"
+      },
+      {
+        "id": "character:jack-mort",
+        "kind": "character",
+        "label": "Jack Mort",
+        "slug": "jack-mort"
+      },
+      {
+        "id": "character:enrico-balazar",
+        "kind": "character",
+        "label": "Enrico Balazar",
+        "slug": "enrico-balazar"
+      },
+      {
+        "id": "character:henry-dean",
+        "kind": "character",
+        "label": "Henry Dean",
+        "slug": "henry-dean"
+      },
+      {
+        "id": "character:blaine-mono",
+        "kind": "character",
+        "label": "Blaine the Mono",
+        "slug": "blaine-mono"
+      },
+      {
+        "id": "character:gasher",
+        "kind": "character",
+        "label": "Gasher",
+        "slug": "gasher"
+      },
+      {
+        "id": "character:tick-tock-man",
+        "kind": "character",
+        "label": "Tick-Tock Man",
+        "slug": "tick-tock-man"
+      },
+      {
+        "id": "character:oy",
+        "kind": "character",
+        "label": "Oy",
+        "slug": "oy"
+      },
+      {
+        "id": "character:susan-delgado",
+        "kind": "character",
+        "label": "Susan Delgado",
+        "slug": "susan-delgado"
+      },
+      {
+        "id": "character:cuthbert-allgood",
+        "kind": "character",
+        "label": "Cuthbert Allgood",
+        "slug": "cuthbert-allgood"
+      },
+      {
+        "id": "character:alain-johns",
+        "kind": "character",
+        "label": "Alain Johns",
+        "slug": "alain-johns"
+      },
+      {
+        "id": "character:eldred-jonas",
+        "kind": "character",
+        "label": "Eldred Jonas",
+        "slug": "eldred-jonas"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:roland-deschain",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jake-chambers",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:randall-flagg",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:alice-gunslinger",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:eddie-dean",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:susannah-dean",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jack-mort",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:enrico-balazar",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:henry-dean",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:blaine-mono",
+        "character_kind": "object"
+      },
+      {
+        "id": "character:gasher",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tick-tock-man",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:oy",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:susan-delgado",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:cuthbert-allgood",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:alain-johns",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:eldred-jonas",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast34:dark-tower-the-gunslinger:roland-deschain",
+        "subject_id": "character:roland-deschain",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-gunslinger",
+        "context_work_id": "work:novel:dark-tower-the-gunslinger",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "context_version_id": "version:novel:dark-tower-the-gunslinger:revised"
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-gunslinger:jake-chambers",
+        "subject_id": "character:jake-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-gunslinger",
+        "context_work_id": "work:novel:dark-tower-the-gunslinger",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "context_version_id": "version:novel:dark-tower-the-gunslinger:revised"
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-gunslinger:randall-flagg",
+        "subject_id": "character:randall-flagg",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-gunslinger",
+        "context_work_id": "work:novel:dark-tower-the-gunslinger",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "context_version_id": "version:novel:dark-tower-the-gunslinger:revised"
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-gunslinger:alice-gunslinger",
+        "subject_id": "character:alice-gunslinger",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-gunslinger",
+        "context_work_id": "work:novel:dark-tower-the-gunslinger",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "context_version_id": "version:novel:dark-tower-the-gunslinger:revised"
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-drawing-of-the-three:roland-deschain",
+        "subject_id": "character:roland-deschain",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "context_work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-drawing-of-the-three:eddie-dean",
+        "subject_id": "character:eddie-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "context_work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-drawing-of-the-three:susannah-dean",
+        "subject_id": "character:susannah-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "context_work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-drawing-of-the-three:jake-chambers",
+        "subject_id": "character:jake-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "context_work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-drawing-of-the-three:jack-mort",
+        "subject_id": "character:jack-mort",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "context_work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-drawing-of-the-three:enrico-balazar",
+        "subject_id": "character:enrico-balazar",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "context_work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-drawing-of-the-three:henry-dean",
+        "subject_id": "character:henry-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "context_work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-waste-lands:roland-deschain",
+        "subject_id": "character:roland-deschain",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-waste-lands",
+        "context_work_id": "work:novel:dark-tower-the-waste-lands",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-waste-lands:eddie-dean",
+        "subject_id": "character:eddie-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-waste-lands",
+        "context_work_id": "work:novel:dark-tower-the-waste-lands",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-waste-lands:susannah-dean",
+        "subject_id": "character:susannah-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-waste-lands",
+        "context_work_id": "work:novel:dark-tower-the-waste-lands",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-waste-lands:jake-chambers",
+        "subject_id": "character:jake-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-waste-lands",
+        "context_work_id": "work:novel:dark-tower-the-waste-lands",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-waste-lands:blaine-mono",
+        "subject_id": "character:blaine-mono",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-waste-lands",
+        "context_work_id": "work:novel:dark-tower-the-waste-lands",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-waste-lands:gasher",
+        "subject_id": "character:gasher",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-waste-lands",
+        "context_work_id": "work:novel:dark-tower-the-waste-lands",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-the-waste-lands:tick-tock-man",
+        "subject_id": "character:tick-tock-man",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-waste-lands",
+        "context_work_id": "work:novel:dark-tower-the-waste-lands",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-wizard-and-glass:roland-deschain",
+        "subject_id": "character:roland-deschain",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wizard-and-glass",
+        "context_work_id": "work:novel:dark-tower-wizard-and-glass",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-wizard-and-glass:eddie-dean",
+        "subject_id": "character:eddie-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wizard-and-glass",
+        "context_work_id": "work:novel:dark-tower-wizard-and-glass",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-wizard-and-glass:susannah-dean",
+        "subject_id": "character:susannah-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wizard-and-glass",
+        "context_work_id": "work:novel:dark-tower-wizard-and-glass",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-wizard-and-glass:jake-chambers",
+        "subject_id": "character:jake-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wizard-and-glass",
+        "context_work_id": "work:novel:dark-tower-wizard-and-glass",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-wizard-and-glass:oy",
+        "subject_id": "character:oy",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wizard-and-glass",
+        "context_work_id": "work:novel:dark-tower-wizard-and-glass",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-wizard-and-glass:blaine-mono",
+        "subject_id": "character:blaine-mono",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wizard-and-glass",
+        "context_work_id": "work:novel:dark-tower-wizard-and-glass",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-wizard-and-glass:susan-delgado",
+        "subject_id": "character:susan-delgado",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wizard-and-glass",
+        "context_work_id": "work:novel:dark-tower-wizard-and-glass",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-wizard-and-glass:cuthbert-allgood",
+        "subject_id": "character:cuthbert-allgood",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wizard-and-glass",
+        "context_work_id": "work:novel:dark-tower-wizard-and-glass",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast34:dark-tower-wizard-and-glass:alain-johns",
+        "subject_id": "character:alain-johns",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wizard-and-glass",
+        "context_work_id": "work:novel:dark-tower-wizard-and-glass",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:pp:appearance:eldred-jonas",
+        "subject_id": "character:eldred-jonas",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:dark-tower-wizard-and-glass",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:dark-tower-wizard-and-glass",
+        "story_stage": "The Hambry narrative in Wizard and Glass."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-gunslinger:roland-deschain",
+        "source_id": "source:bibliography:6b8c9e260004c73b83e80652",
+        "locator": "Revised synopsis: Roland of Gilead",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-gunslinger:roland-deschain",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Dark Tower Characters → Roland Deschain",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Canonical name and literary identity only. Specific work context is supplied by the book overview. No physical descriptions or later outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-gunslinger:jake-chambers",
+        "source_id": "source:bibliography:6b8c9e260004c73b83e80652",
+        "locator": "Revised From the Flap: Jake; official guide: Jake Chambers",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-gunslinger:jake-chambers",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Dark Tower Characters → Jake Chambers",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Canonical name and literary identity only. Specific work context is supplied by the book overview. No physical descriptions or later outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-gunslinger:randall-flagg",
+        "source_id": "source:bibliography:6b8c9e260004c73b83e80652",
+        "locator": "Revised synopsis: The Man in Black; Connections: Flagg’s Dark Tower names",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-gunslinger:randall-flagg",
+        "source_id": "source:cast34:dt-connections",
+        "locator": "FLAGG, RANDALL: The Man in Black and Walter are names used in the Dark Tower novels",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Identity reconciliation from the official literary guide; no film identity used."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-gunslinger:alice-gunslinger",
+        "source_id": "source:bibliography:6b8c9e260004c73b83e80652",
+        "locator": "Revised From the Flap: Alice",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:roland-deschain",
+        "source_id": "source:cast34:dt2",
+        "locator": "Book II overview: Roland",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:roland-deschain",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Dark Tower Characters → Roland Deschain",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Canonical name and literary identity only. Specific work context is supplied by the book overview. No physical descriptions or later outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:eddie-dean",
+        "source_id": "source:cast34:dt2",
+        "locator": "Book II overview: Eddie Dean",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:susannah-dean",
+        "source_id": "source:cast34:dt2",
+        "locator": "Book II overview: Odetta Holmes / Detta Walker; official guide: Susannah Dean",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:susannah-dean",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Dark Tower Characters → Susannah Dean",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Canonical name and literary identity only. Specific work context is supplied by the book overview. No physical descriptions or later outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:jake-chambers",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Characters → JAKE CHAMBERS: explicit Book II context",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:jake-chambers",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Dark Tower Characters → Jake Chambers",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Canonical name and literary identity only. Specific work context is supplied by the book overview. No physical descriptions or later outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:jack-mort",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Characters → JACK MORT: explicit The Drawing of the Three context",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:enrico-balazar",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Characters → ENRICO BALAZAR: explicit The Drawing of the Three context",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:henry-dean",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Characters → EDDIE DEAN / HENRY DEAN: brother in the Balazar narrative",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-waste-lands:roland-deschain",
+        "source_id": "source:cast34:dt3",
+        "locator": "Book III overview: Roland",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-waste-lands:roland-deschain",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Dark Tower Characters → Roland Deschain",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Canonical name and literary identity only. Specific work context is supplied by the book overview. No physical descriptions or later outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-waste-lands:eddie-dean",
+        "source_id": "source:cast34:dt3",
+        "locator": "Book III overview: Eddie Dean",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-waste-lands:susannah-dean",
+        "source_id": "source:cast34:dt3",
+        "locator": "Book III overview: Susannah Dean",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-waste-lands:susannah-dean",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Dark Tower Characters → Susannah Dean",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Canonical name and literary identity only. Specific work context is supplied by the book overview. No physical descriptions or later outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-waste-lands:jake-chambers",
+        "source_id": "source:cast34:dt3",
+        "locator": "Book III overview: Jake Chambers",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-waste-lands:jake-chambers",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Dark Tower Characters → Jake Chambers",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Canonical name and literary identity only. Specific work context is supplied by the book overview. No physical descriptions or later outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-waste-lands:blaine-mono",
+        "source_id": "source:cast34:dt3",
+        "locator": "Book III overview: Blaine the Mono",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-waste-lands:gasher",
+        "source_id": "source:bibliography:ae8a704672b2bf808693edd4",
+        "locator": "From the Flap: Gasher",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-the-waste-lands:tick-tock-man",
+        "source_id": "source:bibliography:ae8a704672b2bf808693edd4",
+        "locator": "From the Flap: Tick-Tock Man",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:roland-deschain",
+        "source_id": "source:cast34:dt4",
+        "locator": "Book IV overview: Roland, frame storyteller and younger participant",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:roland-deschain",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Dark Tower Characters → Roland Deschain",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Canonical name and literary identity only. Specific work context is supplied by the book overview. No physical descriptions or later outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:eddie-dean",
+        "source_id": "source:cast34:dt4",
+        "locator": "Book IV overview: Eddie",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:susannah-dean",
+        "source_id": "source:cast34:dt4",
+        "locator": "Book IV overview: Susannah",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:susannah-dean",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Dark Tower Characters → Susannah Dean",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Canonical name and literary identity only. Specific work context is supplied by the book overview. No physical descriptions or later outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:jake-chambers",
+        "source_id": "source:cast34:dt4",
+        "locator": "Book IV overview: Jake",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:jake-chambers",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Dark Tower Characters → Jake Chambers",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Canonical name and literary identity only. Specific work context is supplied by the book overview. No physical descriptions or later outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:oy",
+        "source_id": "source:cast34:dt4",
+        "locator": "Book IV overview: Jake’s pet bumbler; Characters → OY",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:oy",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Dark Tower Characters → Oy",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Canonical name and literary identity only. Specific work context is supplied by the book overview. No physical descriptions or later outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:blaine-mono",
+        "source_id": "source:cast34:dt4",
+        "locator": "Book IV overview: Blaine the Mono",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:susan-delgado",
+        "source_id": "source:cast34:dt4",
+        "locator": "Book IV overview: Susan Delgado in Roland’s story",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:cuthbert-allgood",
+        "source_id": "source:cast34:dt4",
+        "locator": "Book IV overview: Cuthbert; Characters → CUTHBERT ALLGOOD",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:cuthbert-allgood",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Dark Tower Characters → Cuthbert Allgood",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Canonical name and literary identity only. Specific work context is supplied by the book overview. No physical descriptions or later outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:alain-johns",
+        "source_id": "source:cast34:dt4",
+        "locator": "Book IV overview: Alain; Characters → ALAIN JOHNS",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:alain-johns",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Dark Tower Characters → Alain Johns",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Canonical name and literary identity only. Specific work context is supplied by the book overview. No physical descriptions or later outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:eldred-jonas",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Characters → BIG COFFIN HUNTERS: Eldred Jonas, explicit Wizard and Glass context",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-gunslinger:roland-deschain",
+        "character_id": "character:roland-deschain",
+        "work_id": "work:novel:dark-tower-the-gunslinger",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-gunslinger:jake-chambers",
+        "character_id": "character:jake-chambers",
+        "work_id": "work:novel:dark-tower-the-gunslinger",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-gunslinger:randall-flagg",
+        "character_id": "character:randall-flagg",
+        "work_id": "work:novel:dark-tower-the-gunslinger",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-gunslinger:alice-gunslinger",
+        "character_id": "character:alice-gunslinger",
+        "work_id": "work:novel:dark-tower-the-gunslinger",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:roland-deschain",
+        "character_id": "character:roland-deschain",
+        "work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:eddie-dean",
+        "character_id": "character:eddie-dean",
+        "work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:susannah-dean",
+        "character_id": "character:susannah-dean",
+        "work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:jake-chambers",
+        "character_id": "character:jake-chambers",
+        "work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:jack-mort",
+        "character_id": "character:jack-mort",
+        "work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:enrico-balazar",
+        "character_id": "character:enrico-balazar",
+        "work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-drawing-of-the-three:henry-dean",
+        "character_id": "character:henry-dean",
+        "work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-waste-lands:roland-deschain",
+        "character_id": "character:roland-deschain",
+        "work_id": "work:novel:dark-tower-the-waste-lands",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-waste-lands:eddie-dean",
+        "character_id": "character:eddie-dean",
+        "work_id": "work:novel:dark-tower-the-waste-lands",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-waste-lands:susannah-dean",
+        "character_id": "character:susannah-dean",
+        "work_id": "work:novel:dark-tower-the-waste-lands",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-waste-lands:jake-chambers",
+        "character_id": "character:jake-chambers",
+        "work_id": "work:novel:dark-tower-the-waste-lands",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-waste-lands:blaine-mono",
+        "character_id": "character:blaine-mono",
+        "work_id": "work:novel:dark-tower-the-waste-lands",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-waste-lands:gasher",
+        "character_id": "character:gasher",
+        "work_id": "work:novel:dark-tower-the-waste-lands",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-the-waste-lands:tick-tock-man",
+        "character_id": "character:tick-tock-man",
+        "work_id": "work:novel:dark-tower-the-waste-lands",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:roland-deschain",
+        "character_id": "character:roland-deschain",
+        "work_id": "work:novel:dark-tower-wizard-and-glass",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:eddie-dean",
+        "character_id": "character:eddie-dean",
+        "work_id": "work:novel:dark-tower-wizard-and-glass",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:susannah-dean",
+        "character_id": "character:susannah-dean",
+        "work_id": "work:novel:dark-tower-wizard-and-glass",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:jake-chambers",
+        "character_id": "character:jake-chambers",
+        "work_id": "work:novel:dark-tower-wizard-and-glass",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:oy",
+        "character_id": "character:oy",
+        "work_id": "work:novel:dark-tower-wizard-and-glass",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:blaine-mono",
+        "character_id": "character:blaine-mono",
+        "work_id": "work:novel:dark-tower-wizard-and-glass",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:susan-delgado",
+        "character_id": "character:susan-delgado",
+        "work_id": "work:novel:dark-tower-wizard-and-glass",
+        "role": "primary",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:cuthbert-allgood",
+        "character_id": "character:cuthbert-allgood",
+        "work_id": "work:novel:dark-tower-wizard-and-glass",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast34:dark-tower-wizard-and-glass:alain-johns",
+        "character_id": "character:alain-johns",
+        "work_id": "work:novel:dark-tower-wizard-and-glass",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp:appearance:eldred-jonas",
+        "character_id": "character:eldred-jonas",
+        "work_id": "work:novel:dark-tower-wizard-and-glass",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial literary names-only selection. Gunslinger claims are scoped to the 2003 revision, not automatically to the original. Odetta, Detta and Susannah are represented in one literary identity without new medical claims. Wizard and Glass separates the traveling frame from the Hambry story; young Roland is not a second person. Protected physical claims remain protected.",
+        "reviewed_on": "2026-11-16"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast34:dt2",
+        "url": "https://stephenking.com/darktower/book/the_dark_tower_ii_the_drawing_of_the_three.html",
+        "title": "StephenKing.com — Dark Tower II, literary book overview",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no source prose reproduced."
+      },
+      {
+        "id": "source:cast34:dt3",
+        "url": "https://stephenking.com/darktower/book/the_dark_tower_iii_the_waste_lands.html",
+        "title": "StephenKing.com — Dark Tower III, literary book overview",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no source prose reproduced."
+      },
+      {
+        "id": "source:cast34:dt4",
+        "url": "https://stephenking.com/darktower/book/the_dark_tower_iv_wizard_and_glass.html",
+        "title": "StephenKing.com — Dark Tower IV, literary book overview",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no source prose reproduced."
+      },
+      {
+        "id": "source:people-places:758ec59e484224928db3",
+        "url": "https://stephenking.com/darktower/misc/dark_tower_characters.html",
+        "title": "Dark Tower Characters — official literary reference",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-14"
+      },
+      {
+        "id": "source:cast34:dt-connections",
+        "url": "https://stephenking.com/darktower/connections/",
+        "title": "StephenKing.com — Dark Tower official connections, Flagg identities",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no source prose reproduced."
+      }
+    ]
+  }
+}

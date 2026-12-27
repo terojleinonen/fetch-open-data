@@ -1,0 +1,1039 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-16",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:bobby-garfield",
+        "kind": "character",
+        "label": "Bobby Garfield",
+        "slug": "bobby-garfield"
+      },
+      {
+        "id": "character:ted-brautigan",
+        "kind": "character",
+        "label": "Ted Brautigan",
+        "slug": "ted-brautigan"
+      },
+      {
+        "id": "character:carol-gerber",
+        "kind": "character",
+        "label": "Carol Gerber",
+        "slug": "carol-gerber"
+      },
+      {
+        "id": "character:john-sully-sullivan",
+        "kind": "character",
+        "label": "John “Sully” Sullivan",
+        "slug": "john-sully-sullivan"
+      },
+      {
+        "id": "character:liz-garfield",
+        "kind": "character",
+        "label": "Liz Garfield",
+        "slug": "liz-garfield"
+      },
+      {
+        "id": "character:randall-garfield",
+        "kind": "character",
+        "label": "Randall Garfield",
+        "slug": "randall-garfield"
+      },
+      {
+        "id": "character:donald-biderman",
+        "kind": "character",
+        "label": "Donald Biderman",
+        "slug": "donald-biderman"
+      },
+      {
+        "id": "character:mrs-kelton-low-men",
+        "kind": "character",
+        "label": "Mrs. Kelton",
+        "slug": "mrs-kelton-low-men"
+      },
+      {
+        "id": "character:pete-riley",
+        "kind": "character",
+        "label": "Pete Riley",
+        "slug": "pete-riley"
+      },
+      {
+        "id": "character:craig-harrigans-phone",
+        "kind": "character",
+        "label": "Craig (Mr. Harrigan’s Phone)",
+        "slug": "craig-harrigans-phone"
+      },
+      {
+        "id": "character:mr-harrigan",
+        "kind": "character",
+        "label": "Mr. Harrigan",
+        "slug": "mr-harrigan"
+      },
+      {
+        "id": "character:chuck-krantz",
+        "kind": "character",
+        "label": "Chuck Krantz",
+        "slug": "chuck-krantz"
+      },
+      {
+        "id": "character:marty-anderson",
+        "kind": "character",
+        "label": "Marty Anderson",
+        "slug": "marty-anderson"
+      },
+      {
+        "id": "character:felicia-life-of-chuck",
+        "kind": "character",
+        "label": "Felicia (The Life of Chuck)",
+        "slug": "felicia-life-of-chuck"
+      },
+      {
+        "id": "character:holly-gibney",
+        "kind": "character",
+        "label": "Holly Gibney",
+        "slug": "holly-gibney"
+      },
+      {
+        "id": "character:chet-ondowsky",
+        "kind": "character",
+        "label": "Chet Ondowsky",
+        "slug": "chet-ondowsky"
+      },
+      {
+        "id": "character:jerome-robinson",
+        "kind": "character",
+        "label": "Jerome Robinson",
+        "slug": "jerome-robinson"
+      },
+      {
+        "id": "character:barbara-end-of-watch",
+        "kind": "character",
+        "label": "Barbara (End of Watch)",
+        "slug": "barbara-end-of-watch"
+      },
+      {
+        "id": "character:drew-larson",
+        "kind": "character",
+        "label": "Drew Larson",
+        "slug": "drew-larson"
+      },
+      {
+        "id": "character:rat-if-it-bleeds",
+        "kind": "character",
+        "label": "The Rat (If It Bleeds)",
+        "slug": "rat-if-it-bleeds"
+      },
+      {
+        "id": "character:scott-carey",
+        "kind": "character",
+        "label": "Scott Carey",
+        "slug": "scott-carey"
+      },
+      {
+        "id": "character:bob-ellis",
+        "kind": "character",
+        "label": "Bob Ellis",
+        "slug": "bob-ellis"
+      },
+      {
+        "id": "character:deirdre-mccomb",
+        "kind": "character",
+        "label": "Deirdre McComb",
+        "slug": "deirdre-mccomb"
+      },
+      {
+        "id": "character:missy-donaldson",
+        "kind": "character",
+        "label": "Missy Donaldson",
+        "slug": "missy-donaldson"
+      },
+      {
+        "id": "character:gwendy-peterson",
+        "kind": "character",
+        "label": "Gwendy Peterson",
+        "slug": "gwendy-peterson"
+      },
+      {
+        "id": "character:richard-farris",
+        "kind": "character",
+        "label": "Richard Farris",
+        "slug": "richard-farris"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:bobby-garfield",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ted-brautigan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:carol-gerber",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:john-sully-sullivan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:liz-garfield",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:randall-garfield",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:donald-biderman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mrs-kelton-low-men",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:pete-riley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:craig-harrigans-phone",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mr-harrigan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:chuck-krantz",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:marty-anderson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:felicia-life-of-chuck",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:holly-gibney",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:chet-ondowsky",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jerome-robinson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:barbara-end-of-watch",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:drew-larson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rat-if-it-bleeds",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:scott-carey",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bob-ellis",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:deirdre-mccomb",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:missy-donaldson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gwendy-peterson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:richard-farris",
+        "character_kind": "unknown"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast32:low-men-in-yellow-coats:bobby-garfield",
+        "subject_id": "character:bobby-garfield",
+        "predicate": "appearance",
+        "object_id": "work:novella:low-men-in-yellow-coats",
+        "context_work_id": "work:novella:low-men-in-yellow-coats",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:low-men-in-yellow-coats:ted-brautigan",
+        "subject_id": "character:ted-brautigan",
+        "predicate": "appearance",
+        "object_id": "work:novella:low-men-in-yellow-coats",
+        "context_work_id": "work:novella:low-men-in-yellow-coats",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:low-men-in-yellow-coats:carol-gerber",
+        "subject_id": "character:carol-gerber",
+        "predicate": "appearance",
+        "object_id": "work:novella:low-men-in-yellow-coats",
+        "context_work_id": "work:novella:low-men-in-yellow-coats",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:low-men-in-yellow-coats:john-sully-sullivan",
+        "subject_id": "character:john-sully-sullivan",
+        "predicate": "appearance",
+        "object_id": "work:novella:low-men-in-yellow-coats",
+        "context_work_id": "work:novella:low-men-in-yellow-coats",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:low-men-in-yellow-coats:liz-garfield",
+        "subject_id": "character:liz-garfield",
+        "predicate": "appearance",
+        "object_id": "work:novella:low-men-in-yellow-coats",
+        "context_work_id": "work:novella:low-men-in-yellow-coats",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:low-men-in-yellow-coats:randall-garfield",
+        "subject_id": "character:randall-garfield",
+        "predicate": "appearance",
+        "object_id": "work:novella:low-men-in-yellow-coats",
+        "context_work_id": "work:novella:low-men-in-yellow-coats",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:low-men-in-yellow-coats:donald-biderman",
+        "subject_id": "character:donald-biderman",
+        "predicate": "appearance",
+        "object_id": "work:novella:low-men-in-yellow-coats",
+        "context_work_id": "work:novella:low-men-in-yellow-coats",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:low-men-in-yellow-coats:mrs-kelton-low-men",
+        "subject_id": "character:mrs-kelton-low-men",
+        "predicate": "appearance",
+        "object_id": "work:novella:low-men-in-yellow-coats",
+        "context_work_id": "work:novella:low-men-in-yellow-coats",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:hearts-in-atlantis:pete-riley",
+        "subject_id": "character:pete-riley",
+        "predicate": "appearance",
+        "object_id": "work:novella:hearts-in-atlantis",
+        "context_work_id": "work:novella:hearts-in-atlantis",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:hearts-in-atlantis:carol-gerber",
+        "subject_id": "character:carol-gerber",
+        "predicate": "appearance",
+        "object_id": "work:novella:hearts-in-atlantis",
+        "context_work_id": "work:novella:hearts-in-atlantis",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:mr-harrigans-phone:craig-harrigans-phone",
+        "subject_id": "character:craig-harrigans-phone",
+        "predicate": "appearance",
+        "object_id": "work:novella:mr-harrigans-phone",
+        "context_work_id": "work:novella:mr-harrigans-phone",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:mr-harrigans-phone:mr-harrigan",
+        "subject_id": "character:mr-harrigan",
+        "predicate": "appearance",
+        "object_id": "work:novella:mr-harrigans-phone",
+        "context_work_id": "work:novella:mr-harrigans-phone",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:life-of-chuck:chuck-krantz",
+        "subject_id": "character:chuck-krantz",
+        "predicate": "appearance",
+        "object_id": "work:novella:life-of-chuck",
+        "context_work_id": "work:novella:life-of-chuck",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:life-of-chuck:marty-anderson",
+        "subject_id": "character:marty-anderson",
+        "predicate": "appearance",
+        "object_id": "work:novella:life-of-chuck",
+        "context_work_id": "work:novella:life-of-chuck",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:life-of-chuck:felicia-life-of-chuck",
+        "subject_id": "character:felicia-life-of-chuck",
+        "predicate": "appearance",
+        "object_id": "work:novella:life-of-chuck",
+        "context_work_id": "work:novella:life-of-chuck",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:if-it-bleeds:holly-gibney",
+        "subject_id": "character:holly-gibney",
+        "predicate": "appearance",
+        "object_id": "work:novella:if-it-bleeds",
+        "context_work_id": "work:novella:if-it-bleeds",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:if-it-bleeds:chet-ondowsky",
+        "subject_id": "character:chet-ondowsky",
+        "predicate": "appearance",
+        "object_id": "work:novella:if-it-bleeds",
+        "context_work_id": "work:novella:if-it-bleeds",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:if-it-bleeds:jerome-robinson",
+        "subject_id": "character:jerome-robinson",
+        "predicate": "appearance",
+        "object_id": "work:novella:if-it-bleeds",
+        "context_work_id": "work:novella:if-it-bleeds",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:if-it-bleeds:barbara-end-of-watch",
+        "subject_id": "character:barbara-end-of-watch",
+        "predicate": "appearance",
+        "object_id": "work:novella:if-it-bleeds",
+        "context_work_id": "work:novella:if-it-bleeds",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:rat:drew-larson",
+        "subject_id": "character:drew-larson",
+        "predicate": "appearance",
+        "object_id": "work:novella:rat",
+        "context_work_id": "work:novella:rat",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:rat:rat-if-it-bleeds",
+        "subject_id": "character:rat-if-it-bleeds",
+        "predicate": "appearance",
+        "object_id": "work:novella:rat",
+        "context_work_id": "work:novella:rat",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:elevation05:scott-carey:appearance",
+        "subject_id": "character:scott-carey",
+        "predicate": "appearance",
+        "context_work_id": "work:novella:elevation",
+        "story_stage": "Opening visit to Bob Ellis in early October.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novella:elevation"
+      },
+      {
+        "id": "assertion:elevation05:bob-ellis:appearance",
+        "subject_id": "character:bob-ellis",
+        "predicate": "appearance",
+        "context_work_id": "work:novella:elevation",
+        "story_stage": "Opening visit to Bob Ellis in early October.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novella:elevation"
+      },
+      {
+        "id": "assertion:cast32:elevation:deirdre-mccomb",
+        "subject_id": "character:deirdre-mccomb",
+        "predicate": "appearance",
+        "object_id": "work:novella:elevation",
+        "context_work_id": "work:novella:elevation",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:elevation:missy-donaldson",
+        "subject_id": "character:missy-donaldson",
+        "predicate": "appearance",
+        "object_id": "work:novella:elevation",
+        "context_work_id": "work:novella:elevation",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast32:gwendys-button-box:gwendy-peterson",
+        "subject_id": "character:gwendy-peterson",
+        "predicate": "appearance",
+        "object_id": "work:novella:gwendys-button-box",
+        "context_work_id": "work:novella:gwendys-button-box",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:content04:richard-farris:appearance",
+        "subject_id": "character:richard-farris",
+        "predicate": "appearance",
+        "context_work_id": "work:novella:gwendys-button-box",
+        "story_stage": "The bench encounter in summer 1974.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novella:gwendys-button-box"
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast32:low-men-in-yellow-coats:bobby-garfield",
+        "source_id": "source:bibliography:9e2209714ab51d4e2bdc218c",
+        "locator": "Synopsis: Bobby Garfield",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:low-men-in-yellow-coats:ted-brautigan",
+        "source_id": "source:bibliography:9e2209714ab51d4e2bdc218c",
+        "locator": "Synopsis: Ted Brautigan",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:low-men-in-yellow-coats:carol-gerber",
+        "source_id": "source:bibliography:9e2209714ab51d4e2bdc218c",
+        "locator": "Synopsis: Carol Gerber",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:low-men-in-yellow-coats:john-sully-sullivan",
+        "source_id": "source:bibliography:9e2209714ab51d4e2bdc218c",
+        "locator": "Synopsis: John Sully Sullivan",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:low-men-in-yellow-coats:liz-garfield",
+        "source_id": "source:cast32:hearts-excerpt",
+        "locator": "Low Men in Yellow Coats excerpt: Liz / Elizabeth Penrose Garfield",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:low-men-in-yellow-coats:randall-garfield",
+        "source_id": "source:cast32:hearts-excerpt",
+        "locator": "Low Men in Yellow Coats excerpt: Randall Garfield, Bobby’s father",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:low-men-in-yellow-coats:donald-biderman",
+        "source_id": "source:cast32:hearts-excerpt",
+        "locator": "Low Men in Yellow Coats excerpt: Donald Biderman",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:low-men-in-yellow-coats:mrs-kelton-low-men",
+        "source_id": "source:cast32:hearts-excerpt",
+        "locator": "Low Men in Yellow Coats excerpt: Mrs. Kelton, library desk",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:hearts-in-atlantis:pete-riley",
+        "source_id": "source:bibliography:5a2b886509b0956a15e1600b",
+        "locator": "Synopsis: Pete Riley",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:hearts-in-atlantis:carol-gerber",
+        "source_id": "source:bibliography:5a2b886509b0956a15e1600b",
+        "locator": "Synopsis: Carol Gerber explicitly continues Low Men in Yellow Coats",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:mr-harrigans-phone:craig-harrigans-phone",
+        "source_id": "source:bibliography:e007c98aae1dc51cb73c7941",
+        "locator": "Synopsis: Craig",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:mr-harrigans-phone:mr-harrigan",
+        "source_id": "source:bibliography:e007c98aae1dc51cb73c7941",
+        "locator": "Synopsis: Mr. Harrigan",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:life-of-chuck:chuck-krantz",
+        "source_id": "source:bibliography:0145076da3744ea0b14f6a93",
+        "locator": "Synopsis: Charles Krantz; title identifies Chuck",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:life-of-chuck:marty-anderson",
+        "source_id": "source:cast32:if-bleeds-overview",
+        "locator": "Novellas → The Life of Chuck → Act 3: Marty Anderson",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:life-of-chuck:felicia-life-of-chuck",
+        "source_id": "source:cast32:if-bleeds-overview",
+        "locator": "Novellas → The Life of Chuck → Act 3: Felicia, Marty’s ex-wife",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:if-it-bleeds:holly-gibney",
+        "source_id": "source:bibliography:cb855289f235e3e2cdf412fb",
+        "locator": "Synopsis: Holly Gibney",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:if-it-bleeds:chet-ondowsky",
+        "source_id": "source:cast32:if-bleeds-overview",
+        "locator": "Novellas → If It Bleeds: reporter Chet Ondowsky",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:if-it-bleeds:jerome-robinson",
+        "source_id": "source:cast32:if-bleeds-overview",
+        "locator": "Novellas → If It Bleeds: Jerome assists Holly with Barbara",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:if-it-bleeds:barbara-end-of-watch",
+        "source_id": "source:cast32:if-bleeds-overview",
+        "locator": "Novellas → If It Bleeds: Barbara assists Holly with Jerome",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:rat:drew-larson",
+        "source_id": "source:bibliography:3cab5caa61067bd1dc0b668b",
+        "locator": "Synopsis: Drew Larson",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:rat:rat-if-it-bleeds",
+        "source_id": "source:bibliography:3cab5caa61067bd1dc0b668b",
+        "locator": "Synopsis: the rodent with whom Drew makes a bargain",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:elevation05:scott-carey:appearance",
+        "source_id": "source:bibliography:b85384432ed5fb5c5bf7d3f3",
+        "locator": "Synopsis: Scott Carey",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:elevation05:bob-ellis:appearance",
+        "source_id": "source:bibliography:b85384432ed5fb5c5bf7d3f3",
+        "locator": "Synopsis: Doctor Bob Ellis",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:elevation:deirdre-mccomb",
+        "source_id": "source:cast32:elevation-review",
+        "locator": "Sarah Rachel Egelman review: Deirdre McComb",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:elevation:missy-donaldson",
+        "source_id": "source:cast32:elevation-review",
+        "locator": "Sarah Rachel Egelman review: Missy Donaldson",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast32:gwendys-button-box:gwendy-peterson",
+        "source_id": "source:bibliography:dd32bd4d9c3e31bb7a85efd3",
+        "locator": "Synopsis: Gwendy Peterson",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:content04:richard-farris:appearance",
+        "source_id": "source:cast32:gwendy-review",
+        "locator": "Publishers Weekly review: Richard Farris",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast32:low-men-in-yellow-coats:bobby-garfield",
+        "character_id": "character:bobby-garfield",
+        "work_id": "work:novella:low-men-in-yellow-coats",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:low-men-in-yellow-coats:ted-brautigan",
+        "character_id": "character:ted-brautigan",
+        "work_id": "work:novella:low-men-in-yellow-coats",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:low-men-in-yellow-coats:carol-gerber",
+        "character_id": "character:carol-gerber",
+        "work_id": "work:novella:low-men-in-yellow-coats",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:low-men-in-yellow-coats:john-sully-sullivan",
+        "character_id": "character:john-sully-sullivan",
+        "work_id": "work:novella:low-men-in-yellow-coats",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:low-men-in-yellow-coats:liz-garfield",
+        "character_id": "character:liz-garfield",
+        "work_id": "work:novella:low-men-in-yellow-coats",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:low-men-in-yellow-coats:randall-garfield",
+        "character_id": "character:randall-garfield",
+        "work_id": "work:novella:low-men-in-yellow-coats",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:low-men-in-yellow-coats:donald-biderman",
+        "character_id": "character:donald-biderman",
+        "work_id": "work:novella:low-men-in-yellow-coats",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:low-men-in-yellow-coats:mrs-kelton-low-men",
+        "character_id": "character:mrs-kelton-low-men",
+        "work_id": "work:novella:low-men-in-yellow-coats",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:hearts-in-atlantis:pete-riley",
+        "character_id": "character:pete-riley",
+        "work_id": "work:novella:hearts-in-atlantis",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:hearts-in-atlantis:carol-gerber",
+        "character_id": "character:carol-gerber",
+        "work_id": "work:novella:hearts-in-atlantis",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:mr-harrigans-phone:craig-harrigans-phone",
+        "character_id": "character:craig-harrigans-phone",
+        "work_id": "work:novella:mr-harrigans-phone",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:mr-harrigans-phone:mr-harrigan",
+        "character_id": "character:mr-harrigan",
+        "work_id": "work:novella:mr-harrigans-phone",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:life-of-chuck:chuck-krantz",
+        "character_id": "character:chuck-krantz",
+        "work_id": "work:novella:life-of-chuck",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:life-of-chuck:marty-anderson",
+        "character_id": "character:marty-anderson",
+        "work_id": "work:novella:life-of-chuck",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:life-of-chuck:felicia-life-of-chuck",
+        "character_id": "character:felicia-life-of-chuck",
+        "work_id": "work:novella:life-of-chuck",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:if-it-bleeds:holly-gibney",
+        "character_id": "character:holly-gibney",
+        "work_id": "work:novella:if-it-bleeds",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:if-it-bleeds:chet-ondowsky",
+        "character_id": "character:chet-ondowsky",
+        "work_id": "work:novella:if-it-bleeds",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:if-it-bleeds:jerome-robinson",
+        "character_id": "character:jerome-robinson",
+        "work_id": "work:novella:if-it-bleeds",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:if-it-bleeds:barbara-end-of-watch",
+        "character_id": "character:barbara-end-of-watch",
+        "work_id": "work:novella:if-it-bleeds",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:rat:drew-larson",
+        "character_id": "character:drew-larson",
+        "work_id": "work:novella:rat",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:rat:rat-if-it-bleeds",
+        "character_id": "character:rat-if-it-bleeds",
+        "work_id": "work:novella:rat",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:elevation05:scott-carey:appearance",
+        "character_id": "character:scott-carey",
+        "work_id": "work:novella:elevation",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:elevation05:bob-ellis:appearance",
+        "character_id": "character:bob-ellis",
+        "work_id": "work:novella:elevation",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:elevation:deirdre-mccomb",
+        "character_id": "character:deirdre-mccomb",
+        "work_id": "work:novella:elevation",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:elevation:missy-donaldson",
+        "character_id": "character:missy-donaldson",
+        "work_id": "work:novella:elevation",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast32:gwendys-button-box:gwendy-peterson",
+        "character_id": "character:gwendy-peterson",
+        "work_id": "work:novella:gwendys-button-box",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:content04:richard-farris:appearance",
+        "character_id": "character:richard-farris",
+        "work_id": "work:novella:gwendys-button-box",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Novellas stay separate from same-title collections. Carol Gerber continues between the two Hearts in Atlantis stories. Holly, Jerome and Barbara reuse their existing literary identities. Chuck’s acts are not separate people or works. Richard Farris is not merged with Flagg based on initials. Missing surnames and adaptation-only names are not inferred.",
+        "reviewed_on": "2026-11-16"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast32:hearts-excerpt",
+        "url": "https://www.simonandschuster.com/books/Hearts-In-Atlantis/Stephen-King/9780684853512",
+        "title": "Simon & Schuster — Hearts in Atlantis, Low Men in Yellow Coats excerpt",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no excerpt or review prose reproduced."
+      },
+      {
+        "id": "source:cast32:if-bleeds-overview",
+        "url": "https://en.wikipedia.org/wiki/If_It_Bleeds",
+        "title": "Wikipedia — If It Bleeds, literary novella summaries",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no excerpt or review prose reproduced."
+      },
+      {
+        "id": "source:cast32:elevation-review",
+        "url": "https://www.bookreporter.com/reviews/elevation",
+        "title": "Sarah Rachel Egelman — Elevation review, Bookreporter, 2018-11-02",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no excerpt or review prose reproduced."
+      },
+      {
+        "id": "source:cast32:gwendy-review",
+        "url": "https://www.publishersweekly.com/9781587676109",
+        "title": "Publishers Weekly — Gwendy’s Button Box review, 2017-04-17",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no excerpt or review prose reproduced."
+      }
+    ]
+  }
+}

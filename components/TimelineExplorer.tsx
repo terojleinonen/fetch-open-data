@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { useMemo, useState } from "react";
 import { EditorialWorkPlate } from "@/components/EditorialWorkPlate";
 import { ReliableCover } from "@/components/ReliableCover";

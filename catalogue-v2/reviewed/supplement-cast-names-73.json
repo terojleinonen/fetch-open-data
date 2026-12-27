@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-27",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:barrett-rhett-alderson",
+        "kind": "character",
+        "label": "Barrett “Rhett” Alderson",
+        "slug": "barrett-rhett-alderson"
+      },
+      {
+        "id": "character:dale-cookie-jar",
+        "kind": "character",
+        "label": "Dale (Cookie Jar)",
+        "slug": "dale-cookie-jar"
+      },
+      {
+        "id": "character:jack-cookie-jar",
+        "kind": "character",
+        "label": "Jack (Cookie Jar)",
+        "slug": "jack-cookie-jar"
+      },
+      {
+        "id": "character:charles-wharton",
+        "kind": "character",
+        "label": "Charles Wharton",
+        "slug": "charles-wharton"
+      },
+      {
+        "id": "character:anthony-reynard",
+        "kind": "character",
+        "label": "Anthony Reynard",
+        "slug": "anthony-reynard"
+      },
+      {
+        "id": "character:janine-glass-floor",
+        "kind": "character",
+        "label": "Janine (The Glass Floor)",
+        "slug": "janine-glass-floor"
+      },
+      {
+        "id": "character:mr-enderby",
+        "kind": "character",
+        "label": "Mr. Enderby",
+        "slug": "mr-enderby"
+      },
+      {
+        "id": "character:mrs-enderby",
+        "kind": "character",
+        "label": "Mrs. Enderby",
+        "slug": "mrs-enderby"
+      },
+      {
+        "id": "character:george-timmons",
+        "kind": "character",
+        "label": "George Timmons",
+        "slug": "george-timmons"
+      },
+      {
+        "id": "character:edward-paladin",
+        "kind": "character",
+        "label": "Edward Paladin",
+        "slug": "edward-paladin"
+      },
+      {
+        "id": "character:richard-cheyney",
+        "kind": "character",
+        "label": "Richard Cheyney",
+        "slug": "richard-cheyney"
+      },
+      {
+        "id": "character:pete-jacoby",
+        "kind": "character",
+        "label": "Pete Jacoby",
+        "slug": "pete-jacoby"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:barrett-rhett-alderson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dale-cookie-jar",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jack-cookie-jar",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:charles-wharton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:anthony-reynard",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:janine-glass-floor",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mr-enderby",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mrs-enderby",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-timmons",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:edward-paladin",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:richard-cheyney",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:pete-jacoby",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast73:cookie-jar:barrett-rhett-alderson",
+        "subject_id": "character:barrett-rhett-alderson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:cookie-jar",
+        "context_work_id": "work:short-story:cookie-jar",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast73:cookie-jar:dale-cookie-jar",
+        "subject_id": "character:dale-cookie-jar",
+        "predicate": "appearance",
+        "object_id": "work:short-story:cookie-jar",
+        "context_work_id": "work:short-story:cookie-jar",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast73:cookie-jar:jack-cookie-jar",
+        "subject_id": "character:jack-cookie-jar",
+        "predicate": "appearance",
+        "object_id": "work:short-story:cookie-jar",
+        "context_work_id": "work:short-story:cookie-jar",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast73:glass-floor:charles-wharton",
+        "subject_id": "character:charles-wharton",
+        "predicate": "appearance",
+        "object_id": "work:short-story:glass-floor",
+        "context_work_id": "work:short-story:glass-floor",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast73:glass-floor:anthony-reynard",
+        "subject_id": "character:anthony-reynard",
+        "predicate": "appearance",
+        "object_id": "work:short-story:glass-floor",
+        "context_work_id": "work:short-story:glass-floor",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast73:glass-floor:janine-glass-floor",
+        "subject_id": "character:janine-glass-floor",
+        "predicate": "appearance",
+        "object_id": "work:short-story:glass-floor",
+        "context_work_id": "work:short-story:glass-floor",
+        "story_stage": "Literary participation, including references.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast73:music-room:mr-enderby",
+        "subject_id": "character:mr-enderby",
+        "predicate": "appearance",
+        "object_id": "work:short-story:music-room",
+        "context_work_id": "work:short-story:music-room",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast73:music-room:mrs-enderby",
+        "subject_id": "character:mrs-enderby",
+        "predicate": "appearance",
+        "object_id": "work:short-story:music-room",
+        "context_work_id": "work:short-story:music-room",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast73:music-room:george-timmons",
+        "subject_id": "character:george-timmons",
+        "predicate": "appearance",
+        "object_id": "work:short-story:music-room",
+        "context_work_id": "work:short-story:music-room",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast73:reploids:edward-paladin",
+        "subject_id": "character:edward-paladin",
+        "predicate": "appearance",
+        "object_id": "work:short-story:reploids",
+        "context_work_id": "work:short-story:reploids",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast73:reploids:richard-cheyney",
+        "subject_id": "character:richard-cheyney",
+        "predicate": "appearance",
+        "object_id": "work:short-story:reploids",
+        "context_work_id": "work:short-story:reploids",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast73:reploids:pete-jacoby",
+        "subject_id": "character:pete-jacoby",
+        "predicate": "appearance",
+        "object_id": "work:short-story:reploids",
+        "context_work_id": "work:short-story:reploids",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast73:cookie-jar:barrett-rhett-alderson",
+        "source_id": "source:short:bb8a08f22728fd5cbef1b96d",
+        "locator": "Barrett “Rhett” Alderson",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast73:cookie-jar:dale-cookie-jar",
+        "source_id": "source:short:bb8a08f22728fd5cbef1b96d",
+        "locator": "Dale",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast73:cookie-jar:jack-cookie-jar",
+        "source_id": "source:short:bb8a08f22728fd5cbef1b96d",
+        "locator": "Jack",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast73:glass-floor:charles-wharton",
+        "source_id": "source:short:50f15bf0cdcb3351780529b2",
+        "locator": "Charles Wharton",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast73:glass-floor:anthony-reynard",
+        "source_id": "source:short:50f15bf0cdcb3351780529b2",
+        "locator": "Anthony Reynard",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast73:glass-floor:janine-glass-floor",
+        "source_id": "source:short:50f15bf0cdcb3351780529b2",
+        "locator": "Janine",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast73:music-room:mr-enderby",
+        "source_id": "source:cast73:music-room:secondary-reference",
+        "locator": "Mr. Enderby",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast73:music-room:mrs-enderby",
+        "source_id": "source:cast73:music-room:secondary-reference",
+        "locator": "Mrs. Enderby",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast73:music-room:george-timmons",
+        "source_id": "source:cast73:music-room:secondary-reference",
+        "locator": "George Timmons",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast73:reploids:edward-paladin",
+        "source_id": "source:short:699f95f353dd8ab2d8c3ed3c",
+        "locator": "Edward Paladin",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast73:reploids:richard-cheyney",
+        "source_id": "source:cast73:reploids:secondary-reference",
+        "locator": "Richard Cheyney",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast73:reploids:pete-jacoby",
+        "source_id": "source:cast73:reploids:secondary-reference",
+        "locator": "Pete Jacoby",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast73:cookie-jar:barrett-rhett-alderson",
+        "character_id": "character:barrett-rhett-alderson",
+        "work_id": "work:short-story:cookie-jar",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast73:cookie-jar:dale-cookie-jar",
+        "character_id": "character:dale-cookie-jar",
+        "work_id": "work:short-story:cookie-jar",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast73:cookie-jar:jack-cookie-jar",
+        "character_id": "character:jack-cookie-jar",
+        "work_id": "work:short-story:cookie-jar",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast73:glass-floor:charles-wharton",
+        "character_id": "character:charles-wharton",
+        "work_id": "work:short-story:glass-floor",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast73:glass-floor:anthony-reynard",
+        "character_id": "character:anthony-reynard",
+        "work_id": "work:short-story:glass-floor",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast73:glass-floor:janine-glass-floor",
+        "character_id": "character:janine-glass-floor",
+        "work_id": "work:short-story:glass-floor",
+        "role": "supporting",
+        "narrative_layer": "mention-only",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast73:music-room:mr-enderby",
+        "character_id": "character:mr-enderby",
+        "work_id": "work:short-story:music-room",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast73:music-room:mrs-enderby",
+        "character_id": "character:mrs-enderby",
+        "work_id": "work:short-story:music-room",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast73:music-room:george-timmons",
+        "character_id": "character:george-timmons",
+        "work_id": "work:short-story:music-room",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast73:reploids:edward-paladin",
+        "character_id": "character:edward-paladin",
+        "work_id": "work:short-story:reploids",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast73:reploids:richard-cheyney",
+        "character_id": "character:richard-cheyney",
+        "work_id": "work:short-story:reploids",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast73:reploids:pete-jacoby",
+        "character_id": "character:pete-jacoby",
+        "work_id": "work:short-story:reploids",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast73:music-room:secondary-reference",
+        "url": "https://jerrywbrown.com/wp-content/uploads/2020/05/The-Music-Room.pdf",
+        "title": "The Music Room — opening passage in a classroom handout",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast73:reploids:secondary-reference",
+        "url": "https://en.wikipedia.org/wiki/The_Reploids",
+        "title": "Wikipedia — The Reploids, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      }
+    ]
+  }
+}

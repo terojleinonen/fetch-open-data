@@ -1,0 +1,15 @@
+{
+  "method": "Built-in image_gen",
+  "images": [
+    {
+      "theme": "dark",
+      "prompt": "Use case: photorealistic-natural. Asset type: subtle full website background material photograph. Original close architectural study of cold charcoal concrete panels and frosted glass at the outer edges, with extremely subtle steel-blue side illumination and soft reflections. A quiet almost uniform deep petrol center covering 70% of the image, no focal object. Atmospheric clinical research archive at night, muted blue-gray monochromatic palette. Sophisticated real texture, low contrast and sparse detail. Wide 16:9 landscape, edge to edge, seamlessly fade top and bottom into deep blue-black. No people, letters, numbers, text, logos, markings, signs, devices, furniture, fictional props or recognizable franchise imagery. This is a background texture, not a scene or user interface.",
+      "source": "exec-eedbfd2e-42ae-4a3b-9eec-1e9340394fb0.png"
+    },
+    {
+      "theme": "light",
+      "prompt": "Use case: ads-marketing. Asset type: subtle full website background material photograph. Original close architectural study of warm ivory limestone panels and milky glass at the outer edges, with softly diffused honey-gold afternoon light and barely visible leaf and window shadows at far edges. A calm almost uniform warm ivory center covering 70% of the image, no focal object. Impeccably polished luxurious literary cultural center campaign aesthetic, warmth nearly too perfect. Sophisticated real texture, low contrast and sparse detail. Wide 16:9 landscape, edge to edge, seamlessly fade top and bottom into warm cream. No people, letters, numbers, text, logos, markings, signs, devices, furniture, fictional props or recognizable franchise imagery. This is a background texture, not a scene or user interface.",
+      "source": "exec-039f528c-3efc-4ba6-b5fd-9cc89332db48.png"
+    }
+  ]
+}

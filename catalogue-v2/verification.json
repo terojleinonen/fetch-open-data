@@ -1,0 +1,1422 @@
+{
+  "checkedOn": "2026-11-25",
+  "engine": "PGlite / PostgreSQL",
+  "scope": "Active website catalogue. Intake observations are not published works; imported media retains separate provenance.",
+  "coverage": [
+    {
+      "metric": "character-with-physical-evidence",
+      "count": 75
+    },
+    {
+      "metric": "literary-work-identity",
+      "count": 292
+    },
+    {
+      "metric": "pending-intake-observation",
+      "count": 394
+    },
+    {
+      "metric": "place-with-environment-and-work",
+      "count": 46
+    }
+  ],
+  "characterKinds": [
+    {
+      "character_kind": "animal",
+      "count": 5
+    },
+    {
+      "character_kind": "collective",
+      "count": 1
+    },
+    {
+      "character_kind": "human",
+      "count": 62
+    },
+    {
+      "character_kind": "object",
+      "count": 1
+    },
+    {
+      "character_kind": "supernatural",
+      "count": 5
+    },
+    {
+      "character_kind": "unknown",
+      "count": 1
+    }
+  ],
+  "descriptionDepth": {
+    "single_category": 45,
+    "multiple_categories_in_one_stage": 30,
+    "protected_traits_only": 4,
+    "awaiting_physical_evidence": 921
+  },
+  "placeKinds": [
+    {
+      "place_kind": "fictional",
+      "count": 45
+    },
+    {
+      "place_kind": "real",
+      "count": 1
+    }
+  ],
+  "placesAwaitingEnvironmentEvidence": 1,
+  "castCoverage": [
+    {
+      "label": "'Salem's Lot",
+      "characters": 15,
+      "primary_characters": 2,
+      "supporting_characters": 12,
+      "embedded_characters": 1
+    },
+    {
+      "label": "11/22/63",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "1408",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "1922",
+      "characters": 5,
+      "primary_characters": 1,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "A Death",
+      "characters": 6,
+      "primary_characters": 2,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "A Good Marriage",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "A Very Tight Place",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Afterlife",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "All That You Love Will Be Carried Away",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Apt Pupil",
+      "characters": 9,
+      "primary_characters": 2,
+      "supporting_characters": 7,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Autopsy Room Four",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Ayana",
+      "characters": 7,
+      "primary_characters": 2,
+      "supporting_characters": 5,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Bag of Bones",
+      "characters": 12,
+      "primary_characters": 1,
+      "supporting_characters": 11,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Batman and Robin Have An Altercation",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Battleground",
+      "characters": 5,
+      "primary_characters": 1,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Beachworld",
+      "characters": 6,
+      "primary_characters": 2,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Big Driver",
+      "characters": 5,
+      "primary_characters": 1,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Big Wheels: A Tale of the Laundry Game (Milkman #2)",
+      "characters": 6,
+      "primary_characters": 2,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Billy Summers",
+      "characters": 3,
+      "primary_characters": 2,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Black House",
+      "characters": 13,
+      "primary_characters": 1,
+      "supporting_characters": 12,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Blaze",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Cain Rose Up",
+      "characters": 6,
+      "primary_characters": 1,
+      "supporting_characters": 5,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Carrie",
+      "characters": 8,
+      "primary_characters": 1,
+      "supporting_characters": 7,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Cell",
+      "characters": 5,
+      "primary_characters": 1,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Chattery Teeth",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Children of the Corn",
+      "characters": 5,
+      "primary_characters": 2,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Christine",
+      "characters": 9,
+      "primary_characters": 3,
+      "supporting_characters": 6,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Crouch End",
+      "characters": 4,
+      "primary_characters": 2,
+      "supporting_characters": 2,
+      "embedded_characters": 1
+    },
+    {
+      "label": "Cujo",
+      "characters": 14,
+      "primary_characters": 4,
+      "supporting_characters": 9,
+      "embedded_characters": 1
+    },
+    {
+      "label": "Cycle of the Werewolf",
+      "characters": 10,
+      "primary_characters": 1,
+      "supporting_characters": 9,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Danny Coughlin's Bad Dream",
+      "characters": 5,
+      "primary_characters": 1,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Dedication",
+      "characters": 6,
+      "primary_characters": 1,
+      "supporting_characters": 5,
+      "embedded_characters": 3
+    },
+    {
+      "label": "Desperation",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Doctor Sleep",
+      "characters": 4,
+      "primary_characters": 2,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Dolan's Cadillac",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Dolores Claiborne",
+      "characters": 10,
+      "primary_characters": 1,
+      "supporting_characters": 9,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Dreamcatcher",
+      "characters": 9,
+      "primary_characters": 5,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Drunken Fireworks",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 3,
+      "embedded_characters": 2
+    },
+    {
+      "label": "Duma Key",
+      "characters": 6,
+      "primary_characters": 1,
+      "supporting_characters": 5,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Elevation",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "End of Watch",
+      "characters": 5,
+      "primary_characters": 2,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Everything's Eventual",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Fair Extension",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Fairy Tale",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Finders Keepers",
+      "characters": 6,
+      "primary_characters": 2,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Finn",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Firestarter",
+      "characters": 14,
+      "primary_characters": 2,
+      "supporting_characters": 12,
+      "embedded_characters": 0
+    },
+    {
+      "label": "From A Buick 8",
+      "characters": 12,
+      "primary_characters": 1,
+      "supporting_characters": 11,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Gerald's Game",
+      "characters": 11,
+      "primary_characters": 1,
+      "supporting_characters": 9,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Graduation Afternoon",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Gramma",
+      "characters": 5,
+      "primary_characters": 1,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Graveyard Shift",
+      "characters": 8,
+      "primary_characters": 1,
+      "supporting_characters": 7,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Gwendy's Button Box",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Gwendy's Final Task",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Harvey's Dream",
+      "characters": 5,
+      "primary_characters": 2,
+      "supporting_characters": 3,
+      "embedded_characters": 3
+    },
+    {
+      "label": "Hearts in Atlantis",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Here There Be Tygers",
+      "characters": 5,
+      "primary_characters": 1,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Holly",
+      "characters": 6,
+      "primary_characters": 1,
+      "supporting_characters": 5,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Home Delivery",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "IT",
+      "characters": 20,
+      "primary_characters": 7,
+      "supporting_characters": 12,
+      "embedded_characters": 0
+    },
+    {
+      "label": "If It Bleeds",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "In the Deathroom",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Insomnia",
+      "characters": 14,
+      "primary_characters": 2,
+      "supporting_characters": 12,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Joyland",
+      "characters": 6,
+      "primary_characters": 1,
+      "supporting_characters": 5,
+      "embedded_characters": 0
+    },
+    {
+      "label": "L.T.'s Theory of Pets",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 1
+    },
+    {
+      "label": "Later",
+      "characters": 9,
+      "primary_characters": 1,
+      "supporting_characters": 8,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Laurie",
+      "characters": 6,
+      "primary_characters": 2,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Lisey's Story",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Little Green God of Agony",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Low Men in Yellow Coats",
+      "characters": 8,
+      "primary_characters": 1,
+      "supporting_characters": 7,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Lunch at the Gotham Cafe",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Mile 81",
+      "characters": 6,
+      "primary_characters": 1,
+      "supporting_characters": 5,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Misery",
+      "characters": 9,
+      "primary_characters": 2,
+      "supporting_characters": 6,
+      "embedded_characters": 1
+    },
+    {
+      "label": "Mister Yummy",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Morality",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Morning Deliveries (Milkman #1)",
+      "characters": 5,
+      "primary_characters": 1,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Mr. Harrigan's Phone",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Mr. Mercedes",
+      "characters": 9,
+      "primary_characters": 1,
+      "supporting_characters": 8,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Mute",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 1
+    },
+    {
+      "label": "My Pretty Pony",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "N",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 3,
+      "embedded_characters": 1
+    },
+    {
+      "label": "Needful Things",
+      "characters": 18,
+      "primary_characters": 4,
+      "supporting_characters": 14,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Never Flinch",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Nona",
+      "characters": 6,
+      "primary_characters": 1,
+      "supporting_characters": 5,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Obits",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "On Slide Inn Road",
+      "characters": 7,
+      "primary_characters": 2,
+      "supporting_characters": 5,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Pet Sematary",
+      "characters": 9,
+      "primary_characters": 1,
+      "supporting_characters": 8,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Popsy",
+      "characters": 5,
+      "primary_characters": 1,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Premium Harmony",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Rage",
+      "characters": 10,
+      "primary_characters": 1,
+      "supporting_characters": 9,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Rainy Season",
+      "characters": 3,
+      "primary_characters": 2,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Rat",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Rattlesnakes",
+      "characters": 8,
+      "primary_characters": 1,
+      "supporting_characters": 7,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Red Screen",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Rest Stop",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Revival",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Riding the Bullet",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Rita Hayworth and Shawshank Redemption",
+      "characters": 12,
+      "primary_characters": 2,
+      "supporting_characters": 10,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Roadwork",
+      "characters": 8,
+      "primary_characters": 1,
+      "supporting_characters": 7,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Rose Madder",
+      "characters": 9,
+      "primary_characters": 1,
+      "supporting_characters": 8,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Secret Window, Secret Garden",
+      "characters": 7,
+      "primary_characters": 1,
+      "supporting_characters": 6,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Sleeping Beauties",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Sneakers",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Stationary Bike",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Suffer the Little Children",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Summer Thunder",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Survivor Type",
+      "characters": 5,
+      "primary_characters": 1,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Answer Man",
+      "characters": 5,
+      "primary_characters": 1,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Body",
+      "characters": 12,
+      "primary_characters": 4,
+      "supporting_characters": 8,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Breathing Method",
+      "characters": 8,
+      "primary_characters": 3,
+      "supporting_characters": 5,
+      "embedded_characters": 4
+    },
+    {
+      "label": "The Cat from Hell",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Colorado Kid",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 1
+    },
+    {
+      "label": "The Dark Half",
+      "characters": 14,
+      "primary_characters": 2,
+      "supporting_characters": 10,
+      "embedded_characters": 2
+    },
+    {
+      "label": "The Dark Tower",
+      "characters": 15,
+      "primary_characters": 1,
+      "supporting_characters": 14,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Dark Tower: Song of Susannah",
+      "characters": 10,
+      "primary_characters": 1,
+      "supporting_characters": 9,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Dark Tower: The Drawing of the Three",
+      "characters": 7,
+      "primary_characters": 3,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Dark Tower: The Gunslinger",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Dark Tower: The Waste Lands",
+      "characters": 7,
+      "primary_characters": 4,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Dark Tower: The Wind Through the Keyhole",
+      "characters": 13,
+      "primary_characters": 2,
+      "supporting_characters": 11,
+      "embedded_characters": 8
+    },
+    {
+      "label": "The Dark Tower: Wizard and Glass",
+      "characters": 10,
+      "primary_characters": 2,
+      "supporting_characters": 8,
+      "embedded_characters": 4
+    },
+    {
+      "label": "The Dark Tower: Wolves of the Calla",
+      "characters": 8,
+      "primary_characters": 4,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Dead Zone",
+      "characters": 13,
+      "primary_characters": 1,
+      "supporting_characters": 12,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Death of Jack Hamilton",
+      "characters": 3,
+      "primary_characters": 2,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Doctor's Case",
+      "characters": 8,
+      "primary_characters": 2,
+      "supporting_characters": 6,
+      "embedded_characters": 7
+    },
+    {
+      "label": "The Dreamers",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Dune",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The End of the Whole Mess",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Eyes of the Dragon",
+      "characters": 11,
+      "primary_characters": 1,
+      "supporting_characters": 10,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Fifth Quarter",
+      "characters": 5,
+      "primary_characters": 1,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Fifth Step",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Gingerbread Girl",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Girl Who Loved Tom Gordon",
+      "characters": 7,
+      "primary_characters": 1,
+      "supporting_characters": 5,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Green Mile",
+      "characters": 15,
+      "primary_characters": 2,
+      "supporting_characters": 13,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The House on Maple Street",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Institute",
+      "characters": 14,
+      "primary_characters": 2,
+      "supporting_characters": 12,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Jaunt",
+      "characters": 7,
+      "primary_characters": 1,
+      "supporting_characters": 6,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Langoliers",
+      "characters": 11,
+      "primary_characters": 2,
+      "supporting_characters": 9,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Ledge",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Library Policeman",
+      "characters": 5,
+      "primary_characters": 1,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Life of Chuck",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Little Sisters of Eluria",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Long Walk",
+      "characters": 11,
+      "primary_characters": 1,
+      "supporting_characters": 10,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Man Who Would Not Shake Hands",
+      "characters": 8,
+      "primary_characters": 2,
+      "supporting_characters": 6,
+      "embedded_characters": 4
+    },
+    {
+      "label": "The Man in the Black Suit",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Mist",
+      "characters": 13,
+      "primary_characters": 1,
+      "supporting_characters": 12,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Monkey",
+      "characters": 9,
+      "primary_characters": 1,
+      "supporting_characters": 8,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Moving Finger",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The New York Times at Special Bargain Rates",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Night Flier",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Outsider",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Raft",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Reach",
+      "characters": 7,
+      "primary_characters": 1,
+      "supporting_characters": 6,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Reaper's Image",
+      "characters": 4,
+      "primary_characters": 1,
+      "supporting_characters": 3,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Regulators",
+      "characters": 12,
+      "primary_characters": 2,
+      "supporting_characters": 10,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Road Virus Heads North",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Running Man",
+      "characters": 12,
+      "primary_characters": 1,
+      "supporting_characters": 11,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Shining",
+      "characters": 11,
+      "primary_characters": 3,
+      "supporting_characters": 7,
+      "embedded_characters": 1
+    },
+    {
+      "label": "The Stand",
+      "characters": 19,
+      "primary_characters": 4,
+      "supporting_characters": 15,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Sun Dog",
+      "characters": 6,
+      "primary_characters": 1,
+      "supporting_characters": 5,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Talisman",
+      "characters": 12,
+      "primary_characters": 1,
+      "supporting_characters": 11,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Ten O'Clock People",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Things They Left Behind",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Tommyknockers",
+      "characters": 12,
+      "primary_characters": 2,
+      "supporting_characters": 10,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Turbulence Expert",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "The Wedding Gig",
+      "characters": 9,
+      "primary_characters": 2,
+      "supporting_characters": 7,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Thinner",
+      "characters": 9,
+      "primary_characters": 1,
+      "supporting_characters": 8,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Two Talented Bastids",
+      "characters": 4,
+      "primary_characters": 2,
+      "supporting_characters": 2,
+      "embedded_characters": 1
+    },
+    {
+      "label": "Umney's Last Case",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Uncle Otto's Truck",
+      "characters": 5,
+      "primary_characters": 1,
+      "supporting_characters": 4,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Under the Dome",
+      "characters": 14,
+      "primary_characters": 2,
+      "supporting_characters": 12,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Under the Weather",
+      "characters": 3,
+      "primary_characters": 1,
+      "supporting_characters": 2,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Willa",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Willie the Weirdo",
+      "characters": 2,
+      "primary_characters": 1,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    },
+    {
+      "label": "Word Processor of the Gods",
+      "characters": 7,
+      "primary_characters": 1,
+      "supporting_characters": 6,
+      "embedded_characters": 0
+    },
+    {
+      "label": "You Know They Got a Hell of a Band",
+      "characters": 3,
+      "primary_characters": 2,
+      "supporting_characters": 1,
+      "embedded_characters": 0
+    }
+  ],
+  "literaryAppearances": 1072,
+  "intake": [
+    {
+      "triage": "container-or-other-review",
+      "count": 95
+    },
+    {
+      "triage": "edition-or-audio-review",
+      "count": 159
+    },
+    {
+      "triage": "literary-candidate",
+      "count": 359
+    },
+    {
+      "triage": "screen-candidate",
+      "count": 90
+    }
+  ],
+  "legacyMappings": 0,
+  "bibliographyDecisions": [
+    {
+      "relation": "edition",
+      "count": 2
+    },
+    {
+      "relation": "serial-part",
+      "count": 6
+    },
+    {
+      "relation": "text-version",
+      "count": 2
+    },
+    {
+      "relation": "work-identity",
+      "count": 293
+    }
+  ],
+  "workForms": [
+    {
+      "form": "collection",
+      "count": 14
+    },
+    {
+      "form": "essay",
+      "count": 28
+    },
+    {
+      "form": "nonfiction",
+      "count": 7
+    },
+    {
+      "form": "novel",
+      "count": 66
+    },
+    {
+      "form": "novella",
+      "count": 25
+    },
+    {
+      "form": "play",
+      "count": 1
+    },
+    {
+      "form": "poem",
+      "count": 12
+    },
+    {
+      "form": "screenplay",
+      "count": 1
+    },
+    {
+      "form": "short-story",
+      "count": 137
+    },
+    {
+      "form": "teleplay",
+      "count": 1
+    }
+  ],
+  "intakeDecisions": [
+    {
+      "decision": "mapped",
+      "count": 303
+    },
+    {
+      "decision": "needs-research",
+      "count": 6
+    },
+    {
+      "decision": "pending",
+      "count": 394
+    }
+  ],
+  "collectionLinks": 164,
+  "researchTasks": [
+    {
+      "reason": "age-conflict",
+      "count": 1
+    },
+    {
+      "reason": "character-identity",
+      "count": 3
+    },
+    {
+      "reason": "character-name-conflict",
+      "count": 5
+    },
+    {
+      "reason": "literary-environment-evidence",
+      "count": 1
+    },
+    {
+      "reason": "literary-physical-evidence",
+      "count": 2
+    },
+    {
+      "reason": "publication-context",
+      "count": 15
+    },
+    {
+      "reason": "publication-state",
+      "count": 18
+    },
+    {
+      "reason": "written-medium",
+      "count": 4
+    }
+  ]
+}

@@ -1,0 +1,1062 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-15",
+  "scope": "Partial Needful Things cast: 18 outer-story characters, 16 new identities; six scene-specific visible descriptions in a separately scoped Portuguese preview. Two new places and two existing-place descriptions. No edition duplicate work.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:polly-chalmers",
+        "kind": "character",
+        "label": "Polly Chalmers",
+        "slug": "polly-chalmers"
+      },
+      {
+        "id": "character:brian-rusk",
+        "kind": "character",
+        "label": "Brian Rusk",
+        "slug": "brian-rusk"
+      },
+      {
+        "id": "character:cora-rusk",
+        "kind": "character",
+        "label": "Cora Rusk",
+        "slug": "cora-rusk"
+      },
+      {
+        "id": "character:sean-rusk",
+        "kind": "character",
+        "label": "Sean Rusk",
+        "slug": "sean-rusk"
+      },
+      {
+        "id": "character:myra-evans",
+        "kind": "character",
+        "label": "Myra Evans",
+        "slug": "myra-evans"
+      },
+      {
+        "id": "character:nettie-cobb",
+        "kind": "character",
+        "label": "Nettie Cobb",
+        "slug": "nettie-cobb"
+      },
+      {
+        "id": "character:wilma-jerzyck",
+        "kind": "character",
+        "label": "Wilma Jerzyck",
+        "slug": "wilma-jerzyck"
+      },
+      {
+        "id": "character:danforth-keeton",
+        "kind": "character",
+        "label": "Danforth Keeton",
+        "slug": "danforth-keeton"
+      },
+      {
+        "id": "character:myrtle-keeton",
+        "kind": "character",
+        "label": "Myrtle Keeton",
+        "slug": "myrtle-keeton"
+      },
+      {
+        "id": "character:eddie-warburton",
+        "kind": "character",
+        "label": "Eddie Warburton",
+        "slug": "eddie-warburton"
+      },
+      {
+        "id": "character:lenore-potter",
+        "kind": "character",
+        "label": "Lenore Potter",
+        "slug": "lenore-potter"
+      },
+      {
+        "id": "character:ace-merrill",
+        "kind": "character",
+        "label": "Ace Merrill",
+        "slug": "ace-merrill"
+      },
+      {
+        "id": "character:henry-beaufort",
+        "kind": "character",
+        "label": "Henry Beaufort",
+        "slug": "henry-beaufort"
+      },
+      {
+        "id": "character:hugh-priest",
+        "kind": "character",
+        "label": "Hugh Priest",
+        "slug": "hugh-priest"
+      },
+      {
+        "id": "character:john-lapointe",
+        "kind": "character",
+        "label": "John LaPointe",
+        "slug": "john-lapointe"
+      },
+      {
+        "id": "character:sally-ratcliffe",
+        "kind": "character",
+        "label": "Sally Ratcliffe",
+        "slug": "sally-ratcliffe"
+      },
+      {
+        "id": "place:castle-rock-bandstand",
+        "kind": "place",
+        "label": "Castle Rock bandstand",
+        "slug": "castle-rock-bandstand"
+      },
+      {
+        "id": "place:mellow-tiger",
+        "kind": "place",
+        "label": "Mellow Tiger",
+        "slug": "mellow-tiger"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:polly-chalmers",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:brian-rusk",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:cora-rusk",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sean-rusk",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:myra-evans",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:nettie-cobb",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:wilma-jerzyck",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:danforth-keeton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:myrtle-keeton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:eddie-warburton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lenore-potter",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ace-merrill",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:henry-beaufort",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:hugh-priest",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:john-lapointe",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sally-ratcliffe",
+        "character_kind": "human"
+      }
+    ],
+    "place": [
+      {
+        "id": "place:castle-rock-bandstand",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:mellow-tiger",
+        "place_kind": "fictional"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast21:suma-needful-things",
+        "url": "https://cdl-static.s3-sa-east-1.amazonaws.com/trechos/9788556511003.pdf",
+        "title": "Trocas macabras — Suma publisher preview, Regiane Winarski translation, 2020",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-15",
+        "license_notice": "All rights reserved by author and publisher. Short original factual paraphrases only; no book prose, scans or artwork redistributed."
+      }
+    ],
+    "work_version": [
+      {
+        "id": "version:novel:needful-things:pt-suma-2020",
+        "work_id": "work:novel:needful-things",
+        "label": "Portuguese translation by Regiane Winarski, Suma 2020 publisher preview; not collated against English",
+        "version_kind": "translation",
+        "assertion_id": "assertion:cast21:publication:suma"
+      }
+    ],
+    "edition": [
+      {
+        "id": "edition:needful-things:suma-9788556511003",
+        "version_id": "version:novel:needful-things:pt-suma-2020",
+        "isbn": "9788556511003",
+        "publisher": "Suma / Editora Schwarcz",
+        "publication_year": 2020,
+        "assertion_id": "assertion:cast21:publication:suma"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast21:publication:suma",
+        "subject_id": "work:novel:needful-things",
+        "predicate": "publication",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Publisher sample metadata only.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Trocas macabras, Regiane Winarski translation, Suma first edition 2020, ISBN 9788556511003.",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:alan-pangborn",
+        "subject_id": "character:alan-pangborn",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things"
+      },
+      {
+        "id": "assertion:cast21:polly-chalmers",
+        "subject_id": "character:polly-chalmers",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Brian sees Polly outside the new shop before its opening.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:physical:polly-chalmers",
+        "subject_id": "character:polly-chalmers",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Brian sees Polly outside the new shop before its opening.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Narrow hips.",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:brian-rusk",
+        "subject_id": "character:brian-rusk",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things"
+      },
+      {
+        "id": "assertion:cast21:cora-rusk",
+        "subject_id": "character:cora-rusk",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things"
+      },
+      {
+        "id": "assertion:cast21:sean-rusk",
+        "subject_id": "character:sean-rusk",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things"
+      },
+      {
+        "id": "assertion:cast21:myra-evans",
+        "subject_id": "character:myra-evans",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things"
+      },
+      {
+        "id": "assertion:cast21:nettie-cobb",
+        "subject_id": "character:nettie-cobb",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things"
+      },
+      {
+        "id": "assertion:cast21:wilma-jerzyck",
+        "subject_id": "character:wilma-jerzyck",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things"
+      },
+      {
+        "id": "assertion:cast21:danforth-keeton",
+        "subject_id": "character:danforth-keeton",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Town-square introduction: Keeton on the courthouse steps.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:physical:danforth-keeton",
+        "subject_id": "character:danforth-keeton",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Town-square introduction: Keeton on the courthouse steps.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Wears a suit.",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:myrtle-keeton",
+        "subject_id": "character:myrtle-keeton",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Town-square introduction; temporary visible condition, duration unspecified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:physical:myrtle-keeton",
+        "subject_id": "character:myrtle-keeton",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Town-square introduction; temporary visible condition, duration unspecified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Puffy eyes.",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:eddie-warburton",
+        "subject_id": "character:eddie-warburton",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Town-square introduction: Warburton on the municipal-building steps.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:physical:eddie-warburton",
+        "subject_id": "character:eddie-warburton",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Town-square introduction: Warburton on the municipal-building steps.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Wears a work uniform.",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:lenore-potter",
+        "subject_id": "character:lenore-potter",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Town-square introduction: Lenore heading toward Western Auto.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:physical:lenore-potter",
+        "subject_id": "character:lenore-potter",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Town-square introduction: Lenore heading toward Western Auto.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Permed hair.",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:ace-merrill",
+        "subject_id": "character:ace-merrill",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Narrator’s recollection of Ace during his school years; not his current adult outfit.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:physical:ace-merrill",
+        "subject_id": "character:ace-merrill",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Narrator’s recollection of Ace during his school years; not his current adult outfit.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A motorcycle jacket with buckles and zippers, and motorcycle boots.",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:henry-beaufort",
+        "subject_id": "character:henry-beaufort",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things"
+      },
+      {
+        "id": "assertion:cast21:hugh-priest",
+        "subject_id": "character:hugh-priest",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things"
+      },
+      {
+        "id": "assertion:cast21:john-lapointe",
+        "subject_id": "character:john-lapointe",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things"
+      },
+      {
+        "id": "assertion:cast21:sally-ratcliffe",
+        "subject_id": "character:sally-ratcliffe",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things"
+      },
+      {
+        "id": "assertion:cast21:castle-rock-bandstand:appearance",
+        "subject_id": "place:castle-rock-bandstand",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Opening town-square introduction.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:castle-rock-bandstand:environment",
+        "subject_id": "place:castle-rock-bandstand",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Opening town-square introduction.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A bandstand in the central town square; its steps are splintered and need sanding and paint.",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:mellow-tiger:appearance",
+        "subject_id": "place:mellow-tiger",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Opening town introduction.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:mellow-tiger:environment",
+        "subject_id": "place:mellow-tiger",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Opening town introduction.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Henry Beaufort’s bar, with a jukebox and an outdoor parking area.",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:needful-things-shop:appearance",
+        "subject_id": "place:needful-things-shop",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Shop exterior before opening; not a description of its later interior.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:needful-things-shop:environment",
+        "subject_id": "place:needful-things-shop",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Shop exterior before opening; not a description of its later interior.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A shop on Main Street with a dark-green fabric awning and a large obscured display window.",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:you-sew-and-sew:appearance",
+        "subject_id": "place:you-sew-and-sew",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Brian sees the sewing-shop owner outside the new shop.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      },
+      {
+        "id": "assertion:cast21:you-sew-and-sew:environment",
+        "subject_id": "place:you-sew-and-sew",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:needful-things",
+        "story_stage": "Brian sees the sewing-shop owner outside the new shop.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Polly Chalmers’s sewing shop.",
+        "context_version_id": "version:novel:needful-things:pt-suma-2020"
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast21:publication:suma",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "PDF page 6, copyright/CIP panel",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:alan-pangborn",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Characters → Pangborn, Alan J.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast21:polly-chalmers",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 23 / PDF page 23",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:physical:polly-chalmers",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 23 / PDF page 23",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:brian-rusk",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Characters → Rusk, Brian",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast21:cora-rusk",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Characters → Rusk, Cora",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast21:sean-rusk",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Characters → Rusk, Sean",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast21:myra-evans",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Characters → Evans, Myra Josephine",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast21:nettie-cobb",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Characters → Cobb, Netitia (Nettie)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast21:wilma-jerzyck",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Characters → Jerzyck, Wilma Wadlowski",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast21:danforth-keeton",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 15 / PDF page 15",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:physical:danforth-keeton",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 15 / PDF page 15",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:myrtle-keeton",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 16 / PDF page 16",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:physical:myrtle-keeton",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 16 / PDF page 16",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:eddie-warburton",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 15 / PDF page 15",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:physical:eddie-warburton",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 15 / PDF page 15",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:lenore-potter",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 16 / PDF page 16",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:physical:lenore-potter",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 16 / PDF page 16",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:ace-merrill",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 17 / PDF page 17",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:physical:ace-merrill",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 17 / PDF page 17",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:henry-beaufort",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Characters → Beaufort, Henry",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast21:hugh-priest",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Characters → Priest, Hugh Albert",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast21:john-lapointe",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Characters → LaPointe, John",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast21:sally-ratcliffe",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Characters → Ratcliffe, Sally",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast21:castle-rock-bandstand:appearance",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 13 / PDF page 13",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:castle-rock-bandstand:environment",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 13 / PDF page 13",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:mellow-tiger:appearance",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed pp. 17–18 / PDF pages 17–18; official Characters → Beaufort, Henry",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:mellow-tiger:environment",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed pp. 17–18 / PDF pages 17–18; official Characters → Beaufort, Henry",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:needful-things-shop:appearance",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed pp. 18, 21–24 / PDF pages 18, 21–24",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:needful-things-shop:environment",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed pp. 18, 21–24 / PDF pages 18, 21–24",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:you-sew-and-sew:appearance",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 23 / PDF page 23",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:you-sew-and-sew:environment",
+        "source_id": "source:cast21:suma-needful-things",
+        "locator": "Printed p. 23 / PDF page 23",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary evidence only; source scene, recollection and translation remain scoped. No actor likeness, diagnosis, permanent clothing or unstated architecture inferred. No later fate imported.",
+        "edition_id": "edition:needful-things:suma-9788556511003"
+      },
+      {
+        "assertion_id": "assertion:cast21:mellow-tiger:environment",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Characters → Beaufort, Henry",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Supports bar ownership and function only; jukebox and parking-area details come from the separately scoped Portuguese preview."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:cast21:physical:polly-chalmers",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:cast21:physical:danforth-keeton",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:cast21:physical:myrtle-keeton",
+        "category": "eyes"
+      },
+      {
+        "assertion_id": "assertion:cast21:physical:eddie-warburton",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:cast21:physical:lenore-potter",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:cast21:physical:ace-merrill",
+        "category": "clothing"
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast21:alan-pangborn",
+        "character_id": "character:alan-pangborn",
+        "work_id": "work:novel:needful-things",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp:appearance:leland-gaunt",
+        "character_id": "character:leland-gaunt",
+        "work_id": "work:novel:needful-things",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:polly-chalmers",
+        "character_id": "character:polly-chalmers",
+        "work_id": "work:novel:needful-things",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:brian-rusk",
+        "character_id": "character:brian-rusk",
+        "work_id": "work:novel:needful-things",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:cora-rusk",
+        "character_id": "character:cora-rusk",
+        "work_id": "work:novel:needful-things",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:sean-rusk",
+        "character_id": "character:sean-rusk",
+        "work_id": "work:novel:needful-things",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:myra-evans",
+        "character_id": "character:myra-evans",
+        "work_id": "work:novel:needful-things",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:nettie-cobb",
+        "character_id": "character:nettie-cobb",
+        "work_id": "work:novel:needful-things",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:wilma-jerzyck",
+        "character_id": "character:wilma-jerzyck",
+        "work_id": "work:novel:needful-things",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:danforth-keeton",
+        "character_id": "character:danforth-keeton",
+        "work_id": "work:novel:needful-things",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:myrtle-keeton",
+        "character_id": "character:myrtle-keeton",
+        "work_id": "work:novel:needful-things",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:eddie-warburton",
+        "character_id": "character:eddie-warburton",
+        "work_id": "work:novel:needful-things",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:lenore-potter",
+        "character_id": "character:lenore-potter",
+        "work_id": "work:novel:needful-things",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:ace-merrill",
+        "character_id": "character:ace-merrill",
+        "work_id": "work:novel:needful-things",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:henry-beaufort",
+        "character_id": "character:henry-beaufort",
+        "work_id": "work:novel:needful-things",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:hugh-priest",
+        "character_id": "character:hugh-priest",
+        "work_id": "work:novel:needful-things",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:john-lapointe",
+        "character_id": "character:john-lapointe",
+        "work_id": "work:novel:needful-things",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast21:sally-ratcliffe",
+        "character_id": "character:sally-ratcliffe",
+        "work_id": "work:novel:needful-things",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection; not a complete cast or source-issued ranking. Recurrent characters keep their existing identities.",
+        "reviewed_on": "2026-11-15"
+      }
+    ],
+    "name_variant": [
+      {
+        "entity_id": "character:polly-chalmers",
+        "name": "Patricia Chalmers",
+        "context_work_id": "work:novel:needful-things",
+        "note": "Expanded name or nickname explicitly given in the official literary index."
+      },
+      {
+        "entity_id": "character:ace-merrill",
+        "name": "John Merrill",
+        "context_work_id": "work:novel:needful-things",
+        "note": "Expanded name or nickname explicitly given in the official literary index."
+      },
+      {
+        "entity_id": "character:danforth-keeton",
+        "name": "Buster Keeton",
+        "context_work_id": "work:novel:needful-things",
+        "note": "Expanded name or nickname explicitly given in the official literary index."
+      }
+    ]
+  }
+}

@@ -1,0 +1,3336 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-15",
+  "scope": "Names-only expansion across eight literary works: 90 editorial main/supporting roles. Reuses accepted prior identities and appearances; no physical features, new works or film identities.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:andy-dufresne",
+        "kind": "character",
+        "label": "Andy Dufresne",
+        "slug": "andy-dufresne"
+      },
+      {
+        "id": "character:red-shawshank",
+        "kind": "character",
+        "label": "Red",
+        "slug": "red-shawshank"
+      },
+      {
+        "id": "character:samuel-norton",
+        "kind": "character",
+        "label": "Samuel Norton",
+        "slug": "samuel-norton"
+      },
+      {
+        "id": "character:byron-hadley",
+        "kind": "character",
+        "label": "Byron Hadley",
+        "slug": "byron-hadley"
+      },
+      {
+        "id": "character:tommy-williams-shawshank",
+        "kind": "character",
+        "label": "Tommy Williams",
+        "slug": "tommy-williams-shawshank"
+      },
+      {
+        "id": "character:bogs-diamond",
+        "kind": "character",
+        "label": "Bogs Diamond",
+        "slug": "bogs-diamond"
+      },
+      {
+        "id": "character:brooks-hatlen",
+        "kind": "character",
+        "label": "Brooks Hatlen",
+        "slug": "brooks-hatlen"
+      },
+      {
+        "id": "character:elwood-blatch",
+        "kind": "character",
+        "label": "Elwood Blatch",
+        "slug": "elwood-blatch"
+      },
+      {
+        "id": "character:linda-dufresne",
+        "kind": "character",
+        "label": "Linda Dufresne",
+        "slug": "linda-dufresne"
+      },
+      {
+        "id": "character:glenn-quentin",
+        "kind": "character",
+        "label": "Glenn Quentin",
+        "slug": "glenn-quentin"
+      },
+      {
+        "id": "character:george-dunahy",
+        "kind": "character",
+        "label": "George Dunahy",
+        "slug": "george-dunahy"
+      },
+      {
+        "id": "character:greg-stammas",
+        "kind": "character",
+        "label": "Greg Stammas",
+        "slug": "greg-stammas"
+      },
+      {
+        "id": "character:gordie-lachance",
+        "kind": "character",
+        "label": "Gordie Lachance",
+        "slug": "gordie-lachance"
+      },
+      {
+        "id": "character:chris-chambers",
+        "kind": "character",
+        "label": "Chris Chambers",
+        "slug": "chris-chambers"
+      },
+      {
+        "id": "character:teddy-duchamp",
+        "kind": "character",
+        "label": "Teddy Duchamp",
+        "slug": "teddy-duchamp"
+      },
+      {
+        "id": "character:vern-tessio",
+        "kind": "character",
+        "label": "Vern Tessio",
+        "slug": "vern-tessio"
+      },
+      {
+        "id": "character:ace-merrill",
+        "kind": "character",
+        "label": "Ace Merrill",
+        "slug": "ace-merrill"
+      },
+      {
+        "id": "character:richard-chambers",
+        "kind": "character",
+        "label": "Richard “Eyeball” Chambers",
+        "slug": "richard-chambers"
+      },
+      {
+        "id": "character:billy-tessio",
+        "kind": "character",
+        "label": "Billy Tessio",
+        "slug": "billy-tessio"
+      },
+      {
+        "id": "character:charlie-hogan",
+        "kind": "character",
+        "label": "Charlie Hogan",
+        "slug": "charlie-hogan"
+      },
+      {
+        "id": "character:milo-pressman",
+        "kind": "character",
+        "label": "Milo Pressman",
+        "slug": "milo-pressman"
+      },
+      {
+        "id": "character:ray-brower",
+        "kind": "character",
+        "label": "Ray Brower",
+        "slug": "ray-brower"
+      },
+      {
+        "id": "character:dennis-lachance",
+        "kind": "character",
+        "label": "Dennis Lachance",
+        "slug": "dennis-lachance"
+      },
+      {
+        "id": "character:norman-duchamp",
+        "kind": "character",
+        "label": "Norman Duchamp",
+        "slug": "norman-duchamp"
+      },
+      {
+        "id": "character:david-drayton",
+        "kind": "character",
+        "label": "David Drayton",
+        "slug": "david-drayton"
+      },
+      {
+        "id": "character:billy-drayton",
+        "kind": "character",
+        "label": "Billy Drayton",
+        "slug": "billy-drayton"
+      },
+      {
+        "id": "character:stephanie-drayton",
+        "kind": "character",
+        "label": "Stephanie “Steffy” Drayton",
+        "slug": "stephanie-drayton"
+      },
+      {
+        "id": "character:brent-norton",
+        "kind": "character",
+        "label": "Brent Norton",
+        "slug": "brent-norton"
+      },
+      {
+        "id": "character:ollie-weeks",
+        "kind": "character",
+        "label": "Ollie Weeks",
+        "slug": "ollie-weeks"
+      },
+      {
+        "id": "character:mrs-carmody",
+        "kind": "character",
+        "label": "Mrs. Carmody",
+        "slug": "mrs-carmody"
+      },
+      {
+        "id": "character:amanda-dumfries",
+        "kind": "character",
+        "label": "Amanda Dumfries",
+        "slug": "amanda-dumfries"
+      },
+      {
+        "id": "character:reppler-the-mist",
+        "kind": "character",
+        "label": "Mrs. Reppler (The Mist)",
+        "slug": "reppler-the-mist"
+      },
+      {
+        "id": "character:dan-miller-the-mist",
+        "kind": "character",
+        "label": "Dan Miller",
+        "slug": "dan-miller-the-mist"
+      },
+      {
+        "id": "character:bud-brown",
+        "kind": "character",
+        "label": "Bud Brown",
+        "slug": "bud-brown"
+      },
+      {
+        "id": "character:norm-the-mist",
+        "kind": "character",
+        "label": "Norm (The Mist)",
+        "slug": "norm-the-mist"
+      },
+      {
+        "id": "character:jim-grondin",
+        "kind": "character",
+        "label": "Jim Grondin",
+        "slug": "jim-grondin"
+      },
+      {
+        "id": "character:myron-lafleur",
+        "kind": "character",
+        "label": "Myron LaFleur",
+        "slug": "myron-lafleur"
+      },
+      {
+        "id": "character:ray-garraty",
+        "kind": "character",
+        "label": "Ray Garraty",
+        "slug": "ray-garraty"
+      },
+      {
+        "id": "character:peter-mcvries",
+        "kind": "character",
+        "label": "Peter McVries",
+        "slug": "peter-mcvries"
+      },
+      {
+        "id": "character:stebbins-long-walk",
+        "kind": "character",
+        "label": "Stebbins",
+        "slug": "stebbins-long-walk"
+      },
+      {
+        "id": "character:arthur-baker",
+        "kind": "character",
+        "label": "Arthur “Art” Baker",
+        "slug": "arthur-baker"
+      },
+      {
+        "id": "character:henry-olson",
+        "kind": "character",
+        "label": "Henry “Hank” Olson",
+        "slug": "henry-olson"
+      },
+      {
+        "id": "character:gary-barkovitch",
+        "kind": "character",
+        "label": "Gary Barkovitch",
+        "slug": "gary-barkovitch"
+      },
+      {
+        "id": "character:scramm-long-walk",
+        "kind": "character",
+        "label": "Scramm",
+        "slug": "scramm-long-walk"
+      },
+      {
+        "id": "character:collie-parker",
+        "kind": "character",
+        "label": "Collie Parker",
+        "slug": "collie-parker"
+      },
+      {
+        "id": "character:major-long-walk",
+        "kind": "character",
+        "label": "The Major (The Long Walk)",
+        "slug": "major-long-walk"
+      },
+      {
+        "id": "character:jan-long-walk",
+        "kind": "character",
+        "label": "Jan (The Long Walk)",
+        "slug": "jan-long-walk"
+      },
+      {
+        "id": "character:mrs-garraty",
+        "kind": "character",
+        "label": "Mrs. Garraty",
+        "slug": "mrs-garraty"
+      },
+      {
+        "id": "character:ben-richards",
+        "kind": "character",
+        "label": "Ben Richards",
+        "slug": "ben-richards"
+      },
+      {
+        "id": "character:sheila-richards",
+        "kind": "character",
+        "label": "Sheila Richards",
+        "slug": "sheila-richards"
+      },
+      {
+        "id": "character:catherine-richards",
+        "kind": "character",
+        "label": "Catherine Sarah Richards",
+        "slug": "catherine-richards"
+      },
+      {
+        "id": "character:dan-running-man",
+        "kind": "character",
+        "label": "Dan (The Running Man; surname under review)",
+        "slug": "dan-running-man"
+      },
+      {
+        "id": "character:bobby-thompson",
+        "kind": "character",
+        "label": "Bobby Thompson",
+        "slug": "bobby-thompson"
+      },
+      {
+        "id": "character:evan-mccone",
+        "kind": "character",
+        "label": "Evan McCone",
+        "slug": "evan-mccone"
+      },
+      {
+        "id": "character:bradley-throckmorton",
+        "kind": "character",
+        "label": "Bradley Throckmorton",
+        "slug": "bradley-throckmorton"
+      },
+      {
+        "id": "character:stacey-throckmorton",
+        "kind": "character",
+        "label": "Stacey Throckmorton",
+        "slug": "stacey-throckmorton"
+      },
+      {
+        "id": "character:elton-parrakis",
+        "kind": "character",
+        "label": "Elton Parrakis",
+        "slug": "elton-parrakis"
+      },
+      {
+        "id": "character:virginia-parrakis",
+        "kind": "character",
+        "label": "Virginia Parrakis",
+        "slug": "virginia-parrakis"
+      },
+      {
+        "id": "character:amelia-williams",
+        "kind": "character",
+        "label": "Amelia Williams",
+        "slug": "amelia-williams"
+      },
+      {
+        "id": "character:molie-jernigan",
+        "kind": "character",
+        "label": "Molie Jernigan",
+        "slug": "molie-jernigan"
+      },
+      {
+        "id": "character:dolores-claiborne",
+        "kind": "character",
+        "label": "Dolores Claiborne",
+        "slug": "dolores-claiborne"
+      },
+      {
+        "id": "character:vera-donovan",
+        "kind": "character",
+        "label": "Vera Donovan",
+        "slug": "vera-donovan"
+      },
+      {
+        "id": "character:joe-st-george",
+        "kind": "character",
+        "label": "Joe St. George",
+        "slug": "joe-st-george"
+      },
+      {
+        "id": "character:selena-st-george",
+        "kind": "character",
+        "label": "Selena St. George",
+        "slug": "selena-st-george"
+      },
+      {
+        "id": "character:joe-st-george-jr",
+        "kind": "character",
+        "label": "Joe St. George Jr.",
+        "slug": "joe-st-george-jr"
+      },
+      {
+        "id": "character:pete-st-george",
+        "kind": "character",
+        "label": "Pete St. George",
+        "slug": "pete-st-george"
+      },
+      {
+        "id": "character:andy-bissette",
+        "kind": "character",
+        "label": "Andy Bissette",
+        "slug": "andy-bissette"
+      },
+      {
+        "id": "character:nancy-bannister",
+        "kind": "character",
+        "label": "Nancy Bannister",
+        "slug": "nancy-bannister"
+      },
+      {
+        "id": "character:frank-proulx",
+        "kind": "character",
+        "label": "Frank Proulx",
+        "slug": "frank-proulx"
+      },
+      {
+        "id": "character:susan-proulx",
+        "kind": "character",
+        "label": "Susan “Susy” Proulx",
+        "slug": "susan-proulx"
+      },
+      {
+        "id": "character:peter-delain",
+        "kind": "character",
+        "label": "Prince Peter (The Eyes of the Dragon)",
+        "slug": "peter-delain"
+      },
+      {
+        "id": "character:thomas-delain",
+        "kind": "character",
+        "label": "Prince Thomas (The Eyes of the Dragon)",
+        "slug": "thomas-delain"
+      },
+      {
+        "id": "character:randall-flagg",
+        "kind": "character",
+        "label": "Randall Flagg",
+        "slug": "randall-flagg"
+      },
+      {
+        "id": "character:roland-delain",
+        "kind": "character",
+        "label": "King Roland (The Eyes of the Dragon)",
+        "slug": "roland-delain"
+      },
+      {
+        "id": "character:sasha-delain",
+        "kind": "character",
+        "label": "Queen Sasha",
+        "slug": "sasha-delain"
+      },
+      {
+        "id": "character:dennis-delain",
+        "kind": "character",
+        "label": "Dennis (The Eyes of the Dragon)",
+        "slug": "dennis-delain"
+      },
+      {
+        "id": "character:ben-staad",
+        "kind": "character",
+        "label": "Ben Staad",
+        "slug": "ben-staad"
+      },
+      {
+        "id": "character:naomi-reechul",
+        "kind": "character",
+        "label": "Naomi Reechul",
+        "slug": "naomi-reechul"
+      },
+      {
+        "id": "character:anders-peyna",
+        "kind": "character",
+        "label": "Anders Peyna",
+        "slug": "anders-peyna"
+      },
+      {
+        "id": "character:brandon-delain",
+        "kind": "character",
+        "label": "Brandon (The Eyes of the Dragon)",
+        "slug": "brandon-delain"
+      },
+      {
+        "id": "character:aron-beson",
+        "kind": "character",
+        "label": "Aron Beson",
+        "slug": "aron-beson"
+      },
+      {
+        "id": "character:todd-bowden",
+        "kind": "character",
+        "label": "Todd Bowden",
+        "slug": "todd-bowden"
+      },
+      {
+        "id": "character:kurt-dussander",
+        "kind": "character",
+        "label": "Kurt Dussander",
+        "slug": "kurt-dussander"
+      },
+      {
+        "id": "character:monica-bowden",
+        "kind": "character",
+        "label": "Monica Bowden",
+        "slug": "monica-bowden"
+      },
+      {
+        "id": "character:richard-bowden",
+        "kind": "character",
+        "label": "Richard Bowden",
+        "slug": "richard-bowden"
+      },
+      {
+        "id": "character:edward-french",
+        "kind": "character",
+        "label": "Edward French",
+        "slug": "edward-french"
+      },
+      {
+        "id": "character:morris-heisel",
+        "kind": "character",
+        "label": "Morris Heisel",
+        "slug": "morris-heisel"
+      },
+      {
+        "id": "character:sam-weiskopf",
+        "kind": "character",
+        "label": "Sam Weiskopf",
+        "slug": "sam-weiskopf"
+      },
+      {
+        "id": "character:detective-richler",
+        "kind": "character",
+        "label": "Detective Richler",
+        "slug": "detective-richler"
+      },
+      {
+        "id": "character:dan-bozeman",
+        "kind": "character",
+        "label": "Dan Bozeman",
+        "slug": "dan-bozeman"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:andy-dufresne",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:red-shawshank",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:samuel-norton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:byron-hadley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tommy-williams-shawshank",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bogs-diamond",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:brooks-hatlen",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:elwood-blatch",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:linda-dufresne",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:glenn-quentin",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-dunahy",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:greg-stammas",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gordie-lachance",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:chris-chambers",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:teddy-duchamp",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:vern-tessio",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ace-merrill",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:richard-chambers",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:billy-tessio",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:charlie-hogan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:milo-pressman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ray-brower",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dennis-lachance",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:norman-duchamp",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:david-drayton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:billy-drayton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:stephanie-drayton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:brent-norton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ollie-weeks",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mrs-carmody",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:amanda-dumfries",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:reppler-the-mist",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dan-miller-the-mist",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bud-brown",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:norm-the-mist",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jim-grondin",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:myron-lafleur",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ray-garraty",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:peter-mcvries",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:stebbins-long-walk",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:arthur-baker",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:henry-olson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gary-barkovitch",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:scramm-long-walk",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:collie-parker",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:major-long-walk",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jan-long-walk",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mrs-garraty",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ben-richards",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sheila-richards",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:catherine-richards",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dan-running-man",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bobby-thompson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:evan-mccone",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bradley-throckmorton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:stacey-throckmorton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:elton-parrakis",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:virginia-parrakis",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:amelia-williams",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:molie-jernigan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dolores-claiborne",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:vera-donovan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:joe-st-george",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:selena-st-george",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:joe-st-george-jr",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:pete-st-george",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:andy-bissette",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:nancy-bannister",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:frank-proulx",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:susan-proulx",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:peter-delain",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:thomas-delain",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:randall-flagg",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:roland-delain",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sasha-delain",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dennis-delain",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ben-staad",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:naomi-reechul",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:anders-peyna",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:brandon-delain",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:aron-beson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:todd-bowden",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:kurt-dussander",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:monica-bowden",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:richard-bowden",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:edward-french",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:morris-heisel",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sam-weiskopf",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:detective-richler",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dan-bozeman",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:andy-dufresne",
+        "subject_id": "character:andy-dufresne",
+        "predicate": "appearance",
+        "object_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "context_work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:red-shawshank",
+        "subject_id": "character:red-shawshank",
+        "predicate": "appearance",
+        "object_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "context_work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:samuel-norton",
+        "subject_id": "character:samuel-norton",
+        "predicate": "appearance",
+        "object_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "context_work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:byron-hadley",
+        "subject_id": "character:byron-hadley",
+        "predicate": "appearance",
+        "object_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "context_work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:tommy-williams-shawshank",
+        "subject_id": "character:tommy-williams-shawshank",
+        "predicate": "appearance",
+        "object_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "context_work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:bogs-diamond",
+        "subject_id": "character:bogs-diamond",
+        "predicate": "appearance",
+        "object_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "context_work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:brooks-hatlen",
+        "subject_id": "character:brooks-hatlen",
+        "predicate": "appearance",
+        "object_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "context_work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:elwood-blatch",
+        "subject_id": "character:elwood-blatch",
+        "predicate": "appearance",
+        "object_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "context_work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:linda-dufresne",
+        "subject_id": "character:linda-dufresne",
+        "predicate": "appearance",
+        "object_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "context_work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:glenn-quentin",
+        "subject_id": "character:glenn-quentin",
+        "predicate": "appearance",
+        "object_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "context_work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:george-dunahy",
+        "subject_id": "character:george-dunahy",
+        "predicate": "appearance",
+        "object_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "context_work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:greg-stammas",
+        "subject_id": "character:greg-stammas",
+        "predicate": "appearance",
+        "object_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "context_work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:body:gordie-lachance",
+        "subject_id": "character:gordie-lachance",
+        "predicate": "appearance",
+        "object_id": "work:novella:body",
+        "context_work_id": "work:novella:body",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:body:chris-chambers",
+        "subject_id": "character:chris-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novella:body",
+        "context_work_id": "work:novella:body",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:body:teddy-duchamp",
+        "subject_id": "character:teddy-duchamp",
+        "predicate": "appearance",
+        "object_id": "work:novella:body",
+        "context_work_id": "work:novella:body",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:body:vern-tessio",
+        "subject_id": "character:vern-tessio",
+        "predicate": "appearance",
+        "object_id": "work:novella:body",
+        "context_work_id": "work:novella:body",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:body:ace-merrill",
+        "subject_id": "character:ace-merrill",
+        "predicate": "appearance",
+        "object_id": "work:novella:body",
+        "context_work_id": "work:novella:body",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:body:richard-chambers",
+        "subject_id": "character:richard-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novella:body",
+        "context_work_id": "work:novella:body",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:body:billy-tessio",
+        "subject_id": "character:billy-tessio",
+        "predicate": "appearance",
+        "object_id": "work:novella:body",
+        "context_work_id": "work:novella:body",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:body:charlie-hogan",
+        "subject_id": "character:charlie-hogan",
+        "predicate": "appearance",
+        "object_id": "work:novella:body",
+        "context_work_id": "work:novella:body",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:body:milo-pressman",
+        "subject_id": "character:milo-pressman",
+        "predicate": "appearance",
+        "object_id": "work:novella:body",
+        "context_work_id": "work:novella:body",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:body:ray-brower",
+        "subject_id": "character:ray-brower",
+        "predicate": "appearance",
+        "object_id": "work:novella:body",
+        "context_work_id": "work:novella:body",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:body:dennis-lachance",
+        "subject_id": "character:dennis-lachance",
+        "predicate": "appearance",
+        "object_id": "work:novella:body",
+        "context_work_id": "work:novella:body",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:body:norman-duchamp",
+        "subject_id": "character:norman-duchamp",
+        "predicate": "appearance",
+        "object_id": "work:novella:body",
+        "context_work_id": "work:novella:body",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:mist:david-drayton",
+        "subject_id": "character:david-drayton",
+        "predicate": "appearance",
+        "object_id": "work:novella:mist",
+        "context_work_id": "work:novella:mist",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:mist:billy-drayton",
+        "subject_id": "character:billy-drayton",
+        "predicate": "appearance",
+        "object_id": "work:novella:mist",
+        "context_work_id": "work:novella:mist",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:mist:stephanie-drayton",
+        "subject_id": "character:stephanie-drayton",
+        "predicate": "appearance",
+        "object_id": "work:novella:mist",
+        "context_work_id": "work:novella:mist",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:mist:brent-norton",
+        "subject_id": "character:brent-norton",
+        "predicate": "appearance",
+        "object_id": "work:novella:mist",
+        "context_work_id": "work:novella:mist",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:mist:ollie-weeks",
+        "subject_id": "character:ollie-weeks",
+        "predicate": "appearance",
+        "object_id": "work:novella:mist",
+        "context_work_id": "work:novella:mist",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:mist:mrs-carmody",
+        "subject_id": "character:mrs-carmody",
+        "predicate": "appearance",
+        "object_id": "work:novella:mist",
+        "context_work_id": "work:novella:mist",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:mist:amanda-dumfries",
+        "subject_id": "character:amanda-dumfries",
+        "predicate": "appearance",
+        "object_id": "work:novella:mist",
+        "context_work_id": "work:novella:mist",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:mist:reppler-the-mist",
+        "subject_id": "character:reppler-the-mist",
+        "predicate": "appearance",
+        "object_id": "work:novella:mist",
+        "context_work_id": "work:novella:mist",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:mist:dan-miller-the-mist",
+        "subject_id": "character:dan-miller-the-mist",
+        "predicate": "appearance",
+        "object_id": "work:novella:mist",
+        "context_work_id": "work:novella:mist",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:mist:bud-brown",
+        "subject_id": "character:bud-brown",
+        "predicate": "appearance",
+        "object_id": "work:novella:mist",
+        "context_work_id": "work:novella:mist",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:mist:norm-the-mist",
+        "subject_id": "character:norm-the-mist",
+        "predicate": "appearance",
+        "object_id": "work:novella:mist",
+        "context_work_id": "work:novella:mist",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:mist:jim-grondin",
+        "subject_id": "character:jim-grondin",
+        "predicate": "appearance",
+        "object_id": "work:novella:mist",
+        "context_work_id": "work:novella:mist",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:mist:myron-lafleur",
+        "subject_id": "character:myron-lafleur",
+        "predicate": "appearance",
+        "object_id": "work:novella:mist",
+        "context_work_id": "work:novella:mist",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:long-walk:ray-garraty",
+        "subject_id": "character:ray-garraty",
+        "predicate": "appearance",
+        "object_id": "work:novel:long-walk",
+        "context_work_id": "work:novel:long-walk",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:long-walk:peter-mcvries",
+        "subject_id": "character:peter-mcvries",
+        "predicate": "appearance",
+        "object_id": "work:novel:long-walk",
+        "context_work_id": "work:novel:long-walk",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:long-walk:stebbins-long-walk",
+        "subject_id": "character:stebbins-long-walk",
+        "predicate": "appearance",
+        "object_id": "work:novel:long-walk",
+        "context_work_id": "work:novel:long-walk",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:long-walk:arthur-baker",
+        "subject_id": "character:arthur-baker",
+        "predicate": "appearance",
+        "object_id": "work:novel:long-walk",
+        "context_work_id": "work:novel:long-walk",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:long-walk:henry-olson",
+        "subject_id": "character:henry-olson",
+        "predicate": "appearance",
+        "object_id": "work:novel:long-walk",
+        "context_work_id": "work:novel:long-walk",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:long-walk:gary-barkovitch",
+        "subject_id": "character:gary-barkovitch",
+        "predicate": "appearance",
+        "object_id": "work:novel:long-walk",
+        "context_work_id": "work:novel:long-walk",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:long-walk:scramm-long-walk",
+        "subject_id": "character:scramm-long-walk",
+        "predicate": "appearance",
+        "object_id": "work:novel:long-walk",
+        "context_work_id": "work:novel:long-walk",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:long-walk:collie-parker",
+        "subject_id": "character:collie-parker",
+        "predicate": "appearance",
+        "object_id": "work:novel:long-walk",
+        "context_work_id": "work:novel:long-walk",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:long-walk:major-long-walk",
+        "subject_id": "character:major-long-walk",
+        "predicate": "appearance",
+        "object_id": "work:novel:long-walk",
+        "context_work_id": "work:novel:long-walk",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:long-walk:jan-long-walk",
+        "subject_id": "character:jan-long-walk",
+        "predicate": "appearance",
+        "object_id": "work:novel:long-walk",
+        "context_work_id": "work:novel:long-walk",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:long-walk:mrs-garraty",
+        "subject_id": "character:mrs-garraty",
+        "predicate": "appearance",
+        "object_id": "work:novel:long-walk",
+        "context_work_id": "work:novel:long-walk",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:running-man:ben-richards",
+        "subject_id": "character:ben-richards",
+        "predicate": "appearance",
+        "object_id": "work:novel:running-man",
+        "context_work_id": "work:novel:running-man",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:running-man:sheila-richards",
+        "subject_id": "character:sheila-richards",
+        "predicate": "appearance",
+        "object_id": "work:novel:running-man",
+        "context_work_id": "work:novel:running-man",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:running-man:catherine-richards",
+        "subject_id": "character:catherine-richards",
+        "predicate": "appearance",
+        "object_id": "work:novel:running-man",
+        "context_work_id": "work:novel:running-man",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:running-man:dan-running-man",
+        "subject_id": "character:dan-running-man",
+        "predicate": "appearance",
+        "object_id": "work:novel:running-man",
+        "context_work_id": "work:novel:running-man",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:running-man:bobby-thompson",
+        "subject_id": "character:bobby-thompson",
+        "predicate": "appearance",
+        "object_id": "work:novel:running-man",
+        "context_work_id": "work:novel:running-man",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:running-man:evan-mccone",
+        "subject_id": "character:evan-mccone",
+        "predicate": "appearance",
+        "object_id": "work:novel:running-man",
+        "context_work_id": "work:novel:running-man",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:running-man:bradley-throckmorton",
+        "subject_id": "character:bradley-throckmorton",
+        "predicate": "appearance",
+        "object_id": "work:novel:running-man",
+        "context_work_id": "work:novel:running-man",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:running-man:stacey-throckmorton",
+        "subject_id": "character:stacey-throckmorton",
+        "predicate": "appearance",
+        "object_id": "work:novel:running-man",
+        "context_work_id": "work:novel:running-man",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:running-man:elton-parrakis",
+        "subject_id": "character:elton-parrakis",
+        "predicate": "appearance",
+        "object_id": "work:novel:running-man",
+        "context_work_id": "work:novel:running-man",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:running-man:virginia-parrakis",
+        "subject_id": "character:virginia-parrakis",
+        "predicate": "appearance",
+        "object_id": "work:novel:running-man",
+        "context_work_id": "work:novel:running-man",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:running-man:amelia-williams",
+        "subject_id": "character:amelia-williams",
+        "predicate": "appearance",
+        "object_id": "work:novel:running-man",
+        "context_work_id": "work:novel:running-man",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:running-man:molie-jernigan",
+        "subject_id": "character:molie-jernigan",
+        "predicate": "appearance",
+        "object_id": "work:novel:running-man",
+        "context_work_id": "work:novel:running-man",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:dolores-claiborne:dolores-claiborne",
+        "subject_id": "character:dolores-claiborne",
+        "predicate": "appearance",
+        "object_id": "work:novel:dolores-claiborne",
+        "context_work_id": "work:novel:dolores-claiborne",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:dolores-claiborne:vera-donovan",
+        "subject_id": "character:vera-donovan",
+        "predicate": "appearance",
+        "object_id": "work:novel:dolores-claiborne",
+        "context_work_id": "work:novel:dolores-claiborne",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:dolores-claiborne:joe-st-george",
+        "subject_id": "character:joe-st-george",
+        "predicate": "appearance",
+        "object_id": "work:novel:dolores-claiborne",
+        "context_work_id": "work:novel:dolores-claiborne",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:dolores-claiborne:selena-st-george",
+        "subject_id": "character:selena-st-george",
+        "predicate": "appearance",
+        "object_id": "work:novel:dolores-claiborne",
+        "context_work_id": "work:novel:dolores-claiborne",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:dolores-claiborne:joe-st-george-jr",
+        "subject_id": "character:joe-st-george-jr",
+        "predicate": "appearance",
+        "object_id": "work:novel:dolores-claiborne",
+        "context_work_id": "work:novel:dolores-claiborne",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:dolores-claiborne:pete-st-george",
+        "subject_id": "character:pete-st-george",
+        "predicate": "appearance",
+        "object_id": "work:novel:dolores-claiborne",
+        "context_work_id": "work:novel:dolores-claiborne",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:dolores-claiborne:andy-bissette",
+        "subject_id": "character:andy-bissette",
+        "predicate": "appearance",
+        "object_id": "work:novel:dolores-claiborne",
+        "context_work_id": "work:novel:dolores-claiborne",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:dolores-claiborne:nancy-bannister",
+        "subject_id": "character:nancy-bannister",
+        "predicate": "appearance",
+        "object_id": "work:novel:dolores-claiborne",
+        "context_work_id": "work:novel:dolores-claiborne",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:dolores-claiborne:frank-proulx",
+        "subject_id": "character:frank-proulx",
+        "predicate": "appearance",
+        "object_id": "work:novel:dolores-claiborne",
+        "context_work_id": "work:novel:dolores-claiborne",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:dolores-claiborne:susan-proulx",
+        "subject_id": "character:susan-proulx",
+        "predicate": "appearance",
+        "object_id": "work:novel:dolores-claiborne",
+        "context_work_id": "work:novel:dolores-claiborne",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:eyes-of-the-dragon:peter-delain",
+        "subject_id": "character:peter-delain",
+        "predicate": "appearance",
+        "object_id": "work:novel:eyes-of-the-dragon",
+        "context_work_id": "work:novel:eyes-of-the-dragon",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:eyes-of-the-dragon:thomas-delain",
+        "subject_id": "character:thomas-delain",
+        "predicate": "appearance",
+        "object_id": "work:novel:eyes-of-the-dragon",
+        "context_work_id": "work:novel:eyes-of-the-dragon",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:eyes-of-the-dragon:randall-flagg",
+        "subject_id": "character:randall-flagg",
+        "predicate": "appearance",
+        "object_id": "work:novel:eyes-of-the-dragon",
+        "context_work_id": "work:novel:eyes-of-the-dragon",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:eyes-of-the-dragon:roland-delain",
+        "subject_id": "character:roland-delain",
+        "predicate": "appearance",
+        "object_id": "work:novel:eyes-of-the-dragon",
+        "context_work_id": "work:novel:eyes-of-the-dragon",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:eyes-of-the-dragon:sasha-delain",
+        "subject_id": "character:sasha-delain",
+        "predicate": "appearance",
+        "object_id": "work:novel:eyes-of-the-dragon",
+        "context_work_id": "work:novel:eyes-of-the-dragon",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:eyes-of-the-dragon:dennis-delain",
+        "subject_id": "character:dennis-delain",
+        "predicate": "appearance",
+        "object_id": "work:novel:eyes-of-the-dragon",
+        "context_work_id": "work:novel:eyes-of-the-dragon",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:eyes-of-the-dragon:ben-staad",
+        "subject_id": "character:ben-staad",
+        "predicate": "appearance",
+        "object_id": "work:novel:eyes-of-the-dragon",
+        "context_work_id": "work:novel:eyes-of-the-dragon",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:eyes-of-the-dragon:naomi-reechul",
+        "subject_id": "character:naomi-reechul",
+        "predicate": "appearance",
+        "object_id": "work:novel:eyes-of-the-dragon",
+        "context_work_id": "work:novel:eyes-of-the-dragon",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:eyes-of-the-dragon:anders-peyna",
+        "subject_id": "character:anders-peyna",
+        "predicate": "appearance",
+        "object_id": "work:novel:eyes-of-the-dragon",
+        "context_work_id": "work:novel:eyes-of-the-dragon",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:eyes-of-the-dragon:brandon-delain",
+        "subject_id": "character:brandon-delain",
+        "predicate": "appearance",
+        "object_id": "work:novel:eyes-of-the-dragon",
+        "context_work_id": "work:novel:eyes-of-the-dragon",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:eyes-of-the-dragon:aron-beson",
+        "subject_id": "character:aron-beson",
+        "predicate": "appearance",
+        "object_id": "work:novel:eyes-of-the-dragon",
+        "context_work_id": "work:novel:eyes-of-the-dragon",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:apt-pupil:monica-bowden",
+        "subject_id": "character:monica-bowden",
+        "predicate": "appearance",
+        "object_id": "work:novella:apt-pupil",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:apt-pupil:richard-bowden",
+        "subject_id": "character:richard-bowden",
+        "predicate": "appearance",
+        "object_id": "work:novella:apt-pupil",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:apt-pupil:edward-french",
+        "subject_id": "character:edward-french",
+        "predicate": "appearance",
+        "object_id": "work:novella:apt-pupil",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:apt-pupil:morris-heisel",
+        "subject_id": "character:morris-heisel",
+        "predicate": "appearance",
+        "object_id": "work:novella:apt-pupil",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:apt-pupil:sam-weiskopf",
+        "subject_id": "character:sam-weiskopf",
+        "predicate": "appearance",
+        "object_id": "work:novella:apt-pupil",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:apt-pupil:detective-richler",
+        "subject_id": "character:detective-richler",
+        "predicate": "appearance",
+        "object_id": "work:novella:apt-pupil",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast24:apt-pupil:dan-bozeman",
+        "subject_id": "character:dan-bozeman",
+        "predicate": "appearance",
+        "object_id": "work:novella:apt-pupil",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Literary participation only; deaths, ending, screen adaptations and embedded fiction excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:andy-dufresne",
+        "source_id": "source:bibliography:a9d1603c80d1781d5078117f",
+        "locator": "Synopsis and Characters → Stevens, Peter; Dufresne, Linda",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:red-shawshank",
+        "source_id": "source:bibliography:a9d1603c80d1781d5078117f",
+        "locator": "Synopsis and Characters → Red",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:samuel-norton",
+        "source_id": "source:bibliography:a9d1603c80d1781d5078117f",
+        "locator": "Characters → Norton, Samuel",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:byron-hadley",
+        "source_id": "source:bibliography:a9d1603c80d1781d5078117f",
+        "locator": "Characters → Hadley, Byron",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:tommy-williams-shawshank",
+        "source_id": "source:bibliography:a9d1603c80d1781d5078117f",
+        "locator": "Characters → Williams, Tommy",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:bogs-diamond",
+        "source_id": "source:bibliography:a9d1603c80d1781d5078117f",
+        "locator": "Characters → Diamond, Bogs",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:brooks-hatlen",
+        "source_id": "source:bibliography:a9d1603c80d1781d5078117f",
+        "locator": "Characters → Hatlen, Brooks",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:elwood-blatch",
+        "source_id": "source:bibliography:a9d1603c80d1781d5078117f",
+        "locator": "Characters → Blatch, Elwood",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:linda-dufresne",
+        "source_id": "source:bibliography:a9d1603c80d1781d5078117f",
+        "locator": "Characters → Dufresne, Linda",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:glenn-quentin",
+        "source_id": "source:bibliography:a9d1603c80d1781d5078117f",
+        "locator": "Characters → Quentin, Glenn",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:george-dunahy",
+        "source_id": "source:bibliography:a9d1603c80d1781d5078117f",
+        "locator": "Characters → Dunahy, George",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:greg-stammas",
+        "source_id": "source:bibliography:a9d1603c80d1781d5078117f",
+        "locator": "Characters → Stammas, Greg",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:body:gordie-lachance",
+        "source_id": "source:bibliography:0a80c9903cf3e8141393c287",
+        "locator": "Synopsis and Characters → Lachance, Gordon (Gordie)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:body:chris-chambers",
+        "source_id": "source:bibliography:0a80c9903cf3e8141393c287",
+        "locator": "Synopsis and Characters → Chambers, Chris",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:body:teddy-duchamp",
+        "source_id": "source:bibliography:0a80c9903cf3e8141393c287",
+        "locator": "Synopsis and Characters → Duchamp, Teddy",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:body:vern-tessio",
+        "source_id": "source:bibliography:0a80c9903cf3e8141393c287",
+        "locator": "Synopsis and Characters → Tessio, Vern (Penny)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:body:ace-merrill",
+        "source_id": "source:bibliography:0a80c9903cf3e8141393c287",
+        "locator": "Characters → Merrill, John (Ace)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:body:richard-chambers",
+        "source_id": "source:bibliography:0a80c9903cf3e8141393c287",
+        "locator": "Characters → Chambers, Richard (Eyeball)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:body:billy-tessio",
+        "source_id": "source:bibliography:0a80c9903cf3e8141393c287",
+        "locator": "Characters → Tessio, Billy",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:body:charlie-hogan",
+        "source_id": "source:bibliography:0a80c9903cf3e8141393c287",
+        "locator": "Characters → Hogan, Charlie",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:body:milo-pressman",
+        "source_id": "source:bibliography:0a80c9903cf3e8141393c287",
+        "locator": "Characters → Pressman, Milo",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:body:ray-brower",
+        "source_id": "source:bibliography:0a80c9903cf3e8141393c287",
+        "locator": "Characters → Brower, Ray",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:body:dennis-lachance",
+        "source_id": "source:bibliography:0a80c9903cf3e8141393c287",
+        "locator": "Characters → Lachance, Dennis",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:body:norman-duchamp",
+        "source_id": "source:bibliography:0a80c9903cf3e8141393c287",
+        "locator": "Characters → Duchamp, Norman",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:mist:david-drayton",
+        "source_id": "source:bibliography:969e8f14362e6ff2279010f4",
+        "locator": "Synopsis and Characters → Drayton, David",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:mist:billy-drayton",
+        "source_id": "source:bibliography:969e8f14362e6ff2279010f4",
+        "locator": "Characters → Drayton, Billy",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:mist:stephanie-drayton",
+        "source_id": "source:bibliography:969e8f14362e6ff2279010f4",
+        "locator": "Characters → Drayton, Stephanie (Steffy)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:mist:brent-norton",
+        "source_id": "source:bibliography:969e8f14362e6ff2279010f4",
+        "locator": "Characters → Norton, Brenton",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:mist:ollie-weeks",
+        "source_id": "source:bibliography:969e8f14362e6ff2279010f4",
+        "locator": "Characters → Weeks, Ollie",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:mist:mrs-carmody",
+        "source_id": "source:bibliography:969e8f14362e6ff2279010f4",
+        "locator": "Characters → Carmody, Mrs.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:mist:amanda-dumfries",
+        "source_id": "source:bibliography:969e8f14362e6ff2279010f4",
+        "locator": "Characters → Dumfries, Amanda",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:mist:reppler-the-mist",
+        "source_id": "source:bibliography:969e8f14362e6ff2279010f4",
+        "locator": "Characters → Synopsis; Characters → Reppler, Hilda",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:mist:dan-miller-the-mist",
+        "source_id": "source:bibliography:969e8f14362e6ff2279010f4",
+        "locator": "Characters → Miller, Dan",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:mist:bud-brown",
+        "source_id": "source:bibliography:969e8f14362e6ff2279010f4",
+        "locator": "Characters → Brown, Bud",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:mist:norm-the-mist",
+        "source_id": "source:bibliography:969e8f14362e6ff2279010f4",
+        "locator": "Characters → ?, Norm",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:mist:jim-grondin",
+        "source_id": "source:bibliography:969e8f14362e6ff2279010f4",
+        "locator": "Characters → Grondin, Jim",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:mist:myron-lafleur",
+        "source_id": "source:bibliography:969e8f14362e6ff2279010f4",
+        "locator": "Characters → LaFleur, Myron",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:long-walk:ray-garraty",
+        "source_id": "source:bibliography:9e60de04c504a27a9141b9fc",
+        "locator": "Synopsis and Characters → Garraty, Raymond Davis",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:long-walk:peter-mcvries",
+        "source_id": "source:bibliography:9e60de04c504a27a9141b9fc",
+        "locator": "Characters → McVries, Peter",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:long-walk:stebbins-long-walk",
+        "source_id": "source:bibliography:9e60de04c504a27a9141b9fc",
+        "locator": "Characters → Stebbins, ?",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:long-walk:arthur-baker",
+        "source_id": "source:bibliography:9e60de04c504a27a9141b9fc",
+        "locator": "Characters → Baker, Arthur (Art)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:long-walk:henry-olson",
+        "source_id": "source:bibliography:9e60de04c504a27a9141b9fc",
+        "locator": "Characters → Olson, Henry (Hank)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:long-walk:gary-barkovitch",
+        "source_id": "source:bibliography:9e60de04c504a27a9141b9fc",
+        "locator": "Characters → Barkovitch, Gary",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:long-walk:scramm-long-walk",
+        "source_id": "source:bibliography:9e60de04c504a27a9141b9fc",
+        "locator": "Characters → Scramm, ?",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:long-walk:collie-parker",
+        "source_id": "source:bibliography:9e60de04c504a27a9141b9fc",
+        "locator": "Characters → Parker, Collie",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:long-walk:major-long-walk",
+        "source_id": "source:bibliography:9e60de04c504a27a9141b9fc",
+        "locator": "Characters → Major, The",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:long-walk:jan-long-walk",
+        "source_id": "source:bibliography:9e60de04c504a27a9141b9fc",
+        "locator": "Characters → ?, Janice (Jan)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:long-walk:mrs-garraty",
+        "source_id": "source:bibliography:9e60de04c504a27a9141b9fc",
+        "locator": "Characters → Garraty, Mrs.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:running-man:ben-richards",
+        "source_id": "source:bibliography:5684a48e57f8ca9b2f345f52",
+        "locator": "Synopsis and Characters → Richards, Benjamin Stuart",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:running-man:sheila-richards",
+        "source_id": "source:bibliography:5684a48e57f8ca9b2f345f52",
+        "locator": "Characters → Richards, Sheila Catherine",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:running-man:catherine-richards",
+        "source_id": "source:bibliography:5684a48e57f8ca9b2f345f52",
+        "locator": "Characters → Richards, Catherine Sarah",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:running-man:dan-running-man",
+        "source_id": "source:bibliography:5684a48e57f8ca9b2f345f52",
+        "locator": "Characters → Killan, Dan; Jones, Miss",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:running-man:bobby-thompson",
+        "source_id": "source:bibliography:5684a48e57f8ca9b2f345f52",
+        "locator": "Characters → Thompson, Bobby",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:running-man:evan-mccone",
+        "source_id": "source:bibliography:5684a48e57f8ca9b2f345f52",
+        "locator": "Characters → McCone, Evan",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:running-man:bradley-throckmorton",
+        "source_id": "source:bibliography:5684a48e57f8ca9b2f345f52",
+        "locator": "Characters → Throckmorton, Bradley",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:running-man:stacey-throckmorton",
+        "source_id": "source:bibliography:5684a48e57f8ca9b2f345f52",
+        "locator": "Characters → Throckmorton, Stacey",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:running-man:elton-parrakis",
+        "source_id": "source:bibliography:5684a48e57f8ca9b2f345f52",
+        "locator": "Characters → Parrakis, Elton",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:running-man:virginia-parrakis",
+        "source_id": "source:bibliography:5684a48e57f8ca9b2f345f52",
+        "locator": "Characters → Parrakis, Virginia",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:running-man:amelia-williams",
+        "source_id": "source:bibliography:5684a48e57f8ca9b2f345f52",
+        "locator": "Characters → Williams, Amelia",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:running-man:molie-jernigan",
+        "source_id": "source:bibliography:5684a48e57f8ca9b2f345f52",
+        "locator": "Characters → Jernigan, Molie",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:dolores-claiborne:dolores-claiborne",
+        "source_id": "source:bibliography:898bba7cd0875688a2a1f671",
+        "locator": "Synopsis and Characters → Claiborne, Dolores",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:dolores-claiborne:vera-donovan",
+        "source_id": "source:bibliography:898bba7cd0875688a2a1f671",
+        "locator": "Characters → Donovan, Vera",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:dolores-claiborne:joe-st-george",
+        "source_id": "source:bibliography:898bba7cd0875688a2a1f671",
+        "locator": "Characters → St George, Joe",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:dolores-claiborne:selena-st-george",
+        "source_id": "source:bibliography:898bba7cd0875688a2a1f671",
+        "locator": "Characters → St George, Selena",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:dolores-claiborne:joe-st-george-jr",
+        "source_id": "source:bibliography:898bba7cd0875688a2a1f671",
+        "locator": "Characters → St George, Joe Jr.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:dolores-claiborne:pete-st-george",
+        "source_id": "source:bibliography:898bba7cd0875688a2a1f671",
+        "locator": "Characters → St George, Pete",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:dolores-claiborne:andy-bissette",
+        "source_id": "source:bibliography:898bba7cd0875688a2a1f671",
+        "locator": "Characters → Bissette, Andy",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:dolores-claiborne:nancy-bannister",
+        "source_id": "source:bibliography:898bba7cd0875688a2a1f671",
+        "locator": "Characters → Bannister, Nancy",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:dolores-claiborne:frank-proulx",
+        "source_id": "source:bibliography:898bba7cd0875688a2a1f671",
+        "locator": "Characters → Proulx, Frank",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:dolores-claiborne:susan-proulx",
+        "source_id": "source:bibliography:898bba7cd0875688a2a1f671",
+        "locator": "Characters → Proulx, Susan Emma (Susy)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:eyes-of-the-dragon:peter-delain",
+        "source_id": "source:bibliography:e5bab66bda24e3db11a0ff5a",
+        "locator": "Synopsis and Characters → Peter",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:eyes-of-the-dragon:thomas-delain",
+        "source_id": "source:bibliography:e5bab66bda24e3db11a0ff5a",
+        "locator": "Characters → Thomas (The Light Bringer)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:eyes-of-the-dragon:randall-flagg",
+        "source_id": "source:bibliography:e5bab66bda24e3db11a0ff5a",
+        "locator": "Characters → Flagg",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:eyes-of-the-dragon:roland-delain",
+        "source_id": "source:bibliography:e5bab66bda24e3db11a0ff5a",
+        "locator": "Characters → Roland (The Good)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:eyes-of-the-dragon:sasha-delain",
+        "source_id": "source:bibliography:e5bab66bda24e3db11a0ff5a",
+        "locator": "Characters → Sasha",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:eyes-of-the-dragon:dennis-delain",
+        "source_id": "source:bibliography:e5bab66bda24e3db11a0ff5a",
+        "locator": "Characters → Dennis",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:eyes-of-the-dragon:ben-staad",
+        "source_id": "source:bibliography:e5bab66bda24e3db11a0ff5a",
+        "locator": "Characters → Staad, Ben",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:eyes-of-the-dragon:naomi-reechul",
+        "source_id": "source:bibliography:e5bab66bda24e3db11a0ff5a",
+        "locator": "Characters → Reechul, Naomi",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:eyes-of-the-dragon:anders-peyna",
+        "source_id": "source:bibliography:e5bab66bda24e3db11a0ff5a",
+        "locator": "Characters → Peyna, Anders",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:eyes-of-the-dragon:brandon-delain",
+        "source_id": "source:bibliography:e5bab66bda24e3db11a0ff5a",
+        "locator": "Characters → Brandon",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:eyes-of-the-dragon:aron-beson",
+        "source_id": "source:bibliography:e5bab66bda24e3db11a0ff5a",
+        "locator": "Characters → Beson, Aron",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:apt-pupil:monica-bowden",
+        "source_id": "source:bibliography:8cb87a873405b7a41be83feb",
+        "locator": "Characters → Bowden, Monica",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:apt-pupil:richard-bowden",
+        "source_id": "source:bibliography:8cb87a873405b7a41be83feb",
+        "locator": "Characters → Bowden, Richard",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:apt-pupil:edward-french",
+        "source_id": "source:bibliography:8cb87a873405b7a41be83feb",
+        "locator": "Characters → French, Edward",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:apt-pupil:morris-heisel",
+        "source_id": "source:bibliography:8cb87a873405b7a41be83feb",
+        "locator": "Characters → Heisel, Morris",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:apt-pupil:sam-weiskopf",
+        "source_id": "source:bibliography:8cb87a873405b7a41be83feb",
+        "locator": "Characters → Weiskopf, Sam",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:apt-pupil:detective-richler",
+        "source_id": "source:bibliography:8cb87a873405b7a41be83feb",
+        "locator": "Characters → Richler, Detective",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:apt-pupil:dan-bozeman",
+        "source_id": "source:bibliography:8cb87a873405b7a41be83feb",
+        "locator": "Characters → Bozeman, Dan",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Official literary identity only. Names are not physical portraits. Role prominence is editorial; source indices also contain references that were not imported. No screen name, actor likeness, invented surname or later fate imported."
+      },
+      {
+        "assertion_id": "assertion:cast24:eyes-of-the-dragon:randall-flagg",
+        "source_id": "source:connections-reviewed-20261114",
+        "locator": "Introduction: Randall Flagg travels to the Kingdom of Delain in Eyes of the Dragon; Eyes of the Dragon → FLAGG, RANDALL",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Explicit cross-work identity evidence, not a same-name guess. Names-only cast review exposes the identity in the cast disclosure; no earlier protected assertion or trait is changed."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:andy-dufresne",
+        "character_id": "character:andy-dufresne",
+        "work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:red-shawshank",
+        "character_id": "character:red-shawshank",
+        "work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:samuel-norton",
+        "character_id": "character:samuel-norton",
+        "work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:byron-hadley",
+        "character_id": "character:byron-hadley",
+        "work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:tommy-williams-shawshank",
+        "character_id": "character:tommy-williams-shawshank",
+        "work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:bogs-diamond",
+        "character_id": "character:bogs-diamond",
+        "work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:brooks-hatlen",
+        "character_id": "character:brooks-hatlen",
+        "work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:elwood-blatch",
+        "character_id": "character:elwood-blatch",
+        "work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:linda-dufresne",
+        "character_id": "character:linda-dufresne",
+        "work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:glenn-quentin",
+        "character_id": "character:glenn-quentin",
+        "work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:george-dunahy",
+        "character_id": "character:george-dunahy",
+        "work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:rita-hayworth-and-shawshank-redemption:greg-stammas",
+        "character_id": "character:greg-stammas",
+        "work_id": "work:novella:rita-hayworth-and-shawshank-redemption",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:body:gordie-lachance",
+        "character_id": "character:gordie-lachance",
+        "work_id": "work:novella:body",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:body:chris-chambers",
+        "character_id": "character:chris-chambers",
+        "work_id": "work:novella:body",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:body:teddy-duchamp",
+        "character_id": "character:teddy-duchamp",
+        "work_id": "work:novella:body",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:body:vern-tessio",
+        "character_id": "character:vern-tessio",
+        "work_id": "work:novella:body",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:body:ace-merrill",
+        "character_id": "character:ace-merrill",
+        "work_id": "work:novella:body",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:body:richard-chambers",
+        "character_id": "character:richard-chambers",
+        "work_id": "work:novella:body",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:body:billy-tessio",
+        "character_id": "character:billy-tessio",
+        "work_id": "work:novella:body",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:body:charlie-hogan",
+        "character_id": "character:charlie-hogan",
+        "work_id": "work:novella:body",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:body:milo-pressman",
+        "character_id": "character:milo-pressman",
+        "work_id": "work:novella:body",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:body:ray-brower",
+        "character_id": "character:ray-brower",
+        "work_id": "work:novella:body",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:body:dennis-lachance",
+        "character_id": "character:dennis-lachance",
+        "work_id": "work:novella:body",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:body:norman-duchamp",
+        "character_id": "character:norman-duchamp",
+        "work_id": "work:novella:body",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:mist:david-drayton",
+        "character_id": "character:david-drayton",
+        "work_id": "work:novella:mist",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:mist:billy-drayton",
+        "character_id": "character:billy-drayton",
+        "work_id": "work:novella:mist",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:mist:stephanie-drayton",
+        "character_id": "character:stephanie-drayton",
+        "work_id": "work:novella:mist",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:mist:brent-norton",
+        "character_id": "character:brent-norton",
+        "work_id": "work:novella:mist",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:mist:ollie-weeks",
+        "character_id": "character:ollie-weeks",
+        "work_id": "work:novella:mist",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:mist:mrs-carmody",
+        "character_id": "character:mrs-carmody",
+        "work_id": "work:novella:mist",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:mist:amanda-dumfries",
+        "character_id": "character:amanda-dumfries",
+        "work_id": "work:novella:mist",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:mist:reppler-the-mist",
+        "character_id": "character:reppler-the-mist",
+        "work_id": "work:novella:mist",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:mist:dan-miller-the-mist",
+        "character_id": "character:dan-miller-the-mist",
+        "work_id": "work:novella:mist",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:mist:bud-brown",
+        "character_id": "character:bud-brown",
+        "work_id": "work:novella:mist",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:mist:norm-the-mist",
+        "character_id": "character:norm-the-mist",
+        "work_id": "work:novella:mist",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:mist:jim-grondin",
+        "character_id": "character:jim-grondin",
+        "work_id": "work:novella:mist",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:mist:myron-lafleur",
+        "character_id": "character:myron-lafleur",
+        "work_id": "work:novella:mist",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:long-walk:ray-garraty",
+        "character_id": "character:ray-garraty",
+        "work_id": "work:novel:long-walk",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:long-walk:peter-mcvries",
+        "character_id": "character:peter-mcvries",
+        "work_id": "work:novel:long-walk",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:long-walk:stebbins-long-walk",
+        "character_id": "character:stebbins-long-walk",
+        "work_id": "work:novel:long-walk",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:long-walk:arthur-baker",
+        "character_id": "character:arthur-baker",
+        "work_id": "work:novel:long-walk",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:long-walk:henry-olson",
+        "character_id": "character:henry-olson",
+        "work_id": "work:novel:long-walk",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:long-walk:gary-barkovitch",
+        "character_id": "character:gary-barkovitch",
+        "work_id": "work:novel:long-walk",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:long-walk:scramm-long-walk",
+        "character_id": "character:scramm-long-walk",
+        "work_id": "work:novel:long-walk",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:long-walk:collie-parker",
+        "character_id": "character:collie-parker",
+        "work_id": "work:novel:long-walk",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:long-walk:major-long-walk",
+        "character_id": "character:major-long-walk",
+        "work_id": "work:novel:long-walk",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:long-walk:jan-long-walk",
+        "character_id": "character:jan-long-walk",
+        "work_id": "work:novel:long-walk",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:long-walk:mrs-garraty",
+        "character_id": "character:mrs-garraty",
+        "work_id": "work:novel:long-walk",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:running-man:ben-richards",
+        "character_id": "character:ben-richards",
+        "work_id": "work:novel:running-man",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:running-man:sheila-richards",
+        "character_id": "character:sheila-richards",
+        "work_id": "work:novel:running-man",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:running-man:catherine-richards",
+        "character_id": "character:catherine-richards",
+        "work_id": "work:novel:running-man",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:running-man:dan-running-man",
+        "character_id": "character:dan-running-man",
+        "work_id": "work:novel:running-man",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:running-man:bobby-thompson",
+        "character_id": "character:bobby-thompson",
+        "work_id": "work:novel:running-man",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:running-man:evan-mccone",
+        "character_id": "character:evan-mccone",
+        "work_id": "work:novel:running-man",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:running-man:bradley-throckmorton",
+        "character_id": "character:bradley-throckmorton",
+        "work_id": "work:novel:running-man",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:running-man:stacey-throckmorton",
+        "character_id": "character:stacey-throckmorton",
+        "work_id": "work:novel:running-man",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:running-man:elton-parrakis",
+        "character_id": "character:elton-parrakis",
+        "work_id": "work:novel:running-man",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:running-man:virginia-parrakis",
+        "character_id": "character:virginia-parrakis",
+        "work_id": "work:novel:running-man",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:running-man:amelia-williams",
+        "character_id": "character:amelia-williams",
+        "work_id": "work:novel:running-man",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:running-man:molie-jernigan",
+        "character_id": "character:molie-jernigan",
+        "work_id": "work:novel:running-man",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:dolores-claiborne:dolores-claiborne",
+        "character_id": "character:dolores-claiborne",
+        "work_id": "work:novel:dolores-claiborne",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:dolores-claiborne:vera-donovan",
+        "character_id": "character:vera-donovan",
+        "work_id": "work:novel:dolores-claiborne",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:dolores-claiborne:joe-st-george",
+        "character_id": "character:joe-st-george",
+        "work_id": "work:novel:dolores-claiborne",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:dolores-claiborne:selena-st-george",
+        "character_id": "character:selena-st-george",
+        "work_id": "work:novel:dolores-claiborne",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:dolores-claiborne:joe-st-george-jr",
+        "character_id": "character:joe-st-george-jr",
+        "work_id": "work:novel:dolores-claiborne",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:dolores-claiborne:pete-st-george",
+        "character_id": "character:pete-st-george",
+        "work_id": "work:novel:dolores-claiborne",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:dolores-claiborne:andy-bissette",
+        "character_id": "character:andy-bissette",
+        "work_id": "work:novel:dolores-claiborne",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:dolores-claiborne:nancy-bannister",
+        "character_id": "character:nancy-bannister",
+        "work_id": "work:novel:dolores-claiborne",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:dolores-claiborne:frank-proulx",
+        "character_id": "character:frank-proulx",
+        "work_id": "work:novel:dolores-claiborne",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:dolores-claiborne:susan-proulx",
+        "character_id": "character:susan-proulx",
+        "work_id": "work:novel:dolores-claiborne",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:eyes-of-the-dragon:peter-delain",
+        "character_id": "character:peter-delain",
+        "work_id": "work:novel:eyes-of-the-dragon",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:eyes-of-the-dragon:thomas-delain",
+        "character_id": "character:thomas-delain",
+        "work_id": "work:novel:eyes-of-the-dragon",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:eyes-of-the-dragon:randall-flagg",
+        "character_id": "character:randall-flagg",
+        "work_id": "work:novel:eyes-of-the-dragon",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:eyes-of-the-dragon:roland-delain",
+        "character_id": "character:roland-delain",
+        "work_id": "work:novel:eyes-of-the-dragon",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:eyes-of-the-dragon:sasha-delain",
+        "character_id": "character:sasha-delain",
+        "work_id": "work:novel:eyes-of-the-dragon",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:eyes-of-the-dragon:dennis-delain",
+        "character_id": "character:dennis-delain",
+        "work_id": "work:novel:eyes-of-the-dragon",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:eyes-of-the-dragon:ben-staad",
+        "character_id": "character:ben-staad",
+        "work_id": "work:novel:eyes-of-the-dragon",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:eyes-of-the-dragon:naomi-reechul",
+        "character_id": "character:naomi-reechul",
+        "work_id": "work:novel:eyes-of-the-dragon",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:eyes-of-the-dragon:anders-peyna",
+        "character_id": "character:anders-peyna",
+        "work_id": "work:novel:eyes-of-the-dragon",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:eyes-of-the-dragon:brandon-delain",
+        "character_id": "character:brandon-delain",
+        "work_id": "work:novel:eyes-of-the-dragon",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:eyes-of-the-dragon:aron-beson",
+        "character_id": "character:aron-beson",
+        "work_id": "work:novel:eyes-of-the-dragon",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:todd-bowden",
+        "character_id": "character:todd-bowden",
+        "work_id": "work:novella:apt-pupil",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:kurt-dussander",
+        "character_id": "character:kurt-dussander",
+        "work_id": "work:novella:apt-pupil",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:apt-pupil:monica-bowden",
+        "character_id": "character:monica-bowden",
+        "work_id": "work:novella:apt-pupil",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:apt-pupil:richard-bowden",
+        "character_id": "character:richard-bowden",
+        "work_id": "work:novella:apt-pupil",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:apt-pupil:edward-french",
+        "character_id": "character:edward-french",
+        "work_id": "work:novella:apt-pupil",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:apt-pupil:morris-heisel",
+        "character_id": "character:morris-heisel",
+        "work_id": "work:novella:apt-pupil",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:apt-pupil:sam-weiskopf",
+        "character_id": "character:sam-weiskopf",
+        "work_id": "work:novella:apt-pupil",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:apt-pupil:detective-richler",
+        "character_id": "character:detective-richler",
+        "work_id": "work:novella:apt-pupil",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast24:apt-pupil:dan-bozeman",
+        "character_id": "character:dan-bozeman",
+        "work_id": "work:novella:apt-pupil",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial main/supporting selection, not a source-issued ranking or exhaustive cast. Human antagonists remain supporting roles; embedded stories and cultural mentions are excluded. Delain’s King Roland is distinct from the gunslinger. Flagg reuses the existing Randall Flagg identity after the official Connections guide explicitly identifies him; only names are shown, not later events.",
+        "reviewed_on": "2026-11-15"
+      }
+    ],
+    "name_variant": [],
+    "research_task": [
+      {
+        "id": "research:cast24:reppler-first-name",
+        "entity_id": "character:reppler-the-mist",
+        "source_id": "source:bibliography:969e8f14362e6ff2279010f4",
+        "reason": "character-name-conflict",
+        "detail": "Official synopsis names Irene Reppler, while Characters lists Hilda Reppler. The display uses Mrs. Reppler until a literary edition resolves the given name. No separate Hilda/Irene identities created."
+      },
+      {
+        "id": "research:cast24:dan-surname",
+        "entity_id": "character:dan-running-man",
+        "source_id": "source:bibliography:5684a48e57f8ca9b2f345f52",
+        "reason": "character-name-conflict",
+        "detail": "Official Characters uses Killan, Dan, while Jones, Miss uses Killen. Other circulating forms include Killian. Verify a named literary edition before promoting a surname; do not resolve from a film cast."
+      }
+    ]
+  }
+}

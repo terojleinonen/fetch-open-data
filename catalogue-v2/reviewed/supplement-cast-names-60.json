@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-26",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:lester-billings",
+        "kind": "character",
+        "label": "Lester Billings",
+        "slug": "lester-billings"
+      },
+      {
+        "id": "character:dr-harper-boogeyman",
+        "kind": "character",
+        "label": "Dr. Harper (The Boogeyman)",
+        "slug": "dr-harper-boogeyman"
+      },
+      {
+        "id": "character:rita-boogeyman",
+        "kind": "character",
+        "label": "Rita (The Boogeyman)",
+        "slug": "rita-boogeyman"
+      },
+      {
+        "id": "character:denny-boogeyman",
+        "kind": "character",
+        "label": "Denny (The Boogeyman)",
+        "slug": "denny-boogeyman"
+      },
+      {
+        "id": "character:shirl-boogeyman",
+        "kind": "character",
+        "label": "Shirl (The Boogeyman)",
+        "slug": "shirl-boogeyman"
+      },
+      {
+        "id": "character:andy-boogeyman",
+        "kind": "character",
+        "label": "Andy (The Boogeyman)",
+        "slug": "andy-boogeyman"
+      },
+      {
+        "id": "character:jim-norman",
+        "kind": "character",
+        "label": "Jim Norman",
+        "slug": "jim-norman"
+      },
+      {
+        "id": "character:wayne-norman",
+        "kind": "character",
+        "label": "Wayne Norman",
+        "slug": "wayne-norman"
+      },
+      {
+        "id": "character:sally-sometimes-come-back",
+        "kind": "character",
+        "label": "Sally (Sometimes They Come Back)",
+        "slug": "sally-sometimes-come-back"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:lester-billings",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dr-harper-boogeyman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rita-boogeyman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:denny-boogeyman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:shirl-boogeyman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:andy-boogeyman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jim-norman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:wayne-norman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sally-sometimes-come-back",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast60:boogeyman:lester-billings",
+        "subject_id": "character:lester-billings",
+        "predicate": "appearance",
+        "object_id": "work:short-story:boogeyman",
+        "context_work_id": "work:short-story:boogeyman",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast60:boogeyman:dr-harper-boogeyman",
+        "subject_id": "character:dr-harper-boogeyman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:boogeyman",
+        "context_work_id": "work:short-story:boogeyman",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast60:boogeyman:rita-boogeyman",
+        "subject_id": "character:rita-boogeyman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:boogeyman",
+        "context_work_id": "work:short-story:boogeyman",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast60:boogeyman:denny-boogeyman",
+        "subject_id": "character:denny-boogeyman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:boogeyman",
+        "context_work_id": "work:short-story:boogeyman",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast60:boogeyman:shirl-boogeyman",
+        "subject_id": "character:shirl-boogeyman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:boogeyman",
+        "context_work_id": "work:short-story:boogeyman",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast60:boogeyman:andy-boogeyman",
+        "subject_id": "character:andy-boogeyman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:boogeyman",
+        "context_work_id": "work:short-story:boogeyman",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast60:sometimes-they-come-back:jim-norman",
+        "subject_id": "character:jim-norman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:sometimes-they-come-back",
+        "context_work_id": "work:short-story:sometimes-they-come-back",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast60:sometimes-they-come-back:wayne-norman",
+        "subject_id": "character:wayne-norman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:sometimes-they-come-back",
+        "context_work_id": "work:short-story:sometimes-they-come-back",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast60:sometimes-they-come-back:sally-sometimes-come-back",
+        "subject_id": "character:sally-sometimes-come-back",
+        "predicate": "appearance",
+        "object_id": "work:short-story:sometimes-they-come-back",
+        "context_work_id": "work:short-story:sometimes-they-come-back",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast60:boogeyman:lester-billings",
+        "source_id": "source:cast60:boogeyman",
+        "locator": "Office scene: Lester Billings",
+        "stance": "supports",
+        "checked_on": "2026-11-26",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast60:boogeyman:dr-harper-boogeyman",
+        "source_id": "source:cast60:boogeyman",
+        "locator": "Office scene: Dr. Harper",
+        "stance": "supports",
+        "checked_on": "2026-11-26",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast60:boogeyman:rita-boogeyman",
+        "source_id": "source:cast60:boogeyman",
+        "locator": "Billings’s account: Rita",
+        "stance": "supports",
+        "checked_on": "2026-11-26",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast60:boogeyman:denny-boogeyman",
+        "source_id": "source:cast60:boogeyman",
+        "locator": "Billings’s account: Denny",
+        "stance": "supports",
+        "checked_on": "2026-11-26",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast60:boogeyman:shirl-boogeyman",
+        "source_id": "source:cast60:boogeyman",
+        "locator": "Billings’s account: Shirl",
+        "stance": "supports",
+        "checked_on": "2026-11-26",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast60:boogeyman:andy-boogeyman",
+        "source_id": "source:cast60:boogeyman",
+        "locator": "Billings’s account: Andy",
+        "stance": "supports",
+        "checked_on": "2026-11-26",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast60:sometimes-they-come-back:jim-norman",
+        "source_id": "source:cast60:sometimes",
+        "locator": "Literary plot: Jim Norman",
+        "stance": "supports",
+        "checked_on": "2026-11-26",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast60:sometimes-they-come-back:wayne-norman",
+        "source_id": "source:cast60:sometimes",
+        "locator": "Literary plot: Jim’s brother Wayne",
+        "stance": "supports",
+        "checked_on": "2026-11-26",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast60:sometimes-they-come-back:sally-sometimes-come-back",
+        "source_id": "source:cast60:sometimes",
+        "locator": "Literary plot: Jim’s wife Sally",
+        "stance": "supports",
+        "checked_on": "2026-11-26",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast60:boogeyman:lester-billings",
+        "character_id": "character:lester-billings",
+        "work_id": "work:short-story:boogeyman",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-26"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast60:boogeyman:dr-harper-boogeyman",
+        "character_id": "character:dr-harper-boogeyman",
+        "work_id": "work:short-story:boogeyman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-26"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast60:boogeyman:rita-boogeyman",
+        "character_id": "character:rita-boogeyman",
+        "work_id": "work:short-story:boogeyman",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-26"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast60:boogeyman:denny-boogeyman",
+        "character_id": "character:denny-boogeyman",
+        "work_id": "work:short-story:boogeyman",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-26"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast60:boogeyman:shirl-boogeyman",
+        "character_id": "character:shirl-boogeyman",
+        "work_id": "work:short-story:boogeyman",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-26"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast60:boogeyman:andy-boogeyman",
+        "character_id": "character:andy-boogeyman",
+        "work_id": "work:short-story:boogeyman",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-26"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast60:sometimes-they-come-back:jim-norman",
+        "character_id": "character:jim-norman",
+        "work_id": "work:short-story:sometimes-they-come-back",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-26"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast60:sometimes-they-come-back:wayne-norman",
+        "character_id": "character:wayne-norman",
+        "work_id": "work:short-story:sometimes-they-come-back",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-26"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast60:sometimes-they-come-back:sally-sometimes-come-back",
+        "character_id": "character:sally-sometimes-come-back",
+        "work_id": "work:short-story:sometimes-they-come-back",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-26"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast60:boogeyman",
+        "url": "https://www.lplibrary.org/wp-content/uploads/2023/09/King-Stephen-The-Boogeyman.pdf",
+        "title": "Stephen King — The Boogeyman, library-hosted story text",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-26",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast60:sometimes",
+        "url": "https://en.wikipedia.org/wiki/Sometimes_They_Come_Back",
+        "title": "Wikipedia — Sometimes They Come Back, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-26",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

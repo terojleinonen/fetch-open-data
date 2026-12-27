@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "scope": "Partial literary cast review; 14 people, two editorial leads. Appearance and physical-description readiness remain independent.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:luke-ellis",
+        "kind": "character",
+        "label": "Luke Ellis",
+        "slug": "luke-ellis"
+      },
+      {
+        "id": "character:institute-kalisha",
+        "kind": "character",
+        "label": "Kalisha",
+        "slug": "institute-kalisha"
+      },
+      {
+        "id": "character:institute-nick",
+        "kind": "character",
+        "label": "Nick",
+        "slug": "institute-nick"
+      },
+      {
+        "id": "character:institute-george",
+        "kind": "character",
+        "label": "George",
+        "slug": "institute-george"
+      },
+      {
+        "id": "character:institute-iris",
+        "kind": "character",
+        "label": "Iris",
+        "slug": "institute-iris"
+      },
+      {
+        "id": "character:avery-dixon",
+        "kind": "character",
+        "label": "Avery Dixon",
+        "slug": "avery-dixon"
+      },
+      {
+        "id": "character:mrs-sigsby",
+        "kind": "character",
+        "label": "Mrs. Sigsby",
+        "slug": "mrs-sigsby"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:luke-ellis",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:institute-kalisha",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:institute-nick",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:institute-george",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:institute-iris",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:avery-dixon",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mrs-sigsby",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast06:luke-ellis",
+        "subject_id": "character:luke-ellis",
+        "predicate": "appearance",
+        "object_id": "work:novel:institute",
+        "context_work_id": "work:novel:institute",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "story_stage": "The novel’s public premise; later events not included."
+      },
+      {
+        "id": "assertion:cast06:institute-kalisha",
+        "subject_id": "character:institute-kalisha",
+        "predicate": "appearance",
+        "object_id": "work:novel:institute",
+        "context_work_id": "work:novel:institute",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "story_stage": "The novel’s public premise; later events not included."
+      },
+      {
+        "id": "assertion:cast06:institute-nick",
+        "subject_id": "character:institute-nick",
+        "predicate": "appearance",
+        "object_id": "work:novel:institute",
+        "context_work_id": "work:novel:institute",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "story_stage": "The novel’s public premise; later events not included."
+      },
+      {
+        "id": "assertion:cast06:institute-george",
+        "subject_id": "character:institute-george",
+        "predicate": "appearance",
+        "object_id": "work:novel:institute",
+        "context_work_id": "work:novel:institute",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "story_stage": "The novel’s public premise; later events not included."
+      },
+      {
+        "id": "assertion:cast06:institute-iris",
+        "subject_id": "character:institute-iris",
+        "predicate": "appearance",
+        "object_id": "work:novel:institute",
+        "context_work_id": "work:novel:institute",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "story_stage": "The novel’s public premise; later events not included."
+      },
+      {
+        "id": "assertion:cast06:avery-dixon",
+        "subject_id": "character:avery-dixon",
+        "predicate": "appearance",
+        "object_id": "work:novel:institute",
+        "context_work_id": "work:novel:institute",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "story_stage": "The novel’s public premise; later events not included."
+      },
+      {
+        "id": "assertion:cast06:mrs-sigsby",
+        "subject_id": "character:mrs-sigsby",
+        "predicate": "appearance",
+        "object_id": "work:novel:institute",
+        "context_work_id": "work:novel:institute",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "story_stage": "The novel’s public premise; later events not included."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast06:luke-ellis",
+        "source_id": "source:bibliography:9fbe5b3f444a56411e76cbfc",
+        "locator": "Synopsis and From the Flap: Luke, other children and director",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. First names remain first names where the reference gives no surname; no TV casting, age-as-appearance or invented physical detail."
+      },
+      {
+        "assertion_id": "assertion:cast06:institute-kalisha",
+        "source_id": "source:bibliography:9fbe5b3f444a56411e76cbfc",
+        "locator": "Synopsis and From the Flap: Luke, other children and director",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. First names remain first names where the reference gives no surname; no TV casting, age-as-appearance or invented physical detail."
+      },
+      {
+        "assertion_id": "assertion:cast06:institute-nick",
+        "source_id": "source:bibliography:9fbe5b3f444a56411e76cbfc",
+        "locator": "Synopsis and From the Flap: Luke, other children and director",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. First names remain first names where the reference gives no surname; no TV casting, age-as-appearance or invented physical detail."
+      },
+      {
+        "assertion_id": "assertion:cast06:institute-george",
+        "source_id": "source:bibliography:9fbe5b3f444a56411e76cbfc",
+        "locator": "Synopsis and From the Flap: Luke, other children and director",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. First names remain first names where the reference gives no surname; no TV casting, age-as-appearance or invented physical detail."
+      },
+      {
+        "assertion_id": "assertion:cast06:institute-iris",
+        "source_id": "source:bibliography:9fbe5b3f444a56411e76cbfc",
+        "locator": "Synopsis and From the Flap: Luke, other children and director",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. First names remain first names where the reference gives no surname; no TV casting, age-as-appearance or invented physical detail."
+      },
+      {
+        "assertion_id": "assertion:cast06:avery-dixon",
+        "source_id": "source:bibliography:9fbe5b3f444a56411e76cbfc",
+        "locator": "Synopsis and From the Flap: Luke, other children and director",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. First names remain first names where the reference gives no surname; no TV casting, age-as-appearance or invented physical detail."
+      },
+      {
+        "assertion_id": "assertion:cast06:mrs-sigsby",
+        "source_id": "source:bibliography:9fbe5b3f444a56411e76cbfc",
+        "locator": "Synopsis and From the Flap: Luke, other children and director",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. First names remain first names where the reference gives no surname; no TV casting, age-as-appearance or invented physical detail."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast06:luke-ellis",
+        "character_id": "character:luke-ellis",
+        "work_id": "work:novel:institute",
+        "role": "primary",
+        "editorial_note": "Editorial prominence classification of the named synopsis cast; not an explicit publisher ranking. Supporting means part of this working selection, not an exhaustive or final hierarchy.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast06:institute-kalisha",
+        "character_id": "character:institute-kalisha",
+        "work_id": "work:novel:institute",
+        "role": "supporting",
+        "editorial_note": "Editorial prominence classification of the named synopsis cast; not an explicit publisher ranking. Supporting means part of this working selection, not an exhaustive or final hierarchy.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast06:institute-nick",
+        "character_id": "character:institute-nick",
+        "work_id": "work:novel:institute",
+        "role": "supporting",
+        "editorial_note": "Editorial prominence classification of the named synopsis cast; not an explicit publisher ranking. Supporting means part of this working selection, not an exhaustive or final hierarchy.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast06:institute-george",
+        "character_id": "character:institute-george",
+        "work_id": "work:novel:institute",
+        "role": "supporting",
+        "editorial_note": "Editorial prominence classification of the named synopsis cast; not an explicit publisher ranking. Supporting means part of this working selection, not an exhaustive or final hierarchy.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast06:institute-iris",
+        "character_id": "character:institute-iris",
+        "work_id": "work:novel:institute",
+        "role": "supporting",
+        "editorial_note": "Editorial prominence classification of the named synopsis cast; not an explicit publisher ranking. Supporting means part of this working selection, not an exhaustive or final hierarchy.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast06:avery-dixon",
+        "character_id": "character:avery-dixon",
+        "work_id": "work:novel:institute",
+        "role": "supporting",
+        "editorial_note": "Editorial prominence classification of the named synopsis cast; not an explicit publisher ranking. Supporting means part of this working selection, not an exhaustive or final hierarchy.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast06:mrs-sigsby",
+        "character_id": "character:mrs-sigsby",
+        "work_id": "work:novel:institute",
+        "role": "supporting",
+        "editorial_note": "Editorial prominence classification of the named synopsis cast; not an explicit publisher ranking. Supporting means part of this working selection, not an exhaustive or final hierarchy.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:tim-jamieson",
+        "character_id": "character:tim-jamieson",
+        "work_id": "work:novel:institute",
+        "role": "primary",
+        "editorial_note": "Editorial classification of the opening Night Knocker excerpt. This is a partial novel cast review, not evidence that all remaining characters have been checked.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:tag-faraday",
+        "character_id": "character:tag-faraday",
+        "work_id": "work:novel:institute",
+        "role": "supporting",
+        "editorial_note": "Editorial classification of the opening Night Knocker excerpt. This is a partial novel cast review, not evidence that all remaining characters have been checked.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:john-ashworth",
+        "character_id": "character:john-ashworth",
+        "work_id": "work:novel:institute",
+        "role": "supporting",
+        "editorial_note": "Editorial classification of the opening Night Knocker excerpt. This is a partial novel cast review, not evidence that all remaining characters have been checked.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:norbert-hollister",
+        "character_id": "character:norbert-hollister",
+        "work_id": "work:novel:institute",
+        "role": "supporting",
+        "editorial_note": "Editorial classification of the opening Night Knocker excerpt. This is a partial novel cast review, not evidence that all remaining characters have been checked.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:wendy-gullickson",
+        "character_id": "character:wendy-gullickson",
+        "work_id": "work:novel:institute",
+        "role": "supporting",
+        "editorial_note": "Editorial classification of the opening Night Knocker excerpt. This is a partial novel cast review, not evidence that all remaining characters have been checked.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:annie-ledoux",
+        "character_id": "character:annie-ledoux",
+        "work_id": "work:novel:institute",
+        "role": "supporting",
+        "editorial_note": "Editorial classification of the opening Night Knocker excerpt. This is a partial novel cast review, not evidence that all remaining characters have been checked.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:corbett-denton",
+        "character_id": "character:corbett-denton",
+        "work_id": "work:novel:institute",
+        "role": "supporting",
+        "editorial_note": "Editorial classification of the opening Night Knocker excerpt. This is a partial novel cast review, not evidence that all remaining characters have been checked.",
+        "reviewed_on": "2026-11-14"
+      }
+    ]
+  }
+}

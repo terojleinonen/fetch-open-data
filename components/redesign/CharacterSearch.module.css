@@ -1,0 +1,56 @@
+.terminal {
+  --panel: #111e29;
+  --field: #0b151e;
+  --text: #edf4fa;
+  --muted: #b4c8d8;
+  --line: #688293;
+  --focus: #9ee4ff;
+  --active: #244457;
+  max-width: 62rem;
+  margin: 0 auto 2.5rem;
+  padding: clamp(1rem, 4vw, 2.75rem);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--focus);
+  background: linear-gradient(135deg, var(--panel), var(--field));
+  color: var(--text);
+  box-shadow: 0 12px 36px #09101940;
+}
+:global(html[data-theme=ivory]) .terminal {
+  --panel: #fff9ef;
+  --field: #fffdf8;
+  --text: #30231a;
+  --muted: #5d4a3c;
+  --line: #8a6b54;
+  --focus: #863c22;
+  --active: #f0ddc7;
+}
+.terminal h2, .terminal h3 { color: var(--text); font-family: var(--font-display), Georgia, serif; }
+.terminal h2 { font-size: clamp(1.8rem, 5vw, 3rem); margin: 0 0 .75rem; }
+.terminal h3 { font-size: 1.65rem; margin: .75rem 0 .25rem; }
+.modes { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.25rem; }
+.terminal button, .terminal input[type=search] {
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: .2rem;
+  padding: .55rem .85rem;
+  font: inherit;
+  background: var(--field);
+  color: var(--text);
+}
+.terminal button { cursor: pointer; }
+.terminal button[aria-pressed=true] { background: var(--active); border-color: var(--focus); font-weight: 700; }
+.terminal input[type=search] { display: block; width: 100%; margin-top: .35rem; font-size: 1.125rem; }
+.terminal input::placeholder { color: var(--muted); opacity: 1; }
+.terminal :is(a, button, input, summary):focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+.clues { margin-top: .6rem; color: var(--muted); }
+.clues label { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; }
+.clues p, .status { font-size: .9rem; color: var(--muted); }
+.status:empty { display: none; }
+.results { list-style: none; margin: .65rem 0; padding: 0; }
+.results li { padding: .55rem 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.results a, .cast a { color: var(--text); text-decoration: underline; text-underline-offset: .2em; }
+.results a { display: inline-flex; align-items: center; min-height: 32px; }
+.results small { display: block; color: var(--muted); }
+.results button { display: flex; align-items: center; gap: .7rem; width: 100%; text-align: left; }
+.cast { margin-top: 1rem; }
+.cast summary { cursor: pointer; padding: .65rem 0; font-weight: 700; }

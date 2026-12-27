@@ -1,0 +1,47 @@
+/* One eight-second take, then hold. Only compositor transforms and opacity animate. */
+.derry-hero { background:#101a1a; }
+.derry-scene { position:absolute; inset:0; z-index:-3; overflow:hidden; pointer-events:none; }
+.derry-camera { position:absolute; inset:-2%; transform-origin:74% 57%; animation:derry-camera 8s cubic-bezier(.22,.36,.48,1) both; }
+.derry-plate { object-fit:cover; object-position:68% center; filter:saturate(.65) brightness(.9); }
+.derry-light { position:absolute; inset:0; background:radial-gradient(ellipse at 79% 26%,#d1b87a42,transparent 48%); animation:derry-light 8s ease-out both; }
+.derry-mist { position:absolute; inset:20% -20% -10%; background:radial-gradient(ellipse at 64% 55%,#c3d6cf55,transparent 46%),radial-gradient(ellipse at 30% 68%,#b1c9c540,transparent 38%); }
+.derry-mist-far { opacity:.28; animation:derry-far 8s ease-out both; }
+.derry-mist-near { top:55%; opacity:.36; animation:derry-near 8s ease-out both; }
+.derry-foreground { position:absolute; inset:0; background:linear-gradient(0deg,#050b0cd9,transparent 35%),linear-gradient(100deg,#030b0a80,transparent 24%); animation:derry-foreground 8s ease-out both; }
+.derry-scene * { animation-play-state:paused; }
+.derry-hero[data-playing=true] .derry-scene * { animation-play-state:running; }
+.derry-hero .sk-home-hero-shade { background:linear-gradient(90deg,#071011ed,#0710119c 42%,#07101115 80%),linear-gradient(0deg,#071011ed,transparent 28%); }
+.derry-scene-label { margin-top:30px; font:10px/1.8 var(--font-mono),monospace; letter-spacing:2px; color:#c8d2c9; }
+.derry-scene-label span { display:block; font-size:8px; letter-spacing:1px; color:#a7b7ad; }
+.derry-hero h1 { font-size:clamp(56px,6.8vw,98px); margin:18px 0; }
+.derry-hero .sk-home-hero-copy { padding-top:65px; }
+.derry-controls { position:absolute; top:30px; right:7%; display:flex; gap:20px; align-items:center; font:9px/1.5 var(--font-mono),monospace; letter-spacing:1px; color:#eee9dc; }
+.derry-controls button { color:#eee9dc; background:#0a1513db; border:1px solid #a9bba877; padding:12px 16px; min-height:44px; border-radius:2px; }
+.derry-controls button span { color:#b8c4b1; font-size:9px; }
+.derry-hero .derry-lie { display:none; }
+html[data-theme=ivory] .derry-plate { filter:sepia(.3) saturate(.75) brightness(1.55); }
+html[data-theme=ivory] .derry-light { background:radial-gradient(ellipse at 79% 26%,#ffe6a0a0,transparent 65%); }
+html[data-theme=ivory] .derry-mist { opacity:.14; }
+html[data-theme=ivory] .derry-hero .derry-truth { display:none; }
+html[data-theme=ivory] .derry-hero .derry-lie { display:block; }
+@keyframes derry-camera { from {transform:scale(1.015) translate3d(0,0,0)} to {transform:scale(1.105) translate3d(-.6%,.35%,0)} }
+@keyframes derry-far { from {transform:translate3d(-3%,0,0)} to {transform:translate3d(3%,-1%,0)} }
+@keyframes derry-near { from {transform:translate3d(7%,3%,0) scale(1.05)} to {transform:translate3d(-8%,-2%,0) scale(1.16)} }
+@keyframes derry-light { from {opacity:.25} to {opacity:.7} }
+@keyframes derry-foreground { from {transform:scale(1)} to {transform:scale(1.05)} }
+@media(max-width:650px) {
+ .derry-controls { top:18px; left:7%; right:7%; justify-content:space-between; gap:8px; font-size:8px; }
+ .derry-controls button { padding:10px; font-size:11px; }
+ .derry-controls button span { display:none; }
+ .derry-scene-label { margin-top:22px; font-size:9px; }
+ .derry-hero h1 { font-size:clamp(48px,12vw,72px); letter-spacing:-2px; }
+ .derry-hero .sk-home-hero-copy { padding-top:85px; }
+ .derry-plate { object-position:73% center; }
+ /* Keep the existing theme switch available for the experiment on phones too. */
+ .sk-header .theme-toggle { display:block; padding:8px; min-width:44px; min-height:44px; }
+}
+@media(prefers-reduced-motion:reduce) { .derry-scene * {animation:none!important;} }
+.derry-controls button:disabled { cursor:default; opacity:.8; }
+@media(max-width:650px) {
+ .derry-hero .sk-home-hero-shade { background:linear-gradient(90deg,#071011ed,#071011b8 65%,#07101144),linear-gradient(0deg,#071011ed,transparent 35%); }
+}

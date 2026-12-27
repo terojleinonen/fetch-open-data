@@ -1,9 +1,11 @@
 import type { NextConfig } from "next";
 
+import catalogue from './catalogue-v2/public/site.json';
+
 const nextConfig: NextConfig = {
+  async redirects(){return catalogue.routeRedirects.map(r=>({source:r.source_path,destination:r.destination,permanent:false}));},
   images: {
-    minimumCacheTTL: 2_592_000,
-    formats: ["image/avif", "image/webp"],
+    unoptimized: true,
     remotePatterns: [
       { protocol: "https", hostname: "covers.openlibrary.org" },
       { protocol: "https", hostname: "image.tmdb.org" },
@@ -33,7 +35,7 @@ const nextConfig: NextConfig = {
         { key: "X-Content-Type-Options", value: "nosniff" },
         { key: "X-Frame-Options", value: "DENY" },
       ],
-    }];
+    },{source:'/art/:path((?:heroes|character-studies|places|characters|entity-placeholders)/.*)',headers:[{key:'Cache-Control',value:'public, max-age=86400'}]},{source:'/character-search/:file',headers:[{key:'Cache-Control',value:'public, max-age=31536000, immutable'}]},{source:'/art/catalogue-v2/:path*',headers:[{key:'Cache-Control',value:'public, max-age=31536000, immutable'}]}];
   },
 };
 

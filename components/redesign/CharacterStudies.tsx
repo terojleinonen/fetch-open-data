@@ -1,0 +1,4 @@
+import Link from '@/components/SiteLink';
+import {characters,slugify} from '@/lib/data';
+import {characterDossier} from '@/lib/text-dossiers';
+export function CharacterStudies(){const people=characters.filter(c=>characterDossier(slugify(c.name)).facts.length).slice(0,6);return <section className="sk-record-section" aria-labelledby="character-studies-title"><div className="sk-record-section-title"><span className="sk-eyebrow">FROM THE NEW CATALOGUE / TEXTUAL DETAILS</span><h2 id="character-studies-title">A detail the text gives us.</h2></div><div className="sk-linked-records">{people.map(c=><article key={c.id}><Link className="sk-text-link" prefetch={false} href={`/characters/${slugify(c.name)}`}>{c.name} ↗</Link>{characterDossier(slugify(c.name)).facts.slice(0,2).map((f,i)=><p key={i} className="sk-record-prose">{f.text}<small> · {f.scope}</small></p>)}</article>)}</div></section>}

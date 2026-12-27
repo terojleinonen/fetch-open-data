@@ -1,0 +1,45 @@
+/* Fade the decorative image layer itself, revealing the real page photograph beneath it.
+   Headings, links and controls are siblings and retain their full opacity. */
+body:has(.sk-world-hero) .sk-world-hero[data-hero-scene] {
+  --hero-fade-depth: 280px;
+  --hero-fade-mid: 140px;
+  --hero-fade-tail: 56px;
+  -webkit-mask-image: linear-gradient(to bottom,
+    #000 0, #000 calc(100% - var(--hero-fade-depth)),
+    #0009 calc(100% - var(--hero-fade-mid)),
+    #0003 calc(100% - var(--hero-fade-tail)), transparent 100%);
+  mask-image: linear-gradient(to bottom,
+    #000 0, #000 calc(100% - var(--hero-fade-depth)),
+    #0009 calc(100% - var(--hero-fade-mid)),
+    #0003 calc(100% - var(--hero-fade-tail)), transparent 100%);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+}
+/* Keep the side scrim for readability; a flat color must no longer cap the image. */
+body:has(.sk-world-hero) .sk-world-hero[data-hero-scene]::after {
+  background: linear-gradient(90deg,#071420ef,#0a1b29bd 38%,#0a1b2922 85%);
+}
+html[data-theme=ivory] body:has(.sk-world-hero) .sk-world-hero[data-hero-scene]::after {
+  background: linear-gradient(90deg,#fff5e4f2,#fff1d4cc 38%,#fff1d411 85%);
+}
+body:has(.sk-campaign-hero) .sk-world-hero[data-hero-scene=home]::after {
+  background: radial-gradient(ellipse at 50% 42%,#07131dd9,#07131d66 52%,#07131d12 85%);
+}
+html[data-theme=ivory] body:has(.sk-campaign-hero) .sk-world-hero[data-hero-scene=home]::after {
+  background: radial-gradient(ellipse at 50% 38%,#fff5e3ed,#fff2d6a6 40%,#fff2d600 77%);
+}
+@media(max-width:700px) {
+  body:has(.sk-world-hero) .sk-world-hero[data-hero-scene] {
+    --hero-fade-depth: 200px;
+    --hero-fade-mid: 100px;
+    --hero-fade-tail: 40px;
+  }
+  body:has(.sk-world-hero) .sk-world-hero:not([data-hero-scene=home])::after {
+    background: linear-gradient(90deg,#071420ed,#0a1b29c9);
+  }
+  html[data-theme=ivory] body:has(.sk-world-hero) .sk-world-hero:not([data-hero-scene=home])::after {
+    background: linear-gradient(90deg,#fff5e4ef,#fff1d4bb);
+  }
+}

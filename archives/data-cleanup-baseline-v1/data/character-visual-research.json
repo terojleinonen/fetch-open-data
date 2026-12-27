@@ -1,0 +1,2668 @@
+{
+  "checkedAt": "2026-11-09",
+  "scope": "115 inherited catalogue entries; literary work pages only",
+  "methodology": {
+    "official-name-match-only": "Exact normalized name match, including surname-first forms and removal of parenthetical labels. Role descriptions are not treated as visual evidence.",
+    "official-description-supported": "A narrow, manually reviewed fact from an official literary description; not a named-edition primary-text verification.",
+    "limitations": "Inherited work associations are provisional. No image likeness, adaptation appearance or shared continuity is inferred. Missing matches are unresolved, not proof of absence."
+  },
+  "sourceAudit": [
+    {
+      "url": "https://stephenking.com/works/novel/carrie.html",
+      "workTitle": "Carrie",
+      "status": "checked",
+      "indexedRows": 166
+    },
+    {
+      "url": "https://stephenking.com/works/novel/it.html",
+      "workTitle": "It",
+      "status": "checked",
+      "indexedRows": 718
+    },
+    {
+      "url": "https://stephenking.com/works/short/cat-from-hell.html",
+      "workTitle": "The Cat from Hell",
+      "status": "checked",
+      "indexedRows": 3
+    },
+    {
+      "url": "https://stephenking.com/works/novel/geralds-game.html",
+      "workTitle": "Gerald's Game",
+      "status": "checked",
+      "indexedRows": 64
+    },
+    {
+      "url": "https://stephenking.com/works/short/jerusalems-lot.html",
+      "workTitle": "Jerusalem's Lot",
+      "status": "checked",
+      "indexedRows": 1
+    },
+    {
+      "url": "https://stephenking.com/works/novel/under-the-dome.html",
+      "workTitle": "Under the Dome",
+      "status": "checked",
+      "indexedRows": 0
+    },
+    {
+      "url": "https://stephenking.com/works/novella/rita-hayworth-and-shawshank-redemption.html",
+      "workTitle": "Rita Hayworth and Shawshank Redemption",
+      "status": "checked",
+      "indexedRows": 51
+    },
+    {
+      "url": "https://stephenking.com/works/novel/joyland.html",
+      "workTitle": "Joyland",
+      "status": "checked",
+      "indexedRows": 0
+    },
+    {
+      "url": "https://stephenking.com/works/short/little-sisters-of-eluria.html",
+      "workTitle": "The Little Sisters of Eluria",
+      "status": "checked",
+      "indexedRows": 2
+    },
+    {
+      "url": "https://stephenking.com/works/novel/running-man.html",
+      "workTitle": "The Running Man",
+      "status": "checked",
+      "indexedRows": 67
+    },
+    {
+      "url": "https://stephenking.com/works/novel/needful-things.html",
+      "workTitle": "Needful Things",
+      "status": "checked",
+      "indexedRows": 195
+    },
+    {
+      "url": "https://stephenking.com/works/novel/stand.html",
+      "workTitle": "The Stand",
+      "status": "checked",
+      "indexedRows": 0
+    },
+    {
+      "url": "https://stephenking.com/works/novel/end-of-watch.html",
+      "workTitle": "End of Watch",
+      "status": "checked",
+      "indexedRows": 0
+    },
+    {
+      "url": "https://stephenking.com/works/novel/finders-keepers.html",
+      "workTitle": "Finders Keepers",
+      "status": "checked",
+      "indexedRows": 0
+    },
+    {
+      "url": "https://stephenking.com/works/novel/mr-mercedes.html",
+      "workTitle": "Mr. Mercedes",
+      "status": "checked",
+      "indexedRows": 0
+    },
+    {
+      "url": "https://stephenking.com/works/novel/firestarter.html",
+      "workTitle": "Firestarter",
+      "status": "checked",
+      "indexedRows": 149
+    },
+    {
+      "url": "https://stephenking.com/works/novel/cujo.html",
+      "workTitle": "Cujo",
+      "status": "checked",
+      "indexedRows": 104
+    },
+    {
+      "url": "https://stephenking.com/works/novel/cell.html",
+      "workTitle": "Cell",
+      "status": "checked",
+      "indexedRows": 0
+    },
+    {
+      "url": "https://stephenking.com/works/novel/insomnia.html",
+      "workTitle": "Insomnia",
+      "status": "checked",
+      "indexedRows": 328
+    },
+    {
+      "url": "https://stephenking.com/works/novel/rose-madder.html",
+      "workTitle": "Rose Madder",
+      "status": "checked",
+      "indexedRows": 83
+    },
+    {
+      "url": "https://stephenking.com/works/novella/body.html",
+      "workTitle": "The Body",
+      "status": "checked",
+      "indexedRows": 88
+    },
+    {
+      "url": "https://stephenking.com/works/short/a-good-marriage.html",
+      "workTitle": "A Good Marriage",
+      "status": "checked",
+      "indexedRows": 1
+    },
+    {
+      "url": "https://stephenking.com/works/short/1922.html",
+      "workTitle": "1922",
+      "status": "checked",
+      "indexedRows": 1
+    },
+    {
+      "url": "https://stephenking.com/works/novel/shining.html",
+      "workTitle": "The Shining",
+      "status": "checked",
+      "indexedRows": 150
+    },
+    {
+      "url": "https://stephenking.com/works/novel/pet-sematary.html",
+      "workTitle": "Pet Sematary",
+      "status": "checked",
+      "indexedRows": 126
+    },
+    {
+      "url": "https://stephenking.com/works/novel/dead-zone.html",
+      "workTitle": "The Dead Zone",
+      "status": "checked",
+      "indexedRows": 245
+    },
+    {
+      "url": "https://stephenking.com/works/short/sometimes-they-come-back.html",
+      "workTitle": "Sometimes They Come Back",
+      "status": "checked",
+      "indexedRows": 1
+    },
+    {
+      "url": "https://stephenking.com/works/novel/long-walk.html",
+      "workTitle": "The Long Walk",
+      "status": "checked",
+      "indexedRows": 94
+    },
+    {
+      "url": "https://stephenking.com/works/novel/salems-lot.html",
+      "workTitle": "Salem's Lot",
+      "status": "checked",
+      "indexedRows": 227
+    },
+    {
+      "url": "https://stephenking.com/works/novel/from-a-buick-8.html",
+      "workTitle": "From a Buick 8",
+      "status": "checked",
+      "indexedRows": 140
+    },
+    {
+      "url": "https://stephenking.com/works/novel/eyes-of-the-dragon.html",
+      "workTitle": "The Eyes of the Dragon",
+      "status": "checked",
+      "indexedRows": 62
+    },
+    {
+      "url": "https://stephenking.com/works/novel/dark-tower-the-gunslinger.html",
+      "workTitle": "The Dark Tower: The Gunslinger",
+      "status": "checked",
+      "indexedRows": 0
+    },
+    {
+      "url": "https://stephenking.com/works/novel/dolores-claiborne.html",
+      "workTitle": "Dolores Claiborne",
+      "status": "checked",
+      "indexedRows": 86
+    },
+    {
+      "url": "https://stephenking.com/works/short/children-of-the-corn.html",
+      "workTitle": "Children of the Corn",
+      "status": "checked",
+      "indexedRows": 39
+    },
+    {
+      "url": "https://stephenking.com/works/novel/outsider.html",
+      "workTitle": "The Outsider",
+      "status": "checked",
+      "indexedRows": 0
+    },
+    {
+      "url": "https://stephenking.com/works/novel/black-house.html",
+      "workTitle": "Black House",
+      "status": "checked",
+      "indexedRows": 456
+    },
+    {
+      "url": "https://stephenking.com/works/novel/institute.html",
+      "workTitle": "The Institute",
+      "status": "checked",
+      "indexedRows": 0
+    },
+    {
+      "url": "https://stephenking.com/works/novel/dark-half.html",
+      "workTitle": "The Dark Half",
+      "status": "checked",
+      "indexedRows": 107
+    },
+    {
+      "url": "https://stephenking.com/works/short/in-the-tall-grass.html",
+      "workTitle": "In the Tall Grass",
+      "status": "checked",
+      "indexedRows": 0
+    },
+    {
+      "url": "https://stephenking.com/works/novel/revival.html",
+      "workTitle": "Revival",
+      "status": "checked",
+      "indexedRows": 0
+    },
+    {
+      "url": "https://stephenking.com/works/novel/doctor-sleep.html",
+      "workTitle": "Doctor Sleep",
+      "status": "checked",
+      "indexedRows": 0
+    },
+    {
+      "url": "https://stephenking.com/works/novella/langoliers.html",
+      "workTitle": "The Langoliers",
+      "status": "checked",
+      "indexedRows": 108
+    },
+    {
+      "url": "https://stephenking.com/works/novel/christine.html",
+      "workTitle": "Christine",
+      "status": "checked",
+      "indexedRows": 113
+    },
+    {
+      "url": "https://stephenking.com/works/novel/misery.html",
+      "workTitle": "Misery",
+      "status": "checked",
+      "indexedRows": 100
+    },
+    {
+      "url": "https://stephenking.com/works/novella/apt-pupil.html",
+      "workTitle": "Apt Pupil",
+      "status": "checked",
+      "indexedRows": 95
+    },
+    {
+      "url": "https://stephenking.com/works/novel/tommyknockers.html",
+      "workTitle": "The Tommyknockers",
+      "status": "checked",
+      "indexedRows": 227
+    },
+    {
+      "url": "https://stephenking.com/works/novel/cycle-of-the-werewolf.html",
+      "workTitle": "Cycle of the Werewolf",
+      "status": "checked",
+      "indexedRows": 62
+    }
+  ],
+  "characters": [
+    {
+      "characterId": "entity:6c1e363ba648481dd216de50",
+      "name": "Alvin Marsh",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "workTitle": "It",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "indexedName": "Marsh, Alvin",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:ee44f48a19d98d20c4ff7247",
+      "name": "Annie Wilkes",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/misery.html",
+          "workTitle": "Misery",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ],
+      "roleFindings": [
+        {
+          "statement": "The official synopsis identifies Annie as a former nurse. It does not establish the hair, eye colour or cardigan used in the portrait study.",
+          "sourceUrl": "https://stephenking.com/works/novel/misery.html",
+          "locator": "Synopsis"
+        }
+      ]
+    },
+    {
+      "characterId": "entity:e2ddf8655047cea93b4402a7",
+      "name": "Arnie Cunningham",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/christine.html",
+          "workTitle": "Christine",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [
+        {
+          "statement": "Arnie is seventeen in the synopsis. This does not establish his hair, eyes, build or clothing.",
+          "sourceUrl": "https://stephenking.com/works/novel/christine.html",
+          "locator": "Synopsis",
+          "status": "official-description-supported",
+          "spoiler": false
+        }
+      ],
+      "visualStatus": "partially-supported",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:96ddc74d598aa6bc02656dfa",
+      "name": "Belch Huggins",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "workTitle": "It",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:13e6b023c4ce6afd6715b33c",
+      "name": "Billy Nolan",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "indexedName": "Nolan, Billy",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:bdd2f67e6126e30af27b8ee9",
+      "name": "Billy deLois",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "indexedName": "DeLois, Billy",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:24391d911db9ef2d040a2b34",
+      "name": "Blaine the Mono",
+      "checkedSources": [],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:52814e642d415f8837a816bd",
+      "name": "Bob Anderson",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/short/a-good-marriage.html",
+          "workTitle": "A Good Marriage",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:e6b35c37fe8ae05efad06ef5",
+      "name": "Bogs Diamond",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novella/rita-hayworth-and-shawshank-redemption.html",
+          "workTitle": "Rita Hayworth and Shawshank Redemption",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novella/rita-hayworth-and-shawshank-redemption.html",
+          "indexedName": "Diamond, Bogs",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:361ed2e677fc23825b4e2b40",
+      "name": "Brady Hartsfield",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/end-of-watch.html",
+          "workTitle": "End of Watch",
+          "status": "checked"
+        },
+        {
+          "url": "https://stephenking.com/works/novel/finders-keepers.html",
+          "workTitle": "Finders Keepers",
+          "status": "checked"
+        },
+        {
+          "url": "https://stephenking.com/works/novel/mr-mercedes.html",
+          "workTitle": "Mr. Mercedes",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:839e8e7742575cb4e927e80d",
+      "name": "Brian Lippy",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/from-a-buick-8.html",
+          "workTitle": "From a Buick 8",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/from-a-buick-8.html",
+          "indexedName": "Lippy, Brian",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:72cbfbc5ac3575662effc10f",
+      "name": "Butch Bowers",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "workTitle": "It",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:f355eb4133f8498369c8228d",
+      "name": "Byron Hadley",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novella/rita-hayworth-and-shawshank-redemption.html",
+          "workTitle": "Rita Hayworth and Shawshank Redemption",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novella/rita-hayworth-and-shawshank-redemption.html",
+          "indexedName": "Hadley, Byron",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:65a21b896bccaac0c4f9162c",
+      "name": "Carter Thibodeau",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/under-the-dome.html",
+          "workTitle": "Under the Dome",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:448e8df95f466b650f992b72",
+      "name": "Charlie McGee",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/firestarter.html",
+          "workTitle": "Firestarter",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity.",
+        "Choose the scene and story date before assigning an exact age; the official page uses seven and eight.",
+        "Choose the scene and story date before assigning an exact age; the official page uses seven and eight."
+      ],
+      "conflicts": [
+        {
+          "sourceUrl": "https://stephenking.com/works/novel/firestarter.html",
+          "detail": "The character index calls Charlie seven; From the Flap says eight. Retain the age difference until story timing is checked in a named edition."
+        }
+      ]
+    },
+    {
+      "characterId": "entity:da695d87487c557a80d91297",
+      "name": "Christine (car)",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/christine.html",
+          "workTitle": "Christine",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/christine.html",
+          "indexedName": "Christine",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [
+        {
+          "statement": "Christine is a 1958 Plymouth Fury, with white over red two-tone paint.",
+          "sourceUrl": "https://stephenking.com/works/novel/christine.html",
+          "locator": "Synopsis and From the Flap",
+          "status": "official-description-supported",
+          "spoiler": false
+        }
+      ],
+      "visualStatus": "partially-supported",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:511ba82fd29fb16adbfdcb03",
+      "name": "Christine Hargensen",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:bb1038e95ea9b153c6ffdbf5",
+      "name": "Christopher Unwin",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "workTitle": "It",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:0d813b27839bbda6d6c40a9b",
+      "name": "Cindi",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "indexedName": "Cindi",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:471f21b4f48901029da4a23b",
+      "name": "Cordelia Delgado",
+      "checkedSources": [],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:c88f380a17410eb06f2da052",
+      "name": "Craig Toomey",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novella/langoliers.html",
+          "workTitle": "The Langoliers",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:9f41e8ea862f3d69d819acc6",
+      "name": "Crimson King",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/insomnia.html",
+          "workTitle": "Insomnia",
+          "status": "checked"
+        },
+        {
+          "url": "https://stephenking.com/works/novel/dark-tower-the-gunslinger.html",
+          "workTitle": "The Dark Tower: The Gunslinger",
+          "status": "checked"
+        },
+        {
+          "url": "https://stephenking.com/works/novel/black-house.html",
+          "workTitle": "Black House",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:4ad5d0f9232e6d674cdc2b78",
+      "name": "Cujo",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/cujo.html",
+          "workTitle": "Cujo",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/cujo.html",
+          "indexedName": "Cujo",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [
+        {
+          "statement": "Cujo is a Saint Bernard weighing approximately 200 pounds (about 91 kg).",
+          "sourceUrl": "https://stephenking.com/works/novel/cujo.html",
+          "locator": "Synopsis and From the Flap",
+          "status": "official-description-supported",
+          "spoiler": false
+        }
+      ],
+      "visualStatus": "partially-supported",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:b14b7577a61aedeaa1f1c94f",
+      "name": "Damon Killian",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/running-man.html",
+          "workTitle": "The Running Man",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:e6f3d1c7541a84b3addd1260",
+      "name": "Dandelo",
+      "checkedSources": [],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:5c1bfcc8f84e9bd880d1985a",
+      "name": "Delbert Grady",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/shining.html",
+          "workTitle": "The Shining",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:927ee981314d51aede6d903f",
+      "name": "Donald Merwin Elbert",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/stand.html",
+          "workTitle": "The Stand",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:4e33cd55c2b84854a6e1cbf6",
+      "name": "Donna and Mary Lila Grace Thibodeau",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:5957bf75495cbfe93b234abc",
+      "name": "Eldred Jonas",
+      "checkedSources": [],
+      "officialNameMatches": [],
+      "visualFacts": [
+        {
+          "statement": "The official Dark Tower guide describes Jonas through a white-haired wolf comparison; this supports white hair, not a literal wolf body.",
+          "sourceUrl": "https://stephenking.com/darktower/misc/dark_tower_characters.html",
+          "locator": "BIG COFFIN HUNTERS",
+          "status": "official-description-supported",
+          "spoiler": false
+        }
+      ],
+      "visualStatus": "partially-supported",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:84920cdc0282e7d076c940ed",
+      "name": "Elenor Richmond",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:6293f1291654600735eda0d7",
+      "name": "Frank Dodd",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/dead-zone.html",
+          "workTitle": "The Dead Zone",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/dead-zone.html",
+          "indexedName": "Dodd, Frank",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:74f81b5bacc337900df9529c",
+      "name": "Gage Creed",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/pet-sematary.html",
+          "workTitle": "Pet Sematary",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:b15e115952ce1f54fec4c661",
+      "name": "George Stark",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/dark-half.html",
+          "workTitle": "The Dark Half",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/dark-half.html",
+          "indexedName": "Stark, George",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:2fd6ce0e336a3a100a4ed7d8",
+      "name": "Gerald Burlingame",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/geralds-game.html",
+          "workTitle": "Gerald's Game",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/geralds-game.html",
+          "indexedName": "Burlingame, Gerald",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:aa67efd4b5ca90255e0d38f2",
+      "name": "Gladys Hickson",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/institute.html",
+          "workTitle": "The Institute",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:b8949dee59be2fdf5f76789d",
+      "name": "Greg Stillson",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/dead-zone.html",
+          "workTitle": "The Dead Zone",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:8efe50ed1392bc927f14ea64",
+      "name": "Greta Bowie",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "workTitle": "It",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "indexedName": "Bowie, Greta",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:38dc25736e903394578f0ec8",
+      "name": "Harold Lauder",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/stand.html",
+          "workTitle": "The Stand",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:89ef3eddcf6090cc04406601",
+      "name": "Henrietta Dodd",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/dead-zone.html",
+          "workTitle": "The Dead Zone",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/dead-zone.html",
+          "indexedName": "Dodd, Henrietta",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:c111b54362b8f2b974da7795",
+      "name": "Henry Bowers",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "workTitle": "It",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "indexedName": "Bowers, Henry",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:5828c0d8f87b21e05ca932a6",
+      "name": "Henry James",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/short/1922.html",
+          "workTitle": "1922",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:5d8e1fbfedf7802db85eea99",
+      "name": "Horace M. Derwent",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/shining.html",
+          "workTitle": "The Shining",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/shining.html",
+          "indexedName": "Derwent, Horace M. (Harry)",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:c7660de20165b7e39873cafe",
+      "name": "Isaac Chroner",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/short/children-of-the-corn.html",
+          "workTitle": "Children of the Corn",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:332c6cbe970edaeff5714a1f",
+      "name": "It (Creature)",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "workTitle": "It",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:c1a8f545346022612a147ffd",
+      "name": "Jack Mort",
+      "checkedSources": [],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:c2207be2b2f85289fccee6f9",
+      "name": "Jack Torrance",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/shining.html",
+          "workTitle": "The Shining",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:afe7c11c95217f459e362631",
+      "name": "Jackie Talbot",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "indexedName": "Talbot, Jackie",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:194ae882fd86cf9b3087c826",
+      "name": "James Boon",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/short/jerusalems-lot.html",
+          "workTitle": "Jerusalem's Lot",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:fbafc28db1f2fb8a9c975f81",
+      "name": "James Hollister",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/firestarter.html",
+          "workTitle": "Firestarter",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:0b05cef050c5df4b0940207a",
+      "name": "Jessica Upshaw",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "indexedName": "Upshaw, Jessica",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:1a32bf9ab89253ff76dec603",
+      "name": "Jim Rennie",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/under-the-dome.html",
+          "workTitle": "Under the Dome",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:a3e37f64dbf736864aaef721",
+      "name": "Jim Rennie, Jr.",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/under-the-dome.html",
+          "workTitle": "Under the Dome",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:96031f4d781e338769704bf2",
+      "name": "Joe St. George",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/dolores-claiborne.html",
+          "workTitle": "Dolores Claiborne",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/dolores-claiborne.html",
+          "indexedName": "St George, Joe",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:5205c3c688beacc03adaa937",
+      "name": "John \"Ace\" Merrill",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novella/body.html",
+          "workTitle": "The Body",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novella/body.html",
+          "indexedName": "Merrill, John (Ace)",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:f8d2dd07e65b15226e7f651a",
+      "name": "John Farson",
+      "checkedSources": [],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:641b5e7b9956f67613739a5c",
+      "name": "John Garton",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "workTitle": "It",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:0f560982fd969ee1cddd146a",
+      "name": "John Halston",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/short/cat-from-hell.html",
+          "workTitle": "The Cat from Hell",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:bbe3fc65592caf3d0bbbe6cb",
+      "name": "John Rainbird",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/firestarter.html",
+          "workTitle": "Firestarter",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/firestarter.html",
+          "indexedName": "Rainbird, John",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:555a3be7219b38acb77d0c58",
+      "name": "Kenny Garson",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "indexedName": "Garson, Kenny",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:82e95a42f4c947a865a3a3ac",
+      "name": "Kurt Barlow",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/salems-lot.html",
+          "workTitle": "Salem's Lot",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/salems-lot.html",
+          "indexedName": "Barlow, Kurt",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:f2006abd417d6b636d2f1b91",
+      "name": "Kurt Dussander",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novella/apt-pupil.html",
+          "workTitle": "Apt Pupil",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novella/apt-pupil.html",
+          "indexedName": "Dussander, Kurt",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:290ad42f75f5c849e932530e",
+      "name": "Lane Hardy",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/joyland.html",
+          "workTitle": "Joyland",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:308c88bded6407213e8fcd49",
+      "name": "Leland Gaunt",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/needful-things.html",
+          "workTitle": "Needful Things",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/needful-things.html",
+          "indexedName": "Gaunt, Leland",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:2aa243915d26244f552e331d",
+      "name": "Lester Lowe",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/cycle-of-the-werewolf.html",
+          "workTitle": "Cycle of the Werewolf",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/cycle-of-the-werewolf.html",
+          "indexedName": "Lowe, Lester",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:2cd98100d4dedcc075ce9306",
+      "name": "Little Sisters",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/short/little-sisters-of-eluria.html",
+          "workTitle": "The Little Sisters of Eluria",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [
+        {
+          "statement": "The official guide describes vampire women posing as hospitalers, wearing habits marked with a red rose.",
+          "sourceUrl": "https://stephenking.com/darktower/misc/dark_tower_characters.html",
+          "locator": "LITTLE SISTERS OF ELURIA",
+          "status": "official-description-supported",
+          "spoiler": true
+        }
+      ],
+      "visualStatus": "partially-supported",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:93193a26095efba738e2bcd7",
+      "name": "Lloyd Henreid",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/stand.html",
+          "workTitle": "The Stand",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:97fed30e492b7442f4fabb5c",
+      "name": "Malachai Boardman",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/short/children-of-the-corn.html",
+          "workTitle": "Children of the Corn",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:602af21c1055142e8fbc6d45",
+      "name": "Malcolm Janus",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/dead-zone.html",
+          "workTitle": "The Dead Zone",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:f1a3a62c57bd42ce4ff85c56",
+      "name": "Marcia Fadden",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "workTitle": "It",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "indexedName": "Fadden, Marcia",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:305e93580348fbe247b9efe3",
+      "name": "Margaret White",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "indexedName": "White, Margaret",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:b10917ac34fa1f282c8d1718",
+      "name": "Marten Broadcloak",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/dark-tower-the-gunslinger.html",
+          "workTitle": "The Dark Tower: The Gunslinger",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:0f424d105c64c2f0a30426dc",
+      "name": "Mary Lila Grace",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:c86036116a23c5a0eb7de62b",
+      "name": "Mordred Deschain",
+      "checkedSources": [],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:b29bd2e777fda1b484de9f5e",
+      "name": "Mother of the Null",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/revival.html",
+          "workTitle": "Revival",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:5144f6c1424532426ddeb612",
+      "name": "Myra Crewes",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "indexedName": "Crewes, Myra",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:e2630b0a3ca9ef33c0ba1b0b",
+      "name": "Norma Watson",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "indexedName": "Watson, Norma",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:e5d1193588cf2ff02703c212",
+      "name": "Norman Daniels",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/rose-madder.html",
+          "workTitle": "Rose Madder",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/rose-madder.html",
+          "indexedName": "Daniels, Norman",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:0c8cbe8fe5f668b8fbaa075b",
+      "name": "Patrick Hockstetter",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "workTitle": "It",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "indexedName": "Hockstetter, Patrick",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:dc8bea15a92132950ca1974b",
+      "name": "Percy Wetmore",
+      "checkedSources": [],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:d8dc18a55140486f6f9a7672",
+      "name": "Peter Gordon",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "workTitle": "It",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "indexedName": "Gordon, Peter",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:1403b6e14c544b942906a8cc",
+      "name": "Rachel Spies",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "indexedName": "Spies, Rachel",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:91566c3682a7b1a7deb9e241",
+      "name": "Randall Flagg",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/stand.html",
+          "workTitle": "The Stand",
+          "status": "checked"
+        },
+        {
+          "url": "https://stephenking.com/works/novel/long-walk.html",
+          "workTitle": "The Long Walk",
+          "status": "checked"
+        },
+        {
+          "url": "https://stephenking.com/works/novel/eyes-of-the-dragon.html",
+          "workTitle": "The Eyes of the Dragon",
+          "status": "checked"
+        },
+        {
+          "url": "https://stephenking.com/works/novel/dark-tower-the-gunslinger.html",
+          "workTitle": "The Dark Tower: The Gunslinger",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:de0917012ecfaf5dc8c93a06",
+      "name": "Rat Man",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/stand.html",
+          "workTitle": "The Stand",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:80eb5af68775e97becf2020a",
+      "name": "Raymond Andrew Joubert",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/geralds-game.html",
+          "workTitle": "Gerald's Game",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/geralds-game.html",
+          "indexedName": "Joubert, Raymond Andrew",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:d6cbd5c0527190c4dc4dcbac",
+      "name": "Rhea Dubativo",
+      "checkedSources": [],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:6b2749500def82455456fd1e",
+      "name": "Richard Lawson",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/short/sometimes-they-come-back.html",
+          "workTitle": "Sometimes They Come Back",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:2fd1f2a17a9341436ae091d7",
+      "name": "Richard P. Macklin",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "workTitle": "It",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "indexedName": "Macklin, Richard P.",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:dc769ae56da63fcc6cf32997",
+      "name": "Richard Straker",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/salems-lot.html",
+          "workTitle": "Salem's Lot",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:c75196d06cec0b68c295b647",
+      "name": "Rose the Hat",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/doctor-sleep.html",
+          "workTitle": "Doctor Sleep",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:b2774a619c7f17a388d5fb53",
+      "name": "Ross Humboldt",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/short/in-the-tall-grass.html",
+          "workTitle": "In the Tall Grass",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:e52f5e7852ef498a21ae47e6",
+      "name": "Sally Mueller",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "workTitle": "It",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "indexedName": "Mueller, Sally",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:6ec881d0ab5179195007ba1e",
+      "name": "Sam (cat)",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/short/cat-from-hell.html",
+          "workTitle": "The Cat from Hell",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:54eef1008d77161620b446c7",
+      "name": "Samuel Norton",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novella/rita-hayworth-and-shawshank-redemption.html",
+          "workTitle": "Rita Hayworth and Shawshank Redemption",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novella/rita-hayworth-and-shawshank-redemption.html",
+          "indexedName": "Norton, Samuel",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:bc03dab6fe83fd3b5aa9246e",
+      "name": "Sonny Elliman",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/dead-zone.html",
+          "workTitle": "The Dead Zone",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/dead-zone.html",
+          "indexedName": "Elliman, Sonny",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:4e3afb0407f09b4850d098c8",
+      "name": "Susan Day",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/insomnia.html",
+          "workTitle": "Insomnia",
+          "status": "checked"
+        },
+        {
+          "url": "https://stephenking.com/works/novel/rose-madder.html",
+          "workTitle": "Rose Madder",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/rose-madder.html",
+          "indexedName": "Day, Susan",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:fe2ffb931a3c3f50ba765814",
+      "name": "Sylvia Pittston",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/dark-tower-the-gunslinger.html",
+          "workTitle": "The Dark Tower: The Gunslinger",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:d930017c2ba0b83b2bfee2c0",
+      "name": "The Devil's Dozen",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/dead-zone.html",
+          "workTitle": "The Dead Zone",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:2e0cca1b847c5b079e725176",
+      "name": "The Gladiators",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/running-man.html",
+          "workTitle": "The Running Man",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:31617027fb2e03d1b468ded6",
+      "name": "The Kid",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/stand.html",
+          "workTitle": "The Stand",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:7e263afdd2c89a46b213fb2a",
+      "name": "The Major",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/long-walk.html",
+          "workTitle": "The Long Walk",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/long-walk.html",
+          "indexedName": "Major, The",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:dce310851087d2a49885e90c",
+      "name": "The Mortimer Snerds",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:9dd6e399c0cc82449333dc47",
+      "name": "The Outsider (Creature)",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/outsider.html",
+          "workTitle": "The Outsider",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:4de95e834cb38e6a11aff720",
+      "name": "The Raggedy Man",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/cell.html",
+          "workTitle": "Cell",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:23234e1cc3bb682e135e2fb4",
+      "name": "Tim Youngblood",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novella/rita-hayworth-and-shawshank-redemption.html",
+          "workTitle": "Rita Hayworth and Shawshank Redemption",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novella/rita-hayworth-and-shawshank-redemption.html",
+          "indexedName": "Youngblood, Tim (Trout)",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:16b063fa507c0d2fab561a15",
+      "name": "Tina Blake",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "indexedName": "Blake, Tina",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:18ba420d7fc1e63ce473a966",
+      "name": "Tom Mahout",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/geralds-game.html",
+          "workTitle": "Gerald's Game",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/geralds-game.html",
+          "indexedName": "Mahout, Tom",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:0b7cce41fbb49a88fc3a4467",
+      "name": "Tom Rogan",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "workTitle": "It",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "indexedName": "Rogan, Tom",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:ff21f2bcd0dd44defc4d5bcc",
+      "name": "Tommyknockers",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/tommyknockers.html",
+          "workTitle": "The Tommyknockers",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:37a5ca4a19f6ee7a55c7e4ba",
+      "name": "Vic Mooney",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "workTitle": "Carrie",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/carrie.html",
+          "indexedName": "Mooney, Vic",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:c6fc6922611f29aaae186e8d",
+      "name": "Victor Criss",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "workTitle": "It",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/it.html",
+          "indexedName": "Criss, Victor",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:8c37a04cbf6c72d94e13c977",
+      "name": "Victor Pascow",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/pet-sematary.html",
+          "workTitle": "Pet Sematary",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/pet-sematary.html",
+          "indexedName": "Pascow, Victor",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:f3635fb522646eb2323e9ede",
+      "name": "Wendigo",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/pet-sematary.html",
+          "workTitle": "Pet Sematary",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [
+        {
+          "url": "https://stephenking.com/works/novel/pet-sematary.html",
+          "indexedName": "Wendigo",
+          "scope": "official-name-match-only"
+        }
+      ],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:6c1c0f3866ff40447a5ef3cf",
+      "name": "Wilfred James",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/short/1922.html",
+          "workTitle": "1922",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:4f2639b1b847df2244bc43d6",
+      "name": "William Wharton",
+      "checkedSources": [],
+      "officialNameMatches": [],
+      "visualFacts": [],
+      "visualStatus": "not-established",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    },
+    {
+      "characterId": "entity:5f7e40669883c2a5d2f29407",
+      "name": "Winston Church",
+      "checkedSources": [
+        {
+          "url": "https://stephenking.com/works/novel/pet-sematary.html",
+          "workTitle": "Pet Sematary",
+          "status": "checked"
+        }
+      ],
+      "officialNameMatches": [],
+      "visualFacts": [
+        {
+          "statement": "The official index names Winston Churchill (Church), the Creed family cat, and gives his age as five. Coat and breed remain unconfirmed in this research.",
+          "sourceUrl": "https://stephenking.com/works/novel/pet-sematary.html",
+          "locator": "Characters: Winston Churchill (Church)",
+          "status": "official-description-supported",
+          "spoiler": false
+        }
+      ],
+      "visualStatus": "partially-supported",
+      "openQuestions": [
+        "Physical appearance requires a descriptive source; an index match establishes neither appearance nor continuity."
+      ]
+    }
+  ],
+  "supplementalPortraitSubjects": [
+    {
+      "name": "Danny Torrance",
+      "catalogueNote": "Added to the character catalogue on 9 November 2026; the visual research originated as a supplemental portrait study.",
+      "visualFacts": [
+        {
+          "statement": "Danny is five in the novel’s flap description. His blond hair, sweater and precise face in the study are not verified by this source.",
+          "sourceUrl": "https://stephenking.com/works/novel/shining.html",
+          "locator": "From the Flap",
+          "status": "official-description-supported",
+          "spoiler": false
+        }
+      ],
+      "profileHref": "/characters/danny-torrance"
+    },
+    {
+      "name": "Roland Deschain",
+      "catalogueNote": "Added to the character catalogue on 9 November 2026; the visual research originated as a supplemental portrait study.",
+      "visualFacts": [
+        {
+          "statement": "Robin Furth’s publicly available introduction describes a tall, lean Roland with dark hair greying through it and very light blue eyes.",
+          "sourceUrl": "https://www.simonandschuster.net/books/Stephen-Kings-The-Dark-Tower-Concordance/Robin-Furth/The-Dark-Tower/9781451694871",
+          "locator": "Excerpt: Robin Furth introduction, Part One, opening paragraphs",
+          "status": "published-reference-supported",
+          "spoiler": false
+        }
+      ],
+      "openQuestions": [
+        "This is a published reference description, not a chapter-and-page check of King’s novels. Exact clothing, age, facial likeness and injuries must be scoped to a chosen scene."
+      ],
+      "profileHref": "/characters/roland-deschain"
+    }
+  ],
+  "catalogueReviewFlags": [
+    {
+      "names": [
+        "Donna and Mary Lila Grace Thibodeau",
+        "Mary Lila Grace"
+      ],
+      "issue": "Possible compound entry and overlap; resolve identity before commissioning separate portraits."
+    },
+    {
+      "names": [
+        "Henry James",
+        "Wilfred James"
+      ],
+      "issue": "Reference follow-up identifies Henry as Wilfred’s son. Keep separate entries; no duplicate merge is supported.",
+      "reviewStatus": "resolved-at-reference-level"
+    },
+    {
+      "names": [
+        "Greg Stillson"
+      ],
+      "issue": "Greg Stillson is attested in the community reference and Wikipedia. Earlier tentative typo concern withdrawn.",
+      "reviewStatus": "tentative-flag-withdrawn"
+    },
+    {
+      "names": [
+        "The Devil’s Dozen",
+        "The Gladiators",
+        "The Mortimer Snerds",
+        "Tommyknockers",
+        "Little Sisters"
+      ],
+      "issue": "Group or collective labels need scene/group briefs, not automatically individual headshots."
+    }
+  ],
+  "artDirectionRules": [
+    "Light/lie and dark/truth are editorial presentation modes, not canonical alternate appearances.",
+    "Both versions retain source-supported identity and anatomy. Lighting, background and expression may change.",
+    "A fabricated booking photo or police sketch must be labelled a fictional archive study; it does not prove an arrest in the story.",
+    "Do not use an actor’s face or adaptation-specific costume as evidence of the novel description.",
+    "No full physical description found means unresolved in this research, not that the novel contains none.",
+    "Public availability is not permission to reproduce photographs or copy biographies. These notes use brief original factual paraphrases; image rights are a separate question."
+  ],
+  "communityFollowUp": {
+    "checkedAt": "2026-11-09",
+    "dataFile": "data/character-community-research.json",
+    "report": "research/CHARACTER_COMMUNITY_RESEARCH.md",
+    "scope": "All 115 inherited catalogue entries searched; community leads kept separate from official and primary-text verification."
+  }
+}

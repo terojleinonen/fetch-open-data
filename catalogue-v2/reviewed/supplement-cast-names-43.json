@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-17",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:robinson-dolan",
+        "kind": "character",
+        "label": "Robinson (Dolan’s Cadillac)",
+        "slug": "robinson-dolan"
+      },
+      {
+        "id": "character:jimmy-dolan",
+        "kind": "character",
+        "label": "Jimmy Dolan",
+        "slug": "jimmy-dolan"
+      },
+      {
+        "id": "character:howard-whole-mess",
+        "kind": "character",
+        "label": "Howard (The End of the Whole Mess)",
+        "slug": "howard-whole-mess"
+      },
+      {
+        "id": "character:bobby-whole-mess",
+        "kind": "character",
+        "label": "Bobby (The End of the Whole Mess)",
+        "slug": "bobby-whole-mess"
+      },
+      {
+        "id": "character:trent-bradbury",
+        "kind": "character",
+        "label": "Trent Bradbury",
+        "slug": "trent-bradbury"
+      },
+      {
+        "id": "character:lewis-evans",
+        "kind": "character",
+        "label": "Lewis Evans",
+        "slug": "lewis-evans"
+      },
+      {
+        "id": "character:emily-sidley",
+        "kind": "character",
+        "label": "Emily Sidley",
+        "slug": "emily-sidley"
+      },
+      {
+        "id": "character:robert-suffer-children",
+        "kind": "character",
+        "label": "Robert (Suffer the Little Children)",
+        "slug": "robert-suffer-children"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:robinson-dolan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jimmy-dolan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:howard-whole-mess",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bobby-whole-mess",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:trent-bradbury",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lewis-evans",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:emily-sidley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:robert-suffer-children",
+        "character_kind": "unknown"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast43:dolans-cadillac:robinson-dolan",
+        "subject_id": "character:robinson-dolan",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dolans-cadillac",
+        "context_work_id": "work:short-story:dolans-cadillac",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast43:dolans-cadillac:jimmy-dolan",
+        "subject_id": "character:jimmy-dolan",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dolans-cadillac",
+        "context_work_id": "work:short-story:dolans-cadillac",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast43:end-of-the-whole-mess:howard-whole-mess",
+        "subject_id": "character:howard-whole-mess",
+        "predicate": "appearance",
+        "object_id": "work:short-story:end-of-the-whole-mess",
+        "context_work_id": "work:short-story:end-of-the-whole-mess",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast43:end-of-the-whole-mess:bobby-whole-mess",
+        "subject_id": "character:bobby-whole-mess",
+        "predicate": "appearance",
+        "object_id": "work:short-story:end-of-the-whole-mess",
+        "context_work_id": "work:short-story:end-of-the-whole-mess",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast43:house-on-maple-street:trent-bradbury",
+        "subject_id": "character:trent-bradbury",
+        "predicate": "appearance",
+        "object_id": "work:short-story:house-on-maple-street",
+        "context_work_id": "work:short-story:house-on-maple-street",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast43:house-on-maple-street:lewis-evans",
+        "subject_id": "character:lewis-evans",
+        "predicate": "appearance",
+        "object_id": "work:short-story:house-on-maple-street",
+        "context_work_id": "work:short-story:house-on-maple-street",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast43:suffer-the-little-children:emily-sidley",
+        "subject_id": "character:emily-sidley",
+        "predicate": "appearance",
+        "object_id": "work:short-story:suffer-the-little-children",
+        "context_work_id": "work:short-story:suffer-the-little-children",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast43:suffer-the-little-children:robert-suffer-children",
+        "subject_id": "character:robert-suffer-children",
+        "predicate": "appearance",
+        "object_id": "work:short-story:suffer-the-little-children",
+        "context_work_id": "work:short-story:suffer-the-little-children",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast43:dolans-cadillac:robinson-dolan",
+        "source_id": "source:cast43:dolan",
+        "locator": "Literary plot: narrator Robinson",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast43:dolans-cadillac:jimmy-dolan",
+        "source_id": "source:short:52bee74b45fa48070d6a256c",
+        "locator": "Official synopsis: Jimmy Dolan",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast43:end-of-the-whole-mess:howard-whole-mess",
+        "source_id": "source:short:3268a7800e1733aefafa3bb3",
+        "locator": "Official synopsis: Howard; Forney/Fornoy spelling unresolved",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast43:end-of-the-whole-mess:bobby-whole-mess",
+        "source_id": "source:short:3268a7800e1733aefafa3bb3",
+        "locator": "Official synopsis: Bobby",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast43:house-on-maple-street:trent-bradbury",
+        "source_id": "source:cast43:maple",
+        "locator": "Literary plot: eldest Bradbury child Trent",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast43:house-on-maple-street:lewis-evans",
+        "source_id": "source:cast43:maple",
+        "locator": "Literary plot: Lewis Lew Evans",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast43:suffer-the-little-children:emily-sidley",
+        "source_id": "source:cast43:suffer",
+        "locator": "Literary plot: Miss Emily Sidley",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast43:suffer-the-little-children:robert-suffer-children",
+        "source_id": "source:cast43:suffer",
+        "locator": "Literary plot: pupil Robert",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast43:dolans-cadillac:robinson-dolan",
+        "character_id": "character:robinson-dolan",
+        "work_id": "work:short-story:dolans-cadillac",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Forney/Fornoy surname conflict is withheld pending edition review. Robinson has no inferred given name. Robert is not split into speculative replacement identities. Autobiographical journal recollection does not create separate identities or imply co-presence. No outcomes, physical traits or screen names imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast43:dolans-cadillac:jimmy-dolan",
+        "character_id": "character:jimmy-dolan",
+        "work_id": "work:short-story:dolans-cadillac",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Forney/Fornoy surname conflict is withheld pending edition review. Robinson has no inferred given name. Robert is not split into speculative replacement identities. Autobiographical journal recollection does not create separate identities or imply co-presence. No outcomes, physical traits or screen names imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast43:end-of-the-whole-mess:howard-whole-mess",
+        "character_id": "character:howard-whole-mess",
+        "work_id": "work:short-story:end-of-the-whole-mess",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Forney/Fornoy surname conflict is withheld pending edition review. Robinson has no inferred given name. Robert is not split into speculative replacement identities. Autobiographical journal recollection does not create separate identities or imply co-presence. No outcomes, physical traits or screen names imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast43:end-of-the-whole-mess:bobby-whole-mess",
+        "character_id": "character:bobby-whole-mess",
+        "work_id": "work:short-story:end-of-the-whole-mess",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Forney/Fornoy surname conflict is withheld pending edition review. Robinson has no inferred given name. Robert is not split into speculative replacement identities. Autobiographical journal recollection does not create separate identities or imply co-presence. No outcomes, physical traits or screen names imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast43:house-on-maple-street:trent-bradbury",
+        "character_id": "character:trent-bradbury",
+        "work_id": "work:short-story:house-on-maple-street",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Forney/Fornoy surname conflict is withheld pending edition review. Robinson has no inferred given name. Robert is not split into speculative replacement identities. Autobiographical journal recollection does not create separate identities or imply co-presence. No outcomes, physical traits or screen names imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast43:house-on-maple-street:lewis-evans",
+        "character_id": "character:lewis-evans",
+        "work_id": "work:short-story:house-on-maple-street",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Forney/Fornoy surname conflict is withheld pending edition review. Robinson has no inferred given name. Robert is not split into speculative replacement identities. Autobiographical journal recollection does not create separate identities or imply co-presence. No outcomes, physical traits or screen names imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast43:suffer-the-little-children:emily-sidley",
+        "character_id": "character:emily-sidley",
+        "work_id": "work:short-story:suffer-the-little-children",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Forney/Fornoy surname conflict is withheld pending edition review. Robinson has no inferred given name. Robert is not split into speculative replacement identities. Autobiographical journal recollection does not create separate identities or imply co-presence. No outcomes, physical traits or screen names imported.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast43:suffer-the-little-children:robert-suffer-children",
+        "character_id": "character:robert-suffer-children",
+        "work_id": "work:short-story:suffer-the-little-children",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Forney/Fornoy surname conflict is withheld pending edition review. Robinson has no inferred given name. Robert is not split into speculative replacement identities. Autobiographical journal recollection does not create separate identities or imply co-presence. No outcomes, physical traits or screen names imported.",
+        "reviewed_on": "2026-11-17"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast43:dolan",
+        "url": "https://en.wikipedia.org/wiki/Dolan%27s_Cadillac_(short_story)",
+        "title": "Wikipedia — Dolan’s Cadillac, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast43:whole-mess",
+        "url": "https://en.wikipedia.org/wiki/The_End_of_the_Whole_Mess",
+        "title": "Wikipedia — The End of the Whole Mess, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast43:maple",
+        "url": "https://en.wikipedia.org/wiki/The_House_on_Maple_Street",
+        "title": "Wikipedia — The House on Maple Street, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast43:suffer",
+        "url": "https://en.wikipedia.org/wiki/Suffer_the_Little_Children",
+        "title": "Wikipedia — Suffer the Little Children, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ],
+    "research_task": [
+      {
+        "id": "research:cast43:whole-mess-surname",
+        "entity_id": "character:howard-whole-mess",
+        "source_id": "source:short:3268a7800e1733aefafa3bb3",
+        "reason": "character-name-conflict",
+        "detail": "Official synopsis uses Howard Forney; the literary secondary summary uses Howard Fornoy and Robert Bobby Fornoy. Retain Howard and Bobby display names until an identified literary edition verifies the surname. Do not create duplicate brothers or import screen names."
+      }
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+/* Reading surfaces: facts and controls stay consistent across the two visual worlds. */
+:root {
+  --read-bg: #0d1720; --read-surface: #192832; --read-raised: #21343f;
+  --read-ink: #edf3f5; --read-muted: #b9cbd4; --read-line: #728b98;
+  --read-accent: #b7dae8; --read-button: #b7dae8; --read-button-ink: #112631;
+  --read-radius: 3px; --read-shadow: 0 12px 30px #02080d33;
+}
+html[data-theme=ivory] {
+  --read-bg: #f3ebdd; --read-surface: #fffaf0; --read-raised: #eadfcf;
+  --read-ink: #30261e; --read-muted: #605345; --read-line: #917d67;
+  --read-accent: #80362b; --read-button: #80362b; --read-button-ink: #fffaf0;
+  --read-radius: 14px; --read-shadow: 0 12px 30px #6e482113;
+}
+body:has(.sk-header,.mv), html[data-theme=ivory] body:has(.sk-header,.mv) {
+  --page-surface: var(--read-bg); --panel: var(--read-surface); --ink: var(--read-ink);
+  --muted: var(--read-muted); --line: var(--read-line); --accent: var(--read-accent);
+  background-color: var(--read-bg); color: var(--read-ink);
+  background-image: linear-gradient(#0d172055,#0d172088), image-set(url('/art/backgrounds/reading-dark-v1.avif') type('image/avif'),url('/art/backgrounds/reading-dark-v1.webp') type('image/webp'));
+  background-size: cover; background-position: center; background-attachment: fixed;
+}
+html[data-theme=ivory] body:has(.sk-header,.mv) {
+  background-image: linear-gradient(#f3ebdd33,#f3ebdd77), image-set(url('/art/backgrounds/reading-light-v1.avif') type('image/avif'),url('/art/backgrounds/reading-light-v1.webp') type('image/webp'));
+}
+/* Compact labels are readable labels, never faint decoration. */
+body :is(.sk-page,.sk-home-content,.sk-dialog) :is(.sk-eyebrow,.sk-art-credit,.sk-art-caption small,.sk-record-copy>small,.sk-colophon,.sk-character-file-tag) { font-size: 12px; line-height: 1.6; }
+body :is(.sk-page,.sk-home-content) :is(p,li) { line-height: 1.75; }
+body .sk-page :is(.sk-record-prose,.sk-collection-review) { font-size: 16px; }
+body :is(.sk-page,.sk-home-content) :is(h2,h3,h4) { text-wrap: balance; overflow-wrap: anywhere; }
+body :is(.sk-page,.sk-home-content,.mv main) { min-width: 0; }
+body .sk-page :is(.sk-record-section,.sk-source-intro,.sk-source-grid,.sk-catalogue,.sk-institute-method,.sk-stand-editions,.sk-route-method,.sk-guided-routes,.sk-desk-return,.sk-desk-letter,.sk-desk-threads,.sk-desk-reading,.sk-character-studies),
+body .sk-home-content > section,
+body .sk-home-content > .tower-trail {
+  background: var(--read-surface); color: var(--read-ink); border: 1px solid var(--read-line);
+  border-radius: var(--read-radius); padding: clamp(20px,3vw,42px); margin-block: 32px;
+  box-shadow: var(--read-shadow);
+}
+body .sk-collection-review { background: var(--read-surface); padding: 24px; border-left: 3px solid var(--read-accent); }
+body :is(.sk-source-grid article,.sk-record-source,.sk-link-group,.sk-atlas-claim,.sk-guided-card article,.sk-desk-threads article) { min-width: 0; color: var(--read-ink); }
+body :is(.sk-record-section,.sk-source-intro,.sk-source-grid,.sk-institute-method,.sk-route-method,.sk-desk-return,.sk-desk-threads,.sk-desk-reading) :is(p,small,li) { color: var(--read-muted); }
+body .sk-source-grid :is(p,small), body .sk-record-section :is(p,li) { font-size: 16px; line-height: 1.75; }
+body :is(.sk-source-grid,.sk-record-section) small { font-size: 13px; line-height: 1.65; }
+body :is(.sk-record-section,.sk-source-grid,.sk-route-method,.sk-institute-method,.sk-stand-editions) a { color: var(--read-accent); text-decoration: underline; text-underline-offset: .2em; }
+body .sk-record-heading { background: var(--read-surface); border: 1px solid var(--read-line); padding: clamp(20px,3vw,42px); border-radius: var(--read-radius); margin-block: 28px; }
+body .sk-record-heading h1 { color: var(--read-ink); }
+body .sk-record-heading p { font-size: 18px; color: var(--read-muted); max-width: 65ch; }
+/* Collection cards have stable reading surfaces and a clear record action. */
+body .sk-record-grid { align-items: stretch; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 24px; }
+body .sk-record-grid > li { min-width: 0; }
+body .sk-record-grid .sk-record { height: 100%; display: flex; flex-direction: column; background: var(--read-raised); color: var(--read-ink); border: 1px solid var(--read-line); border-radius: var(--read-radius); overflow: hidden; }
+body .sk-record-grid .sk-record-copy { padding: 22px; display: flex; flex-direction: column; flex: 1; }
+body .sk-record-copy h3 { font-size: clamp(23px,2.1vw,30px); line-height: 1.25; margin-block: 12px; color: var(--read-ink); }
+body .sk-record-copy > p { font: 400 16px/1.7 var(--font-sans),sans-serif; color: var(--read-muted); margin-bottom: 18px; }
+body .sk-record-copy :is(small,.sk-art-credit) { color: var(--read-muted); }
+body .sk-record-image { flex: none; }
+body .sk-record-open { display: flex; justify-content: space-between; gap: 15px; border-top: 1px solid var(--read-line); padding-top: 16px; margin-top: auto; font: 600 14px/1.5 var(--font-sans),sans-serif; color: var(--read-accent); }
+body .sk-record-open > span { font-size: 18px; }
+body .sk-record:hover { border-color: var(--read-accent); }
+body .sk-record-list .sk-record { border-bottom: 1px solid var(--read-line); }
+body .sk-record-list .sk-record-open { grid-column: 1/-1; margin-top: 4px; }
+body .sk-image-index, body .sk-character-file-tag { background: var(--read-surface); color: var(--read-ink); padding: 6px 10px; font-size: 12px; }
+body .sk-art-caption { background: var(--read-surface); color: var(--read-muted); padding: 14px; }
+/* Forms keep native keyboard behavior. Selected states also have visible check marks. */
+body .sk-catalogue-heading h2 { font-size: clamp(30px,3.7vw,48px); }
+body .sk-catalogue-heading > p { color: var(--read-muted); font-size: 16px; }
+body .sk-controls { gap: 20px; }
+body .sk-controls label > span { font: 600 13px/1.6 var(--font-sans),sans-serif; letter-spacing: .04em; color: var(--read-ink); }
+body :is(.sk-controls input,.sk-controls select,.sk-global-search input,.mv .mv-search) { min-height: 50px; height: auto; padding: 13px 16px; font-size: 16px !important; line-height: 1.5; color: var(--read-ink); background: var(--read-bg); border: 1px solid var(--read-line); border-radius: 3px; max-width: 100%; }
+body :is(input,textarea)::placeholder { color: var(--read-muted); opacity: 1; }
+body :is(.sk-filters,.sk-view) { flex-wrap: wrap; gap: 8px; }
+body :is(.sk-filters button,.sk-view button,.mv-filters button) { min-height: 44px; padding: 10px 14px; font-size: 14px; line-height: 1.5; color: var(--read-ink); background: var(--read-bg); border: 1px solid var(--read-line); border-radius: var(--read-radius); }
+body :is(.sk-filters button,.sk-view button,.mv-filters button)[aria-pressed=true] { color: var(--read-button-ink); background: var(--read-button); border-color: var(--read-button); }
+body :is(.sk-filters button,.sk-view button)[aria-pressed=true]::before { content: '✓ '; }
+body .sk-result-count { min-height: 64px; gap: 16px; }
+body .sk-result-count :is(p,button) { font-size: 14px; color: var(--read-muted); }
+body .sk-result-count button { min-height: 44px; color: var(--read-accent); text-decoration: underline; }
+body :is(.sk-load-more,.sk-empty) .sk-button { min-height: 48px; padding: 14px 22px; font-size: 14px; color: var(--read-button-ink); background: var(--read-button); border-color: var(--read-button); }
+/* Dialogs and disclosure controls get opaque surfaces and a generous hit area. */
+body .sk-dialog { background: var(--read-surface); color: var(--read-ink); border-color: var(--read-line); border-radius: var(--read-radius); }
+body .sk-dialog :is(small,p,.sk-eyebrow,.sk-dialog-signature,.sk-dialog-top) { color: var(--read-muted); font-size: 14px; }
+body .sk-dialog nav li > a { min-height: 48px; }
+body .sk-dialog nav li > div a { display: inline-block; min-height: 44px; padding-block: 10px; font-size: 14px; }
+body .sk-dialog-top button { min-height: 44px; padding: 10px; font-size: 14px; }
+body :is(.sk-disclosure,.sk-record-section,.sk-institute-method,.mv main) summary { min-height: 44px; padding-block: 12px; cursor: pointer; font-size: 16px; line-height: 1.6; color: var(--read-accent); }
+body :is(.sk-certainty,.sk-evidence-links,.sk-record-source) { font-size: 14px; line-height: 1.7; }
+/* The atlas uses the same readable surfaces while keeping its schematic map distinct. */
+body .mv { background: transparent; --gold: var(--read-accent); --muted: var(--read-muted); color: var(--read-ink); }
+body .mv main > :not(.mv-intro):not(.mv-world-index):not(.mv-evidence-anchor) { background: var(--read-surface); color: var(--read-ink); border: 1px solid var(--read-line); border-radius: var(--read-radius); padding: clamp(18px,2.6vw,32px); margin-block: 28px; }
+body .mv main :is(.mv-dossier,.mv-inspector-detail,.mv-inspector-list,.mv-branch,.mv-world-route-grid article,.mv-source-grid article,.mv-claims article) { background: var(--read-surface); color: var(--read-ink); border-color: var(--read-line); }
+body .mv main > :not(.mv-intro) :is(p,small,li) { color: var(--read-muted); font-size: 15px; line-height: 1.75; }
+body .mv main > :not(.mv-intro) :is(h2,h3,h4,strong) { color: var(--read-ink); }
+body .mv main > :not(.mv-intro) a { color: var(--read-accent); font-size: 14px; }
+body .mv main :is(.mv-branch,.mv-inspector-list > button,.mv-route-picker button) { color: var(--read-ink); background: var(--read-raised); border-color: var(--read-line); font-size: 14px; }
+body .mv main :is(.mv-branch,.mv-inspector-list > button,.mv-route-picker button)[aria-pressed=true] { border-width: 2px; border-color: var(--read-accent); }
+body .mv main .mv-source-link { min-height: 44px; padding-block: 10px; }
+body .mv main .mv-dossier { min-width: 0; }
+body .mv main .mv-map { --read-ink: #edf3f5; --read-muted: #b9cbd4; --read-accent: #b7dae8; color: #edf3f5; }
+body .mv main .mv-map :is(strong,small) { color: inherit; }
+/* A clearly visible two-tone focus ring works over both photographs and panels. */
+body :is(.sk-header,.sk-page,.sk-home,.sk-dialog,.sk-footer,.mv) :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible {
+  outline: 3px solid #ffffff; outline-offset: 3px; box-shadow: 0 0 0 6px #152a38; border-radius: 3px;
+}
+body :is(.sk-page,.sk-home-content,.mv main) :is(a,button,input,select,summary) { scroll-margin-block: 24px; }
+body .sk-skip:focus { top: 12px; background: var(--read-surface); color: var(--read-ink); padding: 14px 20px; }
+body .sk-footer { background: var(--read-surface) !important; color: var(--read-ink) !important; border-color: var(--read-line); }
+body .sk-footer :is(p,small,nav a,.sk-footer-bottom,.sk-footer-bottom span) { color: var(--read-muted); font-size: 14px; }
+@media(max-width:1100px) { body .sk-record-grid { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@media(max-width:800px) { body .sk-record-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width:540px) {
+  body .sk-record-grid { grid-template-columns: minmax(0,1fr); }
+  body .sk-record-grid .sk-record-image { height: 290px; }
+  body .sk-record-grid .sk-image-landscapes { height: 210px; }
+  body .sk-filter-bar { align-items: stretch; }
+  body .sk-view { align-self: stretch; }
+  body .sk-controls { grid-template-columns: minmax(0,1fr); }
+  body .sk-record-copy { min-width: 0; }
+  body .sk-record-list .sk-record-copy { display: flex; flex-direction: column; gap: 8px; }
+  body .sk-result-count { flex-wrap: wrap; }
+  body .sk-librarian-aside > div { min-width: 0; }
+  body:has(.sk-header,.mv),html[data-theme=ivory] body:has(.sk-header,.mv) { background-attachment: scroll; }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto !important; }
+  body *,body *::before,body *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+@media(forced-colors:active) {
+  body :is(a,button,input,select,summary):focus-visible { outline: 3px solid Highlight; box-shadow: none; }
+  body :is(.sk-filters,.sk-view) button[aria-pressed=true] { border: 3px solid Highlight; }
+}
+/* Shared legacy button colors must not override the high-contrast action palette. */
+body :is(.sk-load-more,.sk-empty) .sk-button { color: var(--read-button-ink) !important; }
+body :is(.sk-load-more,.sk-empty) .sk-button span { color: inherit; }
+body .mv main .mv-branch span { color: var(--read-muted); font-size: 14px; line-height: 1.6; }
+body .mv main > :not(.mv-intro) .mv-badge { color: var(--read-accent); background: var(--read-raised); border: 1px solid var(--read-line); font-size: 13px; padding: 5px 9px; line-height: 1.5; }
+/* Record rooms, reading desks and source notes share the same factual text palette. */
+body:has(.sk-header,.mv), html[data-theme=ivory] body:has(.sk-header,.mv) {
+  --text: var(--read-ink); --paper: var(--read-ink); --ash: var(--read-muted);
+  --coal: var(--read-raised); --black: var(--read-bg);
+}
+body .sk-page :is(.sk-saved-shelf,.sk-institute-map,.sk-stand-atlas,.sk-institute-core,.sk-institute-support,.sk-institute-selected,.sk-institute-relationships,.sk-institute-editorial-note,.sk-publication-review) {
+  background: var(--read-surface); color: var(--read-ink); border: 1px solid var(--read-line);
+  border-radius: var(--read-radius); padding: clamp(20px,3vw,36px); margin-block: 28px;
+}
+body .sk-page :is(.sk-institute-card,.sk-institute-support-card,.sk-stand-directory article,.sk-saved-shelf article,.sk-publication-review article,.sk-desk-return article,.sk-desk-threads article) { background: var(--read-raised); border-color: var(--read-line); color: var(--read-ink); }
+body .sk-page :is(.sk-institute-selected,.sk-institute-core,.sk-institute-support,.sk-institute-relationships,.sk-saved-shelf,.sk-publication-review,.sk-desk-return,.sk-desk-threads,.sk-desk-reading) :is(p,small,li,dd) { font-size: 15px; line-height: 1.75; color: var(--read-muted); }
+body .sk-page :is(.sk-institute-controls,.sk-stand-controls,.sk-shelf-filters) button { min-height: 44px; font-size: 14px; padding: 10px 14px; border-color: var(--read-line); color: var(--read-ink); background: var(--read-bg); }
+body .sk-page :is(.sk-institute-controls,.sk-stand-controls,.sk-shelf-filters) button[aria-pressed=true] { background: var(--read-button); color: var(--read-button-ink); border-color: var(--read-button); }
+body .sk-page :is(.sk-institute-controls,.sk-stand-controls,.sk-shelf-filters) button[aria-pressed=true]::before { content: '✓ '; }
+body .sk-page :is(.sk-institute-controls,.sk-stand-controls) label { min-height: 44px; font-size: 14px; color: var(--read-muted); }
+body .sk-page :is(.sk-desk-letter,.sk-desk-return,.sk-saved-shelf,.sk-publication-review) :is(.sk-button,.sk-button-outline) { color: var(--read-button-ink) !important; background: var(--read-button); border-color: var(--read-button); min-height: 44px; font-size: 14px; }
+body .sk-page .sk-save-control button { min-height: 44px; font-size: 14px; border-color: var(--read-line); color: var(--read-ink); }
+body .sk-page .sk-save-control p { font-size: 14px; }
+body .sk-home-content .sk-screen-invitation :is(.sk-eyebrow,h2,h2 em,p) { color: var(--read-ink); }
+body .sk-home-content .sk-screen-invitation .sk-button { color: var(--read-button-ink) !important; background: var(--read-button); border-color: var(--read-button); font-size: 14px; min-height: 48px; }
+body .sk-home-content .sk-derry-image > span { color: var(--read-ink); background: var(--read-surface); padding: 10px 14px; font-size: 12px; }
+body .mv main .mv-world-index { flex-wrap: wrap; gap: 8px; }
+body .mv main .mv-world-index button { color: var(--read-ink); background: var(--read-surface); border: 1px solid var(--read-line); border-radius: var(--read-radius); min-height: 44px; padding: 10px 14px; font-size: 14px; }
+body .mv main .mv-world-index button[aria-pressed=true] { color: var(--read-button-ink); background: var(--read-button); }
+body .mv main > :not(.mv-intro) .mv-action { color: var(--read-button-ink); background: var(--read-button); border-color: var(--read-button); min-height: 44px; padding: 12px 16px; }
+body .mv main .mv-section-title > span { color: var(--read-muted); font-size: 13px; }
+body .mv main > :not(.mv-intro) .mv-action span { color: inherit; }
+body .mv main .mv-world-index button span { color: inherit; }
+/* World cards reserve an image strip; all factual copy sits below it on an opaque panel. */
+body .mv main .mv-worlds a { background-color: var(--read-raised); background-size: 100% 170px; background-repeat: no-repeat; background-position: center top; border-color: var(--read-line); border-radius: var(--read-radius); min-height: 360px; padding: 20px; }
+body .mv main .mv-worlds a small { display: block; margin-top: 170px; color: var(--read-muted); font-size: 13px; }
+body .mv main .mv-worlds a h3 { margin: 14px 0 8px; color: var(--read-ink); font-size: 28px; }
+body .mv main .mv-worlds a p { color: var(--read-muted); font-size: 15px; }

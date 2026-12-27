@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:howard-mitla",
+        "kind": "character",
+        "label": "Howard Mitla",
+        "slug": "howard-mitla"
+      },
+      {
+        "id": "character:violet-moving-finger",
+        "kind": "character",
+        "label": "Violet (The Moving Finger)",
+        "slug": "violet-moving-finger"
+      },
+      {
+        "id": "character:maddie-pace",
+        "kind": "character",
+        "label": "Maddie Pace",
+        "slug": "maddie-pace"
+      },
+      {
+        "id": "character:jack-home-delivery",
+        "kind": "character",
+        "label": "Jack (Home Delivery)",
+        "slug": "jack-home-delivery"
+      },
+      {
+        "id": "character:pearson-ten-oclock",
+        "kind": "character",
+        "label": "Pearson (The Ten O’Clock People)",
+        "slug": "pearson-ten-oclock"
+      },
+      {
+        "id": "character:dudley-rhinemann",
+        "kind": "character",
+        "label": "Dudley “Duke” Rhinemann",
+        "slug": "dudley-rhinemann"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:howard-mitla",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:violet-moving-finger",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:maddie-pace",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jack-home-delivery",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:pearson-ten-oclock",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dudley-rhinemann",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast45:moving-finger:howard-mitla",
+        "subject_id": "character:howard-mitla",
+        "predicate": "appearance",
+        "object_id": "work:short-story:moving-finger",
+        "context_work_id": "work:short-story:moving-finger",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast45:moving-finger:violet-moving-finger",
+        "subject_id": "character:violet-moving-finger",
+        "predicate": "appearance",
+        "object_id": "work:short-story:moving-finger",
+        "context_work_id": "work:short-story:moving-finger",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast45:home-delivery:maddie-pace",
+        "subject_id": "character:maddie-pace",
+        "predicate": "appearance",
+        "object_id": "work:short-story:home-delivery",
+        "context_work_id": "work:short-story:home-delivery",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast45:home-delivery:jack-home-delivery",
+        "subject_id": "character:jack-home-delivery",
+        "predicate": "appearance",
+        "object_id": "work:short-story:home-delivery",
+        "context_work_id": "work:short-story:home-delivery",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast45:ten-o-clock-people:pearson-ten-oclock",
+        "subject_id": "character:pearson-ten-oclock",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ten-o-clock-people",
+        "context_work_id": "work:short-story:ten-o-clock-people",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast45:ten-o-clock-people:dudley-rhinemann",
+        "subject_id": "character:dudley-rhinemann",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ten-o-clock-people",
+        "context_work_id": "work:short-story:ten-o-clock-people",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast45:moving-finger:howard-mitla",
+        "source_id": "source:cast45:finger",
+        "locator": "Plot summary: Howard Mitla",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast45:moving-finger:violet-moving-finger",
+        "source_id": "source:cast45:finger",
+        "locator": "Plot summary: Violet",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast45:home-delivery:maddie-pace",
+        "source_id": "source:cast45:home",
+        "locator": "Plot summary: Maddie Pace",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast45:home-delivery:jack-home-delivery",
+        "source_id": "source:cast45:jack",
+        "locator": "Home Delivery discussion: Jack",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast45:ten-o-clock-people:pearson-ten-oclock",
+        "source_id": "source:cast45:ten",
+        "locator": "Plot summary: Pearson",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast45:ten-o-clock-people:dudley-rhinemann",
+        "source_id": "source:cast45:ten",
+        "locator": "Plot summary: Dudley Duke Rhinemann",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast45:moving-finger:howard-mitla",
+        "character_id": "character:howard-mitla",
+        "work_id": "work:short-story:moving-finger",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast45:moving-finger:violet-moving-finger",
+        "character_id": "character:violet-moving-finger",
+        "work_id": "work:short-story:moving-finger",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast45:home-delivery:maddie-pace",
+        "character_id": "character:maddie-pace",
+        "work_id": "work:short-story:home-delivery",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast45:home-delivery:jack-home-delivery",
+        "character_id": "character:jack-home-delivery",
+        "work_id": "work:short-story:home-delivery",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast45:ten-o-clock-people:pearson-ten-oclock",
+        "character_id": "character:pearson-ten-oclock",
+        "work_id": "work:short-story:ten-o-clock-people",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast45:ten-o-clock-people:dudley-rhinemann",
+        "character_id": "character:dudley-rhinemann",
+        "work_id": "work:short-story:ten-o-clock-people",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast45:finger",
+        "url": "https://en.wikipedia.org/wiki/The_Moving_Finger_(short_story)",
+        "title": "Wikipedia — The Moving Finger, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast45:home",
+        "url": "https://en.wikipedia.org/wiki/Home_Delivery_(short_story)",
+        "title": "Wikipedia — Home Delivery, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast45:jack",
+        "url": "https://exploringkingsmaine.com/2025/06/24/haunted-waters-off-the-coast-of-maine-spectral-voices-in-kings-island-fiction/",
+        "title": "Exploring Stephen King’s Maine — Home Delivery discussion",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast45:ten",
+        "url": "https://en.wikipedia.org/wiki/The_Ten_O%27Clock_People",
+        "title": "Wikipedia — The Ten O’Clock People, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

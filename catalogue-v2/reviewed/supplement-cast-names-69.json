@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-27",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:homer-buckland",
+        "kind": "character",
+        "label": "Homer Buckland",
+        "slug": "homer-buckland"
+      },
+      {
+        "id": "character:ophelia-todd",
+        "kind": "character",
+        "label": "Ophelia Todd",
+        "slug": "ophelia-todd"
+      },
+      {
+        "id": "character:dave-owens",
+        "kind": "character",
+        "label": "Dave Owens",
+        "slug": "dave-owens"
+      },
+      {
+        "id": "character:darlene-pullen",
+        "kind": "character",
+        "label": "Darlene Pullen",
+        "slug": "darlene-pullen"
+      },
+      {
+        "id": "character:daughter-luckey-quarter",
+        "kind": "character",
+        "label": "Darlene’s Daughter (Luckey Quarter)",
+        "slug": "daughter-luckey-quarter"
+      },
+      {
+        "id": "character:son-luckey-quarter",
+        "kind": "character",
+        "label": "Darlene’s Son (Luckey Quarter)",
+        "slug": "son-luckey-quarter"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:homer-buckland",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ophelia-todd",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dave-owens",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:darlene-pullen",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:daughter-luckey-quarter",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:son-luckey-quarter",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast69:mrs-todds-shortcut:homer-buckland",
+        "subject_id": "character:homer-buckland",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mrs-todds-shortcut",
+        "context_work_id": "work:short-story:mrs-todds-shortcut",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast69:mrs-todds-shortcut:ophelia-todd",
+        "subject_id": "character:ophelia-todd",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mrs-todds-shortcut",
+        "context_work_id": "work:short-story:mrs-todds-shortcut",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast69:mrs-todds-shortcut:dave-owens",
+        "subject_id": "character:dave-owens",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mrs-todds-shortcut",
+        "context_work_id": "work:short-story:mrs-todds-shortcut",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast69:luckey-quarter:darlene-pullen",
+        "subject_id": "character:darlene-pullen",
+        "predicate": "appearance",
+        "object_id": "work:short-story:luckey-quarter",
+        "context_work_id": "work:short-story:luckey-quarter",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast69:luckey-quarter:daughter-luckey-quarter",
+        "subject_id": "character:daughter-luckey-quarter",
+        "predicate": "appearance",
+        "object_id": "work:short-story:luckey-quarter",
+        "context_work_id": "work:short-story:luckey-quarter",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast69:luckey-quarter:son-luckey-quarter",
+        "subject_id": "character:son-luckey-quarter",
+        "predicate": "appearance",
+        "object_id": "work:short-story:luckey-quarter",
+        "context_work_id": "work:short-story:luckey-quarter",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast69:mrs-todds-shortcut:homer-buckland",
+        "source_id": "source:cast69:todd",
+        "locator": "Literary summary: Homer Buckland",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast69:mrs-todds-shortcut:ophelia-todd",
+        "source_id": "source:cast69:todd",
+        "locator": "Literary summary: Ophelia Todd",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast69:mrs-todds-shortcut:dave-owens",
+        "source_id": "source:cast69:todd",
+        "locator": "Literary summary: narrator Dave Owens",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast69:luckey-quarter:darlene-pullen",
+        "source_id": "source:cast69:quarter",
+        "locator": "Plot: Darlene Pullen",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast69:luckey-quarter:daughter-luckey-quarter",
+        "source_id": "source:cast69:quarter",
+        "locator": "Plot: Darlene’s daughter",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast69:luckey-quarter:son-luckey-quarter",
+        "source_id": "source:cast69:quarter",
+        "locator": "Plot: Darlene’s son",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast69:mrs-todds-shortcut:homer-buckland",
+        "character_id": "character:homer-buckland",
+        "work_id": "work:short-story:mrs-todds-shortcut",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast69:mrs-todds-shortcut:ophelia-todd",
+        "character_id": "character:ophelia-todd",
+        "work_id": "work:short-story:mrs-todds-shortcut",
+        "role": "primary",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast69:mrs-todds-shortcut:dave-owens",
+        "character_id": "character:dave-owens",
+        "work_id": "work:short-story:mrs-todds-shortcut",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast69:luckey-quarter:darlene-pullen",
+        "character_id": "character:darlene-pullen",
+        "work_id": "work:short-story:luckey-quarter",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast69:luckey-quarter:daughter-luckey-quarter",
+        "character_id": "character:daughter-luckey-quarter",
+        "work_id": "work:short-story:luckey-quarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast69:luckey-quarter:son-luckey-quarter",
+        "character_id": "character:son-luckey-quarter",
+        "work_id": "work:short-story:luckey-quarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast69:todd",
+        "url": "https://reactormag.com/what-women-want-stephen-kings-mrs-todds-shortcut/",
+        "title": "Reactor — Mrs. Todd’s Shortcut, literary analysis",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast69:quarter",
+        "url": "https://en.wikipedia.org/wiki/Luckey_Quarter",
+        "title": "Wikipedia — Luckey Quarter, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

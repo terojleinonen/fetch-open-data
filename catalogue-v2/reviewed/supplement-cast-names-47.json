@@ -1,0 +1,404 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:watson-doctors-case",
+        "kind": "character",
+        "label": "Dr. Watson (The Doctor’s Case)",
+        "slug": "watson-doctors-case"
+      },
+      {
+        "id": "character:holmes-doctors-case",
+        "kind": "character",
+        "label": "Sherlock Holmes (The Doctor’s Case)",
+        "slug": "holmes-doctors-case"
+      },
+      {
+        "id": "character:lestrade-doctors-case",
+        "kind": "character",
+        "label": "Inspector Lestrade (The Doctor’s Case)",
+        "slug": "lestrade-doctors-case"
+      },
+      {
+        "id": "character:lord-albert-hull",
+        "kind": "character",
+        "label": "Lord Albert Hull",
+        "slug": "lord-albert-hull"
+      },
+      {
+        "id": "character:lady-rebecca-hull",
+        "kind": "character",
+        "label": "Lady Rebecca Hull",
+        "slug": "lady-rebecca-hull"
+      },
+      {
+        "id": "character:william-hull",
+        "kind": "character",
+        "label": "William Hull",
+        "slug": "william-hull"
+      },
+      {
+        "id": "character:jory-hull",
+        "kind": "character",
+        "label": "Jory Hull",
+        "slug": "jory-hull"
+      },
+      {
+        "id": "character:stephen-hull",
+        "kind": "character",
+        "label": "Stephen Hull",
+        "slug": "stephen-hull"
+      },
+      {
+        "id": "character:clive-banning",
+        "kind": "character",
+        "label": "Clive Banning",
+        "slug": "clive-banning"
+      },
+      {
+        "id": "character:george-banning",
+        "kind": "character",
+        "label": "George Banning",
+        "slug": "george-banning"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:watson-doctors-case",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:holmes-doctors-case",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lestrade-doctors-case",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lord-albert-hull",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lady-rebecca-hull",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:william-hull",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jory-hull",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:stephen-hull",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:clive-banning",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-banning",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast47:doctors-case:watson-doctors-case",
+        "subject_id": "character:watson-doctors-case",
+        "predicate": "appearance",
+        "object_id": "work:short-story:doctors-case",
+        "context_work_id": "work:short-story:doctors-case",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast47:doctors-case:holmes-doctors-case",
+        "subject_id": "character:holmes-doctors-case",
+        "predicate": "appearance",
+        "object_id": "work:short-story:doctors-case",
+        "context_work_id": "work:short-story:doctors-case",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast47:doctors-case:lestrade-doctors-case",
+        "subject_id": "character:lestrade-doctors-case",
+        "predicate": "appearance",
+        "object_id": "work:short-story:doctors-case",
+        "context_work_id": "work:short-story:doctors-case",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast47:doctors-case:lord-albert-hull",
+        "subject_id": "character:lord-albert-hull",
+        "predicate": "appearance",
+        "object_id": "work:short-story:doctors-case",
+        "context_work_id": "work:short-story:doctors-case",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast47:doctors-case:lady-rebecca-hull",
+        "subject_id": "character:lady-rebecca-hull",
+        "predicate": "appearance",
+        "object_id": "work:short-story:doctors-case",
+        "context_work_id": "work:short-story:doctors-case",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast47:doctors-case:william-hull",
+        "subject_id": "character:william-hull",
+        "predicate": "appearance",
+        "object_id": "work:short-story:doctors-case",
+        "context_work_id": "work:short-story:doctors-case",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast47:doctors-case:jory-hull",
+        "subject_id": "character:jory-hull",
+        "predicate": "appearance",
+        "object_id": "work:short-story:doctors-case",
+        "context_work_id": "work:short-story:doctors-case",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast47:doctors-case:stephen-hull",
+        "subject_id": "character:stephen-hull",
+        "predicate": "appearance",
+        "object_id": "work:short-story:doctors-case",
+        "context_work_id": "work:short-story:doctors-case",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast47:my-pretty-pony:clive-banning",
+        "subject_id": "character:clive-banning",
+        "predicate": "appearance",
+        "object_id": "work:short-story:my-pretty-pony",
+        "context_work_id": "work:short-story:my-pretty-pony",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast47:my-pretty-pony:george-banning",
+        "subject_id": "character:george-banning",
+        "predicate": "appearance",
+        "object_id": "work:short-story:my-pretty-pony",
+        "context_work_id": "work:short-story:my-pretty-pony",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast47:doctors-case:watson-doctors-case",
+        "source_id": "source:cast47:doctors-case",
+        "locator": "Official synopsis and literary account: Watson",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast47:doctors-case:holmes-doctors-case",
+        "source_id": "source:cast47:doctors-case",
+        "locator": "Official synopsis and literary account: Holmes",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast47:doctors-case:lestrade-doctors-case",
+        "source_id": "source:cast47:doctors-case",
+        "locator": "Literary account: Lestrade",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast47:doctors-case:lord-albert-hull",
+        "source_id": "source:cast47:doctors-case",
+        "locator": "Literary account: Lord Albert Hull",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast47:doctors-case:lady-rebecca-hull",
+        "source_id": "source:cast47:doctors-case",
+        "locator": "Literary account: Lady Rebecca Hull",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast47:doctors-case:william-hull",
+        "source_id": "source:cast47:doctors-case",
+        "locator": "Literary account: William Hull",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast47:doctors-case:jory-hull",
+        "source_id": "source:cast47:doctors-case",
+        "locator": "Literary account: Jory Hull",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast47:doctors-case:stephen-hull",
+        "source_id": "source:cast47:doctors-case",
+        "locator": "Literary account: Stephen Hull",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast47:my-pretty-pony:clive-banning",
+        "source_id": "source:cast44:rainy-summary",
+        "locator": "My Pretty Pony chapter summary: Clive",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast47:my-pretty-pony:george-banning",
+        "source_id": "source:cast44:rainy-summary",
+        "locator": "My Pretty Pony chapter summary: George Banning",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast47:doctors-case:watson-doctors-case",
+        "character_id": "character:watson-doctors-case",
+        "work_id": "work:short-story:doctors-case",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast47:doctors-case:holmes-doctors-case",
+        "character_id": "character:holmes-doctors-case",
+        "work_id": "work:short-story:doctors-case",
+        "role": "primary",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast47:doctors-case:lestrade-doctors-case",
+        "character_id": "character:lestrade-doctors-case",
+        "work_id": "work:short-story:doctors-case",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast47:doctors-case:lord-albert-hull",
+        "character_id": "character:lord-albert-hull",
+        "work_id": "work:short-story:doctors-case",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast47:doctors-case:lady-rebecca-hull",
+        "character_id": "character:lady-rebecca-hull",
+        "work_id": "work:short-story:doctors-case",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast47:doctors-case:william-hull",
+        "character_id": "character:william-hull",
+        "work_id": "work:short-story:doctors-case",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast47:doctors-case:jory-hull",
+        "character_id": "character:jory-hull",
+        "work_id": "work:short-story:doctors-case",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast47:doctors-case:stephen-hull",
+        "character_id": "character:stephen-hull",
+        "work_id": "work:short-story:doctors-case",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast47:my-pretty-pony:clive-banning",
+        "character_id": "character:clive-banning",
+        "work_id": "work:short-story:my-pretty-pony",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast47:my-pretty-pony:george-banning",
+        "character_id": "character:george-banning",
+        "work_id": "work:short-story:my-pretty-pony",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast47:doctors-case",
+        "url": "https://schoolandholmes.com/summariesk.html",
+        "title": "School and Holmes — The Doctor’s Case, literary character list",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast44:rainy-summary",
+        "url": "https://www.bookey.app/book/nightmares-and-dreamscapes",
+        "title": "Bookey — Nightmares and Dreamscapes, Rainy Season summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

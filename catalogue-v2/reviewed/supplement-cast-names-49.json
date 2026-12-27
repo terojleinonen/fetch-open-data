@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:janet-harveys-dream",
+        "kind": "character",
+        "label": "Janet (Harvey’s Dream)",
+        "slug": "janet-harveys-dream"
+      },
+      {
+        "id": "character:harvey-harveys-dream",
+        "kind": "character",
+        "label": "Harvey (Harvey’s Dream)",
+        "slug": "harvey-harveys-dream"
+      },
+      {
+        "id": "character:trisha-harveys-dream",
+        "kind": "character",
+        "label": "Trisha (Harvey’s Dream)",
+        "slug": "trisha-harveys-dream"
+      },
+      {
+        "id": "character:jenna-harveys-dream",
+        "kind": "character",
+        "label": "Jenna (Harvey’s Dream)",
+        "slug": "jenna-harveys-dream"
+      },
+      {
+        "id": "character:stephanie-harveys-dream",
+        "kind": "character",
+        "label": "Stephanie (Harvey’s Dream)",
+        "slug": "stephanie-harveys-dream"
+      },
+      {
+        "id": "character:ray-burkett",
+        "kind": "character",
+        "label": "Ray Burkett",
+        "slug": "ray-burkett"
+      },
+      {
+        "id": "character:mary-premium-harmony",
+        "kind": "character",
+        "label": "Mary (Premium Harmony)",
+        "slug": "mary-premium-harmony"
+      },
+      {
+        "id": "character:biznezz-premium-harmony",
+        "kind": "character",
+        "label": "Biznezz",
+        "slug": "biznezz-premium-harmony"
+      },
+      {
+        "id": "character:john-dykstra",
+        "kind": "character",
+        "label": "John Dykstra",
+        "slug": "john-dykstra"
+      },
+      {
+        "id": "character:ellen-whitlow",
+        "kind": "character",
+        "label": "Ellen Whitlow",
+        "slug": "ellen-whitlow"
+      },
+      {
+        "id": "character:lee-rest-stop",
+        "kind": "character",
+        "label": "Lee (Rest Stop)",
+        "slug": "lee-rest-stop"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:janet-harveys-dream",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:harvey-harveys-dream",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:trisha-harveys-dream",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jenna-harveys-dream",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:stephanie-harveys-dream",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ray-burkett",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mary-premium-harmony",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:biznezz-premium-harmony",
+        "character_kind": "animal"
+      },
+      {
+        "id": "character:john-dykstra",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ellen-whitlow",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lee-rest-stop",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast49:harveys-dream:janet-harveys-dream",
+        "subject_id": "character:janet-harveys-dream",
+        "predicate": "appearance",
+        "object_id": "work:short-story:harveys-dream",
+        "context_work_id": "work:short-story:harveys-dream",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast49:harveys-dream:harvey-harveys-dream",
+        "subject_id": "character:harvey-harveys-dream",
+        "predicate": "appearance",
+        "object_id": "work:short-story:harveys-dream",
+        "context_work_id": "work:short-story:harveys-dream",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast49:harveys-dream:trisha-harveys-dream",
+        "subject_id": "character:trisha-harveys-dream",
+        "predicate": "appearance",
+        "object_id": "work:short-story:harveys-dream",
+        "context_work_id": "work:short-story:harveys-dream",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast49:harveys-dream:jenna-harveys-dream",
+        "subject_id": "character:jenna-harveys-dream",
+        "predicate": "appearance",
+        "object_id": "work:short-story:harveys-dream",
+        "context_work_id": "work:short-story:harveys-dream",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast49:harveys-dream:stephanie-harveys-dream",
+        "subject_id": "character:stephanie-harveys-dream",
+        "predicate": "appearance",
+        "object_id": "work:short-story:harveys-dream",
+        "context_work_id": "work:short-story:harveys-dream",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast49:premium-harmony:ray-burkett",
+        "subject_id": "character:ray-burkett",
+        "predicate": "appearance",
+        "object_id": "work:short-story:premium-harmony",
+        "context_work_id": "work:short-story:premium-harmony",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast49:premium-harmony:mary-premium-harmony",
+        "subject_id": "character:mary-premium-harmony",
+        "predicate": "appearance",
+        "object_id": "work:short-story:premium-harmony",
+        "context_work_id": "work:short-story:premium-harmony",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast49:premium-harmony:biznezz-premium-harmony",
+        "subject_id": "character:biznezz-premium-harmony",
+        "predicate": "appearance",
+        "object_id": "work:short-story:premium-harmony",
+        "context_work_id": "work:short-story:premium-harmony",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast49:rest-stop:john-dykstra",
+        "subject_id": "character:john-dykstra",
+        "predicate": "appearance",
+        "object_id": "work:short-story:rest-stop",
+        "context_work_id": "work:short-story:rest-stop",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast49:rest-stop:ellen-whitlow",
+        "subject_id": "character:ellen-whitlow",
+        "predicate": "appearance",
+        "object_id": "work:short-story:rest-stop",
+        "context_work_id": "work:short-story:rest-stop",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast49:rest-stop:lee-rest-stop",
+        "subject_id": "character:lee-rest-stop",
+        "predicate": "appearance",
+        "object_id": "work:short-story:rest-stop",
+        "context_work_id": "work:short-story:rest-stop",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast49:harveys-dream:janet-harveys-dream",
+        "source_id": "source:cast49:harvey",
+        "locator": "Opening breakfast scene: Janet",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast49:harveys-dream:harvey-harveys-dream",
+        "source_id": "source:cast49:harvey",
+        "locator": "Opening breakfast scene: Harvey",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast49:harveys-dream:trisha-harveys-dream",
+        "source_id": "source:cast49:harvey",
+        "locator": "Harvey’s account of his dream: Trisha",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast49:harveys-dream:jenna-harveys-dream",
+        "source_id": "source:cast49:harvey",
+        "locator": "Janet’s recollection and Harvey’s account: Jenna",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast49:harveys-dream:stephanie-harveys-dream",
+        "source_id": "source:cast49:harvey",
+        "locator": "Harvey’s account of his dream: Stephanie",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast49:premium-harmony:ray-burkett",
+        "source_id": "source:cast49:premium",
+        "locator": "Narration: Ray; EMT dialogue: Mr. Burkett",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast49:premium-harmony:mary-premium-harmony",
+        "source_id": "source:cast49:premium",
+        "locator": "Opening scene: Mary",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast49:premium-harmony:biznezz-premium-harmony",
+        "source_id": "source:cast49:premium",
+        "locator": "Narration: Mary’s dog Biznezz",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast49:rest-stop:john-dykstra",
+        "source_id": "source:cast49:rest",
+        "locator": "Opening narration: John Dykstra writes as Rick Hardin",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast49:rest-stop:ellen-whitlow",
+        "source_id": "source:cast49:rest",
+        "locator": "Rest stop scene: Ellen Whitlow",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast49:rest-stop:lee-rest-stop",
+        "source_id": "source:cast49:rest",
+        "locator": "Rest stop scene: Lee, addressed as Lee-Lee",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast49:harveys-dream:janet-harveys-dream",
+        "character_id": "character:janet-harveys-dream",
+        "work_id": "work:short-story:harveys-dream",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast49:harveys-dream:harvey-harveys-dream",
+        "character_id": "character:harvey-harveys-dream",
+        "work_id": "work:short-story:harveys-dream",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast49:harveys-dream:trisha-harveys-dream",
+        "character_id": "character:trisha-harveys-dream",
+        "work_id": "work:short-story:harveys-dream",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast49:harveys-dream:jenna-harveys-dream",
+        "character_id": "character:jenna-harveys-dream",
+        "work_id": "work:short-story:harveys-dream",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast49:harveys-dream:stephanie-harveys-dream",
+        "character_id": "character:stephanie-harveys-dream",
+        "work_id": "work:short-story:harveys-dream",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast49:premium-harmony:ray-burkett",
+        "character_id": "character:ray-burkett",
+        "work_id": "work:short-story:premium-harmony",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast49:premium-harmony:mary-premium-harmony",
+        "character_id": "character:mary-premium-harmony",
+        "work_id": "work:short-story:premium-harmony",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast49:premium-harmony:biznezz-premium-harmony",
+        "character_id": "character:biznezz-premium-harmony",
+        "work_id": "work:short-story:premium-harmony",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast49:rest-stop:john-dykstra",
+        "character_id": "character:john-dykstra",
+        "work_id": "work:short-story:rest-stop",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast49:rest-stop:ellen-whitlow",
+        "character_id": "character:ellen-whitlow",
+        "work_id": "work:short-story:rest-stop",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast49:rest-stop:lee-rest-stop",
+        "character_id": "character:lee-rest-stop",
+        "work_id": "work:short-story:rest-stop",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast49:harvey",
+        "url": "https://www.newyorker.com/magazine/2003/06/30/harveys-dream",
+        "title": "Stephen King — Harvey’s Dream, The New Yorker",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast49:premium",
+        "url": "https://www.newyorker.com/magazine/2009/11/09/premium-harmony",
+        "title": "Stephen King — Premium Harmony, The New Yorker",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast49:rest",
+        "url": "https://www.esquire.com/entertainment/books/a39328127/rest-stop-stephen-king/",
+        "title": "Stephen King — Rest Stop, Esquire",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-27",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:arthur-doorway",
+        "kind": "character",
+        "label": "Arthur (I Am the Doorway)",
+        "slug": "arthur-doorway"
+      },
+      {
+        "id": "character:cory-doorway",
+        "kind": "character",
+        "label": "Cory (I Am the Doorway)",
+        "slug": "cory-doorway"
+      },
+      {
+        "id": "character:richard-doorway",
+        "kind": "character",
+        "label": "Richard (I Am the Doorway)",
+        "slug": "richard-doorway"
+      },
+      {
+        "id": "character:booth-one-for-road",
+        "kind": "character",
+        "label": "Booth (One for the Road)",
+        "slug": "booth-one-for-road"
+      },
+      {
+        "id": "character:herb-tooklander",
+        "kind": "character",
+        "label": "Herb “Tookey” Tooklander",
+        "slug": "herb-tooklander"
+      },
+      {
+        "id": "character:gerard-lumley",
+        "kind": "character",
+        "label": "Gerard Lumley",
+        "slug": "gerard-lumley"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:arthur-doorway",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:cory-doorway",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:richard-doorway",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:booth-one-for-road",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:herb-tooklander",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gerard-lumley",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast62:i-am-the-doorway:arthur-doorway",
+        "subject_id": "character:arthur-doorway",
+        "predicate": "appearance",
+        "object_id": "work:short-story:i-am-the-doorway",
+        "context_work_id": "work:short-story:i-am-the-doorway",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast62:i-am-the-doorway:cory-doorway",
+        "subject_id": "character:cory-doorway",
+        "predicate": "appearance",
+        "object_id": "work:short-story:i-am-the-doorway",
+        "context_work_id": "work:short-story:i-am-the-doorway",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast62:i-am-the-doorway:richard-doorway",
+        "subject_id": "character:richard-doorway",
+        "predicate": "appearance",
+        "object_id": "work:short-story:i-am-the-doorway",
+        "context_work_id": "work:short-story:i-am-the-doorway",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast62:one-for-the-road:booth-one-for-road",
+        "subject_id": "character:booth-one-for-road",
+        "predicate": "appearance",
+        "object_id": "work:short-story:one-for-the-road",
+        "context_work_id": "work:short-story:one-for-the-road",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast62:one-for-the-road:herb-tooklander",
+        "subject_id": "character:herb-tooklander",
+        "predicate": "appearance",
+        "object_id": "work:short-story:one-for-the-road",
+        "context_work_id": "work:short-story:one-for-the-road",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast62:one-for-the-road:gerard-lumley",
+        "subject_id": "character:gerard-lumley",
+        "predicate": "appearance",
+        "object_id": "work:short-story:one-for-the-road",
+        "context_work_id": "work:short-story:one-for-the-road",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast62:i-am-the-doorway:arthur-doorway",
+        "source_id": "source:short:64afa4c71a3439540b4f92f9",
+        "locator": "Characters: Arthur",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast62:i-am-the-doorway:cory-doorway",
+        "source_id": "source:short:64afa4c71a3439540b4f92f9",
+        "locator": "Characters: Cory",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast62:i-am-the-doorway:richard-doorway",
+        "source_id": "source:short:64afa4c71a3439540b4f92f9",
+        "locator": "Characters: Richard",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast62:one-for-the-road:booth-one-for-road",
+        "source_id": "source:cast62:road",
+        "locator": "Plot: narrator Booth",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast62:one-for-the-road:herb-tooklander",
+        "source_id": "source:cast62:road",
+        "locator": "Plot: Herb Tookey Tooklander",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast62:one-for-the-road:gerard-lumley",
+        "source_id": "source:cast62:road",
+        "locator": "Plot: Gerard Lumley",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast62:i-am-the-doorway:arthur-doorway",
+        "character_id": "character:arthur-doorway",
+        "work_id": "work:short-story:i-am-the-doorway",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast62:i-am-the-doorway:cory-doorway",
+        "character_id": "character:cory-doorway",
+        "work_id": "work:short-story:i-am-the-doorway",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast62:i-am-the-doorway:richard-doorway",
+        "character_id": "character:richard-doorway",
+        "work_id": "work:short-story:i-am-the-doorway",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast62:one-for-the-road:booth-one-for-road",
+        "character_id": "character:booth-one-for-road",
+        "work_id": "work:short-story:one-for-the-road",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast62:one-for-the-road:herb-tooklander",
+        "character_id": "character:herb-tooklander",
+        "work_id": "work:short-story:one-for-the-road",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast62:one-for-the-road:gerard-lumley",
+        "character_id": "character:gerard-lumley",
+        "work_id": "work:short-story:one-for-the-road",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast62:road",
+        "url": "https://en.wikipedia.org/wiki/One_for_the_Road_(short_story)",
+        "title": "Wikipedia — One for the Road, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

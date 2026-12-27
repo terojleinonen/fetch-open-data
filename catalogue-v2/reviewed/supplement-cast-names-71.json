@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-27",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:henry-wilson",
+        "kind": "character",
+        "label": "Henry Wilson",
+        "slug": "henry-wilson"
+      },
+      {
+        "id": "character:reg-thorpe",
+        "kind": "character",
+        "label": "Reg Thorpe",
+        "slug": "reg-thorpe"
+      },
+      {
+        "id": "character:jane-thorpe",
+        "kind": "character",
+        "label": "Jane Thorpe",
+        "slug": "jane-thorpe"
+      },
+      {
+        "id": "character:paul-flexible-bullet",
+        "kind": "character",
+        "label": "Paul (The Ballad of the Flexible Bullet)",
+        "slug": "paul-flexible-bullet"
+      },
+      {
+        "id": "character:meg-flexible-bullet",
+        "kind": "character",
+        "label": "Meg (The Ballad of the Flexible Bullet)",
+        "slug": "meg-flexible-bullet"
+      },
+      {
+        "id": "character:becka-paulson",
+        "kind": "character",
+        "label": "’Becka Paulson",
+        "slug": "becka-paulson"
+      },
+      {
+        "id": "character:joe-becka-paulson",
+        "kind": "character",
+        "label": "Joe (The Revelations of ’Becka Paulson)",
+        "slug": "joe-becka-paulson"
+      },
+      {
+        "id": "character:carol-shelton",
+        "kind": "character",
+        "label": "Carol Shelton",
+        "slug": "carol-shelton"
+      },
+      {
+        "id": "character:bill-shelton",
+        "kind": "character",
+        "label": "Bill Shelton",
+        "slug": "bill-shelton"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:henry-wilson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:reg-thorpe",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jane-thorpe",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:paul-flexible-bullet",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:meg-flexible-bullet",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:becka-paulson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:joe-becka-paulson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:carol-shelton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bill-shelton",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast71:ballad-of-the-flexible-bullet:henry-wilson",
+        "subject_id": "character:henry-wilson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ballad-of-the-flexible-bullet",
+        "context_work_id": "work:short-story:ballad-of-the-flexible-bullet",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast71:ballad-of-the-flexible-bullet:reg-thorpe",
+        "subject_id": "character:reg-thorpe",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ballad-of-the-flexible-bullet",
+        "context_work_id": "work:short-story:ballad-of-the-flexible-bullet",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast71:ballad-of-the-flexible-bullet:jane-thorpe",
+        "subject_id": "character:jane-thorpe",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ballad-of-the-flexible-bullet",
+        "context_work_id": "work:short-story:ballad-of-the-flexible-bullet",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast71:ballad-of-the-flexible-bullet:paul-flexible-bullet",
+        "subject_id": "character:paul-flexible-bullet",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ballad-of-the-flexible-bullet",
+        "context_work_id": "work:short-story:ballad-of-the-flexible-bullet",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast71:ballad-of-the-flexible-bullet:meg-flexible-bullet",
+        "subject_id": "character:meg-flexible-bullet",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ballad-of-the-flexible-bullet",
+        "context_work_id": "work:short-story:ballad-of-the-flexible-bullet",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast71:revelations-of-becka-paulson:becka-paulson",
+        "subject_id": "character:becka-paulson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:revelations-of-becka-paulson",
+        "context_work_id": "work:short-story:revelations-of-becka-paulson",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast71:revelations-of-becka-paulson:joe-becka-paulson",
+        "subject_id": "character:joe-becka-paulson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:revelations-of-becka-paulson",
+        "context_work_id": "work:short-story:revelations-of-becka-paulson",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast71:that-feeling-you-can-only-say-what-it-is-in-french:carol-shelton",
+        "subject_id": "character:carol-shelton",
+        "predicate": "appearance",
+        "object_id": "work:short-story:that-feeling-you-can-only-say-what-it-is-in-french",
+        "context_work_id": "work:short-story:that-feeling-you-can-only-say-what-it-is-in-french",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast71:that-feeling-you-can-only-say-what-it-is-in-french:bill-shelton",
+        "subject_id": "character:bill-shelton",
+        "predicate": "appearance",
+        "object_id": "work:short-story:that-feeling-you-can-only-say-what-it-is-in-french",
+        "context_work_id": "work:short-story:that-feeling-you-can-only-say-what-it-is-in-french",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast71:ballad-of-the-flexible-bullet:henry-wilson",
+        "source_id": "source:short:df3338b98d99bdbe8e6468ae",
+        "locator": "Henry Wilson",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast71:ballad-of-the-flexible-bullet:reg-thorpe",
+        "source_id": "source:short:df3338b98d99bdbe8e6468ae",
+        "locator": "Reg Thorpe",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast71:ballad-of-the-flexible-bullet:jane-thorpe",
+        "source_id": "source:short:df3338b98d99bdbe8e6468ae",
+        "locator": "Jane Thorpe",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast71:ballad-of-the-flexible-bullet:paul-flexible-bullet",
+        "source_id": "source:short:df3338b98d99bdbe8e6468ae",
+        "locator": "Paul",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast71:ballad-of-the-flexible-bullet:meg-flexible-bullet",
+        "source_id": "source:short:df3338b98d99bdbe8e6468ae",
+        "locator": "Meg",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast71:revelations-of-becka-paulson:becka-paulson",
+        "source_id": "source:short:8e661b1c4a5190dafcc55b9c",
+        "locator": "’Becka Paulson",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast71:revelations-of-becka-paulson:joe-becka-paulson",
+        "source_id": "source:short:8e661b1c4a5190dafcc55b9c",
+        "locator": "Joe",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast71:that-feeling-you-can-only-say-what-it-is-in-french:carol-shelton",
+        "source_id": "source:cast71:that-feeling-you-can-only-say-what-it-is-in-french",
+        "locator": "Carol Shelton",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast71:that-feeling-you-can-only-say-what-it-is-in-french:bill-shelton",
+        "source_id": "source:cast71:that-feeling-you-can-only-say-what-it-is-in-french",
+        "locator": "Bill Shelton",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast71:ballad-of-the-flexible-bullet:henry-wilson",
+        "character_id": "character:henry-wilson",
+        "work_id": "work:short-story:ballad-of-the-flexible-bullet",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast71:ballad-of-the-flexible-bullet:reg-thorpe",
+        "character_id": "character:reg-thorpe",
+        "work_id": "work:short-story:ballad-of-the-flexible-bullet",
+        "role": "primary",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast71:ballad-of-the-flexible-bullet:jane-thorpe",
+        "character_id": "character:jane-thorpe",
+        "work_id": "work:short-story:ballad-of-the-flexible-bullet",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast71:ballad-of-the-flexible-bullet:paul-flexible-bullet",
+        "character_id": "character:paul-flexible-bullet",
+        "work_id": "work:short-story:ballad-of-the-flexible-bullet",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast71:ballad-of-the-flexible-bullet:meg-flexible-bullet",
+        "character_id": "character:meg-flexible-bullet",
+        "work_id": "work:short-story:ballad-of-the-flexible-bullet",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast71:revelations-of-becka-paulson:becka-paulson",
+        "character_id": "character:becka-paulson",
+        "work_id": "work:short-story:revelations-of-becka-paulson",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast71:revelations-of-becka-paulson:joe-becka-paulson",
+        "character_id": "character:joe-becka-paulson",
+        "work_id": "work:short-story:revelations-of-becka-paulson",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast71:that-feeling-you-can-only-say-what-it-is-in-french:carol-shelton",
+        "character_id": "character:carol-shelton",
+        "work_id": "work:short-story:that-feeling-you-can-only-say-what-it-is-in-french",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast71:that-feeling-you-can-only-say-what-it-is-in-french:bill-shelton",
+        "character_id": "character:bill-shelton",
+        "work_id": "work:short-story:that-feeling-you-can-only-say-what-it-is-in-french",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast71:that-feeling-you-can-only-say-what-it-is-in-french",
+        "url": "https://www.newyorker.com/magazine/1998/06/22/stephen-king-that-feeling-you-can-only-say-what-it-is-in-french",
+        "title": "The New Yorker — That Feeling, You Can Only Say What It Is in French",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      }
+    ]
+  }
+}

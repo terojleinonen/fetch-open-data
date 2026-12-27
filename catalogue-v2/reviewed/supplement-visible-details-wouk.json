@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-28",
+  "tables": {
+    "assertion": [
+      {
+        "id": "assertion:details-wouk:phil-henreid:hair",
+        "subject_id": "character:phil-henreid",
+        "predicate": "physical-feature",
+        "value_text": "Fine white hair.",
+        "context_work_id": "work:short-story:herman-wouk-is-still-alive",
+        "story_stage": "Section II; picnic at the rest area",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-wouk:phil-henreid:build",
+        "subject_id": "character:phil-henreid",
+        "predicate": "physical-feature",
+        "value_text": "Thin build.",
+        "context_work_id": "work:short-story:herman-wouk-is-still-alive",
+        "story_stage": "Section II; picnic at the rest area",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-wouk:phil-henreid:other-visible",
+        "subject_id": "character:phil-henreid",
+        "predicate": "physical-feature",
+        "value_text": "Wears glasses.",
+        "context_work_id": "work:short-story:herman-wouk-is-still-alive",
+        "story_stage": "Section II; picnic at the rest area",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-wouk:pauline-enslin:hair",
+        "subject_id": "character:pauline-enslin",
+        "predicate": "physical-feature",
+        "value_text": "Fine white hair.",
+        "context_work_id": "work:short-story:herman-wouk-is-still-alive",
+        "story_stage": "Section II; picnic at the rest area",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-wouk:pauline-enslin:build",
+        "subject_id": "character:pauline-enslin",
+        "predicate": "physical-feature",
+        "value_text": "Thin build.",
+        "context_work_id": "work:short-story:herman-wouk-is-still-alive",
+        "story_stage": "Section II; picnic at the rest area",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-wouk:pauline-enslin:other-visible",
+        "subject_id": "character:pauline-enslin",
+        "predicate": "physical-feature",
+        "value_text": "Wears glasses.",
+        "context_work_id": "work:short-story:herman-wouk-is-still-alive",
+        "story_stage": "Section II; picnic at the rest area",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-wouk:brenda-herman-wouk-is-still-alive:brennie",
+        "subject_id": "character:brenda-herman-wouk-is-still-alive",
+        "predicate": "character-alias",
+        "value_text": "Brennie",
+        "context_work_id": "work:short-story:herman-wouk-is-still-alive",
+        "story_stage": "Section I; Jasmine speaks to Brenda by phone",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-wouk:jasmine-herman-wouk-is-still-alive:jassy",
+        "subject_id": "character:jasmine-herman-wouk-is-still-alive",
+        "predicate": "character-alias",
+        "value_text": "Jassy",
+        "context_work_id": "work:short-story:herman-wouk-is-still-alive",
+        "story_stage": "Section III; Brenda addresses Jasmine in the van",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-wouk:pauline-enslin:paulie",
+        "subject_id": "character:pauline-enslin",
+        "predicate": "character-alias",
+        "value_text": "Paulie",
+        "context_work_id": "work:short-story:herman-wouk-is-still-alive",
+        "story_stage": "Section II; Phil speaks to Pauline at the picnic",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-wouk:phil-henreid:philip",
+        "subject_id": "character:phil-henreid",
+        "predicate": "character-alias",
+        "value_text": "Philip Henreid",
+        "context_work_id": "work:short-story:herman-wouk-is-still-alive",
+        "story_stage": "Characters: Henreid, Philip (Phil)",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:details-wouk:phil-henreid:hair",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:details-wouk:phil-henreid:build",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:details-wouk:phil-henreid:other-visible",
+        "category": "other-visible"
+      },
+      {
+        "assertion_id": "assertion:details-wouk:pauline-enslin:hair",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:details-wouk:pauline-enslin:build",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:details-wouk:pauline-enslin:other-visible",
+        "category": "other-visible"
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:details-wouk:phil-henreid:hair",
+        "source_id": "source:cast70:wouk",
+        "locator": "Section II; picnic at the rest area",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; applies to the cited work and passage."
+      },
+      {
+        "assertion_id": "assertion:details-wouk:phil-henreid:build",
+        "source_id": "source:cast70:wouk",
+        "locator": "Section II; picnic at the rest area",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; applies to the cited work and passage."
+      },
+      {
+        "assertion_id": "assertion:details-wouk:phil-henreid:other-visible",
+        "source_id": "source:cast70:wouk",
+        "locator": "Section II; picnic at the rest area",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; applies to the cited work and passage."
+      },
+      {
+        "assertion_id": "assertion:details-wouk:pauline-enslin:hair",
+        "source_id": "source:cast70:wouk",
+        "locator": "Section II; picnic at the rest area",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; applies to the cited work and passage."
+      },
+      {
+        "assertion_id": "assertion:details-wouk:pauline-enslin:build",
+        "source_id": "source:cast70:wouk",
+        "locator": "Section II; picnic at the rest area",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; applies to the cited work and passage."
+      },
+      {
+        "assertion_id": "assertion:details-wouk:pauline-enslin:other-visible",
+        "source_id": "source:cast70:wouk",
+        "locator": "Section II; picnic at the rest area",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; applies to the cited work and passage."
+      },
+      {
+        "assertion_id": "assertion:details-wouk:brenda-herman-wouk-is-still-alive:brennie",
+        "source_id": "source:cast70:wouk",
+        "locator": "Section I; Jasmine speaks to Brenda by phone",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; applies to the cited work and passage."
+      },
+      {
+        "assertion_id": "assertion:details-wouk:jasmine-herman-wouk-is-still-alive:jassy",
+        "source_id": "source:cast70:wouk",
+        "locator": "Section III; Brenda addresses Jasmine in the van",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; applies to the cited work and passage."
+      },
+      {
+        "assertion_id": "assertion:details-wouk:pauline-enslin:paulie",
+        "source_id": "source:cast70:wouk",
+        "locator": "Section II; Phil speaks to Pauline at the picnic",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; applies to the cited work and passage."
+      },
+      {
+        "assertion_id": "assertion:details-wouk:phil-henreid:philip",
+        "source_id": "source:short:a24a884ad2d377f3d11f1d32",
+        "locator": "Characters: Henreid, Philip (Phil)",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Literary evidence; applies to the cited work and passage."
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "scope": "Eleven additional sourced literary appearances; no new character identities or physical descriptions.",
+  "tables": {
+    "assertion": [
+      {
+        "id": "assertion:appearances03:jake-chambers:dark-tower-the-drawing-of-the-three",
+        "subject_id": "character:jake-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "context_work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "story_stage": "Work-level appearance confirmed by official guide; individual scene unverified."
+      },
+      {
+        "id": "assertion:appearances03:jake-chambers:dark-tower-the-waste-lands",
+        "subject_id": "character:jake-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-waste-lands",
+        "context_work_id": "work:novel:dark-tower-the-waste-lands",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "story_stage": "Work-level appearance confirmed by official guide; individual scene unverified."
+      },
+      {
+        "id": "assertion:appearances03:jake-chambers:dark-tower-wizard-and-glass",
+        "subject_id": "character:jake-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wizard-and-glass",
+        "context_work_id": "work:novel:dark-tower-wizard-and-glass",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "story_stage": "Work-level appearance confirmed by official guide; individual scene unverified."
+      },
+      {
+        "id": "assertion:appearances03:jake-chambers:dark-tower-wolves-of-the-calla",
+        "subject_id": "character:jake-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "context_work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "story_stage": "Work-level appearance confirmed by official guide; individual scene unverified."
+      },
+      {
+        "id": "assertion:appearances03:jake-chambers:dark-tower-song-of-susannah",
+        "subject_id": "character:jake-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-song-of-susannah",
+        "context_work_id": "work:novel:dark-tower-song-of-susannah",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "story_stage": "Work-level appearance confirmed by official guide; individual scene unverified."
+      },
+      {
+        "id": "assertion:appearances03:jake-chambers:dark-tower-the-dark-tower",
+        "subject_id": "character:jake-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "story_stage": "Work-level appearance confirmed by official guide; individual scene unverified."
+      },
+      {
+        "id": "assertion:appearances03:susannah-dean:dark-tower-the-waste-lands",
+        "subject_id": "character:susannah-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-waste-lands",
+        "context_work_id": "work:novel:dark-tower-the-waste-lands",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "story_stage": "Work-level appearance confirmed by official guide; individual scene unverified."
+      },
+      {
+        "id": "assertion:appearances03:susannah-dean:dark-tower-wolves-of-the-calla",
+        "subject_id": "character:susannah-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "context_work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "story_stage": "Work-level appearance confirmed by official guide; individual scene unverified."
+      },
+      {
+        "id": "assertion:appearances03:susannah-dean:dark-tower-song-of-susannah",
+        "subject_id": "character:susannah-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-song-of-susannah",
+        "context_work_id": "work:novel:dark-tower-song-of-susannah",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "story_stage": "Work-level appearance confirmed by official guide; individual scene unverified."
+      },
+      {
+        "id": "assertion:appearances03:susannah-dean:dark-tower-the-dark-tower",
+        "subject_id": "character:susannah-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "story_stage": "Work-level appearance confirmed by official guide; individual scene unverified."
+      },
+      {
+        "id": "assertion:appearances03:randall-flagg:eyes-of-the-dragon",
+        "subject_id": "character:randall-flagg",
+        "predicate": "appearance",
+        "object_id": "work:novel:eyes-of-the-dragon",
+        "context_work_id": "work:novel:eyes-of-the-dragon",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "story_stage": "Work-level appearance confirmed by official guide; individual scene unverified."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:appearances03:jake-chambers:dark-tower-the-drawing-of-the-three",
+        "source_id": "source:connections-reviewed-20261114",
+        "locator": "Black House section → CHAMBERS, JAKE / DEAN, SUSANNAH; introductory paragraph → Flagg in Delain",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Named literary participation, not a mere mention. No physical feature, text revision or chronology transferred from another novel. Recurring-identity links are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:appearances03:jake-chambers:dark-tower-the-waste-lands",
+        "source_id": "source:connections-reviewed-20261114",
+        "locator": "Black House section → CHAMBERS, JAKE / DEAN, SUSANNAH; introductory paragraph → Flagg in Delain",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Named literary participation, not a mere mention. No physical feature, text revision or chronology transferred from another novel. Recurring-identity links are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:appearances03:jake-chambers:dark-tower-wizard-and-glass",
+        "source_id": "source:connections-reviewed-20261114",
+        "locator": "Black House section → CHAMBERS, JAKE / DEAN, SUSANNAH; introductory paragraph → Flagg in Delain",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Named literary participation, not a mere mention. No physical feature, text revision or chronology transferred from another novel. Recurring-identity links are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:appearances03:jake-chambers:dark-tower-wolves-of-the-calla",
+        "source_id": "source:connections-reviewed-20261114",
+        "locator": "Black House section → CHAMBERS, JAKE / DEAN, SUSANNAH; introductory paragraph → Flagg in Delain",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Named literary participation, not a mere mention. No physical feature, text revision or chronology transferred from another novel. Recurring-identity links are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:appearances03:jake-chambers:dark-tower-song-of-susannah",
+        "source_id": "source:connections-reviewed-20261114",
+        "locator": "Black House section → CHAMBERS, JAKE / DEAN, SUSANNAH; introductory paragraph → Flagg in Delain",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Named literary participation, not a mere mention. No physical feature, text revision or chronology transferred from another novel. Recurring-identity links are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:appearances03:jake-chambers:dark-tower-the-dark-tower",
+        "source_id": "source:connections-reviewed-20261114",
+        "locator": "Black House section → CHAMBERS, JAKE / DEAN, SUSANNAH; introductory paragraph → Flagg in Delain",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Named literary participation, not a mere mention. No physical feature, text revision or chronology transferred from another novel. Recurring-identity links are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:appearances03:susannah-dean:dark-tower-the-waste-lands",
+        "source_id": "source:connections-reviewed-20261114",
+        "locator": "Black House section → CHAMBERS, JAKE / DEAN, SUSANNAH; introductory paragraph → Flagg in Delain",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Named literary participation, not a mere mention. No physical feature, text revision or chronology transferred from another novel. Recurring-identity links are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:appearances03:susannah-dean:dark-tower-wolves-of-the-calla",
+        "source_id": "source:connections-reviewed-20261114",
+        "locator": "Black House section → CHAMBERS, JAKE / DEAN, SUSANNAH; introductory paragraph → Flagg in Delain",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Named literary participation, not a mere mention. No physical feature, text revision or chronology transferred from another novel. Recurring-identity links are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:appearances03:susannah-dean:dark-tower-song-of-susannah",
+        "source_id": "source:connections-reviewed-20261114",
+        "locator": "Black House section → CHAMBERS, JAKE / DEAN, SUSANNAH; introductory paragraph → Flagg in Delain",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Named literary participation, not a mere mention. No physical feature, text revision or chronology transferred from another novel. Recurring-identity links are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:appearances03:susannah-dean:dark-tower-the-dark-tower",
+        "source_id": "source:connections-reviewed-20261114",
+        "locator": "Black House section → CHAMBERS, JAKE / DEAN, SUSANNAH; introductory paragraph → Flagg in Delain",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Named literary participation, not a mere mention. No physical feature, text revision or chronology transferred from another novel. Recurring-identity links are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:appearances03:randall-flagg:eyes-of-the-dragon",
+        "source_id": "source:connections-reviewed-20261114",
+        "locator": "Black House section → CHAMBERS, JAKE / DEAN, SUSANNAH; introductory paragraph → Flagg in Delain",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Named literary participation, not a mere mention. No physical feature, text revision or chronology transferred from another novel. Recurring-identity links are spoiler-protected."
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:connections-reviewed-20261114",
+        "url": "https://stephenking.com/darktower/connections/index.html",
+        "title": "The Dark Tower — official Connections guide",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-14"
+      }
+    ]
+  }
+}

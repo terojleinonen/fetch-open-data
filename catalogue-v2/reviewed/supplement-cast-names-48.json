@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:homer-van-meter-king",
+        "kind": "character",
+        "label": "Homer Van Meter (King portrayal)",
+        "slug": "homer-van-meter-king"
+      },
+      {
+        "id": "character:jack-hamilton-king",
+        "kind": "character",
+        "label": "Jack Hamilton (King portrayal)",
+        "slug": "jack-hamilton-king"
+      },
+      {
+        "id": "character:john-dillinger-king",
+        "kind": "character",
+        "label": "John Dillinger (King portrayal)",
+        "slug": "john-dillinger-king"
+      },
+      {
+        "id": "character:emily-gingerbread-girl",
+        "kind": "character",
+        "label": "Emily (The Gingerbread Girl)",
+        "slug": "emily-gingerbread-girl"
+      },
+      {
+        "id": "character:jim-pickering",
+        "kind": "character",
+        "label": "Jim Pickering",
+        "slug": "jim-pickering"
+      },
+      {
+        "id": "character:deke-hollis",
+        "kind": "character",
+        "label": "Deke Hollis",
+        "slug": "deke-hollis"
+      },
+      {
+        "id": "character:scott-staley",
+        "kind": "character",
+        "label": "Scott Staley",
+        "slug": "scott-staley"
+      },
+      {
+        "id": "character:paula-things-left-behind",
+        "kind": "character",
+        "label": "Paula (The Things They Left Behind)",
+        "slug": "paula-things-left-behind"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:homer-van-meter-king",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jack-hamilton-king",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:john-dillinger-king",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:emily-gingerbread-girl",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jim-pickering",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:deke-hollis",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:scott-staley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:paula-things-left-behind",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast48:death-of-jack-hamilton:homer-van-meter-king",
+        "subject_id": "character:homer-van-meter-king",
+        "predicate": "appearance",
+        "object_id": "work:short-story:death-of-jack-hamilton",
+        "context_work_id": "work:short-story:death-of-jack-hamilton",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast48:death-of-jack-hamilton:jack-hamilton-king",
+        "subject_id": "character:jack-hamilton-king",
+        "predicate": "appearance",
+        "object_id": "work:short-story:death-of-jack-hamilton",
+        "context_work_id": "work:short-story:death-of-jack-hamilton",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast48:death-of-jack-hamilton:john-dillinger-king",
+        "subject_id": "character:john-dillinger-king",
+        "predicate": "appearance",
+        "object_id": "work:short-story:death-of-jack-hamilton",
+        "context_work_id": "work:short-story:death-of-jack-hamilton",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast48:gingerbread-girl:emily-gingerbread-girl",
+        "subject_id": "character:emily-gingerbread-girl",
+        "predicate": "appearance",
+        "object_id": "work:short-story:gingerbread-girl",
+        "context_work_id": "work:short-story:gingerbread-girl",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast48:gingerbread-girl:jim-pickering",
+        "subject_id": "character:jim-pickering",
+        "predicate": "appearance",
+        "object_id": "work:short-story:gingerbread-girl",
+        "context_work_id": "work:short-story:gingerbread-girl",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast48:gingerbread-girl:deke-hollis",
+        "subject_id": "character:deke-hollis",
+        "predicate": "appearance",
+        "object_id": "work:short-story:gingerbread-girl",
+        "context_work_id": "work:short-story:gingerbread-girl",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast48:things-they-left-behind:scott-staley",
+        "subject_id": "character:scott-staley",
+        "predicate": "appearance",
+        "object_id": "work:short-story:things-they-left-behind",
+        "context_work_id": "work:short-story:things-they-left-behind",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast48:things-they-left-behind:paula-things-left-behind",
+        "subject_id": "character:paula-things-left-behind",
+        "predicate": "appearance",
+        "object_id": "work:short-story:things-they-left-behind",
+        "context_work_id": "work:short-story:things-they-left-behind",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast48:death-of-jack-hamilton:homer-van-meter-king",
+        "source_id": "source:cast48:death-of-jack-hamilton",
+        "locator": "Plot summary: narrator Homer Van Meter",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast48:death-of-jack-hamilton:jack-hamilton-king",
+        "source_id": "source:cast48:death-of-jack-hamilton",
+        "locator": "Plot summary: Jack Hamilton",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast48:death-of-jack-hamilton:john-dillinger-king",
+        "source_id": "source:cast48:death-of-jack-hamilton",
+        "locator": "Plot summary: John Dillinger",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast48:gingerbread-girl:emily-gingerbread-girl",
+        "source_id": "source:cast48:gingerbread-girl",
+        "locator": "Plot summary: Emily",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast48:gingerbread-girl:jim-pickering",
+        "source_id": "source:cast48:gingerbread-girl",
+        "locator": "Plot summary: Jim Pickering",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast48:gingerbread-girl:deke-hollis",
+        "source_id": "source:cast48:gingerbread-girl",
+        "locator": "Plot summary: Deke Hollis",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast48:things-they-left-behind:scott-staley",
+        "source_id": "source:cast48:things-they-left-behind",
+        "locator": "Plot summary: narrator Scott Staley",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast48:things-they-left-behind:paula-things-left-behind",
+        "source_id": "source:cast48:things-they-left-behind",
+        "locator": "Plot summary: neighbor Paula",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast48:death-of-jack-hamilton:homer-van-meter-king",
+        "character_id": "character:homer-van-meter-king",
+        "work_id": "work:short-story:death-of-jack-hamilton",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast48:death-of-jack-hamilton:jack-hamilton-king",
+        "character_id": "character:jack-hamilton-king",
+        "work_id": "work:short-story:death-of-jack-hamilton",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast48:death-of-jack-hamilton:john-dillinger-king",
+        "character_id": "character:john-dillinger-king",
+        "work_id": "work:short-story:death-of-jack-hamilton",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast48:gingerbread-girl:emily-gingerbread-girl",
+        "character_id": "character:emily-gingerbread-girl",
+        "work_id": "work:short-story:gingerbread-girl",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast48:gingerbread-girl:jim-pickering",
+        "character_id": "character:jim-pickering",
+        "work_id": "work:short-story:gingerbread-girl",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast48:gingerbread-girl:deke-hollis",
+        "character_id": "character:deke-hollis",
+        "work_id": "work:short-story:gingerbread-girl",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast48:things-they-left-behind:scott-staley",
+        "character_id": "character:scott-staley",
+        "work_id": "work:short-story:things-they-left-behind",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast48:things-they-left-behind:paula-things-left-behind",
+        "character_id": "character:paula-things-left-behind",
+        "work_id": "work:short-story:things-they-left-behind",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast48:death-of-jack-hamilton",
+        "url": "https://en.wikipedia.org/wiki/The_Death_of_Jack_Hamilton",
+        "title": "Wikipedia — The Death of Jack Hamilton, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast48:gingerbread-girl",
+        "url": "https://en.wikipedia.org/wiki/The_Gingerbread_Girl",
+        "title": "Wikipedia — The Gingerbread Girl, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast48:things-they-left-behind",
+        "url": "https://en.wikipedia.org/wiki/The_Things_They_Left_Behind",
+        "title": "Wikipedia — The Things They Left Behind, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

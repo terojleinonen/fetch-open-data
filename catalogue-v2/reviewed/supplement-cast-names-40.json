@@ -1,0 +1,815 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-17",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:lloyd-sunderland",
+        "kind": "character",
+        "label": "Lloyd Sunderland",
+        "slug": "lloyd-sunderland"
+      },
+      {
+        "id": "character:laurie-dog",
+        "kind": "character",
+        "label": "Laurie (dog)",
+        "slug": "laurie-dog"
+      },
+      {
+        "id": "character:beth-young",
+        "kind": "character",
+        "label": "Beth Young",
+        "slug": "beth-young"
+      },
+      {
+        "id": "character:marian-sunderland",
+        "kind": "character",
+        "label": "Marian Sunderland",
+        "slug": "marian-sunderland"
+      },
+      {
+        "id": "character:don-pitcher",
+        "kind": "character",
+        "label": "Don Pitcher",
+        "slug": "don-pitcher"
+      },
+      {
+        "id": "character:dr-albright-laurie",
+        "kind": "character",
+        "label": "Dr. Albright (Laurie)",
+        "slug": "dr-albright-laurie"
+      },
+      {
+        "id": "character:donald-grandpop-brown",
+        "kind": "character",
+        "label": "Donald “Grandpop” Brown",
+        "slug": "donald-grandpop-brown"
+      },
+      {
+        "id": "character:billy-slide-inn",
+        "kind": "character",
+        "label": "Billy (On Slide Inn Road)",
+        "slug": "billy-slide-inn"
+      },
+      {
+        "id": "character:frank-slide-inn",
+        "kind": "character",
+        "label": "Frank (On Slide Inn Road)",
+        "slug": "frank-slide-inn"
+      },
+      {
+        "id": "character:corinne-slide-inn",
+        "kind": "character",
+        "label": "Corinne (On Slide Inn Road)",
+        "slug": "corinne-slide-inn"
+      },
+      {
+        "id": "character:mary-slide-inn",
+        "kind": "character",
+        "label": "Mary (On Slide Inn Road)",
+        "slug": "mary-slide-inn"
+      },
+      {
+        "id": "character:galen-prentice",
+        "kind": "character",
+        "label": "Galen Prentice",
+        "slug": "galen-prentice"
+      },
+      {
+        "id": "character:pete-smith-slide-inn",
+        "kind": "character",
+        "label": "Pete Smith (On Slide Inn Road)",
+        "slug": "pete-smith-slide-inn"
+      },
+      {
+        "id": "character:finn-murrie",
+        "kind": "character",
+        "label": "Finn Murrie",
+        "slug": "finn-murrie"
+      },
+      {
+        "id": "character:mr-ludlum-finn",
+        "kind": "character",
+        "label": "Mr. Ludlum (Finn)",
+        "slug": "mr-ludlum-finn"
+      },
+      {
+        "id": "character:doc-finn",
+        "kind": "character",
+        "label": "Doc (Finn)",
+        "slug": "doc-finn"
+      },
+      {
+        "id": "character:pando-finn",
+        "kind": "character",
+        "label": "Pando (Finn)",
+        "slug": "pando-finn"
+      },
+      {
+        "id": "character:william-davis-dreamers",
+        "kind": "character",
+        "label": "William Davis (The Dreamers)",
+        "slug": "william-davis-dreamers"
+      },
+      {
+        "id": "character:elgin-dreamers",
+        "kind": "character",
+        "label": "Elgin (The Dreamers)",
+        "slug": "elgin-dreamers"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:lloyd-sunderland",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:laurie-dog",
+        "character_kind": "animal"
+      },
+      {
+        "id": "character:beth-young",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:marian-sunderland",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:don-pitcher",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dr-albright-laurie",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:donald-grandpop-brown",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:billy-slide-inn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:frank-slide-inn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:corinne-slide-inn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mary-slide-inn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:galen-prentice",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:pete-smith-slide-inn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:finn-murrie",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mr-ludlum-finn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:doc-finn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:pando-finn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:william-davis-dreamers",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:elgin-dreamers",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast40:laurie:lloyd-sunderland",
+        "subject_id": "character:lloyd-sunderland",
+        "predicate": "appearance",
+        "object_id": "work:short-story:laurie",
+        "context_work_id": "work:short-story:laurie",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:laurie:laurie-dog",
+        "subject_id": "character:laurie-dog",
+        "predicate": "appearance",
+        "object_id": "work:short-story:laurie",
+        "context_work_id": "work:short-story:laurie",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:laurie:beth-young",
+        "subject_id": "character:beth-young",
+        "predicate": "appearance",
+        "object_id": "work:short-story:laurie",
+        "context_work_id": "work:short-story:laurie",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:laurie:marian-sunderland",
+        "subject_id": "character:marian-sunderland",
+        "predicate": "appearance",
+        "object_id": "work:short-story:laurie",
+        "context_work_id": "work:short-story:laurie",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:laurie:don-pitcher",
+        "subject_id": "character:don-pitcher",
+        "predicate": "appearance",
+        "object_id": "work:short-story:laurie",
+        "context_work_id": "work:short-story:laurie",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:laurie:dr-albright-laurie",
+        "subject_id": "character:dr-albright-laurie",
+        "predicate": "appearance",
+        "object_id": "work:short-story:laurie",
+        "context_work_id": "work:short-story:laurie",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:on-slide-inn-road:donald-grandpop-brown",
+        "subject_id": "character:donald-grandpop-brown",
+        "predicate": "appearance",
+        "object_id": "work:short-story:on-slide-inn-road",
+        "context_work_id": "work:short-story:on-slide-inn-road",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:on-slide-inn-road:billy-slide-inn",
+        "subject_id": "character:billy-slide-inn",
+        "predicate": "appearance",
+        "object_id": "work:short-story:on-slide-inn-road",
+        "context_work_id": "work:short-story:on-slide-inn-road",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:on-slide-inn-road:frank-slide-inn",
+        "subject_id": "character:frank-slide-inn",
+        "predicate": "appearance",
+        "object_id": "work:short-story:on-slide-inn-road",
+        "context_work_id": "work:short-story:on-slide-inn-road",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:on-slide-inn-road:corinne-slide-inn",
+        "subject_id": "character:corinne-slide-inn",
+        "predicate": "appearance",
+        "object_id": "work:short-story:on-slide-inn-road",
+        "context_work_id": "work:short-story:on-slide-inn-road",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:on-slide-inn-road:mary-slide-inn",
+        "subject_id": "character:mary-slide-inn",
+        "predicate": "appearance",
+        "object_id": "work:short-story:on-slide-inn-road",
+        "context_work_id": "work:short-story:on-slide-inn-road",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:on-slide-inn-road:galen-prentice",
+        "subject_id": "character:galen-prentice",
+        "predicate": "appearance",
+        "object_id": "work:short-story:on-slide-inn-road",
+        "context_work_id": "work:short-story:on-slide-inn-road",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:on-slide-inn-road:pete-smith-slide-inn",
+        "subject_id": "character:pete-smith-slide-inn",
+        "predicate": "appearance",
+        "object_id": "work:short-story:on-slide-inn-road",
+        "context_work_id": "work:short-story:on-slide-inn-road",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:finn:finn-murrie",
+        "subject_id": "character:finn-murrie",
+        "predicate": "appearance",
+        "object_id": "work:short-story:finn",
+        "context_work_id": "work:short-story:finn",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:finn:mr-ludlum-finn",
+        "subject_id": "character:mr-ludlum-finn",
+        "predicate": "appearance",
+        "object_id": "work:short-story:finn",
+        "context_work_id": "work:short-story:finn",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:finn:doc-finn",
+        "subject_id": "character:doc-finn",
+        "predicate": "appearance",
+        "object_id": "work:short-story:finn",
+        "context_work_id": "work:short-story:finn",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:finn:pando-finn",
+        "subject_id": "character:pando-finn",
+        "predicate": "appearance",
+        "object_id": "work:short-story:finn",
+        "context_work_id": "work:short-story:finn",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:dreamers:william-davis-dreamers",
+        "subject_id": "character:william-davis-dreamers",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dreamers",
+        "context_work_id": "work:short-story:dreamers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:dreamers:elgin-dreamers",
+        "subject_id": "character:elgin-dreamers",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dreamers",
+        "context_work_id": "work:short-story:dreamers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:rattlesnakes:lloyd-sunderland",
+        "subject_id": "character:lloyd-sunderland",
+        "predicate": "appearance",
+        "object_id": "work:short-story:rattlesnakes",
+        "context_work_id": "work:short-story:rattlesnakes",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast40:rattlesnakes:laurie-dog",
+        "subject_id": "character:laurie-dog",
+        "predicate": "appearance",
+        "object_id": "work:short-story:rattlesnakes",
+        "context_work_id": "work:short-story:rattlesnakes",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast40:laurie:lloyd-sunderland",
+        "source_id": "source:cast40:laurie-text",
+        "locator": "Opening and section 1: Lloyd Sunderland",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:laurie:laurie-dog",
+        "source_id": "source:cast40:laurie-text",
+        "locator": "Sections 1–2 and later scenes: puppy named Laurie",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:laurie:beth-young",
+        "source_id": "source:cast40:laurie-text",
+        "locator": "Section 1: Beth Young",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:laurie:marian-sunderland",
+        "source_id": "source:cast40:laurie-text",
+        "locator": "Section 7: Marian Sunderland, remembered participant",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:laurie:don-pitcher",
+        "source_id": "source:cast40:laurie-text",
+        "locator": "Section 3: neighbor Don Pitcher",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:laurie:dr-albright-laurie",
+        "source_id": "source:cast40:laurie-text",
+        "locator": "Sections 6–7: Dr. Albright",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:on-slide-inn-road:donald-grandpop-brown",
+        "source_id": "source:cast40:slide-inn",
+        "locator": "Literary plot summary: Donald, Grandpop, in the Brown family",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:on-slide-inn-road:billy-slide-inn",
+        "source_id": "source:cast40:slide-inn",
+        "locator": "Literary plot summary: Billy",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:on-slide-inn-road:frank-slide-inn",
+        "source_id": "source:cast40:slide-inn",
+        "locator": "Literary plot summary: Frank",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:on-slide-inn-road:corinne-slide-inn",
+        "source_id": "source:cast40:slide-inn",
+        "locator": "Literary plot summary: Corinne",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:on-slide-inn-road:mary-slide-inn",
+        "source_id": "source:cast40:slide-inn",
+        "locator": "Literary plot summary: Mary",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:on-slide-inn-road:galen-prentice",
+        "source_id": "source:cast40:slide-inn",
+        "locator": "Literary plot summary: Galen Prentice",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:on-slide-inn-road:pete-smith-slide-inn",
+        "source_id": "source:cast40:slide-inn",
+        "locator": "Literary plot summary: Pete Smith",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:finn:finn-murrie",
+        "source_id": "source:cast40:finn",
+        "locator": "Literary plot summary: Finn Murrie",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:finn:mr-ludlum-finn",
+        "source_id": "source:cast40:finn",
+        "locator": "Literary plot summary: Mr. Ludlum",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:finn:doc-finn",
+        "source_id": "source:cast40:finn",
+        "locator": "Literary plot summary: Doc",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:finn:pando-finn",
+        "source_id": "source:cast40:finn",
+        "locator": "Literary plot summary: Pando",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:dreamers:william-davis-dreamers",
+        "source_id": "source:cast40:dreamers",
+        "locator": "Literary plot summary: William Davis",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:dreamers:elgin-dreamers",
+        "source_id": "source:cast40:dreamers",
+        "locator": "Literary plot summary: Elgin",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:rattlesnakes:lloyd-sunderland",
+        "source_id": "source:cast39:rattlesnakes",
+        "locator": "Relation to other works: Lloyd Sunderland cameo from Laurie",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast40:rattlesnakes:laurie-dog",
+        "source_id": "source:cast39:rattlesnakes",
+        "locator": "Relation to other works: Laurie cameo from Laurie",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast40:laurie:lloyd-sunderland",
+        "character_id": "character:lloyd-sunderland",
+        "work_id": "work:short-story:laurie",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:laurie:laurie-dog",
+        "character_id": "character:laurie-dog",
+        "work_id": "work:short-story:laurie",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:laurie:beth-young",
+        "character_id": "character:beth-young",
+        "work_id": "work:short-story:laurie",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:laurie:marian-sunderland",
+        "character_id": "character:marian-sunderland",
+        "work_id": "work:short-story:laurie",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:laurie:don-pitcher",
+        "character_id": "character:don-pitcher",
+        "work_id": "work:short-story:laurie",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:laurie:dr-albright-laurie",
+        "character_id": "character:dr-albright-laurie",
+        "work_id": "work:short-story:laurie",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:on-slide-inn-road:donald-grandpop-brown",
+        "character_id": "character:donald-grandpop-brown",
+        "work_id": "work:short-story:on-slide-inn-road",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:on-slide-inn-road:billy-slide-inn",
+        "character_id": "character:billy-slide-inn",
+        "work_id": "work:short-story:on-slide-inn-road",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:on-slide-inn-road:frank-slide-inn",
+        "character_id": "character:frank-slide-inn",
+        "work_id": "work:short-story:on-slide-inn-road",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:on-slide-inn-road:corinne-slide-inn",
+        "character_id": "character:corinne-slide-inn",
+        "work_id": "work:short-story:on-slide-inn-road",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:on-slide-inn-road:mary-slide-inn",
+        "character_id": "character:mary-slide-inn",
+        "work_id": "work:short-story:on-slide-inn-road",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:on-slide-inn-road:galen-prentice",
+        "character_id": "character:galen-prentice",
+        "work_id": "work:short-story:on-slide-inn-road",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:on-slide-inn-road:pete-smith-slide-inn",
+        "character_id": "character:pete-smith-slide-inn",
+        "work_id": "work:short-story:on-slide-inn-road",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:finn:finn-murrie",
+        "character_id": "character:finn-murrie",
+        "work_id": "work:short-story:finn",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:finn:mr-ludlum-finn",
+        "character_id": "character:mr-ludlum-finn",
+        "work_id": "work:short-story:finn",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:finn:doc-finn",
+        "character_id": "character:doc-finn",
+        "work_id": "work:short-story:finn",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:finn:pando-finn",
+        "character_id": "character:pando-finn",
+        "work_id": "work:short-story:finn",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:dreamers:william-davis-dreamers",
+        "character_id": "character:william-davis-dreamers",
+        "work_id": "work:short-story:dreamers",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:dreamers:elgin-dreamers",
+        "character_id": "character:elgin-dreamers",
+        "work_id": "work:short-story:dreamers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:rattlesnakes:lloyd-sunderland",
+        "character_id": "character:lloyd-sunderland",
+        "work_id": "work:short-story:rattlesnakes",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast40:rattlesnakes:laurie-dog",
+        "character_id": "character:laurie-dog",
+        "work_id": "work:short-story:rattlesnakes",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Lloyd and Laurie keep one identity across their original story and returning Rattlesnakes cameos. Laurie is a dog. Marian is a remembered participant, not asserted physically present. Finn is not identified with Bobby Feeney. Missing surnames, stage-specific traits, outcomes and screen additions are not inferred.",
+        "reviewed_on": "2026-11-17"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast40:laurie-text",
+        "url": "https://stephenking.com/other/stephenking-laurie.pdf",
+        "title": "Stephen King — Laurie, author-published story PDF",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast40:slide-inn",
+        "url": "https://en.wikipedia.org/wiki/On_Slide_Inn_Road",
+        "title": "Wikipedia — On Slide Inn Road, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast40:finn",
+        "url": "https://en.wikipedia.org/wiki/Finn_(short_story)",
+        "title": "Wikipedia — Finn, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast40:dreamers",
+        "url": "https://en.wikipedia.org/wiki/The_Dreamers_(novella)",
+        "title": "Wikipedia — The Dreamers, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast39:rattlesnakes",
+        "url": "https://en.wikipedia.org/wiki/Rattlesnakes_(novella)",
+        "title": "Wikipedia — Rattlesnakes, literary plot and Cujo continuity",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

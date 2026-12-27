@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-28",
+  "tables": {
+    "assertion": [
+      {
+        "id": "assertion:details-mixed:rinaldi-cannibals:clothes",
+        "subject_id": "character:rinaldi-cannibals",
+        "predicate": "physical-feature",
+        "value_text": "Habitually wears clean khaki work clothes.",
+        "context_work_id": "work:novel:cannibals",
+        "story_stage": "Chapter I, section 2, manuscript p. 7",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-mixed:tommy-hill-cannibals:tom-hill",
+        "subject_id": "character:tommy-hill-cannibals",
+        "predicate": "character-alias",
+        "value_text": "Tom Hill",
+        "context_work_id": "work:novel:cannibals",
+        "story_stage": "Chapter II heading and opening, manuscript p. 10",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-mixed:arnie-cunningham:arnold",
+        "subject_id": "character:arnie-cunningham",
+        "predicate": "character-alias",
+        "value_text": "Arnold Richard Cunningham",
+        "context_work_id": "work:christine",
+        "story_stage": "Characters: Cunningham, Arnold Richard (Arnie)",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-mixed:buddy-repperton:clarence",
+        "subject_id": "character:buddy-repperton",
+        "predicate": "character-alias",
+        "value_text": "Clarence Repperton",
+        "context_work_id": "work:christine",
+        "story_stage": "Characters: Repperton, Clarence (Buddy)",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:details-mixed:trashcan-man:donald",
+        "subject_id": "character:trashcan-man",
+        "predicate": "character-alias",
+        "value_text": "Donald Merwin Elbert",
+        "context_work_id": "work:novel:stand",
+        "story_stage": "Characters: Elbert, Donald Merwin (Trashcan Man)",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "context_version_id": "version:novel:stand:revised"
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:details-mixed:rinaldi-cannibals:clothes",
+        "category": "clothing"
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:details-mixed:rinaldi-cannibals:clothes",
+        "source_id": "source:cast77:cannibals",
+        "locator": "Chapter I, section 2, manuscript p. 7",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Applies to the cited literary context and version."
+      },
+      {
+        "assertion_id": "assertion:details-mixed:tommy-hill-cannibals:tom-hill",
+        "source_id": "source:cast77:cannibals",
+        "locator": "Chapter II heading and opening, manuscript p. 10",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Applies to the cited literary context and version."
+      },
+      {
+        "assertion_id": "assertion:details-mixed:arnie-cunningham:arnold",
+        "source_id": "source:christine",
+        "locator": "Characters: Cunningham, Arnold Richard (Arnie)",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Applies to the cited literary context and version."
+      },
+      {
+        "assertion_id": "assertion:details-mixed:buddy-repperton:clarence",
+        "source_id": "source:christine",
+        "locator": "Characters: Repperton, Clarence (Buddy)",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Applies to the cited literary context and version."
+      },
+      {
+        "assertion_id": "assertion:details-mixed:trashcan-man:donald",
+        "source_id": "source:bibliography:c855ab5d21639b33c32cee50",
+        "locator": "Characters: Elbert, Donald Merwin (Trashcan Man)",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Applies to the cited literary context and version."
+      }
+    ]
+  }
+}

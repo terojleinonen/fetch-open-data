@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-28",
+  "tables": {
+    "assertion": [
+      {
+        "id": "assertion:storm-details:martha-clarendon:hair",
+        "subject_id": "character:martha-clarendon",
+        "predicate": "physical-feature",
+        "value_text": "White hair in a salon-set style.",
+        "context_work_id": "work:screenplay:storm-of-the-century",
+        "story_stage": "Part 1, Act 1, scene 6",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:storm-details:martha-clarendon:dress",
+        "subject_id": "character:martha-clarendon",
+        "predicate": "physical-feature",
+        "value_text": "Wears a neatly kept housedress.",
+        "context_work_id": "work:screenplay:storm-of-the-century",
+        "story_stage": "Part 1, Act 1, scene 6",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:storm-details:mike-anderson-storm-of-the-century:workwear",
+        "subject_id": "character:mike-anderson-storm-of-the-century",
+        "predicate": "physical-feature",
+        "value_text": "Wears white butcher’s work clothes.",
+        "context_work_id": "work:screenplay:storm-of-the-century",
+        "story_stage": "Part 1, Act 1, scene 15",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:storm-details:davey-hopewell:winter-clothing",
+        "subject_id": "character:davey-hopewell",
+        "predicate": "physical-feature",
+        "value_text": "Wears a heavy coat and fingerless gloves.",
+        "context_work_id": "work:screenplay:storm-of-the-century",
+        "story_stage": "Part 1, Act 1, scene 34",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:storm-details:mike-anderson-storm-of-the-century:michael",
+        "subject_id": "character:mike-anderson-storm-of-the-century",
+        "predicate": "character-alias",
+        "value_text": "Michael Anderson",
+        "context_work_id": "work:screenplay:storm-of-the-century",
+        "story_stage": "Part 1, Act 1, scene 1",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:storm-details:mike-anderson-storm-of-the-century:mike",
+        "subject_id": "character:mike-anderson-storm-of-the-century",
+        "predicate": "character-alias",
+        "value_text": "Mike Anderson",
+        "context_work_id": "work:screenplay:storm-of-the-century",
+        "story_stage": "Part 1, Act 1, scene 1",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:storm-details:molly-anderson-storm-of-the-century:moll",
+        "subject_id": "character:molly-anderson-storm-of-the-century",
+        "predicate": "character-alias",
+        "value_text": "Moll",
+        "context_work_id": "work:screenplay:storm-of-the-century",
+        "story_stage": "Part 1, Act 1, scene 20",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:storm-details:martha-clarendon:hair",
+        "source_id": "source:cast74:storm-of-the-century",
+        "locator": "Part 1, Act 1, scene 6",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Published screenplay excerpt; appearance details apply to the cited scene."
+      },
+      {
+        "assertion_id": "assertion:storm-details:martha-clarendon:dress",
+        "source_id": "source:cast74:storm-of-the-century",
+        "locator": "Part 1, Act 1, scene 6",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Published screenplay excerpt; appearance details apply to the cited scene."
+      },
+      {
+        "assertion_id": "assertion:storm-details:mike-anderson-storm-of-the-century:workwear",
+        "source_id": "source:cast74:storm-of-the-century",
+        "locator": "Part 1, Act 1, scene 15",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Published screenplay excerpt; appearance details apply to the cited scene."
+      },
+      {
+        "assertion_id": "assertion:storm-details:davey-hopewell:winter-clothing",
+        "source_id": "source:cast74:storm-of-the-century",
+        "locator": "Part 1, Act 1, scene 34",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Published screenplay excerpt; appearance details apply to the cited scene."
+      },
+      {
+        "assertion_id": "assertion:storm-details:mike-anderson-storm-of-the-century:michael",
+        "source_id": "source:cast74:storm-of-the-century",
+        "locator": "Part 1, Act 1, scene 1",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Name form explicitly used in the published screenplay excerpt."
+      },
+      {
+        "assertion_id": "assertion:storm-details:mike-anderson-storm-of-the-century:mike",
+        "source_id": "source:cast74:storm-of-the-century",
+        "locator": "Part 1, Act 1, scene 1",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Name form explicitly used in the published screenplay excerpt."
+      },
+      {
+        "assertion_id": "assertion:storm-details:molly-anderson-storm-of-the-century:moll",
+        "source_id": "source:cast74:storm-of-the-century",
+        "locator": "Part 1, Act 1, scene 20",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Name form explicitly used in the published screenplay excerpt."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:storm-details:martha-clarendon:hair",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:storm-details:martha-clarendon:dress",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:storm-details:mike-anderson-storm-of-the-century:workwear",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:storm-details:davey-hopewell:winter-clothing",
+        "category": "clothing"
+      }
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-28",
+  "tables": {
+    "source_document": [
+      {
+        "id": "source:character-evidence:fairy-tale",
+        "url": "https://parents.simonandschuster.com/9781668002193",
+        "title": "Simon & Schuster — Fairy Tale, Chapter 1",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-28",
+        "license_notice": "Names and paraphrased observations only."
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:character-evidence:frank-macintosh:frankie-elvis",
+        "subject_id": "character:frank-macintosh",
+        "predicate": "character-alias",
+        "value_text": "Frankie Elvis",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "First meeting in the hotel lobby",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:character-evidence:frank-macintosh:solar-elvis",
+        "subject_id": "character:frank-macintosh",
+        "predicate": "character-alias",
+        "value_text": "Solar Elvis",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "First meeting in the hotel lobby",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:character-evidence:radar-fairy-tale:breed",
+        "subject_id": "character:radar-fairy-tale",
+        "predicate": "physical-feature",
+        "value_text": "German shepherd.",
+        "context_work_id": "work:novel:fairy-tale",
+        "story_stage": "Andy Chen recounts seeing Radar",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:character-evidence:richie-tozier:trashmouth",
+        "subject_id": "character:richie-tozier",
+        "predicate": "character-alias",
+        "value_text": "Trashmouth",
+        "context_work_id": "work:novel:it",
+        "story_stage": "Literary character index",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:character-evidence:richie-tozier:richard-tozier",
+        "subject_id": "character:richie-tozier",
+        "predicate": "character-alias",
+        "value_text": "Richard Tozier",
+        "context_work_id": "work:novel:it",
+        "story_stage": "Literary character index",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:character-evidence:john-sully-sullivan:sully",
+        "subject_id": "character:john-sully-sullivan",
+        "predicate": "character-alias",
+        "value_text": "Sully",
+        "context_work_id": "work:novella:low-men-in-yellow-coats",
+        "story_stage": "Low Men in Yellow Coats overview",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:character-evidence:jim-danton:hair",
+        "subject_id": "character:jim-danton",
+        "predicate": "physical-feature",
+        "value_text": "Thinning hair that is turning gray.",
+        "context_work_id": "work:short-story:extra-hour",
+        "story_stage": "Opening; at the appointment with Soames",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:character-evidence:jim-danton:eyes",
+        "subject_id": "character:jim-danton",
+        "predicate": "physical-feature",
+        "value_text": "Bloodshot eyes.",
+        "context_work_id": "work:short-story:extra-hour",
+        "story_stage": "Opening; at the appointment with Soames",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:character-evidence:jim-danton:face",
+        "subject_id": "character:jim-danton",
+        "predicate": "physical-feature",
+        "value_text": "Dark circles under his eyes.",
+        "context_work_id": "work:short-story:extra-hour",
+        "story_stage": "Opening; at the appointment with Soames",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:character-evidence:radar-fairy-tale:breed",
+        "category": "species"
+      },
+      {
+        "assertion_id": "assertion:character-evidence:jim-danton:hair",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:character-evidence:jim-danton:eyes",
+        "category": "eyes"
+      },
+      {
+        "assertion_id": "assertion:character-evidence:jim-danton:face",
+        "category": "face"
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:character-evidence:frank-macintosh:frankie-elvis",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Chapter 1, section 1; nicknames used by Nick’s men",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Applies to the cited literary context."
+      },
+      {
+        "assertion_id": "assertion:character-evidence:frank-macintosh:solar-elvis",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Chapter 1, section 1; nicknames used by Nick’s men",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Applies to the cited literary context."
+      },
+      {
+        "assertion_id": "assertion:character-evidence:radar-fairy-tale:breed",
+        "source_id": "source:character-evidence:fairy-tale",
+        "locator": "Chapter 1; Andy Chen’s account",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Applies to the cited literary context."
+      },
+      {
+        "assertion_id": "assertion:character-evidence:richie-tozier:trashmouth",
+        "source_id": "source:bibliography:8a4fed47b9f48ab8053f4934",
+        "locator": "Characters: Tozier, Richard (Trashmouth)",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Applies to the cited literary context."
+      },
+      {
+        "assertion_id": "assertion:character-evidence:richie-tozier:richard-tozier",
+        "source_id": "source:bibliography:8a4fed47b9f48ab8053f4934",
+        "locator": "Characters: Tozier, Richard (Trashmouth)",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Applies to the cited literary context."
+      },
+      {
+        "assertion_id": "assertion:character-evidence:john-sully-sullivan:sully",
+        "source_id": "source:bibliography:951e68078e7e3b1e9b1c2702",
+        "locator": "Low Men in Yellow Coats synopsis",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Applies to the cited literary context."
+      },
+      {
+        "assertion_id": "assertion:character-evidence:jim-danton:hair",
+        "source_id": "source:short:ea9f0264ef1db31079835fa5",
+        "locator": "Opening excerpt; Soames observes Jim Danton",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Visible features at the appointment only."
+      },
+      {
+        "assertion_id": "assertion:character-evidence:jim-danton:eyes",
+        "source_id": "source:short:ea9f0264ef1db31079835fa5",
+        "locator": "Opening excerpt; Soames observes Jim Danton",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Visible features at the appointment only."
+      },
+      {
+        "assertion_id": "assertion:character-evidence:jim-danton:face",
+        "source_id": "source:short:ea9f0264ef1db31079835fa5",
+        "locator": "Opening excerpt; Soames observes Jim Danton",
+        "stance": "supports",
+        "checked_on": "2026-11-28",
+        "scope_note": "Visible features at the appointment only."
+      }
+    ]
+  }
+}

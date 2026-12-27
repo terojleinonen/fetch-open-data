@@ -1,0 +1,2028 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-09",
+  "scope": "The Stand — novel; 1990 Complete & Uncut reference version",
+  "methodology": "Prominence and grouping are editorial reading aids, not an official ranking or a moral verdict. This room follows the Complete & Uncut novel and separately flags documented edition differences. It is a substantial curated cast, not every passing name in the official index. No television-only identity, casting detail or composite has been imported. Public references do not constitute named-edition primary verification.",
+  "groups": [
+    {
+      "id": "boulder",
+      "label": "Boulder & its travelers",
+      "note": "Dreams of a community"
+    },
+    {
+      "id": "roads",
+      "label": "On the road",
+      "note": "Companions, families, difficult choices"
+    },
+    {
+      "id": "vegas",
+      "label": "Las Vegas",
+      "note": "The dark man’s growing order"
+    },
+    {
+      "id": "outbreak",
+      "label": "The outbreak",
+      "note": "Project Blue and Arnette"
+    }
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "StephenKing.com — Complete & Uncut synopsis and index",
+      "url": "https://stephenking.com/works/novel/stand-the-complete-uncut-edition.html",
+      "level": "Official reference",
+      "note": "Names and brief roles in the 1990 work index. An index match does not establish identical content in 1978.",
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "original",
+      "title": "StephenKing.com — The Stand (1978)",
+      "url": "https://stephenking.com/works/novel/stand.html",
+      "level": "Official description",
+      "note": "Original release and the central conflict; not an exhaustive original-edition cast.",
+      "sourceRef": "source:1555b0d61ca748f9e7f8e0ad"
+    },
+    {
+      "id": "analysis",
+      "title": "SuperSummary — public character analysis",
+      "url": "https://www.supersummary.com/the-stand/major-character-analysis/",
+      "level": "Secondary reference",
+      "note": "Only the publicly readable character notes were consulted. Descriptions here are short original paraphrases.",
+      "sourceRef": "source:e1110674b80004583f3e2843"
+    },
+    {
+      "id": "guide",
+      "title": "SuperSummary — public character list",
+      "url": "https://www.supersummary.com/the-stand/character-list/",
+      "level": "Secondary reference",
+      "note": "Literary roles and relationships. Its prominence labels are not adopted as an official hierarchy.",
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "cast",
+      "title": "Wikipedia — list of The Stand characters",
+      "url": "https://en.wikipedia.org/wiki/List_of_The_Stand_characters",
+      "level": "Secondary reference",
+      "note": "Novel sections only; this reference requests additional citations. No screen-specific details are imported.",
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "novel",
+      "title": "Wikipedia — The Stand",
+      "url": "https://en.wikipedia.org/wiki/The_Stand",
+      "level": "Secondary reference",
+      "note": "Novel plot and publication context; secondary support, not chapter/page verification.",
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    },
+    {
+      "id": "flagg",
+      "title": "Wikipedia — Randall Flagg",
+      "url": "https://en.wikipedia.org/wiki/Randall_Flagg",
+      "level": "Secondary reference",
+      "note": "Only his role in The Stand is used. This room makes no automatic shared-continuity claim.",
+      "sourceRef": "source:dd61bbd2b504e895c1bbba2c"
+    },
+    {
+      "id": "editions",
+      "title": "ComicBook.com — versions of The Stand",
+      "url": "https://comicbook.com/tv-shows/news/the-stand-versions-explained-cbs-all-access-stephen-king/",
+      "level": "Secondary reference",
+      "note": "Supports the restored Kid storyline and version differences. Television discussion is excluded from the cast.",
+      "sourceRef": "source:1c7a6c66a44cfcc96fb7e304"
+    }
+  ],
+  "characters": [
+    {
+      "slug": "stu-redman",
+      "name": "Stu Redman",
+      "level": "main",
+      "group": "boulder",
+      "role": "The survivor",
+      "summary": "A man from Arnette whose resistance to the superflu draws government attention.",
+      "facts": [
+        "Travels with Glen and Frannie.",
+        "Becomes a Free Zone leader."
+      ],
+      "sourceId": "analysis",
+      "aliases": [
+        "Stuart Redman"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": "/characters/stu-redman",
+      "sourceIds": [
+        "analysis"
+      ],
+      "sourceRef": "source:e1110674b80004583f3e2843"
+    },
+    {
+      "slug": "frannie-goldsmith",
+      "name": "Frannie Goldsmith",
+      "level": "main",
+      "group": "boulder",
+      "role": "A future to protect",
+      "summary": "A pregnant student from Maine facing the loss of her familiar world.",
+      "facts": [
+        "Leaves Ogunquit with Harold.",
+        "Her relationship with Stu becomes central."
+      ],
+      "sourceId": "analysis",
+      "aliases": [
+        "Frances Goldsmith",
+        "Fran Goldsmith",
+        "Frances Rebecca Goldsmith"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": "/characters/frannie-goldsmith",
+      "sourceIds": [
+        "analysis"
+      ],
+      "sourceRef": "source:e1110674b80004583f3e2843"
+    },
+    {
+      "slug": "larry-underwood",
+      "name": "Larry Underwood",
+      "level": "main",
+      "group": "boulder",
+      "role": "Learning responsibility",
+      "summary": "A rising musician forced to reconsider how he treats other people.",
+      "facts": [
+        "Begins his plague story in New York.",
+        "Leads a traveling group west."
+      ],
+      "sourceId": "analysis",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": "/characters/larry-underwood",
+      "sourceIds": [
+        "analysis",
+        "guide"
+      ],
+      "sourceRef": "source:e1110674b80004583f3e2843"
+    },
+    {
+      "slug": "nick-andros",
+      "name": "Nick Andros",
+      "level": "main",
+      "group": "boulder",
+      "role": "A voice in writing",
+      "summary": "A deaf drifter who communicates through writing and becomes an organizer.",
+      "facts": [
+        "Meets Tom in Oklahoma.",
+        "Helps shape the Free Zone."
+      ],
+      "sourceId": "analysis",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": "His injury sequence differs between the 1978 and 1990 texts; this room does not merge those accounts.",
+      "editionSourceId": "cast",
+      "laterFacts": [],
+      "profileHref": "/characters/nick-andros",
+      "sourceIds": [
+        "analysis"
+      ],
+      "sourceRef": "source:e1110674b80004583f3e2843"
+    },
+    {
+      "slug": "mother-abagail",
+      "name": "Mother Abagail",
+      "level": "main",
+      "group": "boulder",
+      "role": "The dream of sanctuary",
+      "summary": "An elderly woman whose dreams draw survivors toward a different kind of community.",
+      "facts": [
+        "Also named Abagail Freemantle.",
+        "108 years old in the novel."
+      ],
+      "sourceId": "analysis",
+      "aliases": [
+        "Abagail Freemantle"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": "/characters/mother-abagail",
+      "sourceIds": [
+        "analysis"
+      ],
+      "sourceRef": "source:e1110674b80004583f3e2843"
+    },
+    {
+      "slug": "tom-cullen",
+      "name": "Tom Cullen",
+      "level": "main",
+      "group": "boulder",
+      "role": "Trust and intuition",
+      "summary": "A man with an intellectual disability who forms a deep friendship with Nick.",
+      "facts": [
+        "Travels west with Nick.",
+        "Known for his M-O-O-N expressions."
+      ],
+      "sourceId": "guide",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [
+        {
+          "text": "Helps the injured Stu return to Boulder.",
+          "sourceId": "novel",
+          "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+        }
+      ],
+      "profileHref": "/characters/tom-cullen",
+      "sourceIds": [
+        "guide"
+      ],
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "slug": "glen-bateman",
+      "name": "Glen Bateman",
+      "level": "main",
+      "group": "boulder",
+      "role": "Thinking about society",
+      "summary": "A retired sociologist who asks what survivors might build from the ruins.",
+      "facts": [
+        "Travels with Stu.",
+        "Kojak is his canine companion."
+      ],
+      "sourceId": "analysis",
+      "aliases": [
+        "Glendon Pequod Bateman"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": "/characters/glen-bateman",
+      "sourceIds": [
+        "analysis"
+      ],
+      "sourceRef": "source:e1110674b80004583f3e2843"
+    },
+    {
+      "slug": "ralph-brentner",
+      "name": "Ralph Brentner",
+      "level": "main",
+      "group": "boulder",
+      "role": "Practical solidarity",
+      "summary": "A resourceful survivor who joins Nick and Tom.",
+      "facts": [
+        "Skilled with tools and machinery.",
+        "Serves on the Free Zone committee."
+      ],
+      "sourceId": "cast",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": "/characters/ralph-brentner",
+      "sourceIds": [
+        "cast"
+      ],
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "slug": "randall-flagg",
+      "name": "Randall Flagg",
+      "level": "main",
+      "group": "vegas",
+      "role": "The promise of order",
+      "summary": "The supernatural dark man building a rival community in Las Vegas.",
+      "facts": [
+        "Uses dreams to attract followers.",
+        "Also called the Walkin Dude."
+      ],
+      "sourceId": "flagg",
+      "aliases": [
+        "The Dark Man",
+        "The Walkin Dude"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": "/characters/randall-flagg",
+      "sourceIds": [
+        "flagg"
+      ],
+      "sourceRef": "source:dd61bbd2b504e895c1bbba2c"
+    },
+    {
+      "slug": "lloyd-henreid",
+      "name": "Lloyd Henreid",
+      "level": "main",
+      "group": "vegas",
+      "role": "Loyalty and debt",
+      "summary": "A prisoner whose rescue by Flagg becomes the basis of his loyalty.",
+      "facts": [
+        "Becomes Flagg’s lieutenant.",
+        "Poke Freeman is his criminal accomplice."
+      ],
+      "sourceId": "guide",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": "/characters/lloyd-henreid",
+      "sourceIds": [
+        "guide"
+      ],
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "slug": "donald-merwin-elbert",
+      "name": "Donald Merwin Elbert",
+      "level": "main",
+      "group": "vegas",
+      "role": "The firestarter",
+      "summary": "Known as Trashcan Man, he is drawn toward Flagg and destructive fire.",
+      "facts": [
+        "Travels west.",
+        "Works on Flagg’s weapons supply."
+      ],
+      "sourceId": "analysis",
+      "aliases": [
+        "Trashcan Man",
+        "The Trashcan Man"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [
+        {
+          "text": "Brings a nuclear weapon to Las Vegas.",
+          "sourceId": "novel",
+          "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+        }
+      ],
+      "profileHref": "/characters/donald-merwin-elbert",
+      "sourceIds": [
+        "analysis"
+      ],
+      "sourceRef": "source:e1110674b80004583f3e2843"
+    },
+    {
+      "slug": "harold-lauder",
+      "name": "Harold Lauder",
+      "level": "main",
+      "group": "roads",
+      "role": "Resentment at a crossroads",
+      "summary": "A gifted, isolated teenager traveling with Frannie.",
+      "facts": [
+        "Longs for Frannie’s affection.",
+        "Resents her growing bond with Stu."
+      ],
+      "sourceId": "guide",
+      "aliases": [
+        "Harold Emery Lauder"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": "/characters/harold-lauder",
+      "sourceIds": [
+        "guide"
+      ],
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "slug": "nadine-cross",
+      "name": "Nadine Cross",
+      "level": "main",
+      "group": "roads",
+      "role": "A divided allegiance",
+      "summary": "A teacher caring for a boy called Joe while struggling with a dark sense of destiny.",
+      "facts": [
+        "Meets Larry’s traveling party.",
+        "Joe also has the name Leo Rockway."
+      ],
+      "sourceId": "guide",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": "/characters/nadine-cross",
+      "sourceIds": [
+        "guide"
+      ],
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "slug": "leo-rockway",
+      "name": "Leo Rockway",
+      "level": "supporting",
+      "group": "roads",
+      "role": "The boy called Joe",
+      "summary": "A child traveling with Nadine.",
+      "facts": [
+        "Also known as Joe.",
+        "Becomes close to Larry."
+      ],
+      "sourceId": "cast",
+      "aliases": [
+        "Joe"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "cast"
+      ],
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "slug": "kojak",
+      "name": "Kojak",
+      "level": "supporting",
+      "group": "boulder",
+      "role": "The faithful companion",
+      "summary": "Glen’s dog.",
+      "facts": [
+        "An Irish Setter in the novel.",
+        "Also called Big Steve."
+      ],
+      "sourceId": "cast",
+      "aliases": [
+        "Big Steve"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "cast"
+      ],
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "slug": "lucy-swann",
+      "name": "Lucy Swann",
+      "level": "supporting",
+      "group": "boulder",
+      "role": "A new household",
+      "summary": "A survivor who joins Larry.",
+      "facts": [
+        "Cares for Leo."
+      ],
+      "sourceId": "cast",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "cast"
+      ],
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "slug": "susan-stern",
+      "name": "Susan Stern",
+      "level": "supporting",
+      "group": "boulder",
+      "role": "Building the Free Zone",
+      "summary": "A member of the governing committee.",
+      "facts": [
+        "Connected to Dayna’s story."
+      ],
+      "sourceId": "cast",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": "The captivity-and-rescue background described by the reference belongs to the expanded text.",
+      "editionSourceId": "cast",
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "cast"
+      ],
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "slug": "dayna-jurgens",
+      "name": "Dayna Jurgens",
+      "level": "supporting",
+      "group": "boulder",
+      "role": "A survivor with resolve",
+      "summary": "A physical-training instructor.",
+      "facts": [
+        "Has ties to Susan."
+      ],
+      "sourceId": "cast",
+      "aliases": [
+        "Dayna Jurgins"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": "Her expanded-text rescue background is not treated as a shared 1978 scene.",
+      "editionSourceId": "cast",
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "cast"
+      ],
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "slug": "judge-richard-farris",
+      "name": "Judge Richard Farris",
+      "level": "supporting",
+      "group": "boulder",
+      "role": "The experienced observer",
+      "summary": "A retired judge.",
+      "facts": [
+        "Joins Larry’s travelers."
+      ],
+      "sourceId": "cast",
+      "aliases": [
+        "The Judge",
+        "Richard Farris"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "cast"
+      ],
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "slug": "rita-blakemoor",
+      "name": "Rita Blakemoor",
+      "level": "supporting",
+      "group": "roads",
+      "role": "Leaving New York",
+      "summary": "Larry’s early traveling companion.",
+      "facts": [
+        "Shares his escape from the city."
+      ],
+      "sourceId": "cast",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "cast"
+      ],
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "slug": "julie-lawry",
+      "name": "Julie Lawry",
+      "level": "supporting",
+      "group": "roads",
+      "role": "An uneasy encounter",
+      "summary": "A young survivor met by Nick.",
+      "facts": [
+        "Later reaches Las Vegas."
+      ],
+      "sourceId": "cast",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "cast"
+      ],
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "slug": "whitney-horgan",
+      "name": "Whitney Horgan",
+      "level": "supporting",
+      "group": "vegas",
+      "role": "Inside the machinery",
+      "summary": "A cook in Flagg’s settlement.",
+      "facts": [
+        "An associate of Lloyd."
+      ],
+      "sourceId": "cast",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "cast"
+      ],
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "slug": "barry-dorgan",
+      "name": "Barry Dorgan",
+      "level": "supporting",
+      "group": "vegas",
+      "role": "Keeping order",
+      "summary": "A security figure in Las Vegas.",
+      "facts": [
+        "Works for Flagg’s community."
+      ],
+      "sourceId": "cast",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "cast"
+      ],
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "slug": "jenny-engstrom",
+      "name": "Jenny Engstrom",
+      "level": "supporting",
+      "group": "vegas",
+      "role": "Another road west",
+      "summary": "A former dancer.",
+      "facts": [
+        "Joins the Las Vegas side."
+      ],
+      "sourceId": "cast",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "cast"
+      ],
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "slug": "rat-man",
+      "name": "Rat Man",
+      "level": "supporting",
+      "group": "vegas",
+      "role": "In Flagg’s circle",
+      "summary": "One of Flagg’s followers.",
+      "facts": [
+        "Also styled Rat-Man."
+      ],
+      "sourceId": "cast",
+      "aliases": [
+        "Rat-Man"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": "/characters/rat-man",
+      "sourceIds": [
+        "cast"
+      ],
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "slug": "the-kid",
+      "name": "The Kid",
+      "level": "supporting",
+      "group": "roads",
+      "role": "The dangerous companion",
+      "summary": "A threatening figure on Trashcan Man’s journey.",
+      "facts": [
+        "His extended encounter is part of the restored material."
+      ],
+      "sourceId": "editions",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": "The extended Kid encounter is restored in 1990. Public references differ about brief earlier appearances or recollections, so presence in the 1978 text remains provisional until a named edition is checked.",
+      "editionSourceId": "editions",
+      "laterFacts": [],
+      "profileHref": "/characters/the-kid",
+      "editionCaveatSourceIds": [
+        "cast",
+        "editions"
+      ],
+      "sourceIds": [
+        "editions"
+      ],
+      "sourceRef": "source:1c7a6c66a44cfcc96fb7e304"
+    },
+    {
+      "slug": "charles-campion",
+      "name": "Charles Campion",
+      "level": "supporting",
+      "group": "outbreak",
+      "role": "The escape",
+      "summary": "A guard who flees the contaminated facility.",
+      "facts": [
+        "Travels with his family."
+      ],
+      "sourceId": "novel",
+      "aliases": [
+        "Charlie Campion",
+        "Charles D. Campion"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "novel"
+      ],
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    },
+    {
+      "slug": "william-starkey",
+      "name": "William Starkey",
+      "level": "supporting",
+      "group": "outbreak",
+      "role": "Project Blue command",
+      "summary": "The general overseeing Project Blue.",
+      "facts": [
+        "Works with Len Creighton."
+      ],
+      "sourceId": "cast",
+      "aliases": [
+        "Billy Starkey",
+        "General Starkey"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "cast"
+      ],
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "slug": "len-creighton",
+      "name": "Len Creighton",
+      "level": "supporting",
+      "group": "outbreak",
+      "role": "The chain of command",
+      "summary": "Starkey’s aide.",
+      "facts": [
+        "Involved in containment efforts."
+      ],
+      "sourceId": "cast",
+      "aliases": [
+        "Len Carsleigh"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": "The pre-1990 name is Len Carsleigh; Creighton is the expanded-text name. One identity is shown here, with the variant explicitly scoped.",
+      "editionSourceId": "cast",
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "cast"
+      ],
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "slug": "peter-goldsmith",
+      "name": "Peter Goldsmith",
+      "level": "supporting",
+      "group": "roads",
+      "role": "Frannie’s father",
+      "summary": "Frannie’s father.",
+      "facts": [
+        "Married to Carla."
+      ],
+      "sourceId": "official",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "teddy-weizak",
+      "name": "Teddy Weizak",
+      "level": "supporting",
+      "group": "boulder",
+      "role": "The work of rebuilding",
+      "summary": "Burial-crew worker.",
+      "facts": [
+        "Free Zone resident."
+      ],
+      "sourceId": "official",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "andrew-freeman",
+      "name": "Andrew Freeman",
+      "level": "supporting",
+      "group": "outbreak",
+      "role": "Before the prison cell",
+      "summary": "Lloyd’s criminal accomplice.",
+      "facts": [
+        "Known as Poke."
+      ],
+      "sourceId": "guide",
+      "aliases": [
+        "Poke Freeman",
+        "Andrew Poke Freeman"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "guide"
+      ],
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "slug": "sally-campion",
+      "name": "Sally Campion",
+      "level": "wider",
+      "group": "outbreak",
+      "role": "The Campion family",
+      "summary": "Charles’s wife.",
+      "facts": [
+        "LaVon’s mother."
+      ],
+      "sourceId": "official",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "lavon-campion",
+      "name": "LaVon Campion",
+      "level": "wider",
+      "group": "outbreak",
+      "role": "The Campion family",
+      "summary": "An infant.",
+      "facts": [
+        "Charles and Sally’s daughter."
+      ],
+      "sourceId": "official",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "john-baker",
+      "name": "John Baker",
+      "level": "wider",
+      "group": "roads",
+      "role": "Shoyo",
+      "summary": "Nick’s sheriff ally.",
+      "facts": [
+        "Jane’s husband."
+      ],
+      "sourceId": "official",
+      "aliases": [
+        "Sheriff Baker"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "jane-baker",
+      "name": "Jane Baker",
+      "level": "wider",
+      "group": "roads",
+      "role": "Shoyo",
+      "summary": "John Baker’s wife.",
+      "facts": [
+        "Ray Booth’s sister."
+      ],
+      "sourceId": "official",
+      "aliases": [
+        "Jane Booth"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "ray-booth",
+      "name": "Ray Booth",
+      "level": "wider",
+      "group": "roads",
+      "role": "Shoyo",
+      "summary": "Jane’s brother.",
+      "facts": [
+        "Connected to Nick’s assault."
+      ],
+      "sourceId": "guide",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "guide"
+      ],
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "slug": "alice-underwood",
+      "name": "Alice Underwood",
+      "level": "wider",
+      "group": "roads",
+      "role": "Larry’s family",
+      "summary": "Larry’s mother.",
+      "facts": [
+        "Lives in New York."
+      ],
+      "sourceId": "novel",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "novel"
+      ],
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    },
+    {
+      "slug": "carla-goldsmith",
+      "name": "Carla Goldsmith",
+      "level": "wider",
+      "group": "roads",
+      "role": "Frannie’s family",
+      "summary": "Frannie’s mother.",
+      "facts": [
+        "Peter’s wife."
+      ],
+      "sourceId": "official",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "jesse-rider",
+      "name": "Jesse Rider",
+      "level": "wider",
+      "group": "roads",
+      "role": "Frannie’s past",
+      "summary": "Frannie’s former boyfriend.",
+      "facts": [
+        "Father of her baby."
+      ],
+      "sourceId": "guide",
+      "aliases": [
+        "Jess Rider"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "guide"
+      ],
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "slug": "bill-hapscomb",
+      "name": "Bill Hapscomb",
+      "level": "wider",
+      "group": "outbreak",
+      "role": "Arnette",
+      "summary": "Texaco owner.",
+      "facts": [
+        "His station is near Arnette."
+      ],
+      "sourceId": "official",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "norman-bruett",
+      "name": "Norman Bruett",
+      "level": "wider",
+      "group": "outbreak",
+      "role": "Arnette",
+      "summary": "A Texaco customer.",
+      "facts": [
+        "Present at Campion’s arrival."
+      ],
+      "sourceId": "official",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "henry-carmichael",
+      "name": "Henry Carmichael",
+      "level": "wider",
+      "group": "outbreak",
+      "role": "Arnette",
+      "summary": "A Texaco customer.",
+      "facts": [
+        "Present at Campion’s arrival."
+      ],
+      "sourceId": "official",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "joe-bob-brentwood",
+      "name": "Joe Bob Brentwood",
+      "level": "wider",
+      "group": "outbreak",
+      "role": "The spreading outbreak",
+      "summary": "A state policeman.",
+      "facts": [
+        "Bill Hapscomb’s cousin."
+      ],
+      "sourceId": "official",
+      "aliases": [
+        "Joseph Robert Brentwood"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "dick-ellis",
+      "name": "Dick Ellis",
+      "level": "wider",
+      "group": "boulder",
+      "role": "Nick’s traveling circle",
+      "summary": "A veterinarian.",
+      "facts": [
+        "Travels with Nick’s company."
+      ],
+      "sourceId": "official",
+      "aliases": [
+        "Richard Ellis"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "gina-mccone",
+      "name": "Gina McCone",
+      "level": "wider",
+      "group": "boulder",
+      "role": "Nick’s traveling circle",
+      "summary": "A young traveler.",
+      "facts": [
+        "Dick treats her leg."
+      ],
+      "sourceId": "official",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "olivia-walker",
+      "name": "Olivia Walker",
+      "level": "wider",
+      "group": "boulder",
+      "role": "The gathering",
+      "summary": "An early arrival.",
+      "facts": [
+        "Reaches Mother Abagail’s group."
+      ],
+      "sourceId": "official",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "june-brinkmeyer",
+      "name": "June Brinkmeyer",
+      "level": "wider",
+      "group": "boulder",
+      "role": "The gathering",
+      "summary": "A survivor.",
+      "facts": [
+        "Joins Mother Abagail."
+      ],
+      "sourceId": "official",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "patty-kroger",
+      "name": "Patty Kroger",
+      "level": "wider",
+      "group": "roads",
+      "role": "The rescued travelers",
+      "summary": "A freed captive.",
+      "facts": [
+        "Rescued by Stu’s party."
+      ],
+      "sourceId": "official",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "mark-braddock",
+      "name": "Mark Braddock",
+      "level": "wider",
+      "group": "roads",
+      "role": "Fellow travelers",
+      "summary": "Perion’s partner.",
+      "facts": [
+        "Part of the road narrative."
+      ],
+      "sourceId": "official",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "perion-mccarthy",
+      "name": "Perion McCarthy",
+      "level": "wider",
+      "group": "roads",
+      "role": "Fellow travelers",
+      "summary": "Mark’s partner.",
+      "facts": [
+        "Joins Stu’s party."
+      ],
+      "sourceId": "official",
+      "aliases": [
+        "Perlon McCarthy"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "bobby-terry",
+      "name": "Bobby Terry",
+      "level": "wider",
+      "group": "vegas",
+      "role": "The sentries",
+      "summary": "One of Flagg’s men.",
+      "facts": [
+        "Dave Roberts’s partner."
+      ],
+      "sourceId": "official",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "dave-roberts",
+      "name": "Dave Roberts",
+      "level": "wider",
+      "group": "vegas",
+      "role": "The sentries",
+      "summary": "One of Flagg’s men.",
+      "facts": [
+        "Bobby Terry’s partner."
+      ],
+      "sourceId": "official",
+      "aliases": [],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "official"
+      ],
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "slug": "peter-goldsmith-redman",
+      "name": "Peter Goldsmith-Redman",
+      "level": "wider",
+      "group": "roads",
+      "role": "The next generation",
+      "summary": "Frannie’s baby.",
+      "facts": [
+        "A separate person from her father."
+      ],
+      "sourceId": "novel",
+      "aliases": [
+        "Baby Peter"
+      ],
+      "referenceEdition": "1990 Complete & Uncut",
+      "editionNote": null,
+      "editionSourceId": null,
+      "laterFacts": [],
+      "profileHref": null,
+      "sourceIds": [
+        "novel"
+      ],
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "stand-1",
+      "source": "stu-redman",
+      "target": "frannie-goldsmith",
+      "label": "Partners.",
+      "sourceId": "analysis",
+      "spoiler": false,
+      "sourceRef": "source:e1110674b80004583f3e2843"
+    },
+    {
+      "id": "stand-2",
+      "source": "stu-redman",
+      "target": "glen-bateman",
+      "label": "Traveling friends.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-3",
+      "source": "nick-andros",
+      "target": "tom-cullen",
+      "label": "Close friends.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-4",
+      "source": "nick-andros",
+      "target": "ralph-brentner",
+      "label": "Traveling companions.",
+      "sourceId": "cast",
+      "spoiler": false,
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "stand-5",
+      "source": "tom-cullen",
+      "target": "ralph-brentner",
+      "label": "Traveling companions.",
+      "sourceId": "cast",
+      "spoiler": false,
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "stand-6",
+      "source": "glen-bateman",
+      "target": "kojak",
+      "label": "Human and canine companions.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-7",
+      "source": "mother-abagail",
+      "target": "stu-redman",
+      "label": "Spiritual guide.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-8",
+      "source": "mother-abagail",
+      "target": "frannie-goldsmith",
+      "label": "Spiritual guide.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-9",
+      "source": "mother-abagail",
+      "target": "larry-underwood",
+      "label": "Spiritual guide.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-10",
+      "source": "mother-abagail",
+      "target": "nick-andros",
+      "label": "Spiritual guide.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-11",
+      "source": "mother-abagail",
+      "target": "randall-flagg",
+      "label": "Opposing spiritual centers.",
+      "sourceId": "original",
+      "spoiler": false,
+      "sourceRef": "source:1555b0d61ca748f9e7f8e0ad"
+    },
+    {
+      "id": "stand-12",
+      "source": "randall-flagg",
+      "target": "lloyd-henreid",
+      "label": "Leader and lieutenant.",
+      "sourceId": "novel",
+      "spoiler": false,
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    },
+    {
+      "id": "stand-13",
+      "source": "randall-flagg",
+      "target": "donald-merwin-elbert",
+      "label": "Leader and follower.",
+      "sourceId": "flagg",
+      "spoiler": false,
+      "sourceRef": "source:dd61bbd2b504e895c1bbba2c"
+    },
+    {
+      "id": "stand-14",
+      "source": "lloyd-henreid",
+      "target": "donald-merwin-elbert",
+      "label": "Oversees his work.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-15",
+      "source": "harold-lauder",
+      "target": "frannie-goldsmith",
+      "label": "Early traveling companions.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-16",
+      "source": "harold-lauder",
+      "target": "stu-redman",
+      "label": "Jealous rival.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-17",
+      "source": "nadine-cross",
+      "target": "leo-rockway",
+      "label": "Caretaker.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-18",
+      "source": "larry-underwood",
+      "target": "leo-rockway",
+      "label": "Father figure.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-19",
+      "source": "larry-underwood",
+      "target": "nadine-cross",
+      "label": "Complicated attraction.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-20",
+      "source": "larry-underwood",
+      "target": "lucy-swann",
+      "label": "Partners.",
+      "sourceId": "cast",
+      "spoiler": false,
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "stand-21",
+      "source": "lucy-swann",
+      "target": "leo-rockway",
+      "label": "Caregiver.",
+      "sourceId": "cast",
+      "spoiler": false,
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "stand-22",
+      "source": "larry-underwood",
+      "target": "rita-blakemoor",
+      "label": "Leave New York together.",
+      "sourceId": "cast",
+      "spoiler": false,
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "stand-23",
+      "source": "larry-underwood",
+      "target": "judge-richard-farris",
+      "label": "Traveling companions.",
+      "sourceId": "cast",
+      "spoiler": false,
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "stand-24",
+      "source": "nick-andros",
+      "target": "julie-lawry",
+      "label": "Meet on the road.",
+      "sourceId": "cast",
+      "spoiler": false,
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "stand-25",
+      "source": "lloyd-henreid",
+      "target": "whitney-horgan",
+      "label": "Associates.",
+      "sourceId": "cast",
+      "spoiler": false,
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "stand-26",
+      "source": "randall-flagg",
+      "target": "barry-dorgan",
+      "label": "Part of his settlement.",
+      "sourceId": "cast",
+      "spoiler": false,
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "stand-27",
+      "source": "randall-flagg",
+      "target": "jenny-engstrom",
+      "label": "Part of his settlement.",
+      "sourceId": "cast",
+      "spoiler": false,
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "stand-28",
+      "source": "randall-flagg",
+      "target": "rat-man",
+      "label": "Part of his settlement.",
+      "sourceId": "cast",
+      "spoiler": false,
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "stand-29",
+      "source": "donald-merwin-elbert",
+      "target": "the-kid",
+      "label": "Dangerous traveling encounter.",
+      "sourceId": "editions",
+      "spoiler": false,
+      "sourceRef": "source:1c7a6c66a44cfcc96fb7e304"
+    },
+    {
+      "id": "stand-30",
+      "source": "charles-campion",
+      "target": "sally-campion",
+      "label": "Spouses.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-31",
+      "source": "charles-campion",
+      "target": "lavon-campion",
+      "label": "Father and daughter.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-32",
+      "source": "sally-campion",
+      "target": "lavon-campion",
+      "label": "Mother and daughter.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-33",
+      "source": "william-starkey",
+      "target": "len-creighton",
+      "label": "Commander and aide.",
+      "sourceId": "cast",
+      "spoiler": false,
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "stand-34",
+      "source": "charles-campion",
+      "target": "stu-redman",
+      "label": "Their paths meet at the station.",
+      "sourceId": "novel",
+      "spoiler": false,
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    },
+    {
+      "id": "stand-35",
+      "source": "bill-hapscomb",
+      "target": "joe-bob-brentwood",
+      "label": "Cousins.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-36",
+      "source": "bill-hapscomb",
+      "target": "norman-bruett",
+      "label": "Present at his station.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-37",
+      "source": "bill-hapscomb",
+      "target": "henry-carmichael",
+      "label": "Present at his station.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-38",
+      "source": "bill-hapscomb",
+      "target": "charles-campion",
+      "label": "Campion arrives at his station.",
+      "sourceId": "novel",
+      "spoiler": false,
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    },
+    {
+      "id": "stand-39",
+      "source": "john-baker",
+      "target": "nick-andros",
+      "label": "Sheriff and helper.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-40",
+      "source": "john-baker",
+      "target": "jane-baker",
+      "label": "Spouses.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-41",
+      "source": "jane-baker",
+      "target": "ray-booth",
+      "label": "Siblings.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-42",
+      "source": "ray-booth",
+      "target": "nick-andros",
+      "label": "Attacker and victim.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-43",
+      "source": "alice-underwood",
+      "target": "larry-underwood",
+      "label": "Mother and son.",
+      "sourceId": "novel",
+      "spoiler": false,
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    },
+    {
+      "id": "stand-44",
+      "source": "peter-goldsmith",
+      "target": "frannie-goldsmith",
+      "label": "Father and daughter.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-45",
+      "source": "carla-goldsmith",
+      "target": "frannie-goldsmith",
+      "label": "Mother and daughter.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-46",
+      "source": "carla-goldsmith",
+      "target": "peter-goldsmith",
+      "label": "Spouses.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-47",
+      "source": "jesse-rider",
+      "target": "frannie-goldsmith",
+      "label": "Former partners.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-48",
+      "source": "frannie-goldsmith",
+      "target": "peter-goldsmith-redman",
+      "label": "Mother and son.",
+      "sourceId": "novel",
+      "spoiler": false,
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    },
+    {
+      "id": "stand-49",
+      "source": "jesse-rider",
+      "target": "peter-goldsmith-redman",
+      "label": "Biological father.",
+      "sourceId": "novel",
+      "spoiler": false,
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    },
+    {
+      "id": "stand-50",
+      "source": "nick-andros",
+      "target": "dick-ellis",
+      "label": "Traveling companions.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-51",
+      "source": "dick-ellis",
+      "target": "gina-mccone",
+      "label": "Treats her injury.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-52",
+      "source": "mother-abagail",
+      "target": "olivia-walker",
+      "label": "Joins her gathering.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-53",
+      "source": "mother-abagail",
+      "target": "june-brinkmeyer",
+      "label": "Joins her gathering.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-54",
+      "source": "stu-redman",
+      "target": "patty-kroger",
+      "label": "His party frees her.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-55",
+      "source": "stu-redman",
+      "target": "perion-mccarthy",
+      "label": "Traveling companions.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-56",
+      "source": "perion-mccarthy",
+      "target": "mark-braddock",
+      "label": "Partners.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-57",
+      "source": "bobby-terry",
+      "target": "dave-roberts",
+      "label": "Sentries together.",
+      "sourceId": "official",
+      "spoiler": false,
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    },
+    {
+      "id": "stand-58",
+      "source": "lloyd-henreid",
+      "target": "andrew-freeman",
+      "label": "Criminal accomplices.",
+      "sourceId": "guide",
+      "spoiler": false,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-59",
+      "source": "nadine-cross",
+      "target": "harold-lauder",
+      "label": "Conspire against the committee.",
+      "sourceId": "novel",
+      "spoiler": true,
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    },
+    {
+      "id": "stand-60",
+      "source": "randall-flagg",
+      "target": "nadine-cross",
+      "label": "Draws her toward him.",
+      "sourceId": "guide",
+      "spoiler": true,
+      "sourceRef": "source:fdd63083038ee48cb4bbfc89"
+    },
+    {
+      "id": "stand-61",
+      "source": "randall-flagg",
+      "target": "harold-lauder",
+      "label": "Tempts him away from Boulder.",
+      "sourceId": "novel",
+      "spoiler": true,
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    },
+    {
+      "id": "stand-62",
+      "source": "susan-stern",
+      "target": "dayna-jurgens",
+      "label": "Recruits her as a spy.",
+      "sourceId": "cast",
+      "spoiler": true,
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "stand-63",
+      "source": "dayna-jurgens",
+      "target": "lloyd-henreid",
+      "label": "Infiltrates his circle.",
+      "sourceId": "cast",
+      "spoiler": true,
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "stand-64",
+      "source": "tom-cullen",
+      "target": "stu-redman",
+      "label": "Brings him home.",
+      "sourceId": "novel",
+      "spoiler": true,
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    },
+    {
+      "id": "stand-65",
+      "source": "judge-richard-farris",
+      "target": "bobby-terry",
+      "label": "Their mission ends in confrontation.",
+      "sourceId": "cast",
+      "spoiler": true,
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "id": "stand-66",
+      "source": "mother-abagail",
+      "target": "stu-redman",
+      "label": "Sends him toward Las Vegas.",
+      "sourceId": "novel",
+      "spoiler": true,
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    },
+    {
+      "id": "stand-67",
+      "source": "mother-abagail",
+      "target": "larry-underwood",
+      "label": "Sends him toward Las Vegas.",
+      "sourceId": "novel",
+      "spoiler": true,
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    },
+    {
+      "id": "stand-68",
+      "source": "mother-abagail",
+      "target": "glen-bateman",
+      "label": "Sends him toward Las Vegas.",
+      "sourceId": "novel",
+      "spoiler": true,
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    },
+    {
+      "id": "stand-69",
+      "source": "mother-abagail",
+      "target": "ralph-brentner",
+      "label": "Sends him toward Las Vegas.",
+      "sourceId": "novel",
+      "spoiler": true,
+      "sourceRef": "source:a02e8ae246a9e7295b4bb7b4"
+    }
+  ],
+  "communityRoles": [
+    {
+      "slug": "teddy-weizak",
+      "group": "boulder",
+      "label": "Burial crew",
+      "sourceId": "official",
+      "sourceRef": "source:84fc4aa535a7ece7a478a525"
+    }
+  ],
+  "editionNotes": [
+    {
+      "title": "One novel, two published texts",
+      "text": "First published in 1978; expanded and revised as Complete & Uncut in 1990. This room uses the expanded text as its reference version, not a claim that every scene occurs in both.",
+      "sourceId": "original",
+      "sourceRef": "source:1555b0d61ca748f9e7f8e0ad"
+    },
+    {
+      "title": "The Kid’s restored journey",
+      "text": "The extended Trashcan Man–Kid encounter belongs to the restored material. Public references differ about brief earlier appearances or recollections; the original-edition appearance remains provisional rather than being asserted absent.",
+      "sourceId": "editions",
+      "sourceRef": "source:1c7a6c66a44cfcc96fb7e304"
+    },
+    {
+      "title": "A name changes with the edition",
+      "text": "Len Carsleigh is the pre-1990 name; Len Creighton is used in the expanded text. These are not counted as two characters.",
+      "sourceId": "cast",
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    },
+    {
+      "title": "Changed backgrounds, not extra people",
+      "text": "Nick’s injury sequence and Susan and Dayna’s rescue backgrounds require version-specific treatment. Those differences are noted on the files instead of being silently combined.",
+      "sourceId": "cast",
+      "sourceRef": "source:8c630bd831ed5de746cb43fa"
+    }
+  ]
+}

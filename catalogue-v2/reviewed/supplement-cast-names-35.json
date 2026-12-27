@@ -1,0 +1,1594 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-16",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:roland-deschain",
+        "kind": "character",
+        "label": "Roland Deschain",
+        "slug": "roland-deschain"
+      },
+      {
+        "id": "character:eddie-dean",
+        "kind": "character",
+        "label": "Eddie Dean",
+        "slug": "eddie-dean"
+      },
+      {
+        "id": "character:susannah-dean",
+        "kind": "character",
+        "label": "Susannah Dean",
+        "slug": "susannah-dean"
+      },
+      {
+        "id": "character:jake-chambers",
+        "kind": "character",
+        "label": "Jake Chambers",
+        "slug": "jake-chambers"
+      },
+      {
+        "id": "character:oy",
+        "kind": "character",
+        "label": "Oy",
+        "slug": "oy"
+      },
+      {
+        "id": "character:donald-callahan",
+        "kind": "character",
+        "label": "Father Donald Callahan",
+        "slug": "donald-callahan"
+      },
+      {
+        "id": "character:wolves-calla",
+        "kind": "character",
+        "label": "The Wolves (Calla)",
+        "slug": "wolves-calla"
+      },
+      {
+        "id": "character:tian-calla",
+        "kind": "character",
+        "label": "Tian (Wolves of the Calla)",
+        "slug": "tian-calla"
+      },
+      {
+        "id": "character:mia-dark-tower",
+        "kind": "character",
+        "label": "Mia (The Dark Tower)",
+        "slug": "mia-dark-tower"
+      },
+      {
+        "id": "character:calvin-tower",
+        "kind": "character",
+        "label": "Calvin Tower",
+        "slug": "calvin-tower"
+      },
+      {
+        "id": "character:enrico-balazar",
+        "kind": "character",
+        "label": "Enrico Balazar",
+        "slug": "enrico-balazar"
+      },
+      {
+        "id": "character:stephen-king-dark-tower-portrayal",
+        "kind": "character",
+        "label": "Stephen King (The Dark Tower portrayal)",
+        "slug": "stephen-king-dark-tower-portrayal"
+      },
+      {
+        "id": "character:crimson-king",
+        "kind": "character",
+        "label": "The Crimson King",
+        "slug": "crimson-king"
+      },
+      {
+        "id": "character:ted-brautigan",
+        "kind": "character",
+        "label": "Ted Brautigan",
+        "slug": "ted-brautigan"
+      },
+      {
+        "id": "character:patrick-danville",
+        "kind": "character",
+        "label": "Patrick Danville",
+        "slug": "patrick-danville"
+      },
+      {
+        "id": "character:dinky-earnshaw",
+        "kind": "character",
+        "label": "Dinky Earnshaw",
+        "slug": "dinky-earnshaw"
+      },
+      {
+        "id": "character:mordred-deschain",
+        "kind": "character",
+        "label": "Mordred Deschain",
+        "slug": "mordred-deschain"
+      },
+      {
+        "id": "character:randall-flagg",
+        "kind": "character",
+        "label": "Randall Flagg",
+        "slug": "randall-flagg"
+      },
+      {
+        "id": "character:dandelo",
+        "kind": "character",
+        "label": "Dandelo",
+        "slug": "dandelo"
+      },
+      {
+        "id": "character:jamie-de-curry",
+        "kind": "character",
+        "label": "Jamie De Curry",
+        "slug": "jamie-de-curry"
+      },
+      {
+        "id": "character:bill-streeter",
+        "kind": "character",
+        "label": "Bill Streeter",
+        "slug": "bill-streeter"
+      },
+      {
+        "id": "character:hugh-peavy",
+        "kind": "character",
+        "label": "Hugh Peavy",
+        "slug": "hugh-peavy"
+      },
+      {
+        "id": "character:tim-ross",
+        "kind": "character",
+        "label": "Tim Ross",
+        "slug": "tim-ross"
+      },
+      {
+        "id": "character:nell-keyhole",
+        "kind": "character",
+        "label": "Nell (The Wind Through the Keyhole)",
+        "slug": "nell-keyhole"
+      },
+      {
+        "id": "character:bern-kells",
+        "kind": "character",
+        "label": "Bern Kells",
+        "slug": "bern-kells"
+      },
+      {
+        "id": "character:armaneeta",
+        "kind": "character",
+        "label": "Armaneeta",
+        "slug": "armaneeta"
+      },
+      {
+        "id": "character:maerlyn-keyhole",
+        "kind": "character",
+        "label": "Maerlyn (The Wind Through the Keyhole)",
+        "slug": "maerlyn-keyhole"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:roland-deschain",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:eddie-dean",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:susannah-dean",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jake-chambers",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:oy",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:donald-callahan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:wolves-calla",
+        "character_kind": "collective"
+      },
+      {
+        "id": "character:tian-calla",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mia-dark-tower",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:calvin-tower",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:enrico-balazar",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:stephen-king-dark-tower-portrayal",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:crimson-king",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:ted-brautigan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:patrick-danville",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dinky-earnshaw",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mordred-deschain",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:randall-flagg",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:dandelo",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:jamie-de-curry",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bill-streeter",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:hugh-peavy",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tim-ross",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:nell-keyhole",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bern-kells",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:armaneeta",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:maerlyn-keyhole",
+        "character_kind": "unknown"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast35:dark-tower-wolves-of-the-calla:roland-deschain",
+        "subject_id": "character:roland-deschain",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "context_work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-wolves-of-the-calla:eddie-dean",
+        "subject_id": "character:eddie-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "context_work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-wolves-of-the-calla:susannah-dean",
+        "subject_id": "character:susannah-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "context_work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-wolves-of-the-calla:jake-chambers",
+        "subject_id": "character:jake-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "context_work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-wolves-of-the-calla:oy",
+        "subject_id": "character:oy",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "context_work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-wolves-of-the-calla:donald-callahan",
+        "subject_id": "character:donald-callahan",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "context_work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-wolves-of-the-calla:wolves-calla",
+        "subject_id": "character:wolves-calla",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "context_work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-wolves-of-the-calla:tian-calla",
+        "subject_id": "character:tian-calla",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "context_work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-song-of-susannah:susannah-dean",
+        "subject_id": "character:susannah-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-song-of-susannah",
+        "context_work_id": "work:novel:dark-tower-song-of-susannah",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-song-of-susannah:roland-deschain",
+        "subject_id": "character:roland-deschain",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-song-of-susannah",
+        "context_work_id": "work:novel:dark-tower-song-of-susannah",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-song-of-susannah:eddie-dean",
+        "subject_id": "character:eddie-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-song-of-susannah",
+        "context_work_id": "work:novel:dark-tower-song-of-susannah",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-song-of-susannah:jake-chambers",
+        "subject_id": "character:jake-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-song-of-susannah",
+        "context_work_id": "work:novel:dark-tower-song-of-susannah",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-song-of-susannah:oy",
+        "subject_id": "character:oy",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-song-of-susannah",
+        "context_work_id": "work:novel:dark-tower-song-of-susannah",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-song-of-susannah:donald-callahan",
+        "subject_id": "character:donald-callahan",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-song-of-susannah",
+        "context_work_id": "work:novel:dark-tower-song-of-susannah",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-song-of-susannah:mia-dark-tower",
+        "subject_id": "character:mia-dark-tower",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-song-of-susannah",
+        "context_work_id": "work:novel:dark-tower-song-of-susannah",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-song-of-susannah:calvin-tower",
+        "subject_id": "character:calvin-tower",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-song-of-susannah",
+        "context_work_id": "work:novel:dark-tower-song-of-susannah",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-song-of-susannah:enrico-balazar",
+        "subject_id": "character:enrico-balazar",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-song-of-susannah",
+        "context_work_id": "work:novel:dark-tower-song-of-susannah",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-song-of-susannah:stephen-king-dark-tower-portrayal",
+        "subject_id": "character:stephen-king-dark-tower-portrayal",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-song-of-susannah",
+        "context_work_id": "work:novel:dark-tower-song-of-susannah",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower:roland-deschain",
+        "subject_id": "character:roland-deschain",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower:eddie-dean",
+        "subject_id": "character:eddie-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower:susannah-dean",
+        "subject_id": "character:susannah-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower:jake-chambers",
+        "subject_id": "character:jake-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower:oy",
+        "subject_id": "character:oy",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower:donald-callahan",
+        "subject_id": "character:donald-callahan",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower:mia-dark-tower",
+        "subject_id": "character:mia-dark-tower",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower:crimson-king",
+        "subject_id": "character:crimson-king",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower:ted-brautigan",
+        "subject_id": "character:ted-brautigan",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower:patrick-danville",
+        "subject_id": "character:patrick-danville",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower:dinky-earnshaw",
+        "subject_id": "character:dinky-earnshaw",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower:stephen-king-dark-tower-portrayal",
+        "subject_id": "character:stephen-king-dark-tower-portrayal",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower:mordred-deschain",
+        "subject_id": "character:mordred-deschain",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower:randall-flagg",
+        "subject_id": "character:randall-flagg",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower:dandelo",
+        "subject_id": "character:dandelo",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower",
+        "context_work_id": "work:novel:dark-tower",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:roland-deschain",
+        "subject_id": "character:roland-deschain",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "context_work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:eddie-dean",
+        "subject_id": "character:eddie-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "context_work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:susannah-dean",
+        "subject_id": "character:susannah-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "context_work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:jake-chambers",
+        "subject_id": "character:jake-chambers",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "context_work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:oy",
+        "subject_id": "character:oy",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "context_work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:jamie-de-curry",
+        "subject_id": "character:jamie-de-curry",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "context_work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "story_stage": "The Skin-Man, Roland’s recounted youth.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:bill-streeter",
+        "subject_id": "character:bill-streeter",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "context_work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "story_stage": "The Skin-Man, Roland’s recounted youth.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:hugh-peavy",
+        "subject_id": "character:hugh-peavy",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "context_work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "story_stage": "The Skin-Man, Roland’s recounted youth.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:tim-ross",
+        "subject_id": "character:tim-ross",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "context_work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "story_stage": "The Wind Through the Keyhole folktale, told within The Skin-Man; second embedded narrative level.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:nell-keyhole",
+        "subject_id": "character:nell-keyhole",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "context_work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "story_stage": "The Wind Through the Keyhole folktale, told within The Skin-Man; second embedded narrative level.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:bern-kells",
+        "subject_id": "character:bern-kells",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "context_work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "story_stage": "The Wind Through the Keyhole folktale, told within The Skin-Man; second embedded narrative level.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:armaneeta",
+        "subject_id": "character:armaneeta",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "context_work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "story_stage": "The Wind Through the Keyhole folktale, told within The Skin-Man; second embedded narrative level.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:maerlyn-keyhole",
+        "subject_id": "character:maerlyn-keyhole",
+        "predicate": "appearance",
+        "object_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "context_work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "story_stage": "The Wind Through the Keyhole folktale, told within The Skin-Man; second embedded narrative level.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:roland-deschain",
+        "source_id": "source:bibliography:8ed81327c718654b493eb643",
+        "locator": "From the Flap: Roland Deschain",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:eddie-dean",
+        "source_id": "source:bibliography:8ed81327c718654b493eb643",
+        "locator": "From the Flap: Eddie Dean",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:susannah-dean",
+        "source_id": "source:bibliography:8ed81327c718654b493eb643",
+        "locator": "From the Flap: Susannah",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:jake-chambers",
+        "source_id": "source:bibliography:8ed81327c718654b493eb643",
+        "locator": "From the Flap: Jake Chambers",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:oy",
+        "source_id": "source:bibliography:8ed81327c718654b493eb643",
+        "locator": "From the Flap: Oy",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:donald-callahan",
+        "source_id": "source:bibliography:8ed81327c718654b493eb643",
+        "locator": "Synopsis: Father Callahan, once of Salem’s Lot",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:wolves-calla",
+        "source_id": "source:bibliography:8ed81327c718654b493eb643",
+        "locator": "Synopsis: the Wolves",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:tian-calla",
+        "source_id": "source:cast35:calla-reading",
+        "locator": "Prologue Roont, Section 1: farmer Tian",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-song-of-susannah:susannah-dean",
+        "source_id": "source:cast35:dt6",
+        "locator": "Book VI overview: Susannah Dean",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-song-of-susannah:roland-deschain",
+        "source_id": "source:cast35:dt6",
+        "locator": "Book VI overview: Roland",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-song-of-susannah:eddie-dean",
+        "source_id": "source:cast35:dt6",
+        "locator": "Book VI overview: Eddie",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-song-of-susannah:jake-chambers",
+        "source_id": "source:cast35:dt6",
+        "locator": "Book VI overview: Jake",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-song-of-susannah:oy",
+        "source_id": "source:cast35:dt6",
+        "locator": "Book VI overview: Jake’s bumbler companion; Book VII overview names Oy",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-song-of-susannah:donald-callahan",
+        "source_id": "source:cast35:dt6",
+        "locator": "Book VI overview: Father Callahan",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-song-of-susannah:mia-dark-tower",
+        "source_id": "source:cast35:dt6",
+        "locator": "Book VI overview: Mia",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-song-of-susannah:calvin-tower",
+        "source_id": "source:cast35:dt6",
+        "locator": "Book VI overview: Calvin Tower",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-song-of-susannah:enrico-balazar",
+        "source_id": "source:cast35:dt6",
+        "locator": "Book VI overview: Eddie’s old enemy Balazar",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-song-of-susannah:stephen-king-dark-tower-portrayal",
+        "source_id": "source:cast35:dt6",
+        "locator": "Book VI overview: author Stephen King appears within the fiction",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:roland-deschain",
+        "source_id": "source:cast35:dt7",
+        "locator": "Book VII overview: Roland Deschain",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:eddie-dean",
+        "source_id": "source:cast35:dt7",
+        "locator": "Book VII overview: Eddie Dean",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:susannah-dean",
+        "source_id": "source:cast35:dt7",
+        "locator": "Book VII overview: Susannah Dean",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:jake-chambers",
+        "source_id": "source:cast35:dt7",
+        "locator": "Book VII overview: Jake Chambers",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:oy",
+        "source_id": "source:cast35:dt7",
+        "locator": "Book VII overview: bumbler Oy",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:donald-callahan",
+        "source_id": "source:cast35:dt7",
+        "locator": "Book VII overview: Father Callahan",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:mia-dark-tower",
+        "source_id": "source:cast35:dt7",
+        "locator": "Book VII overview: Mia",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:crimson-king",
+        "source_id": "source:cast34:dt-connections",
+        "locator": "Connections → Insomnia: Crimson King explicitly appears in The Dark Tower",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:ted-brautigan",
+        "source_id": "source:cast34:dt-connections",
+        "locator": "Connections → Hearts in Atlantis: Ted Brautigan is a major character in The Dark Tower",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:patrick-danville",
+        "source_id": "source:cast34:dt-connections",
+        "locator": "Connections → Insomnia: Patrick Danville accompanies Roland in The Dark Tower",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:dinky-earnshaw",
+        "source_id": "source:cast34:dt-connections",
+        "locator": "Connections → Everything’s Eventual: Dinky Earnshaw allies with Roland’s tet in The Dark Tower",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:stephen-king-dark-tower-portrayal",
+        "source_id": "source:cast34:dt-connections",
+        "locator": "Connections → 11/22/63: Stephen King participates in Dark Tower VII",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:mordred-deschain",
+        "source_id": "source:cast35:dt7-overview",
+        "locator": "Plot summary: Mordred Deschain",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:randall-flagg",
+        "source_id": "source:cast35:dt7-overview",
+        "locator": "Plot summary: Walter O’Dim; official Connections identifies Walter as Flagg",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:randall-flagg",
+        "source_id": "source:cast34:dt-connections",
+        "locator": "FLAGG, RANDALL: Walter O’Dim is a Dark Tower incarnation",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Canonical identity only; no screen identity or outcome imported."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower:dandelo",
+        "source_id": "source:cast35:dt7-overview",
+        "locator": "Plot summary: Dandelo / Joe Collins",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:roland-deschain",
+        "source_id": "source:cast35:keyhole-publisher",
+        "locator": "About the Book: Roland Deschain and his traveling ka-tet",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:eddie-dean",
+        "source_id": "source:cast35:keyhole-publisher",
+        "locator": "About the Book: Eddie",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:susannah-dean",
+        "source_id": "source:cast35:keyhole-publisher",
+        "locator": "About the Book: Susannah",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:jake-chambers",
+        "source_id": "source:cast35:keyhole-publisher",
+        "locator": "About the Book: Jake",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:oy",
+        "source_id": "source:cast35:keyhole-publisher",
+        "locator": "About the Book: Oy",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:jamie-de-curry",
+        "source_id": "source:cast35:keyhole-overview",
+        "locator": "Plot → The Skin-Man: Jamie De Curry",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:bill-streeter",
+        "source_id": "source:bibliography:1f962f493e447cbaa8b65b10",
+        "locator": "Synopsis: Bill Streeter, witness in Roland’s Skin-Man story",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:hugh-peavy",
+        "source_id": "source:cast35:keyhole-overview",
+        "locator": "Plot → The Skin-Man: Sheriff Hugh Peavy",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:tim-ross",
+        "source_id": "source:cast35:keyhole-overview",
+        "locator": "Plot → The Wind Through the Keyhole, story within The Skin-Man: Tim Ross",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:nell-keyhole",
+        "source_id": "source:cast35:keyhole-overview",
+        "locator": "Plot → story within The Skin-Man: Nell, Tim’s mother",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:bern-kells",
+        "source_id": "source:cast35:keyhole-overview",
+        "locator": "Plot → story within The Skin-Man: Bern Kells",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:armaneeta",
+        "source_id": "source:cast35:keyhole-overview",
+        "locator": "Plot → story within The Skin-Man: Armaneeta",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:maerlyn-keyhole",
+        "source_id": "source:cast35:keyhole-overview",
+        "locator": "Plot → story within The Skin-Man: Maerlyn",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:roland-deschain",
+        "character_id": "character:roland-deschain",
+        "work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:eddie-dean",
+        "character_id": "character:eddie-dean",
+        "work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:susannah-dean",
+        "character_id": "character:susannah-dean",
+        "work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:jake-chambers",
+        "character_id": "character:jake-chambers",
+        "work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:oy",
+        "character_id": "character:oy",
+        "work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:donald-callahan",
+        "character_id": "character:donald-callahan",
+        "work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:wolves-calla",
+        "character_id": "character:wolves-calla",
+        "work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-wolves-of-the-calla:tian-calla",
+        "character_id": "character:tian-calla",
+        "work_id": "work:novel:dark-tower-wolves-of-the-calla",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-song-of-susannah:susannah-dean",
+        "character_id": "character:susannah-dean",
+        "work_id": "work:novel:dark-tower-song-of-susannah",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-song-of-susannah:roland-deschain",
+        "character_id": "character:roland-deschain",
+        "work_id": "work:novel:dark-tower-song-of-susannah",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-song-of-susannah:eddie-dean",
+        "character_id": "character:eddie-dean",
+        "work_id": "work:novel:dark-tower-song-of-susannah",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-song-of-susannah:jake-chambers",
+        "character_id": "character:jake-chambers",
+        "work_id": "work:novel:dark-tower-song-of-susannah",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-song-of-susannah:oy",
+        "character_id": "character:oy",
+        "work_id": "work:novel:dark-tower-song-of-susannah",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-song-of-susannah:donald-callahan",
+        "character_id": "character:donald-callahan",
+        "work_id": "work:novel:dark-tower-song-of-susannah",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-song-of-susannah:mia-dark-tower",
+        "character_id": "character:mia-dark-tower",
+        "work_id": "work:novel:dark-tower-song-of-susannah",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-song-of-susannah:calvin-tower",
+        "character_id": "character:calvin-tower",
+        "work_id": "work:novel:dark-tower-song-of-susannah",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-song-of-susannah:enrico-balazar",
+        "character_id": "character:enrico-balazar",
+        "work_id": "work:novel:dark-tower-song-of-susannah",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-song-of-susannah:stephen-king-dark-tower-portrayal",
+        "character_id": "character:stephen-king-dark-tower-portrayal",
+        "work_id": "work:novel:dark-tower-song-of-susannah",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower:roland-deschain",
+        "character_id": "character:roland-deschain",
+        "work_id": "work:novel:dark-tower",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower:eddie-dean",
+        "character_id": "character:eddie-dean",
+        "work_id": "work:novel:dark-tower",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower:susannah-dean",
+        "character_id": "character:susannah-dean",
+        "work_id": "work:novel:dark-tower",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower:jake-chambers",
+        "character_id": "character:jake-chambers",
+        "work_id": "work:novel:dark-tower",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower:oy",
+        "character_id": "character:oy",
+        "work_id": "work:novel:dark-tower",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower:donald-callahan",
+        "character_id": "character:donald-callahan",
+        "work_id": "work:novel:dark-tower",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower:mia-dark-tower",
+        "character_id": "character:mia-dark-tower",
+        "work_id": "work:novel:dark-tower",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower:crimson-king",
+        "character_id": "character:crimson-king",
+        "work_id": "work:novel:dark-tower",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower:ted-brautigan",
+        "character_id": "character:ted-brautigan",
+        "work_id": "work:novel:dark-tower",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower:patrick-danville",
+        "character_id": "character:patrick-danville",
+        "work_id": "work:novel:dark-tower",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower:dinky-earnshaw",
+        "character_id": "character:dinky-earnshaw",
+        "work_id": "work:novel:dark-tower",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower:stephen-king-dark-tower-portrayal",
+        "character_id": "character:stephen-king-dark-tower-portrayal",
+        "work_id": "work:novel:dark-tower",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower:mordred-deschain",
+        "character_id": "character:mordred-deschain",
+        "work_id": "work:novel:dark-tower",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower:randall-flagg",
+        "character_id": "character:randall-flagg",
+        "work_id": "work:novel:dark-tower",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower:dandelo",
+        "character_id": "character:dandelo",
+        "work_id": "work:novel:dark-tower",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:roland-deschain",
+        "character_id": "character:roland-deschain",
+        "work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:eddie-dean",
+        "character_id": "character:eddie-dean",
+        "work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:susannah-dean",
+        "character_id": "character:susannah-dean",
+        "work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:jake-chambers",
+        "character_id": "character:jake-chambers",
+        "work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:oy",
+        "character_id": "character:oy",
+        "work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:jamie-de-curry",
+        "character_id": "character:jamie-de-curry",
+        "work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:bill-streeter",
+        "character_id": "character:bill-streeter",
+        "work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:hugh-peavy",
+        "character_id": "character:hugh-peavy",
+        "work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:tim-ross",
+        "character_id": "character:tim-ross",
+        "work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "role": "primary",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:nell-keyhole",
+        "character_id": "character:nell-keyhole",
+        "work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:bern-kells",
+        "character_id": "character:bern-kells",
+        "work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:armaneeta",
+        "character_id": "character:armaneeta",
+        "work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast35:dark-tower-the-wind-through-the-keyhole:maerlyn-keyhole",
+        "character_id": "character:maerlyn-keyhole",
+        "work_id": "work:novel:dark-tower-the-wind-through-the-keyhole",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only literary selection. Continuation characters retain their IDs. The King portrayal is a fictional character record, not the author/contributor identity. Mia remains distinct from Susannah. Keyhole separates the journey frame, The Skin-Man and the folktale within it; both nested levels are stored as embedded-story with precise stage notes. No physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast35:dt6",
+        "url": "https://stephenking.com/darktower/book/the_dark_tower_vi_song_of_susannah.html",
+        "title": "StephenKing.com — Dark Tower VI, literary book overview",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no source prose reproduced."
+      },
+      {
+        "id": "source:cast35:dt7",
+        "url": "https://stephenking.com/darktower/book/the_dark_tower_vii_the_dark_tower.html",
+        "title": "StephenKing.com — Dark Tower VII, literary book overview",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no source prose reproduced."
+      },
+      {
+        "id": "source:cast34:dt-connections",
+        "url": "https://stephenking.com/darktower/connections/",
+        "title": "StephenKing.com — Dark Tower official connections, Flagg identities",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no source prose reproduced."
+      },
+      {
+        "id": "source:cast35:dt7-overview",
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Tower_VII:_The_Dark_Tower",
+        "title": "Wikipedia — The Dark Tower VII, literary plot overview",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no source prose reproduced."
+      },
+      {
+        "id": "source:cast35:keyhole-publisher",
+        "url": "https://www.simonandschuster.net/books/The-Wind-Through-the-Keyhole/Stephen-King/The-Dark-Tower/9781451658903",
+        "title": "Simon & Schuster — The Wind Through the Keyhole, book description",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no source prose reproduced."
+      },
+      {
+        "id": "source:cast35:keyhole-overview",
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Tower:_The_Wind_Through_the_Keyhole",
+        "title": "Wikipedia — The Wind Through the Keyhole, nested literary narratives",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no source prose reproduced."
+      },
+      {
+        "id": "source:cast35:calla-reading",
+        "url": "https://reactormag.com/a-read-of-the-dark-tower-constant-reader-tackles-wolves-of-the-calla-prologue-qroontq/",
+        "title": "Suzanne Johnson — Wolves of the Calla prologue reading, Reactor, 2012-11-12",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no source prose reproduced."
+      }
+    ]
+  }
+}

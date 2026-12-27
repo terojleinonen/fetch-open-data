@@ -1,0 +1,117 @@
+{
+  "createdAt": "2026-11-09",
+  "tool": "Built-in image_gen",
+  "prompts": [
+    {
+      "slug": "margaret-white",
+      "name": "Margaret White",
+      "subject": "An imagined Margaret White from Carrie: a heavy-set middle-aged woman, white hair in a tight bun, rimless bifocal glasses, simple black high-neck dress. She stands quietly in a modest 1970s domestic hallway. Framed family photographs and carefully folded linen. Respectable public portrait, daylight, ordinary self-possession.",
+      "dark": "Preserve precisely her identity, pose, white bun, glasses and black dress. Darken the same home into forest-black shadow and dull rust-red lamplight. The hallway shadows form a narrowing enclosure around her, expression turns rigid; face remains legible. Psychological intensity, no gore or literal demon.",
+      "lightPrompt": "Use case: illustration-story / cinematic editorial interpretation. One vertical 3:4 artwork for a gothic literary archive website. Explicitly a freely imagined artistic reading, never a definitive canonical likeness. Beautiful fine material texture, muted parchment, forest green and rust palette. Full composition with crop-safe margins, subject occupies central two-thirds. No typography, no watermark, no logo, no film actor likeness. An imagined Margaret White from Carrie: a heavy-set middle-aged woman, white hair in a tight bun, rimless bifocal glasses, simple black high-neck dress. She stands quietly in a modest 1970s domestic hallway. Framed family photographs and carefully folded linen. Respectable public portrait, daylight, ordinary self-possession.",
+      "darkPrompt": "Use case: identity-preserve / same-composition edit. Edit target is the supplied light artwork. Create its dark/truth counterpart. Preserve precisely her identity, pose, white bun, glasses and black dress. Darken the same home into forest-black shadow and dull rust-red lamplight. The hallway shadows form a narrowing enclosure around her, expression turns rigid; face remains legible. Psychological intensity, no gore or literal demon. Same vertical 3:4 image. Freely imagined literary interpretation, no text or watermark."
+    },
+    {
+      "slug": "henry-bowers",
+      "name": "Henry Bowers",
+      "subject": "An imagined Henry Bowers from IT, a big strong twelve-year-old boy with a heavily waxed flat-top haircut, a faded pink 1950s motorcycle jacket with a small eagle emblem, jeans. Waist-up school yearbook portrait outdoors beside a school brick wall in 1958 Maine. He looks guarded, slightly defiant but recognizably an ordinary child. Daylight, film grain, restrained soft colors, no weapon.",
+      "dark": "Preserve exactly the same twelve-year-old face, flat-top hairstyle, pink jacket, age, pose and camera. Same wall after sunset, haunted forest-green shadows and subdued red light, expression more tense and defensive. A branching shadow behind him evokes pressure and anger. No weapon, no injuries, no gore, no adultification.",
+      "lightPrompt": "Use case: illustration-story / cinematic editorial interpretation. One vertical 3:4 artwork for a gothic literary archive website. Explicitly a freely imagined artistic reading, never a definitive canonical likeness. Beautiful fine material texture, muted parchment, forest green and rust palette. Full composition with crop-safe margins, subject occupies central two-thirds. No typography, no watermark, no logo, no film actor likeness. An imagined Henry Bowers from IT, a big strong twelve-year-old boy with a heavily waxed flat-top haircut, a faded pink 1950s motorcycle jacket with a small eagle emblem, jeans. Waist-up school yearbook portrait outdoors beside a school brick wall in 1958 Maine. He looks guarded, slightly defiant but recognizably an ordinary child. Daylight, film grain, restrained soft colors, no weapon.",
+      "darkPrompt": "Use case: identity-preserve / same-composition edit. Edit target is the supplied light artwork. Create its dark/truth counterpart. Preserve exactly the same twelve-year-old face, flat-top hairstyle, pink jacket, age, pose and camera. Same wall after sunset, haunted forest-green shadows and subdued red light, expression more tense and defensive. A branching shadow behind him evokes pressure and anger. No weapon, no injuries, no gore, no adultification. Same vertical 3:4 image. Freely imagined literary interpretation, no text or watermark."
+    },
+    {
+      "slug": "charlie-mcgee",
+      "name": "Charlie McGee",
+      "subject": "An imagined Charlie McGee from Firestarter, a seven-to-eight-year-old girl with fine shoulder-length blond hair, wide-set blue eyes, a simple moss-green corduroy pinafore over an ivory shirt. Waist-up candid portrait at a modest kitchen table, soft morning window light, a small glass of water, ordinary childhood. Gentle serious expression, no actor likeness, no flames.",
+      "dark": "Keep exact same child face, age, blond hair, clothes, pose, table and water glass. Change ambient light to deep forest-green night; a restrained warm amber light begins to glow in the water-glass reflection and along fingertips, suggesting heat without showing burning skin. Girl stays unharmed, calm and resolute. No destruction, no injury, no gore, no sensational flames.",
+      "lightPrompt": "Use case: illustration-story / cinematic editorial interpretation. One vertical 3:4 artwork for a gothic literary archive website. Explicitly a freely imagined artistic reading, never a definitive canonical likeness. Beautiful fine material texture, muted parchment, forest green and rust palette. Full composition with crop-safe margins, subject occupies central two-thirds. No typography, no watermark, no logo, no film actor likeness. An imagined Charlie McGee from Firestarter, a seven-to-eight-year-old girl with fine shoulder-length blond hair, wide-set blue eyes, a simple moss-green corduroy pinafore over an ivory shirt. Waist-up candid portrait at a modest kitchen table, soft morning window light, a small glass of water, ordinary childhood. Gentle serious expression, no actor likeness, no flames.",
+      "darkPrompt": "Use case: identity-preserve / same-composition edit. Edit target is the supplied light artwork. Create its dark/truth counterpart. Keep exact same child face, age, blond hair, clothes, pose, table and water glass. Change ambient light to deep forest-green night; a restrained warm amber light begins to glow in the water-glass reflection and along fingertips, suggesting heat without showing burning skin. Girl stays unharmed, calm and resolute. No destruction, no injury, no gore, no sensational flames. Same vertical 3:4 image. Freely imagined literary interpretation, no text or watermark."
+    },
+    {
+      "slug": "george-stark",
+      "name": "George Stark",
+      "subject": "An imagined George Stark from The Dark Half: tall powerfully built adult man, neat short blond hair, vivid blue eyes, heavy dark work shirt with rolled sleeves. Seated at a writer’s desk, blank ivory sheets and an old typewriter, hands at rest. A plausible author publicity portrait under diffused daylight, quiet confidence. No actor resemblance.",
+      "dark": "Keep the exact man, face, blond hair, blue eyes, pose, clothes, typewriter and layout. Deep green-black and dull red nocturnal lamplight. His reflection in the dark window is subtly delayed and fragmented, hints of black bird shadows on wall; his body remains intact and physically believable. Calm menace, no gore, no text.",
+      "lightPrompt": "Use case: illustration-story / cinematic editorial interpretation. One vertical 3:4 artwork for a gothic literary archive website. Explicitly a freely imagined artistic reading, never a definitive canonical likeness. Beautiful fine material texture, muted parchment, forest green and rust palette. Full composition with crop-safe margins, subject occupies central two-thirds. No typography, no watermark, no logo, no film actor likeness. An imagined George Stark from The Dark Half: tall powerfully built adult man, neat short blond hair, vivid blue eyes, heavy dark work shirt with rolled sleeves. Seated at a writer’s desk, blank ivory sheets and an old typewriter, hands at rest. A plausible author publicity portrait under diffused daylight, quiet confidence. No actor resemblance.",
+      "darkPrompt": "Use case: identity-preserve / same-composition edit. Edit target is the supplied light artwork. Create its dark/truth counterpart. Keep the exact man, face, blond hair, blue eyes, pose, clothes, typewriter and layout. Deep green-black and dull red nocturnal lamplight. His reflection in the dark window is subtly delayed and fragmented, hints of black bird shadows on wall; his body remains intact and physically believable. Calm menace, no gore, no text. Same vertical 3:4 image. Freely imagined literary interpretation, no text or watermark."
+    },
+    {
+      "slug": "kurt-barlow",
+      "name": "Kurt Barlow",
+      "subject": "An imagined Kurt Barlow from the novel Salem’s Lot: a distinguished mature European antique dealer with a pale human face, thick swept dark hair threaded with gray, dark tailored suit, ivory shirt. Hands visible on an antique chair back, stately old house interior. Discreet charming expression. Photographic human portrait in warm daylight, not the bald blue Nosferatu screen version. No actor resemblance.",
+      "dark": "Preserve exactly the same human facial identity, hair, pose, suit and room. Make the skin pallid, eyes reflect a restrained deep red and slightly part lips to hint at fine fangs without a monster grimace. The room falls into forest-black night with a narrow rust-red accent, face remains legible. Elegant hidden vampire interpretation, no bald blue monster, no gore.",
+      "lightPrompt": "Use case: illustration-story / cinematic editorial interpretation. One vertical 3:4 artwork for a gothic literary archive website. Explicitly a freely imagined artistic reading, never a definitive canonical likeness. Beautiful fine material texture, muted parchment, forest green and rust palette. Full composition with crop-safe margins, subject occupies central two-thirds. No typography, no watermark, no logo, no film actor likeness. An imagined Kurt Barlow from the novel Salem’s Lot: a distinguished mature European antique dealer with a pale human face, thick swept dark hair threaded with gray, dark tailored suit, ivory shirt. Hands visible on an antique chair back, stately old house interior. Discreet charming expression. Photographic human portrait in warm daylight, not the bald blue Nosferatu screen version. No actor resemblance.",
+      "darkPrompt": "Use case: identity-preserve / same-composition edit. Edit target is the supplied light artwork. Create its dark/truth counterpart. Preserve exactly the same human facial identity, hair, pose, suit and room. Make the skin pallid, eyes reflect a restrained deep red and slightly part lips to hint at fine fangs without a monster grimace. The room falls into forest-black night with a narrow rust-red accent, face remains legible. Elegant hidden vampire interpretation, no bald blue monster, no gore. Same vertical 3:4 image. Freely imagined literary interpretation, no text or watermark."
+    },
+    {
+      "slug": "blaine-the-mono",
+      "name": "Blaine the Mono",
+      "kind": "technical",
+      "subject": "A fictional librarian’s engineering plate interpreting Blaine the Mono from The Dark Tower: a sleek pale rose-pink monorail locomotive, aerodynamic elongated nose, dark front window and long train body, side three-quarter view on a raised rail over an empty terminal. Hand-drafted archival technical illustration in graphite, watercolor and faded blueprint lines on warm ivory paper. Beautiful intricate diagram-like composition without any readable labels, invented geometry, not an authentic engineering document. Daylight, tranquil precision. No human face.",
+      "dark": "Preserve the exact locomotive design, camera, technical lines, raised rail and paper edges. Flood the same invented technical plate with dark graphite and forest-green washes; train windows glow cold blue, faint red route-like lines converge toward the locomotive. The nose seems unnervingly watchful through reflections without adding a literal human face or mouth. A threatening intelligence suggested in the machine. No text, no logos, no gore.",
+      "lightPrompt": "Use case: illustration-story / cinematic editorial interpretation. One vertical 3:4 artwork for a gothic literary archive website. Explicitly a freely imagined artistic reading, never a definitive canonical likeness. Beautiful fine material texture, muted parchment, forest green and rust palette. Full composition with crop-safe margins, subject occupies central two-thirds. No typography, no watermark, no logo, no film actor likeness. A fictional librarian’s engineering plate interpreting Blaine the Mono from The Dark Tower: a sleek pale rose-pink monorail locomotive, aerodynamic elongated nose, dark front window and long train body, side three-quarter view on a raised rail over an empty terminal. Hand-drafted archival technical illustration in graphite, watercolor and faded blueprint lines on warm ivory paper. Beautiful intricate diagram-like composition without any readable labels, invented geometry, not an authentic engineering document. Daylight, tranquil precision. No human face.",
+      "darkPrompt": "Use case: identity-preserve / same-composition edit. Edit target is the supplied light artwork. Create its dark/truth counterpart. Preserve the exact locomotive design, camera, technical lines, raised rail and paper edges. Flood the same invented technical plate with dark graphite and forest-green washes; train windows glow cold blue, faint red route-like lines converge toward the locomotive. The nose seems unnervingly watchful through reflections without adding a literal human face or mouth. A threatening intelligence suggested in the machine. No text, no logos, no gore. Same vertical 3:4 image. Freely imagined literary interpretation, no text or watermark."
+    }
+  ],
+  "sources": [
+    {
+      "slug": "margaret-white",
+      "theme": "light",
+      "path": "exec-409930d3-3f46-4d81-964d-cc5c12660884.png"
+    },
+    {
+      "slug": "margaret-white",
+      "theme": "dark",
+      "path": "exec-6c3f18a1-098a-4f1e-be6a-92f47f212cb0.png"
+    },
+    {
+      "slug": "henry-bowers",
+      "theme": "light",
+      "path": "exec-88ad5838-7416-4379-bd76-2eb6dfc8a317.png"
+    },
+    {
+      "slug": "henry-bowers",
+      "theme": "dark",
+      "path": "exec-a6d9c393-3f2a-45c5-b9e0-e4186c76dd2d.png"
+    },
+    {
+      "slug": "charlie-mcgee",
+      "theme": "light",
+      "path": "exec-7debe820-6287-4c13-a679-693d784247a0.png"
+    },
+    {
+      "slug": "charlie-mcgee",
+      "theme": "dark",
+      "path": "exec-ede53aa4-ae95-4719-9a1c-201cd97db489.png"
+    },
+    {
+      "slug": "george-stark",
+      "theme": "light",
+      "path": "exec-05f34bc2-82c7-4ffa-99b2-756bc8ca68b4.png"
+    },
+    {
+      "slug": "george-stark",
+      "theme": "dark",
+      "path": "exec-eb63eb0a-5569-4446-a52e-edcd336427fd.png"
+    },
+    {
+      "slug": "kurt-barlow",
+      "theme": "light",
+      "path": "exec-5a118528-2502-44a4-9354-bda032c8b8d2.png"
+    },
+    {
+      "slug": "kurt-barlow",
+      "theme": "dark",
+      "path": "exec-34e6e25f-c413-4976-8156-1d590b541bbc.png"
+    },
+    {
+      "slug": "blaine-the-mono",
+      "theme": "light",
+      "path": "exec-3abd1910-d928-4a3a-9c97-3deedeadf608.png"
+    },
+    {
+      "slug": "blaine-the-mono",
+      "theme": "dark",
+      "path": "exec-2d81f8e1-377f-400f-8d38-5ab212c66871.png"
+    }
+  ]
+}

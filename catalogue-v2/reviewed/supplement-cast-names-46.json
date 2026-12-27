@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:jerry-tarkanian",
+        "kind": "character",
+        "label": "Jerry Tarkanian",
+        "slug": "jerry-tarkanian"
+      },
+      {
+        "id": "character:barney-fifth-quarter",
+        "kind": "character",
+        "label": "Barney (The Fifth Quarter)",
+        "slug": "barney-fifth-quarter"
+      },
+      {
+        "id": "character:keenan-fifth-quarter",
+        "kind": "character",
+        "label": "Keenan (The Fifth Quarter)",
+        "slug": "keenan-fifth-quarter"
+      },
+      {
+        "id": "character:sarge-fifth-quarter",
+        "kind": "character",
+        "label": "Sarge (The Fifth Quarter)",
+        "slug": "sarge-fifth-quarter"
+      },
+      {
+        "id": "character:jagger-fifth-quarter",
+        "kind": "character",
+        "label": "Jagger (The Fifth Quarter)",
+        "slug": "jagger-fifth-quarter"
+      },
+      {
+        "id": "character:martha-rosewall",
+        "kind": "character",
+        "label": "Martha Rosewall",
+        "slug": "martha-rosewall"
+      },
+      {
+        "id": "character:darcy-dedication",
+        "kind": "character",
+        "label": "Darcy (Dedication)",
+        "slug": "darcy-dedication"
+      },
+      {
+        "id": "character:peter-dedication",
+        "kind": "character",
+        "label": "Peter (Dedication)",
+        "slug": "peter-dedication"
+      },
+      {
+        "id": "character:peter-jefferies",
+        "kind": "character",
+        "label": "Peter Jefferies",
+        "slug": "peter-jefferies"
+      },
+      {
+        "id": "character:mama-delorme",
+        "kind": "character",
+        "label": "Mama Delorme",
+        "slug": "mama-delorme"
+      },
+      {
+        "id": "character:johnny-dedication",
+        "kind": "character",
+        "label": "Johnny (Dedication)",
+        "slug": "johnny-dedication"
+      },
+      {
+        "id": "character:mary-hell-of-a-band",
+        "kind": "character",
+        "label": "Mary (You Know They Got a Hell of a Band)",
+        "slug": "mary-hell-of-a-band"
+      },
+      {
+        "id": "character:clark-hell-of-a-band",
+        "kind": "character",
+        "label": "Clark (You Know They Got a Hell of a Band)",
+        "slug": "clark-hell-of-a-band"
+      },
+      {
+        "id": "character:sissy-thomas",
+        "kind": "character",
+        "label": "Sissy Thomas",
+        "slug": "sissy-thomas"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:jerry-tarkanian",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:barney-fifth-quarter",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:keenan-fifth-quarter",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sarge-fifth-quarter",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jagger-fifth-quarter",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:martha-rosewall",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:darcy-dedication",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:peter-dedication",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:peter-jefferies",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mama-delorme",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:johnny-dedication",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mary-hell-of-a-band",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:clark-hell-of-a-band",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sissy-thomas",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast46:fifth-quarter:jerry-tarkanian",
+        "subject_id": "character:jerry-tarkanian",
+        "predicate": "appearance",
+        "object_id": "work:short-story:fifth-quarter",
+        "context_work_id": "work:short-story:fifth-quarter",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast46:fifth-quarter:barney-fifth-quarter",
+        "subject_id": "character:barney-fifth-quarter",
+        "predicate": "appearance",
+        "object_id": "work:short-story:fifth-quarter",
+        "context_work_id": "work:short-story:fifth-quarter",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast46:fifth-quarter:keenan-fifth-quarter",
+        "subject_id": "character:keenan-fifth-quarter",
+        "predicate": "appearance",
+        "object_id": "work:short-story:fifth-quarter",
+        "context_work_id": "work:short-story:fifth-quarter",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast46:fifth-quarter:sarge-fifth-quarter",
+        "subject_id": "character:sarge-fifth-quarter",
+        "predicate": "appearance",
+        "object_id": "work:short-story:fifth-quarter",
+        "context_work_id": "work:short-story:fifth-quarter",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast46:fifth-quarter:jagger-fifth-quarter",
+        "subject_id": "character:jagger-fifth-quarter",
+        "predicate": "appearance",
+        "object_id": "work:short-story:fifth-quarter",
+        "context_work_id": "work:short-story:fifth-quarter",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast46:dedication:martha-rosewall",
+        "subject_id": "character:martha-rosewall",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dedication",
+        "context_work_id": "work:short-story:dedication",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast46:dedication:darcy-dedication",
+        "subject_id": "character:darcy-dedication",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dedication",
+        "context_work_id": "work:short-story:dedication",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast46:dedication:peter-dedication",
+        "subject_id": "character:peter-dedication",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dedication",
+        "context_work_id": "work:short-story:dedication",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast46:dedication:peter-jefferies",
+        "subject_id": "character:peter-jefferies",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dedication",
+        "context_work_id": "work:short-story:dedication",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast46:dedication:mama-delorme",
+        "subject_id": "character:mama-delorme",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dedication",
+        "context_work_id": "work:short-story:dedication",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast46:dedication:johnny-dedication",
+        "subject_id": "character:johnny-dedication",
+        "predicate": "appearance",
+        "object_id": "work:short-story:dedication",
+        "context_work_id": "work:short-story:dedication",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast46:you-know-they-got-a-hell-of-a-band:mary-hell-of-a-band",
+        "subject_id": "character:mary-hell-of-a-band",
+        "predicate": "appearance",
+        "object_id": "work:short-story:you-know-they-got-a-hell-of-a-band",
+        "context_work_id": "work:short-story:you-know-they-got-a-hell-of-a-band",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast46:you-know-they-got-a-hell-of-a-band:clark-hell-of-a-band",
+        "subject_id": "character:clark-hell-of-a-band",
+        "predicate": "appearance",
+        "object_id": "work:short-story:you-know-they-got-a-hell-of-a-band",
+        "context_work_id": "work:short-story:you-know-they-got-a-hell-of-a-band",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast46:you-know-they-got-a-hell-of-a-band:sissy-thomas",
+        "subject_id": "character:sissy-thomas",
+        "predicate": "appearance",
+        "object_id": "work:short-story:you-know-they-got-a-hell-of-a-band",
+        "context_work_id": "work:short-story:you-know-they-got-a-hell-of-a-band",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast46:fifth-quarter:jerry-tarkanian",
+        "source_id": "source:cast46:fifth-quarter",
+        "locator": "Narrator’s self-used name Jerry Tarkanian",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast46:fifth-quarter:barney-fifth-quarter",
+        "source_id": "source:cast46:fifth-quarter",
+        "locator": "Barney",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast46:fifth-quarter:keenan-fifth-quarter",
+        "source_id": "source:cast46:fifth-quarter",
+        "locator": "Keenan",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast46:fifth-quarter:sarge-fifth-quarter",
+        "source_id": "source:cast46:fifth-quarter",
+        "locator": "Sarge",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast46:fifth-quarter:jagger-fifth-quarter",
+        "source_id": "source:cast46:fifth-quarter",
+        "locator": "Jagger",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast46:dedication:martha-rosewall",
+        "source_id": "source:cast46:dedication",
+        "locator": "Martha Rosewall",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast46:dedication:darcy-dedication",
+        "source_id": "source:cast46:dedication",
+        "locator": "Darcy",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast46:dedication:peter-dedication",
+        "source_id": "source:cast46:dedication",
+        "locator": "Martha’s son Peter",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast46:dedication:peter-jefferies",
+        "source_id": "source:cast46:dedication",
+        "locator": "Writer Peter Jefferies",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast46:dedication:mama-delorme",
+        "source_id": "source:cast46:dedication",
+        "locator": "Mama Delorme",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast46:dedication:johnny-dedication",
+        "source_id": "source:cast46:dedication",
+        "locator": "Martha’s husband Johnny",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast46:you-know-they-got-a-hell-of-a-band:mary-hell-of-a-band",
+        "source_id": "source:cast46:you-know-they-got-a-hell-of-a-band",
+        "locator": "Mary",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast46:you-know-they-got-a-hell-of-a-band:clark-hell-of-a-band",
+        "source_id": "source:cast46:you-know-they-got-a-hell-of-a-band",
+        "locator": "Clark",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast46:you-know-they-got-a-hell-of-a-band:sissy-thomas",
+        "source_id": "source:cast46:you-know-they-got-a-hell-of-a-band",
+        "locator": "Literary waitress Sissy Thomas",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast46:fifth-quarter:jerry-tarkanian",
+        "character_id": "character:jerry-tarkanian",
+        "work_id": "work:short-story:fifth-quarter",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast46:fifth-quarter:barney-fifth-quarter",
+        "character_id": "character:barney-fifth-quarter",
+        "work_id": "work:short-story:fifth-quarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast46:fifth-quarter:keenan-fifth-quarter",
+        "character_id": "character:keenan-fifth-quarter",
+        "work_id": "work:short-story:fifth-quarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast46:fifth-quarter:sarge-fifth-quarter",
+        "character_id": "character:sarge-fifth-quarter",
+        "work_id": "work:short-story:fifth-quarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast46:fifth-quarter:jagger-fifth-quarter",
+        "character_id": "character:jagger-fifth-quarter",
+        "work_id": "work:short-story:fifth-quarter",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast46:dedication:martha-rosewall",
+        "character_id": "character:martha-rosewall",
+        "work_id": "work:short-story:dedication",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast46:dedication:darcy-dedication",
+        "character_id": "character:darcy-dedication",
+        "work_id": "work:short-story:dedication",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast46:dedication:peter-dedication",
+        "character_id": "character:peter-dedication",
+        "work_id": "work:short-story:dedication",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast46:dedication:peter-jefferies",
+        "character_id": "character:peter-jefferies",
+        "work_id": "work:short-story:dedication",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast46:dedication:mama-delorme",
+        "character_id": "character:mama-delorme",
+        "work_id": "work:short-story:dedication",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast46:dedication:johnny-dedication",
+        "character_id": "character:johnny-dedication",
+        "work_id": "work:short-story:dedication",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast46:you-know-they-got-a-hell-of-a-band:mary-hell-of-a-band",
+        "character_id": "character:mary-hell-of-a-band",
+        "work_id": "work:short-story:you-know-they-got-a-hell-of-a-band",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast46:you-know-they-got-a-hell-of-a-band:clark-hell-of-a-band",
+        "character_id": "character:clark-hell-of-a-band",
+        "work_id": "work:short-story:you-know-they-got-a-hell-of-a-band",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast46:you-know-they-got-a-hell-of-a-band:sissy-thomas",
+        "character_id": "character:sissy-thomas",
+        "work_id": "work:short-story:you-know-they-got-a-hell-of-a-band",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast46:fifth-quarter",
+        "url": "https://en.wikipedia.org/wiki/The_Fifth_Quarter_(short_story)",
+        "title": "Wikipedia — The Fifth Quarter, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast46:dedication",
+        "url": "https://en.wikipedia.org/wiki/Dedication_(short_story)",
+        "title": "Wikipedia — Dedication, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast46:you-know-they-got-a-hell-of-a-band",
+        "url": "https://en.wikipedia.org/wiki/You_Know_They_Got_a_Hell_of_a_Band",
+        "title": "Wikipedia — You Know They Got a Hell of a Band, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

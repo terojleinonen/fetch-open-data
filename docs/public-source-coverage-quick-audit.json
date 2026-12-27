@@ -1,0 +1,160 @@
+{
+  "checkedAt": "2026-11-13T20:29:15.440485+00:00",
+  "scope": "Quick feasibility and coverage assessment; no catalogue or website data changed. Estimates are planning ranges, not verified census totals.",
+  "current": {
+    "characters": 138,
+    "appearanceRows": 166,
+    "distinctAppearancePairs": 166,
+    "places": 25,
+    "rawWrittenRows": 294,
+    "distinctWrittenTitles": 291,
+    "adaptationRows": 96,
+    "episodeRows": 8,
+    "tmdbEnrichedRecords": 86,
+    "reviewedWrittenRecords": 108,
+    "publicIdentifyingDossiers": 11,
+    "communityVisualLeads": 40
+  },
+  "officialLiveIndexes": {
+    "all": {
+      "url": "https://stephenking.com/works/all/index.html",
+      "totalRows": 703,
+      "types": {
+        "Television": 32,
+        "Novel": 68,
+        "Audiobook": 100,
+        "Limited Edition": 57,
+        "Short Story": 143,
+        "Movie": 58,
+        "Anthology": 84,
+        "Interview": 10,
+        "Essay": 26,
+        "Novella": 24,
+        "Unpublished": 4,
+        "Comic": 38,
+        "Speech": 4,
+        "Bachman Novel": 8,
+        "Story Collection": 13,
+        "Poem": 12,
+        "Other Project": 11,
+        "Nonfiction": 7,
+        "Uncollected": 2,
+        "Screenplay": 2
+      }
+    },
+    "novel": {
+      "url": "https://stephenking.com/works/novel/index.html",
+      "totalRows": 100,
+      "types": {
+        "Novel": 68,
+        "Novella": 24,
+        "Bachman Novel": 8
+      }
+    },
+    "collection": {
+      "url": "https://stephenking.com/works/collection/index.html",
+      "totalRows": 13,
+      "types": {
+        "Collection": 13
+      }
+    },
+    "video": {
+      "url": "https://stephenking.com/works/video/index.html",
+      "totalRows": 90,
+      "types": {
+        "Television": 32,
+        "Movie": 58
+      }
+    }
+  },
+  "existingOfficialCharacterAudit": {
+    "checkedAt": "2026-11-09",
+    "pages": 47,
+    "pagesWithIndex": 34,
+    "indexRows": 4459,
+    "warning": "Rows include mentions, real people, aliases, groups and repeated identities; not a unique-character census."
+  },
+  "publicCategorySnapshots": {
+    "characterEntries": 1487,
+    "locationEntries": 167,
+    "characterUrl": "https://stephenking.fandom.com/wiki/Category:Characters",
+    "locationUrl": "https://stephenking.fandom.com/wiki/Category:Locations",
+    "limitations": "Web source cached approximately 1.6–1.7 years ago; mixed media, aliases and category pages require exclusion. These are scale indicators, not current verified literary entities."
+  },
+  "planningRanges": {
+    "charactersWithAtLeastOneWorkLink": [
+      800,
+      1500
+    ],
+    "characterWorkLinks": [
+      2000,
+      5000
+    ],
+    "charactersWithUsefulPhysicalDetails": [
+      150,
+      400
+    ],
+    "placesWithWorkLinksAndOrientation": [
+      100,
+      200
+    ],
+    "writtenWorksWithoutEditionDuplicates": [
+      300,
+      350
+    ],
+    "filmTvProjectsExcludingIndividualEpisodes": [
+      100,
+      120
+    ]
+  },
+  "confirmedGapExamples": {
+    "charactersAbsentByName": [
+      "Paul Sheldon",
+      "Ben Mears",
+      "Louis Creed",
+      "Jud Crandall",
+      "Bill Hodges",
+      "Holly Gibney",
+      "Edgar Freemantle",
+      "Jack Sawyer",
+      "Thad Beaumont"
+    ],
+    "unlinkedYouLikeItDarkerStories": [
+      "Two Talented Bastids",
+      "Danny Coughlin's Bad Dream",
+      "Finn",
+      "Red Screen",
+      "Rattlesnakes",
+      "The Dreamers",
+      "The Answer Man"
+    ],
+    "nonfictionAbsentByTitle": [
+      "On Writing: A Memoir of the Craft",
+      "Danse Macabre"
+    ],
+    "screenProjectsAbsentByTitle": [
+      "IT: Welcome to Derry",
+      "Castle Rock",
+      "Kingdom Hospital",
+      "Rose Red",
+      "Golden Years",
+      "Storm of the Century",
+      "Sleepwalkers"
+    ],
+    "dateExample": {
+      "title": "Afterlife",
+      "storedYear": 2025,
+      "publicSourceFirstAppearance": 2013,
+      "source": "https://stephenking.com/works/short/afterlife.html",
+      "note": "Official page identifies Tin House Summer 2013 even though its top release field says Unreleased. The individual source must be read beyond the index date."
+    }
+  },
+  "normalizationWarnings": [
+    "Nineteen novel/collection additions and reviewed publication data already go beyond the legacy API.",
+    "Places are now a separate curated list, not a direct raw API table.",
+    "Official video index has 90 rows including four TBD projects and original screen works, not 90 released literary adaptations.",
+    "All-works index includes audiobooks, editions, anthologies, comics and other records; its 703 rows are not 703 distinct authored literary works.",
+    "Title-only differences are candidates for review, not confirmed missing works.",
+    "Public-source physical descriptions do not imply named-edition verification."
+  ]
+}

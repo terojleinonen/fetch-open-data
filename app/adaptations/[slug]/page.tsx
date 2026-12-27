@@ -1,162 +1,33 @@
-import Link from "next/link";
-import { notFound } from "next/navigation";
-import { adaptations, getAdaptation, screenDetail, slugify } from "@/lib/data";
-import { AdaptationConnections } from "@/components/EntityConnections";
-import { FitTitle } from "@/components/FitTitle";
-export function generateStaticParams() {
-  return adaptations.map((adaptation) => ({ slug: slugify(adaptation.title) }));
-}
-export default async function AdaptationDetail({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
-  const { slug } = await params,
-    adaptation = getAdaptation(slug);
-  if (!adaptation) notFound();
-  const detail = screenDetail(adaptation.id),
-    imdbId = detail?.externalIds?.imdb_id;
-  return (
-    <main className="page detail screen-detail">
-      <Link className="back" href="/adaptations">
-        ← RETURN TO SCREEN ARCHIVE
-      </Link>
-      <div
-        className={
-          detail?.posterUrl ? "screen-heading with-poster" : "screen-heading"
-        }
-      >
-        {detail?.posterUrl && (
-          <a
-            className="detail-poster"
-            href={detail.recordUrl}
-            target="_blank"
-            rel="noreferrer"
-          >
-            <img
-              src={detail.posterUrl}
-              alt={`Poster for ${adaptation.title}`}
-            />
-            <span>Poster image via TMDB ↗</span>
-          </a>
-        )}
-        <div>
-          <div className="detail-kicker">
-            {adaptation.type} ·{" "}
-            {detail?.releaseDate || adaptation.year || "Release pending"}
-          </div>
-          <FitTitle title={adaptation.title} variant="record" />
-          {detail?.overview ? (
-            <p className="screen-overview">{detail.overview}</p>
-          ) : (
-            <p className="screen-overview withheld">
-              No confidently matched, licensed plot summary is available.
-            </p>
-          )}
-        </div>
-      </div>
-      <div className="detail-grid">
-        <div>
-          {detail && (
-            <>
-              <div className="fact-grid">
-                <div className="fact">
-                  <span>Release</span>
-                  <b>{detail.releaseDate || detail.year}</b>
-                </div>
-                {detail.runtime && (
-                  <div className="fact">
-                    <span>Runtime</span>
-                    <b>{detail.runtime} minutes</b>
-                  </div>
-                )}
-                {detail.directors.length > 0 && (
-                  <div className="fact">
-                    <span>
-                      Director{detail.directors.length > 1 ? "s" : ""}
-                    </span>
-                    <b>
-                      {detail.directors
-                        .map((person) => person.name)
-                        .join(" · ")}
-                    </b>
-                  </div>
-                )}
-                {detail.productionCompanies.length > 0 && (
-                  <div className="fact">
-                    <span>Production</span>
-                    <b>{detail.productionCompanies.join(" · ")}</b>
-                  </div>
-                )}
-              </div>
-              <section className="credit-section">
-                <span>PRINCIPAL CAST</span>
-                <div className="cast-grid">
-                  {detail.cast.map((person) => (
-                    <div key={person.tmdbId}>
-                      <b>{person.name}</b>
-                      <small>{person.character || "Role not listed"}</small>
-                    </div>
-                  ))}
-                </div>
-              </section>
-              <section className="credit-section">
-                <span>PRODUCERS</span>
-                <div className="producer-list">
-                  {detail.producers.length ? (
-                    detail.producers.map((person) => (
-                      <p key={`${person.tmdbId}-${person.role}`}>
-                        {person.name} <small>{person.role}</small>
-                      </p>
-                    ))
-                  ) : (
-                    <p>No producer credits returned.</p>
-                  )}
-                </div>
-              </section>
-            </>
-          )}
-          <div className="source-note tmdb-source">
-            TMDB SOURCE —{" "}
-            <a
-              href={detail?.recordUrl || "https://www.themoviedb.org"}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Open TMDB record ↗
-            </a>
-            <br />
-            This product uses the TMDB API but is not endorsed or certified by
-            TMDB.
-          </div>
-        </div>
-        <aside>
-          {detail && (
-            <>
-              <div className="relation-block">
-                <h3>Countries</h3>
-                <p>{detail.countries.join(" · ") || "Not listed"}</p>
-              </div>
-              <div className="relation-block">
-                <h3>External records</h3>
-                {imdbId && (
-                  <a
-                    href={`https://www.imdb.com/title/${imdbId}/`}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    IMDb ↗
-                  </a>
-                )}
-                <a href={detail.recordUrl} target="_blank" rel="noreferrer">
-                  TMDB ↗
-                </a>
-              </div>
-            </>
-          )}
-        </aside>
-      </div>
-      <AdaptationConnections adaptation={adaptation} />
-    </main>
-  );
+import {notFound} from 'next/navigation';
+import {adaptations,getAdaptation,screenDetail,slugify,workByTitle,workAdaptations,adaptationCharacters} from '@/lib/data';
+import {RecordHeading,RecordSection,RecordLinks,SourceLink} from '@/components/redesign/RecordPage';
+export function generateStaticParams(){return adaptations.map(a=>({slug:slugify(a.title)}))}
+export async function generateMetadata({params}:{params:Promise<{slug:string}>}){const a=getAdaptation((await params).slug);return {title:a?`${a.title} | On Screen`:'Screen record'}}
+export default async function AdaptationDetail({params}:{params:Promise<{slug:string}>}){
+ const {slug}=await params;const adaptation=getAdaptation(slug);if(!adaptation)notFound();
+ const detail=screenDetail(adaptation.id),work=workByTitle(adaptation.facts?.originalWorkTitle),characters=adaptationCharacters(adaptation);
+ const versions=work?workAdaptations(work.title).filter(a=>a.id!==adaptation.id):[];
+ const imdbId=detail?.externalIds?.imdb_id;
+ return <main className="sk-page sk-record-page">
+  <RecordHeading recordType={adaptation.type} kind="adaptation" slug={slug} title={adaptation.title} eyebrow={`ON SCREEN / ${adaptation.format==='episode'?'television episode':adaptation.type.replaceAll('-',' ')}`} description={work?`Another telling of ${work.title}. Follow this screen interpretation back to its literary source, or explore the people who brought it to the screen.`:'A screen record from the library’s adaptation collection. Source relationships and production details are listed separately below.'} image={detail?.posterUrl||undefined} display="books" year={detail?.year||adaptation.year} credit={detail?.posterUrl?'Poster source: TMDB.':'Editorial title plate · no matched poster available.'}/>
+  <RecordSection label="01 / THE SCREEN RECORD" title="A different telling.">
+   <dl className="sk-record-facts"><div><dt>Format</dt><dd>{adaptation.format==='episode'?'television episode':adaptation.type.replaceAll('-',' ')}</dd></div><div><dt>Release</dt><dd>{detail?.releaseDate||detail?.year||'Not verified in this record'}</dd></div>{detail?.runtime? <div><dt>{detail.mediaType==='tv'?'Listed episode runtime':'Runtime'}</dt><dd>{detail.runtime} minutes</dd></div>:null}<div><dt>Metadata</dt><dd>{detail?'Matched TMDB record':'Provisional collection entry'}</dd></div>{detail?.countries.length?<div><dt>Countries</dt><dd>{detail.countries.join(' · ')}</dd></div>:null}{detail?.productionCompanies.length?<div><dt>Production</dt><dd>{detail.productionCompanies.join(' · ')}</dd></div>:null}</dl>
+   {detail?.releaseNote&&<p className="sk-record-prose">{detail.releaseNote} {detail.releaseSource&&<a href={detail.releaseSource} target="_blank" rel="noreferrer">Official release record ↗</a>}</p>}
+   {detail?.overview?<details className="sk-disclosure sk-synopsis"><summary>Read the screen synopsis · may contain spoilers</summary><p className="sk-record-prose">{detail.overview}</p><p className="sk-record-attribution">Synopsis supplied by TMDB. See the source record below.</p></details>:<p className="sk-record-prose">No confidently matched plot summary is available. Release information and credits remain unverified here.</p>}
+  </RecordSection>
+  <RecordSection id="record-connections" label="02 / BACK TO THE SHELVES" title="From page to screen.">
+   <p className="sk-record-prose">An adaptation is its own interpretation. Literary appearances below describe the source text; they do not confirm that a character appears in this screen version. A connection to a book does not transfer that book’s multiverse claims to its adaptation.</p>
+   {!work&&<p className="sk-record-prose">{adaptation.facts?.originalWorkTitle?`Listed source: ${adaptation.facts.originalWorkTitle}. No single matching library record is attached.`:'No source work has been linked in this collection yet.'}</p>}
+   <div className="sk-connection-columns"><RecordLinks title="Literary source" items={work?[{title:work.title,href:`/works/${slugify(work.title)}`,note:`${work.type} · ${work.year||'Year not listed'}`}]:[]}/><RecordLinks title="Other interpretations" items={versions.map(a=>({title:a.title,href:`/adaptations/${slugify(a.title)}`,note:a.type.replaceAll('-',' ')}))}/><RecordLinks title="Literary characters" spoilers items={characters.map(c=>({title:c.name,href:`/characters/${slugify(c.name)}`,note:`Linked through ${work?.title||'the source text'}`}))}/></div>
+  </RecordSection>
+  <RecordSection label="03 / BEHIND THE SCREEN" title="People & credits.">
+   {detail?<><RecordLinks title="Direction" items={detail.directors.map(p=>({title:p.name,href:`https://www.themoviedb.org/person/${p.tmdbId}`,note:'TMDB person record'}))}/><details className="sk-disclosure"><summary>Principal cast & roles · may contain spoilers</summary><ul className="sk-screen-credits">{detail.cast.map(p=><li key={`${p.tmdbId}-${p.character}`}><strong>{p.name}</strong><span>{p.character||'Role not listed'}</span></li>)}</ul>{!detail.cast.length&&<p className="sk-record-empty">No cast credits returned.</p>}</details><details className="sk-disclosure"><summary>Production credits</summary><ul className="sk-screen-credits">{detail.producers.map(p=><li key={`${p.tmdbId}-${p.role}`}><strong>{p.name}</strong><span>{p.role||'Producer'}</span></li>)}</ul>{!detail.producers.length&&<p className="sk-record-empty">No producer credits returned.</p>}</details></>:<p className="sk-record-prose">Credits will appear when a confidently matched screen record is available.</p>}
+  </RecordSection>
+  <RecordSection id="record-sources" label="04 / THE CATALOGUE CARD" title="Sources & record notes.">
+   {detail?<><SourceLink href={detail.recordUrl} label="TMDB · matched screen record" note={`Matched title: ${detail.matchedTitle}. Retrieved: ${detail.source.retrievedAt}. Metadata is a saved snapshot and may change.`}/><SourceLink href={detail.source.termsUrl} label="TMDB · terms & attribution" note={detail.source.attribution}/></>:<p className="sk-record-prose">This provisional entry comes from the existing collection. No matched TMDB metadata is attached; it should not be read as confirmation of a release or current production status.</p>}
+   {imdbId&&/^tt\d+$/.test(imdbId)&&<SourceLink href={`https://www.imdb.com/title/${imdbId}/`} label="IMDb · external screen record"/>}
+   {adaptation.facts?.wikipedia&&<SourceLink href={adaptation.facts.wikipedia} label="Wikipedia · collection reference" note="Secondary reference; not evidence of literary canon."/>}
+   {detail&&<p className="sk-record-attribution">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>}
+  </RecordSection>
+ </main>
 }

@@ -1,0 +1,194 @@
+[
+  {
+    "filename": "home-960.avif",
+    "width": 960,
+    "height": 540,
+    "bytes": 76923
+  },
+  {
+    "filename": "home-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 142574
+  },
+  {
+    "filename": "home-1600.avif",
+    "width": 1600,
+    "height": 900,
+    "bytes": 169022
+  },
+  {
+    "filename": "home-1600.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 319884
+  },
+  {
+    "filename": "home-portrait-480.avif",
+    "width": 480,
+    "height": 640,
+    "bytes": 41262
+  },
+  {
+    "filename": "home-portrait-480.webp",
+    "width": 480,
+    "height": 640,
+    "bytes": 75364
+  },
+  {
+    "filename": "home-portrait-900.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 95233
+  },
+  {
+    "filename": "home-portrait-900.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 169248
+  },
+  {
+    "filename": "works-960.avif",
+    "width": 960,
+    "height": 540,
+    "bytes": 35024
+  },
+  {
+    "filename": "works-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 59010
+  },
+  {
+    "filename": "works-1600.avif",
+    "width": 1600,
+    "height": 900,
+    "bytes": 82474
+  },
+  {
+    "filename": "works-1600.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 132088
+  },
+  {
+    "filename": "works-portrait-480.avif",
+    "width": 480,
+    "height": 640,
+    "bytes": 20590
+  },
+  {
+    "filename": "works-portrait-480.webp",
+    "width": 480,
+    "height": 640,
+    "bytes": 34620
+  },
+  {
+    "filename": "works-portrait-900.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 52667
+  },
+  {
+    "filename": "works-portrait-900.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 78508
+  },
+  {
+    "filename": "adaptations-960.avif",
+    "width": 960,
+    "height": 540,
+    "bytes": 13954
+  },
+  {
+    "filename": "adaptations-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 18812
+  },
+  {
+    "filename": "adaptations-1600.avif",
+    "width": 1600,
+    "height": 900,
+    "bytes": 33067
+  },
+  {
+    "filename": "adaptations-1600.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 42736
+  },
+  {
+    "filename": "adaptations-portrait-480.avif",
+    "width": 480,
+    "height": 640,
+    "bytes": 7284
+  },
+  {
+    "filename": "adaptations-portrait-480.webp",
+    "width": 480,
+    "height": 640,
+    "bytes": 9794
+  },
+  {
+    "filename": "adaptations-portrait-900.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 18891
+  },
+  {
+    "filename": "adaptations-portrait-900.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 24352
+  },
+  {
+    "filename": "characters-960.avif",
+    "width": 960,
+    "height": 540,
+    "bytes": 25005
+  },
+  {
+    "filename": "characters-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 38702
+  },
+  {
+    "filename": "characters-1600.avif",
+    "width": 1600,
+    "height": 900,
+    "bytes": 53906
+  },
+  {
+    "filename": "characters-1600.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 80788
+  },
+  {
+    "filename": "characters-portrait-480.avif",
+    "width": 480,
+    "height": 640,
+    "bytes": 16420
+  },
+  {
+    "filename": "characters-portrait-480.webp",
+    "width": 480,
+    "height": 640,
+    "bytes": 25148
+  },
+  {
+    "filename": "characters-portrait-900.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 39072
+  },
+  {
+    "filename": "characters-portrait-900.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 55220
+  }
+]

@@ -1,0 +1,1698 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-16",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:maureen-romano",
+        "kind": "character",
+        "label": "Maureen Romano",
+        "slug": "maureen-romano"
+      },
+      {
+        "id": "character:mike-scollay",
+        "kind": "character",
+        "label": "Mike Scollay",
+        "slug": "mike-scollay"
+      },
+      {
+        "id": "character:rico-romano",
+        "kind": "character",
+        "label": "Rico Romano",
+        "slug": "rico-romano"
+      },
+      {
+        "id": "character:demetrius-katzenos",
+        "kind": "character",
+        "label": "Demetrius Katzenos",
+        "slug": "demetrius-katzenos"
+      },
+      {
+        "id": "character:greek-wedding-gig",
+        "kind": "character",
+        "label": "The Greek (The Wedding Gig)",
+        "slug": "greek-wedding-gig"
+      },
+      {
+        "id": "character:billy-boy-williams",
+        "kind": "character",
+        "label": "Billy Boy Williams",
+        "slug": "billy-boy-williams"
+      },
+      {
+        "id": "character:biff-wedding-gig",
+        "kind": "character",
+        "label": "Biff (The Wedding Gig)",
+        "slug": "biff-wedding-gig"
+      },
+      {
+        "id": "character:charlie-wedding-gig",
+        "kind": "character",
+        "label": "Charlie (The Wedding Gig)",
+        "slug": "charlie-wedding-gig"
+      },
+      {
+        "id": "character:manny-wedding-gig",
+        "kind": "character",
+        "label": "Manny (The Wedding Gig)",
+        "slug": "manny-wedding-gig"
+      },
+      {
+        "id": "character:curt-garrish",
+        "kind": "character",
+        "label": "Curt Garrish",
+        "slug": "curt-garrish"
+      },
+      {
+        "id": "character:reverend-garrish",
+        "kind": "character",
+        "label": "Reverend Garrish",
+        "slug": "reverend-garrish"
+      },
+      {
+        "id": "character:jimmy-brody",
+        "kind": "character",
+        "label": "Jimmy Brody",
+        "slug": "jimmy-brody"
+      },
+      {
+        "id": "character:harry-cain-rose-up",
+        "kind": "character",
+        "label": "Harry (Cain Rose Up)",
+        "slug": "harry-cain-rose-up"
+      },
+      {
+        "id": "character:quinn-cain-rose-up",
+        "kind": "character",
+        "label": "Quinn (Cain Rose Up)",
+        "slug": "quinn-cain-rose-up"
+      },
+      {
+        "id": "character:bailey-cain-rose-up",
+        "kind": "character",
+        "label": "Bailey (Cain Rose Up)",
+        "slug": "bailey-cain-rose-up"
+      },
+      {
+        "id": "character:charles-tygers",
+        "kind": "character",
+        "label": "Charles (Here There Be Tygers)",
+        "slug": "charles-tygers"
+      },
+      {
+        "id": "character:miss-bird-tygers",
+        "kind": "character",
+        "label": "Miss Bird",
+        "slug": "miss-bird-tygers"
+      },
+      {
+        "id": "character:kenneth-griffen",
+        "kind": "character",
+        "label": "Kenneth Griffen",
+        "slug": "kenneth-griffen"
+      },
+      {
+        "id": "character:cathy-scott",
+        "kind": "character",
+        "label": "Cathy Scott",
+        "slug": "cathy-scott"
+      },
+      {
+        "id": "character:tiger-tygers",
+        "kind": "character",
+        "label": "The Tiger (Here There Be Tygers)",
+        "slug": "tiger-tygers"
+      },
+      {
+        "id": "character:spike-milligan-milkman",
+        "kind": "character",
+        "label": "Spike Milligan (Milkman)",
+        "slug": "spike-milligan-milkman"
+      },
+      {
+        "id": "character:rocky-blier-milkman",
+        "kind": "character",
+        "label": "Rocky Blier (Milkman)",
+        "slug": "rocky-blier-milkman"
+      },
+      {
+        "id": "character:nella-mackenzie",
+        "kind": "character",
+        "label": "Nella MacKenzie",
+        "slug": "nella-mackenzie"
+      },
+      {
+        "id": "character:mrs-mccarthy-milkman",
+        "kind": "character",
+        "label": "Mrs. McCarthy (Milkman)",
+        "slug": "mrs-mccarthy-milkman"
+      },
+      {
+        "id": "character:miss-ordway-milkman",
+        "kind": "character",
+        "label": "Miss Ordway (Milkman)",
+        "slug": "miss-ordway-milkman"
+      },
+      {
+        "id": "character:leo-edwards",
+        "kind": "character",
+        "label": "Leo Edwards",
+        "slug": "leo-edwards"
+      },
+      {
+        "id": "character:bobby-driscoll-big-wheels",
+        "kind": "character",
+        "label": "Bobby Driscoll (Big Wheels)",
+        "slug": "bobby-driscoll-big-wheels"
+      },
+      {
+        "id": "character:mrs-blier-milkman",
+        "kind": "character",
+        "label": "Mrs. Blier (Milkman)",
+        "slug": "mrs-blier-milkman"
+      },
+      {
+        "id": "character:diana-rucklehouse",
+        "kind": "character",
+        "label": "Diana Rucklehouse",
+        "slug": "diana-rucklehouse"
+      },
+      {
+        "id": "character:otto-schenck",
+        "kind": "character",
+        "label": "Otto Schenck",
+        "slug": "otto-schenck"
+      },
+      {
+        "id": "character:george-mccutcheon",
+        "kind": "character",
+        "label": "George McCutcheon",
+        "slug": "george-mccutcheon"
+      },
+      {
+        "id": "character:carl-durkin",
+        "kind": "character",
+        "label": "Carl Durkin",
+        "slug": "carl-durkin"
+      },
+      {
+        "id": "character:chuckie-barger",
+        "kind": "character",
+        "label": "Chuckie Barger",
+        "slug": "chuckie-barger"
+      },
+      {
+        "id": "character:billy-dodd",
+        "kind": "character",
+        "label": "Billy Dodd",
+        "slug": "billy-dodd"
+      },
+      {
+        "id": "character:george-gregson",
+        "kind": "character",
+        "label": "George Gregson",
+        "slug": "george-gregson"
+      },
+      {
+        "id": "character:david-adley",
+        "kind": "character",
+        "label": "David Adley",
+        "slug": "david-adley"
+      },
+      {
+        "id": "character:emlyn-mccarron",
+        "kind": "character",
+        "label": "Dr. Emlyn McCarron",
+        "slug": "emlyn-mccarron"
+      },
+      {
+        "id": "character:stevens-club",
+        "kind": "character",
+        "label": "Stevens (The Club)",
+        "slug": "stevens-club"
+      },
+      {
+        "id": "character:henry-brower",
+        "kind": "character",
+        "label": "Henry Brower",
+        "slug": "henry-brower"
+      },
+      {
+        "id": "character:jason-davidson",
+        "kind": "character",
+        "label": "Jason Davidson",
+        "slug": "jason-davidson"
+      },
+      {
+        "id": "character:darrel-baker",
+        "kind": "character",
+        "label": "Darrel Baker",
+        "slug": "darrel-baker"
+      },
+      {
+        "id": "character:raymond-greer",
+        "kind": "character",
+        "label": "Raymond Greer",
+        "slug": "raymond-greer"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:maureen-romano",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mike-scollay",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rico-romano",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:demetrius-katzenos",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:greek-wedding-gig",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:billy-boy-williams",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:biff-wedding-gig",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:charlie-wedding-gig",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:manny-wedding-gig",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:curt-garrish",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:reverend-garrish",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jimmy-brody",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:harry-cain-rose-up",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:quinn-cain-rose-up",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bailey-cain-rose-up",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:charles-tygers",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:miss-bird-tygers",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:kenneth-griffen",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:cathy-scott",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tiger-tygers",
+        "character_kind": "animal"
+      },
+      {
+        "id": "character:spike-milligan-milkman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rocky-blier-milkman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:nella-mackenzie",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mrs-mccarthy-milkman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:miss-ordway-milkman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:leo-edwards",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bobby-driscoll-big-wheels",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mrs-blier-milkman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:diana-rucklehouse",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:otto-schenck",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-mccutcheon",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:carl-durkin",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:chuckie-barger",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:billy-dodd",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-gregson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:david-adley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:emlyn-mccarron",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:stevens-club",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:henry-brower",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jason-davidson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:darrel-baker",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:raymond-greer",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast31:wedding-gig:maureen-romano",
+        "subject_id": "character:maureen-romano",
+        "predicate": "appearance",
+        "object_id": "work:short-story:wedding-gig",
+        "context_work_id": "work:short-story:wedding-gig",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:wedding-gig:mike-scollay",
+        "subject_id": "character:mike-scollay",
+        "predicate": "appearance",
+        "object_id": "work:short-story:wedding-gig",
+        "context_work_id": "work:short-story:wedding-gig",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:wedding-gig:rico-romano",
+        "subject_id": "character:rico-romano",
+        "predicate": "appearance",
+        "object_id": "work:short-story:wedding-gig",
+        "context_work_id": "work:short-story:wedding-gig",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:wedding-gig:demetrius-katzenos",
+        "subject_id": "character:demetrius-katzenos",
+        "predicate": "appearance",
+        "object_id": "work:short-story:wedding-gig",
+        "context_work_id": "work:short-story:wedding-gig",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:wedding-gig:greek-wedding-gig",
+        "subject_id": "character:greek-wedding-gig",
+        "predicate": "appearance",
+        "object_id": "work:short-story:wedding-gig",
+        "context_work_id": "work:short-story:wedding-gig",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:wedding-gig:billy-boy-williams",
+        "subject_id": "character:billy-boy-williams",
+        "predicate": "appearance",
+        "object_id": "work:short-story:wedding-gig",
+        "context_work_id": "work:short-story:wedding-gig",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:wedding-gig:biff-wedding-gig",
+        "subject_id": "character:biff-wedding-gig",
+        "predicate": "appearance",
+        "object_id": "work:short-story:wedding-gig",
+        "context_work_id": "work:short-story:wedding-gig",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:wedding-gig:charlie-wedding-gig",
+        "subject_id": "character:charlie-wedding-gig",
+        "predicate": "appearance",
+        "object_id": "work:short-story:wedding-gig",
+        "context_work_id": "work:short-story:wedding-gig",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:wedding-gig:manny-wedding-gig",
+        "subject_id": "character:manny-wedding-gig",
+        "predicate": "appearance",
+        "object_id": "work:short-story:wedding-gig",
+        "context_work_id": "work:short-story:wedding-gig",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:cain-rose-up:curt-garrish",
+        "subject_id": "character:curt-garrish",
+        "predicate": "appearance",
+        "object_id": "work:short-story:cain-rose-up",
+        "context_work_id": "work:short-story:cain-rose-up",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:cain-rose-up:reverend-garrish",
+        "subject_id": "character:reverend-garrish",
+        "predicate": "appearance",
+        "object_id": "work:short-story:cain-rose-up",
+        "context_work_id": "work:short-story:cain-rose-up",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:cain-rose-up:jimmy-brody",
+        "subject_id": "character:jimmy-brody",
+        "predicate": "appearance",
+        "object_id": "work:short-story:cain-rose-up",
+        "context_work_id": "work:short-story:cain-rose-up",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:cain-rose-up:harry-cain-rose-up",
+        "subject_id": "character:harry-cain-rose-up",
+        "predicate": "appearance",
+        "object_id": "work:short-story:cain-rose-up",
+        "context_work_id": "work:short-story:cain-rose-up",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:cain-rose-up:quinn-cain-rose-up",
+        "subject_id": "character:quinn-cain-rose-up",
+        "predicate": "appearance",
+        "object_id": "work:short-story:cain-rose-up",
+        "context_work_id": "work:short-story:cain-rose-up",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:cain-rose-up:bailey-cain-rose-up",
+        "subject_id": "character:bailey-cain-rose-up",
+        "predicate": "appearance",
+        "object_id": "work:short-story:cain-rose-up",
+        "context_work_id": "work:short-story:cain-rose-up",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:here-there-be-tygers:charles-tygers",
+        "subject_id": "character:charles-tygers",
+        "predicate": "appearance",
+        "object_id": "work:short-story:here-there-be-tygers",
+        "context_work_id": "work:short-story:here-there-be-tygers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:here-there-be-tygers:miss-bird-tygers",
+        "subject_id": "character:miss-bird-tygers",
+        "predicate": "appearance",
+        "object_id": "work:short-story:here-there-be-tygers",
+        "context_work_id": "work:short-story:here-there-be-tygers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:here-there-be-tygers:kenneth-griffen",
+        "subject_id": "character:kenneth-griffen",
+        "predicate": "appearance",
+        "object_id": "work:short-story:here-there-be-tygers",
+        "context_work_id": "work:short-story:here-there-be-tygers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:here-there-be-tygers:cathy-scott",
+        "subject_id": "character:cathy-scott",
+        "predicate": "appearance",
+        "object_id": "work:short-story:here-there-be-tygers",
+        "context_work_id": "work:short-story:here-there-be-tygers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:here-there-be-tygers:tiger-tygers",
+        "subject_id": "character:tiger-tygers",
+        "predicate": "appearance",
+        "object_id": "work:short-story:here-there-be-tygers",
+        "context_work_id": "work:short-story:here-there-be-tygers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:morning-deliveries-(milkman-1):spike-milligan-milkman",
+        "subject_id": "character:spike-milligan-milkman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:morning-deliveries-(milkman-1)",
+        "context_work_id": "work:short-story:morning-deliveries-(milkman-1)",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:morning-deliveries-(milkman-1):rocky-blier-milkman",
+        "subject_id": "character:rocky-blier-milkman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:morning-deliveries-(milkman-1)",
+        "context_work_id": "work:short-story:morning-deliveries-(milkman-1)",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:morning-deliveries-(milkman-1):nella-mackenzie",
+        "subject_id": "character:nella-mackenzie",
+        "predicate": "appearance",
+        "object_id": "work:short-story:morning-deliveries-(milkman-1)",
+        "context_work_id": "work:short-story:morning-deliveries-(milkman-1)",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:morning-deliveries-(milkman-1):mrs-mccarthy-milkman",
+        "subject_id": "character:mrs-mccarthy-milkman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:morning-deliveries-(milkman-1)",
+        "context_work_id": "work:short-story:morning-deliveries-(milkman-1)",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:morning-deliveries-(milkman-1):miss-ordway-milkman",
+        "subject_id": "character:miss-ordway-milkman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:morning-deliveries-(milkman-1)",
+        "context_work_id": "work:short-story:morning-deliveries-(milkman-1)",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):rocky-blier-milkman",
+        "subject_id": "character:rocky-blier-milkman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "context_work_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):leo-edwards",
+        "subject_id": "character:leo-edwards",
+        "predicate": "appearance",
+        "object_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "context_work_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):bobby-driscoll-big-wheels",
+        "subject_id": "character:bobby-driscoll-big-wheels",
+        "predicate": "appearance",
+        "object_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "context_work_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):spike-milligan-milkman",
+        "subject_id": "character:spike-milligan-milkman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "context_work_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):mrs-blier-milkman",
+        "subject_id": "character:mrs-blier-milkman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "context_work_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):diana-rucklehouse",
+        "subject_id": "character:diana-rucklehouse",
+        "predicate": "appearance",
+        "object_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "context_work_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:uncle-ottos-truck:otto-schenck",
+        "subject_id": "character:otto-schenck",
+        "predicate": "appearance",
+        "object_id": "work:short-story:uncle-ottos-truck",
+        "context_work_id": "work:short-story:uncle-ottos-truck",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:uncle-ottos-truck:george-mccutcheon",
+        "subject_id": "character:george-mccutcheon",
+        "predicate": "appearance",
+        "object_id": "work:short-story:uncle-ottos-truck",
+        "context_work_id": "work:short-story:uncle-ottos-truck",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:uncle-ottos-truck:carl-durkin",
+        "subject_id": "character:carl-durkin",
+        "predicate": "appearance",
+        "object_id": "work:short-story:uncle-ottos-truck",
+        "context_work_id": "work:short-story:uncle-ottos-truck",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:uncle-ottos-truck:chuckie-barger",
+        "subject_id": "character:chuckie-barger",
+        "predicate": "appearance",
+        "object_id": "work:short-story:uncle-ottos-truck",
+        "context_work_id": "work:short-story:uncle-ottos-truck",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:uncle-ottos-truck:billy-dodd",
+        "subject_id": "character:billy-dodd",
+        "predicate": "appearance",
+        "object_id": "work:short-story:uncle-ottos-truck",
+        "context_work_id": "work:short-story:uncle-ottos-truck",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:man-who-would-not-shake-hands:george-gregson",
+        "subject_id": "character:george-gregson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-who-would-not-shake-hands",
+        "context_work_id": "work:short-story:man-who-would-not-shake-hands",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:man-who-would-not-shake-hands:david-adley",
+        "subject_id": "character:david-adley",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-who-would-not-shake-hands",
+        "context_work_id": "work:short-story:man-who-would-not-shake-hands",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:man-who-would-not-shake-hands:emlyn-mccarron",
+        "subject_id": "character:emlyn-mccarron",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-who-would-not-shake-hands",
+        "context_work_id": "work:short-story:man-who-would-not-shake-hands",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:man-who-would-not-shake-hands:stevens-club",
+        "subject_id": "character:stevens-club",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-who-would-not-shake-hands",
+        "context_work_id": "work:short-story:man-who-would-not-shake-hands",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:man-who-would-not-shake-hands:henry-brower",
+        "subject_id": "character:henry-brower",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-who-would-not-shake-hands",
+        "context_work_id": "work:short-story:man-who-would-not-shake-hands",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:man-who-would-not-shake-hands:jason-davidson",
+        "subject_id": "character:jason-davidson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-who-would-not-shake-hands",
+        "context_work_id": "work:short-story:man-who-would-not-shake-hands",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:man-who-would-not-shake-hands:darrel-baker",
+        "subject_id": "character:darrel-baker",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-who-would-not-shake-hands",
+        "context_work_id": "work:short-story:man-who-would-not-shake-hands",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast31:man-who-would-not-shake-hands:raymond-greer",
+        "subject_id": "character:raymond-greer",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-who-would-not-shake-hands",
+        "context_work_id": "work:short-story:man-who-would-not-shake-hands",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast31:wedding-gig:maureen-romano",
+        "source_id": "source:short:d1e2c497b5e07cd3c9b78419",
+        "locator": "Characters → Romano, Maureen (married name of Maureen Scollay)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:wedding-gig:mike-scollay",
+        "source_id": "source:short:d1e2c497b5e07cd3c9b78419",
+        "locator": "Characters → Scollay, Mike",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:wedding-gig:rico-romano",
+        "source_id": "source:short:d1e2c497b5e07cd3c9b78419",
+        "locator": "Characters → Romano, Rico",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:wedding-gig:demetrius-katzenos",
+        "source_id": "source:short:d1e2c497b5e07cd3c9b78419",
+        "locator": "Characters → Katzenos, Demetrius",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:wedding-gig:greek-wedding-gig",
+        "source_id": "source:short:d1e2c497b5e07cd3c9b78419",
+        "locator": "Characters → Greek, The",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:wedding-gig:billy-boy-williams",
+        "source_id": "source:short:d1e2c497b5e07cd3c9b78419",
+        "locator": "Characters → Williams, Billy Boy",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:wedding-gig:biff-wedding-gig",
+        "source_id": "source:short:d1e2c497b5e07cd3c9b78419",
+        "locator": "Characters → Biff",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:wedding-gig:charlie-wedding-gig",
+        "source_id": "source:short:d1e2c497b5e07cd3c9b78419",
+        "locator": "Characters → Charlie",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:wedding-gig:manny-wedding-gig",
+        "source_id": "source:short:d1e2c497b5e07cd3c9b78419",
+        "locator": "Characters → Manny",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:cain-rose-up:curt-garrish",
+        "source_id": "source:short:f3145a673382a4efbd72247b",
+        "locator": "Characters → Garrish, Curt",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:cain-rose-up:reverend-garrish",
+        "source_id": "source:short:f3145a673382a4efbd72247b",
+        "locator": "Characters → Garrish, Reverend",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:cain-rose-up:jimmy-brody",
+        "source_id": "source:short:f3145a673382a4efbd72247b",
+        "locator": "Characters → Brody, Jimmy",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:cain-rose-up:harry-cain-rose-up",
+        "source_id": "source:short:f3145a673382a4efbd72247b",
+        "locator": "Characters → Harry (The Beaver)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:cain-rose-up:quinn-cain-rose-up",
+        "source_id": "source:short:f3145a673382a4efbd72247b",
+        "locator": "Characters → Quinn",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:cain-rose-up:bailey-cain-rose-up",
+        "source_id": "source:short:f3145a673382a4efbd72247b",
+        "locator": "Characters → Bailey",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:here-there-be-tygers:charles-tygers",
+        "source_id": "source:short:ada40e26ea54730c7f1398d8",
+        "locator": "Characters → ?, Charles",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:here-there-be-tygers:miss-bird-tygers",
+        "source_id": "source:short:ada40e26ea54730c7f1398d8",
+        "locator": "Characters → Bird, Miss",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:here-there-be-tygers:kenneth-griffen",
+        "source_id": "source:short:ada40e26ea54730c7f1398d8",
+        "locator": "Characters → Griffen, Kenneth",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:here-there-be-tygers:cathy-scott",
+        "source_id": "source:short:ada40e26ea54730c7f1398d8",
+        "locator": "Characters → Scott, Cathy",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:here-there-be-tygers:tiger-tygers",
+        "source_id": "source:short:ada40e26ea54730c7f1398d8",
+        "locator": "Characters → Tiger, The",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:morning-deliveries-(milkman-1):spike-milligan-milkman",
+        "source_id": "source:short:c8eaab88f0ffc06f75092728",
+        "locator": "Characters → Milligan, Spike",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:morning-deliveries-(milkman-1):rocky-blier-milkman",
+        "source_id": "source:short:c8eaab88f0ffc06f75092728",
+        "locator": "Characters → Blier, Rocky",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:morning-deliveries-(milkman-1):nella-mackenzie",
+        "source_id": "source:short:c8eaab88f0ffc06f75092728",
+        "locator": "Characters → MacKenzie, Nella",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:morning-deliveries-(milkman-1):mrs-mccarthy-milkman",
+        "source_id": "source:short:c8eaab88f0ffc06f75092728",
+        "locator": "Characters → McCarthy, Mrs.",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:morning-deliveries-(milkman-1):miss-ordway-milkman",
+        "source_id": "source:short:c8eaab88f0ffc06f75092728",
+        "locator": "Characters → Ordway, Miss",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):rocky-blier-milkman",
+        "source_id": "source:short:7124e30fe2bb199018628a39",
+        "locator": "Characters → Blier, Rocky",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):leo-edwards",
+        "source_id": "source:short:7124e30fe2bb199018628a39",
+        "locator": "Characters → Edwards, Leo",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):bobby-driscoll-big-wheels",
+        "source_id": "source:short:7124e30fe2bb199018628a39",
+        "locator": "Characters → Driscoll, Bobby",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):spike-milligan-milkman",
+        "source_id": "source:short:7124e30fe2bb199018628a39",
+        "locator": "Characters → Milligan, Spike",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):mrs-blier-milkman",
+        "source_id": "source:short:7124e30fe2bb199018628a39",
+        "locator": "Characters → Blier, Mrs.",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):diana-rucklehouse",
+        "source_id": "source:short:7124e30fe2bb199018628a39",
+        "locator": "Characters → Rucklehouse, Diana",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:uncle-ottos-truck:otto-schenck",
+        "source_id": "source:short:52d6f1d01067767f619f6574",
+        "locator": "Characters → McCutcheon, George: business partner Otto Schenck; Schenck, Mr. / Mrs.: parents of Otto",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:uncle-ottos-truck:george-mccutcheon",
+        "source_id": "source:short:52d6f1d01067767f619f6574",
+        "locator": "Characters → McCutcheon, George",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:uncle-ottos-truck:carl-durkin",
+        "source_id": "source:short:52d6f1d01067767f619f6574",
+        "locator": "Characters → Durkin, Carl",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:uncle-ottos-truck:chuckie-barger",
+        "source_id": "source:short:52d6f1d01067767f619f6574",
+        "locator": "Characters → Barger, Chuckie",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:uncle-ottos-truck:billy-dodd",
+        "source_id": "source:short:52d6f1d01067767f619f6574",
+        "locator": "Characters → Dodd, Billy",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:george-gregson",
+        "source_id": "source:short:6a44135d70b752984cff6f27",
+        "locator": "Characters → Gregson, George",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:george-gregson",
+        "source_id": "source:cast31:shake-hands-frame",
+        "locator": "Plot summary and Relation to other works: Gregson recounts a past card game at a Manhattan club",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Supplementary narrative-layer context only. Appearance names are independently supported by the official Characters index. No outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:david-adley",
+        "source_id": "source:short:6a44135d70b752984cff6f27",
+        "locator": "Characters → Adley, David",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:david-adley",
+        "source_id": "source:cast31:shake-hands-frame",
+        "locator": "Plot summary and Relation to other works: Gregson recounts a past card game at a Manhattan club",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Supplementary narrative-layer context only. Appearance names are independently supported by the official Characters index. No outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:emlyn-mccarron",
+        "source_id": "source:short:6a44135d70b752984cff6f27",
+        "locator": "Characters → McCarron, Emlyn",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:emlyn-mccarron",
+        "source_id": "source:cast31:shake-hands-frame",
+        "locator": "Plot summary and Relation to other works: Gregson recounts a past card game at a Manhattan club",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Supplementary narrative-layer context only. Appearance names are independently supported by the official Characters index. No outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:stevens-club",
+        "source_id": "source:short:6a44135d70b752984cff6f27",
+        "locator": "Characters → Stevens",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:stevens-club",
+        "source_id": "source:cast31:shake-hands-frame",
+        "locator": "Plot summary and Relation to other works: Gregson recounts a past card game at a Manhattan club",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Supplementary narrative-layer context only. Appearance names are independently supported by the official Characters index. No outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:henry-brower",
+        "source_id": "source:short:6a44135d70b752984cff6f27",
+        "locator": "Characters → Brower, Henry",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:henry-brower",
+        "source_id": "source:cast31:shake-hands-frame",
+        "locator": "Plot summary and Relation to other works: Gregson recounts a past card game at a Manhattan club",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Supplementary narrative-layer context only. Appearance names are independently supported by the official Characters index. No outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:jason-davidson",
+        "source_id": "source:short:6a44135d70b752984cff6f27",
+        "locator": "Characters → Davidson, Jason",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:jason-davidson",
+        "source_id": "source:cast31:shake-hands-frame",
+        "locator": "Plot summary and Relation to other works: Gregson recounts a past card game at a Manhattan club",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Supplementary narrative-layer context only. Appearance names are independently supported by the official Characters index. No outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:darrel-baker",
+        "source_id": "source:short:6a44135d70b752984cff6f27",
+        "locator": "Characters → Baker, Darrel",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:darrel-baker",
+        "source_id": "source:cast31:shake-hands-frame",
+        "locator": "Plot summary and Relation to other works: Gregson recounts a past card game at a Manhattan club",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Supplementary narrative-layer context only. Appearance names are independently supported by the official Characters index. No outcomes imported."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:raymond-greer",
+        "source_id": "source:short:6a44135d70b752984cff6f27",
+        "locator": "Characters → Greer, Raymond",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast31:man-who-would-not-shake-hands:raymond-greer",
+        "source_id": "source:cast31:shake-hands-frame",
+        "locator": "Plot summary and Relation to other works: Gregson recounts a past card game at a Manhattan club",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Supplementary narrative-layer context only. Appearance names are independently supported by the official Characters index. No outcomes imported."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast31:wedding-gig:maureen-romano",
+        "character_id": "character:maureen-romano",
+        "work_id": "work:short-story:wedding-gig",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:wedding-gig:mike-scollay",
+        "character_id": "character:mike-scollay",
+        "work_id": "work:short-story:wedding-gig",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:wedding-gig:rico-romano",
+        "character_id": "character:rico-romano",
+        "work_id": "work:short-story:wedding-gig",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:wedding-gig:demetrius-katzenos",
+        "character_id": "character:demetrius-katzenos",
+        "work_id": "work:short-story:wedding-gig",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:wedding-gig:greek-wedding-gig",
+        "character_id": "character:greek-wedding-gig",
+        "work_id": "work:short-story:wedding-gig",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:wedding-gig:billy-boy-williams",
+        "character_id": "character:billy-boy-williams",
+        "work_id": "work:short-story:wedding-gig",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:wedding-gig:biff-wedding-gig",
+        "character_id": "character:biff-wedding-gig",
+        "work_id": "work:short-story:wedding-gig",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:wedding-gig:charlie-wedding-gig",
+        "character_id": "character:charlie-wedding-gig",
+        "work_id": "work:short-story:wedding-gig",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:wedding-gig:manny-wedding-gig",
+        "character_id": "character:manny-wedding-gig",
+        "work_id": "work:short-story:wedding-gig",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:cain-rose-up:curt-garrish",
+        "character_id": "character:curt-garrish",
+        "work_id": "work:short-story:cain-rose-up",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:cain-rose-up:reverend-garrish",
+        "character_id": "character:reverend-garrish",
+        "work_id": "work:short-story:cain-rose-up",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:cain-rose-up:jimmy-brody",
+        "character_id": "character:jimmy-brody",
+        "work_id": "work:short-story:cain-rose-up",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:cain-rose-up:harry-cain-rose-up",
+        "character_id": "character:harry-cain-rose-up",
+        "work_id": "work:short-story:cain-rose-up",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:cain-rose-up:quinn-cain-rose-up",
+        "character_id": "character:quinn-cain-rose-up",
+        "work_id": "work:short-story:cain-rose-up",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:cain-rose-up:bailey-cain-rose-up",
+        "character_id": "character:bailey-cain-rose-up",
+        "work_id": "work:short-story:cain-rose-up",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:here-there-be-tygers:charles-tygers",
+        "character_id": "character:charles-tygers",
+        "work_id": "work:short-story:here-there-be-tygers",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:here-there-be-tygers:miss-bird-tygers",
+        "character_id": "character:miss-bird-tygers",
+        "work_id": "work:short-story:here-there-be-tygers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:here-there-be-tygers:kenneth-griffen",
+        "character_id": "character:kenneth-griffen",
+        "work_id": "work:short-story:here-there-be-tygers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:here-there-be-tygers:cathy-scott",
+        "character_id": "character:cathy-scott",
+        "work_id": "work:short-story:here-there-be-tygers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:here-there-be-tygers:tiger-tygers",
+        "character_id": "character:tiger-tygers",
+        "work_id": "work:short-story:here-there-be-tygers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:morning-deliveries-(milkman-1):spike-milligan-milkman",
+        "character_id": "character:spike-milligan-milkman",
+        "work_id": "work:short-story:morning-deliveries-(milkman-1)",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:morning-deliveries-(milkman-1):rocky-blier-milkman",
+        "character_id": "character:rocky-blier-milkman",
+        "work_id": "work:short-story:morning-deliveries-(milkman-1)",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:morning-deliveries-(milkman-1):nella-mackenzie",
+        "character_id": "character:nella-mackenzie",
+        "work_id": "work:short-story:morning-deliveries-(milkman-1)",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:morning-deliveries-(milkman-1):mrs-mccarthy-milkman",
+        "character_id": "character:mrs-mccarthy-milkman",
+        "work_id": "work:short-story:morning-deliveries-(milkman-1)",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:morning-deliveries-(milkman-1):miss-ordway-milkman",
+        "character_id": "character:miss-ordway-milkman",
+        "work_id": "work:short-story:morning-deliveries-(milkman-1)",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):rocky-blier-milkman",
+        "character_id": "character:rocky-blier-milkman",
+        "work_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):leo-edwards",
+        "character_id": "character:leo-edwards",
+        "work_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):bobby-driscoll-big-wheels",
+        "character_id": "character:bobby-driscoll-big-wheels",
+        "work_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):spike-milligan-milkman",
+        "character_id": "character:spike-milligan-milkman",
+        "work_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):mrs-blier-milkman",
+        "character_id": "character:mrs-blier-milkman",
+        "work_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:big-wheels-a-tale-of-the-laundry-game-(milkman-2):diana-rucklehouse",
+        "character_id": "character:diana-rucklehouse",
+        "work_id": "work:short-story:big-wheels-a-tale-of-the-laundry-game-(milkman-2)",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:uncle-ottos-truck:otto-schenck",
+        "character_id": "character:otto-schenck",
+        "work_id": "work:short-story:uncle-ottos-truck",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:uncle-ottos-truck:george-mccutcheon",
+        "character_id": "character:george-mccutcheon",
+        "work_id": "work:short-story:uncle-ottos-truck",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:uncle-ottos-truck:carl-durkin",
+        "character_id": "character:carl-durkin",
+        "work_id": "work:short-story:uncle-ottos-truck",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:uncle-ottos-truck:chuckie-barger",
+        "character_id": "character:chuckie-barger",
+        "work_id": "work:short-story:uncle-ottos-truck",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:uncle-ottos-truck:billy-dodd",
+        "character_id": "character:billy-dodd",
+        "work_id": "work:short-story:uncle-ottos-truck",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:man-who-would-not-shake-hands:george-gregson",
+        "character_id": "character:george-gregson",
+        "work_id": "work:short-story:man-who-would-not-shake-hands",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:man-who-would-not-shake-hands:david-adley",
+        "character_id": "character:david-adley",
+        "work_id": "work:short-story:man-who-would-not-shake-hands",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:man-who-would-not-shake-hands:emlyn-mccarron",
+        "character_id": "character:emlyn-mccarron",
+        "work_id": "work:short-story:man-who-would-not-shake-hands",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:man-who-would-not-shake-hands:stevens-club",
+        "character_id": "character:stevens-club",
+        "work_id": "work:short-story:man-who-would-not-shake-hands",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:man-who-would-not-shake-hands:henry-brower",
+        "character_id": "character:henry-brower",
+        "work_id": "work:short-story:man-who-would-not-shake-hands",
+        "role": "primary",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:man-who-would-not-shake-hands:jason-davidson",
+        "character_id": "character:jason-davidson",
+        "work_id": "work:short-story:man-who-would-not-shake-hands",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:man-who-would-not-shake-hands:darrel-baker",
+        "character_id": "character:darrel-baker",
+        "work_id": "work:short-story:man-who-would-not-shake-hands",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast31:man-who-would-not-shake-hands:raymond-greer",
+        "character_id": "character:raymond-greer",
+        "work_id": "work:short-story:man-who-would-not-shake-hands",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary names from the Skeleton Crew story index only. Milkman identities are shared across its two stories. The Club frame and the past card-game story are distinguished; Gregson is the frame storyteller and also recounts his younger self, without a second identity. Maiden names and biblical or schoolbook references do not create additional ordinary cast members.",
+        "reviewed_on": "2026-11-16"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast31:shake-hands-frame",
+        "url": "https://en.wikipedia.org/wiki/The_Man_Who_Would_Not_Shake_Hands",
+        "title": "Wikipedia — The Man Who Would Not Shake Hands, nested narrative overview",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Source linked for narrative-layer review only; no source prose copied."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1633 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "scope": "Unmodified cached cover and poster files with original source attribution retained in media_asset.",
+  "tables": {
+    "media_file": [
+      {
+        "asset_id": "media:cover:0391a6a393c0449424fd",
+        "public_path": "/art/catalogue-v2/1df3e58c3cde6435ab883556f36b30cc2496a1e4f98673af6c3d21da705709ee.jpg",
+        "sha256": "60c06ebd170a5cc52ba35adc337bface12390a503adbf9fd1d215d1562ea62c0",
+        "byte_size": 66033,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:08be90cc7a92f2a09944",
+        "public_path": "/art/catalogue-v2/21b114f1d9bf1bef24261237bbf8d27aaaaa96bd89eab5829f7f5e060791ac6a.jpg",
+        "sha256": "3e97ae0cf37cbcba2b6b56fca2d339f613dddd3ad73379c9893b10b92a5135ab",
+        "byte_size": 56320,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:093f9165ef38d520b578",
+        "public_path": "/art/catalogue-v2/06d4e356324257d9d428687ba5892e862e3e153c1bfeda6e81216877a85c7522.jpg",
+        "sha256": "6e826f760aa4cd4a86eaa763caba6ba8a33698fea6d62a86196017969f6693d9",
+        "byte_size": 27895,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:0946aadab5d3c2044427",
+        "public_path": "/art/catalogue-v2/c122154843178fa9967543ba75f128ae0da3a164290baec594b0bf5602e32e3d.jpg",
+        "sha256": "0acb0711a04c89eee161b5fb02b3dbeef7cdee518f9b033f671de814b7395bfb",
+        "byte_size": 14925,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:0ae6f17c7a3782a1f4b7",
+        "public_path": "/art/catalogue-v2/e57a76cfaeaeacd3d94651dc5f4b6f08fe336da3e60cfe51edb7e6a241e51229.jpg",
+        "sha256": "64f1320ce6045584dc5ef3fae594015ac241de06de68e607d638bc21f9a8315c",
+        "byte_size": 55661,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:0bc31275032dca40aefe",
+        "public_path": "/art/catalogue-v2/c3f0ac921ebc4dfabaad3503333f0b2e351d1aa076a3a29d2469cc8acc740be2.jpg",
+        "sha256": "cae0dd1ec21d8c53eb757a5d79bac858eb255bc0e440b665be03447f717cb8bd",
+        "byte_size": 39038,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:0ca6744cdd4ca8ea19a8",
+        "public_path": "/art/catalogue-v2/0b5e9392a358eec0e461bb97e643bb17ceb96438a3ea4561b9ec9a90bba165f2.jpg",
+        "sha256": "e9e146aef667d7f4bbf7f0fb7718dba378d7e0ec7bdeb6bfc1c26eb294ddbf1e",
+        "byte_size": 68835,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:0d4d54c78698a71d6b9d",
+        "public_path": "/art/catalogue-v2/34c0026bde32e07fe73c8c67317329822453e86a04a4f8c692cb325e40edbfca.jpg",
+        "sha256": "9b00118fbefa876af86cf56767da20b4d651ec8334704c2064186800b868dbdc",
+        "byte_size": 43413,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:13f730021c7a49af009b",
+        "public_path": "/art/catalogue-v2/2166faf7bc52a92f4d455ad499881de42713380742142d35177ae9d5a8dd97e0.jpg",
+        "sha256": "af5f243994bd50fba1e361221d95b9fa25e95eb363f24ccc9387a944dc232ca0",
+        "byte_size": 33408,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:150b4bc8ecd2a332448d",
+        "public_path": "/art/catalogue-v2/df73bbe135fe56b3983aa9d10b4b8d459fcf88fadad64d6645aebf87639455a8.jpg",
+        "sha256": "6d387601d4bce5cc043fd0e386e0bb332ad2f1e9183c11a96105ef6ff644d8a1",
+        "byte_size": 25929,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:1c94309d17db056deb0a",
+        "public_path": "/art/catalogue-v2/c0fca84eceb4a9c47f9d99dce9e01dcf9a0694f97db92cff133224f9e2ce40d3.jpg",
+        "sha256": "c2c123a92f191d2072a65188c8f4b5a0d323d7439c66d549331ad3b407328f3b",
+        "byte_size": 30836,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:1cf2e5f457965e2782f5",
+        "public_path": "/art/catalogue-v2/707cf81af6bb687ef83f85f03c84926a7b664e5aed953c1bcdeaf0867fdde5fe.jpg",
+        "sha256": "85d749ea3def52f53d38f9ab47f295f784b8569ee551be58d21981d0c7d85ff2",
+        "byte_size": 33993,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:1ea1bb3572b0aabc24fe",
+        "public_path": "/art/catalogue-v2/5156d724961bc8b398cf12c8543fa769b52bbdaaf91e57bcb0ea2a25c331252b.jpg",
+        "sha256": "c073015f5dd5596079aef0e6971b57ca6e397f434f84478be15eab41e772f271",
+        "byte_size": 50356,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:204e186a1fa2b0157468",
+        "public_path": "/art/catalogue-v2/736c62f385cd1ea96368b7e40518bf6e809f957ef5d24fd53d21261421ecbae1.jpg",
+        "sha256": "147f346ce00886f04c68c9f9c6fcc40eac670729725a9ec234f5885004c91549",
+        "byte_size": 37951,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:2056f724b91a479c7fb5",
+        "public_path": "/art/catalogue-v2/4b31e62ef736bd57bbf286deb635b2a19da61a54434057c2d5436375f8496754.jpg",
+        "sha256": "6c9a0fe5535c8e14f4eb509045fe5865b7a15fc3e5469a85fb1432e0f2578f6c",
+        "byte_size": 37944,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:214a9987c00dfe5469a2",
+        "public_path": "/art/catalogue-v2/01577d6c91940292fcf5e6f096b9474f35329893da516e6ddb7d18c66035ab50.jpg",
+        "sha256": "7d7e4eb511ccb42f13220ec679eccca1a89407cef05395468dee8a75e1ffccce",
+        "byte_size": 49720,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:21979aae3d10c6a8a11d",
+        "public_path": "/art/catalogue-v2/0d01058887de6cc1d7715b0a9a6394762711d08d16192a8258464212f4bdcf25.jpg",
+        "sha256": "5fd8b4700169b5737cb81f19824039205a5eaac6d1a5478e20d27788a016d41d",
+        "byte_size": 55314,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:25e9c86f52d3c42a58af",
+        "public_path": "/art/catalogue-v2/1ef66717dfbecc7d26901452b5dd5ae73c283fa18a91ea8711dd9f040a965787.jpg",
+        "sha256": "7a1f7e0e24f573fb2bdc01304e3695fea74d7a71ad217721c58725ae3ecffa7d",
+        "byte_size": 39788,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:27e2e86d5a81fd532a81",
+        "public_path": "/art/catalogue-v2/cdd69d7437c1a15a3d2f949b6cdd6ef3662dcbd2ecf031cfcaa090a9ebdc384c.jpg",
+        "sha256": "83e6386e6d3d179913086c51e33751d9a9d01ef9ef7c275c2ede97ff1fc1343c",
+        "byte_size": 39977,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:28c9ed3e6ff2e017e62d",
+        "public_path": "/art/catalogue-v2/ffcd229e9f311ce99efcc9e08d3829c53c1dc85167f3da0f20deb24d9712d2a4.jpg",
+        "sha256": "1a56a030767ce32b55a18be738314fb09cfe5f8b3150868a8b3f412d2691a9e6",
+        "byte_size": 58007,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:293ff0dea1a841c82606",
+        "public_path": "/art/catalogue-v2/7e04213e0325c0511751fb84732701147c3fa6e0585d4c9bd3f3657f23d0fd70.jpg",
+        "sha256": "acd3b25758025881b284ddac629d34c7c1de87c32ea6fb4d893dbc156e15d094",
+        "byte_size": 24082,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:29c79905fef8c8c8ef1c",
+        "public_path": "/art/catalogue-v2/f4e63a7c111a1814fa8bc1258dee935a83b74c9159c6c5f982d6b5ea082d3f83.jpg",
+        "sha256": "b29f9cf3d73205052f5b788aec8ab3aad6042e55960fcdabb70104afd7d4f1a7",
+        "byte_size": 22267,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:2bdb31ec6993ba418405",
+        "public_path": "/art/catalogue-v2/6823da42cdf6b701b1531d8e27d3845699a415f325f1cd4732723e1ca7ce9867.jpg",
+        "sha256": "b32c17b88b222c05bd2ac93b148a86ea3192f0f29e00e61f962a6e08eb1c82aa",
+        "byte_size": 26683,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:336de2254f119e194f22",
+        "public_path": "/art/catalogue-v2/d84698481647f44b0ffe65a52676413974e978dbf5284370e1e03d50cea04cdd.jpg",
+        "sha256": "07728bf4a02ac998cadf2915377090504dd9018b567907ddbf3e247f98900f5d",
+        "byte_size": 14173,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:3471f610cd72922a2c0c",
+        "public_path": "/art/catalogue-v2/50a27f4b13fd49762fcd3b9a1177ddb3108abac9f2d4a3a2fb16ef3c7c74c23c.jpg",
+        "sha256": "456d339cf3a5ca446977d0e5b8968c2fd31d02139eff2262899240fdbc949177",
+        "byte_size": 59734,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:3656c43ca23f065856f1",
+        "public_path": "/art/catalogue-v2/96f67d203abf71808e5e497b4510ee463048a4ca15b45727e41bffbfecbffdc5.jpg",
+        "sha256": "43b146d8ce50e1ac717480c637c7a591ba18d342ce657d6ea4e5799428aa09a6",
+        "byte_size": 57473,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:366ac65b1a61abc0d5f3",
+        "public_path": "/art/catalogue-v2/ba2d2e61e68a6465e848ac399a15f31d28063562cbe37354a5496f2e7b77aa0f.jpg",
+        "sha256": "c2d63a4ab0191487770fdd1bc264fe3649b6f6ab0d4ab965cd1fe2ad5b22490f",
+        "byte_size": 53204,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:384eb73f26ddeda2248a",
+        "public_path": "/art/catalogue-v2/f5be22aaacd88c36a6c0f71e83efadd851fe1042d0806c904904149a84a6bcbc.jpg",
+        "sha256": "903cc679d171618cb61bd6d0326f6364b1620de4d5c86cc3718846b2cea3f84b",
+        "byte_size": 65584,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:3a11d05677b8065f8046",
+        "public_path": "/art/catalogue-v2/64576e7d9897e3adb63ef5f8f79341a001fd9d89bade50fbc915e79e3b0aa4ca.jpg",
+        "sha256": "335536ec590f9f3ffb8466d8470df5a708c6b579c90d53daadd6cda7a9b811c8",
+        "byte_size": 34411,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:3aabd56c4f8d32926e70",
+        "public_path": "/art/catalogue-v2/003c67d9418ca3b049d80bb546f999025e237e38f5fffb24fdb11acfd35e0966.jpg",
+        "sha256": "b72c54f7a80154702dd9453b35553a869fb5826b5f72530d30d04483229eff09",
+        "byte_size": 56119,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:3d61783f0083a76d8867",
+        "public_path": "/art/catalogue-v2/21ea7c07fd0fe7e38726b74b7cdc80dd56d4ba2279461d20f403cbd7ec631b6d.jpg",
+        "sha256": "4e63668cb9aa339c3000020d082bf91520709c522ebd0a44574029de227ababa",
+        "byte_size": 46660,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:41c7ed8cfde7b2cd9f65",
+        "public_path": "/art/catalogue-v2/2cf3f380542136730152d2caf758c7c982cea0d175b6450b1e4360c655d47533.jpg",
+        "sha256": "d00742afa8f552441bb9f9be164083e9202f5dc40b899a95bf3b645ca54f4f4c",
+        "byte_size": 24122,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:45abf8b919c60a6adbaf",
+        "public_path": "/art/catalogue-v2/c7b14272a16fcbaa8458d6de4be2b59f64f47acc7439eb587e8b49878d56df3b.jpg",
+        "sha256": "6c8aa9646d120e0978ce174393f0baa14a71071a0e4f33266860ebcae0a15e6e",
+        "byte_size": 39211,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:4ad9d215c629b79b9f6b",
+        "public_path": "/art/catalogue-v2/3fb6501c328c6b81eb91c5a59d49bf83ca4e2a7298db02736369ccf60ce59c95.jpg",
+        "sha256": "f7a3c5a4e522e1e8366262fe594e74b971432fc9f8a3d169fcfb1e1786e5d790",
+        "byte_size": 50676,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:4ae20ca4c45920632bf9",
+        "public_path": "/art/catalogue-v2/70eca671d18af914bf4a9a43ae1af573306bb06739c6b4e2147dd1e5f01865f4.jpg",
+        "sha256": "e289cdbe579220523ad6dfa71ed2892672dd24aa0756420507e96a349db74ec2",
+        "byte_size": 59126,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:4b8a26205d86b8818ea1",
+        "public_path": "/art/catalogue-v2/034f95d5813fe94965d8e89d3caf3dc5fc533a322e7884be93e79d5955635408.jpg",
+        "sha256": "4ebfdd89f4726ecab931f7ac37712cb2b68799442f379d2a0ee5ed7ed2ebf4a3",
+        "byte_size": 72788,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:4c2b761cb32ba0686485",
+        "public_path": "/art/catalogue-v2/7ff1e1d7a51a03d57b8f42a0caf2ac7e01f5becca0ea1da72b355faa7f7734f6.jpg",
+        "sha256": "cc73c5a6418ff3a37c3bbca4071e73d8377e75ade05be1870637b4d3515f33dc",
+        "byte_size": 16135,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:52b6b78712c5621a3135",
+        "public_path": "/art/catalogue-v2/9d783f0e969ef280bc349b83405bc0e20997950a44d618011f6ba36e0364a30e.jpg",
+        "sha256": "1c7b1f975b6ece53f2b446415bf7eb87a8dec30dc8babc20258be89d9207101f",
+        "byte_size": 55758,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:5509dd2e6dbf9f57de58",
+        "public_path": "/art/catalogue-v2/96e2e9ba1d58ae540f8227775e3efb0c0de5659d963f8ad63ad0f2b54bff5570.jpg",
+        "sha256": "e8ea8241541354ea68bfbba624b2c29a4f2133de03cba5dd291d8fad6e4a5590",
+        "byte_size": 55884,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:5784a18d61eba4c55255",
+        "public_path": "/art/catalogue-v2/8097c54db79d50c0b55872629309f2769792d6c52140783dd5268b87a2541221.jpg",
+        "sha256": "1b8f9f6024959f3c7dbf6f3fef53c509935e95a9bb3b6c7d6a6a79350dff1e87",
+        "byte_size": 53400,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:57bef0fe39d834625829",
+        "public_path": "/art/catalogue-v2/252a6a3073b9852139bbadf38a7d4368231ebebf64bf23f66b85168c9dd903df.jpg",
+        "sha256": "9ba8522cc642d8b2f3fffecf5dc7525fb4ad8cfbafde27cf835a1f62e2aa239c",
+        "byte_size": 35612,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:59a9d3c17bacd4aa63c8",
+        "public_path": "/art/catalogue-v2/541ebacc395315044d9792fa56f55b27bd50ccdb5806ab78e895769637668e62.jpg",
+        "sha256": "4a377fde7a78e0052c131788942f3c4532995ba6e668f4fc68618f3113bff6b0",
+        "byte_size": 25715,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:5fa4a6389b1481d90851",
+        "public_path": "/art/catalogue-v2/315720cbb9176803537675aaa8c57d5284f6b512012a1adc2fb181072144bc63.jpg",
+        "sha256": "aff5e54de37ee655131e832bcfe5091d3c9ba808c7d91687f89efb456c7581c8",
+        "byte_size": 48564,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:6098e85aad32d646d9f8",
+        "public_path": "/art/catalogue-v2/843481433e7ae83e5505e618e3aa0ed7fcc3e262cfaf324d2a99f97a422419b9.jpg",
+        "sha256": "3430c0db900575cd9de176b6fa4d4ec543472ebe93d7dc43f913300742459ffc",
+        "byte_size": 4852,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:62a6e413a6b9b4d9f2ff",
+        "public_path": "/art/catalogue-v2/89fbb1315bed3f79904174060ba8e945bc89fffdfddb0d20a7950c4c645730af.jpg",
+        "sha256": "dbb9633e5ba638b8122bdf498a5233123c901ffecfff1d2d10cd776bac02702d",
+        "byte_size": 40281,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:65789ffc92de73948642",
+        "public_path": "/art/catalogue-v2/3bc007e06ce811289bc944069d834712a444be1b0fc371b9e9a22c9aabf16ffa.jpg",
+        "sha256": "00160a435a47797299846056717d789056444bb530f2454860be8981b789d292",
+        "byte_size": 43910,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:6b684106acd0f40056dc",
+        "public_path": "/art/catalogue-v2/de6fced01dc3d72b5df79f15cc05e0c040bac9d2e6231c5f962c88984e786be4.jpg",
+        "sha256": "cdbf6c14ff33ab6523aafc281ca4f75a6d8b3baf2a2a780957fe75d4b932e545",
+        "byte_size": 33241,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:6cd1ca6d089346de0ef1",
+        "public_path": "/art/catalogue-v2/d7175f9139493ccbf84acfe9b68b35857d3b475f1623bd3b90a0d0528a21cfa8.jpg",
+        "sha256": "b12fb060a124f8b12d5d2c26c26c8944ec8e57cca6a40a8195734414e9b72ab0",
+        "byte_size": 42022,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:6e3a8bc2659c512a0258",
+        "public_path": "/art/catalogue-v2/4557ef773932b7fb9855f54ccb9414ab11371c9d50beaa1fe64667a9756cf3a7.jpg",
+        "sha256": "50f12cc20c169287ab6a8379316cb0c57348ddcec19195a0824f3672e30f71da",
+        "byte_size": 86968,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:711ea62afc78381bdc57",
+        "public_path": "/art/catalogue-v2/192f72cd7d79644dfdf47a1262cc289a91a669d53b677cd2235f591bed432c01.jpg",
+        "sha256": "9372ae1d7130c56c5532ea9720ec1ffb500da971294636c39ef74af523dc17e5",
+        "byte_size": 61413,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:73ff7c942b3c2b499e08",
+        "public_path": "/art/catalogue-v2/fc5eb7c09d413b2d55651a8cd721da2ac2d3f90e0a9dc63eb93dfd297f72781c.jpg",
+        "sha256": "194b25e22e009f16074e92f6a174e146100aeefc98aa6706bd91e5c1a08691df",
+        "byte_size": 34491,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:76588848c718b63e2c21",
+        "public_path": "/art/catalogue-v2/8c9bfd2e293f3994e8063a194dbbe258be2c998e6fea6183f310029c001be72f.jpg",
+        "sha256": "e986ba5b8400c2f240a161554400a48fdb5b4d092527fdc7f49088818d11d681",
+        "byte_size": 40807,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:771ded0109fe0dd3f295",
+        "public_path": "/art/catalogue-v2/9cda2d668bce07c243d97936546c9c1f35e87061e5111c546a7197833ca32a52.jpg",
+        "sha256": "6a1a081f53c25040427b61bf131ecb75a0d75ee4416a056bad991207b2677590",
+        "byte_size": 54441,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:790627ca4f79ce668ee2",
+        "public_path": "/art/catalogue-v2/ab4fdf34e610a397f879be8c32d0e9b0f635bf7efd8d6b283d9dbaff25f0f485.jpg",
+        "sha256": "9fa0aeec457650fb1686b04612d197aab2608a5a09475e232f1367b68b6f21b7",
+        "byte_size": 59826,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:791342fe4a96c1d4a245",
+        "public_path": "/art/catalogue-v2/7ca43d882dcc8d92a997106a6f96da7ed2d1ae0b2d82281a29cd2199908797b5.jpg",
+        "sha256": "1af5335cd86612899a4a3f103b8713243aea5d119830e0d6328d37cdeace0bcd",
+        "byte_size": 25878,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:79634553d8145ee5fab9",
+        "public_path": "/art/catalogue-v2/0662f91c0e465e44a37fec4489b3ccf3bf2b88271f7298855089aecedd609000.jpg",
+        "sha256": "1877bee289cdba8d6bf5527556738605d04966447618c1a76a1f76735fd956b9",
+        "byte_size": 38538,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:7a84f00a9647f797ca24",
+        "public_path": "/art/catalogue-v2/6ca6de5da41ce855c30146ffe9f553032a826faf31daf7deba0a6d9cf16307af.jpg",
+        "sha256": "b6edddabab5d6e26c41b1e0fae560a1099586a33f36ccf0de9e61e353ff6b968",
+        "byte_size": 22692,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:7b843d5d8b0566b75522",
+        "public_path": "/art/catalogue-v2/c2e905550a29b7a09c14e61f512492acb9c8e5b71f0b282a5c1ce630457582e2.jpg",
+        "sha256": "e119cb0795ff15b455f656303a21554e4bd169d225b6abe753a604acb81b11a4",
+        "byte_size": 56960,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:7ebedef59d334be6194f",
+        "public_path": "/art/catalogue-v2/618e619b4d0122e48f4d6a15ee02a5b5d99b83c49c790d6e5c05b2f45534f41e.jpg",
+        "sha256": "9dd0de0743915a87652d57f269b6c87741f46dc290d534ded53750d2f0cdd63a",
+        "byte_size": 16058,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:7ef6ab16800bc876a638",
+        "public_path": "/art/catalogue-v2/9241f5c24ebe33c1b4e3ab90fe4ef135c747374762e0d97232d29f189ba949fa.jpg",
+        "sha256": "5ed07a8edc8c91f23c28bd9b1ecb228a38d960c002f8886c0753571f315eceee",
+        "byte_size": 39017,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:7efe0a0b054f8372e825",
+        "public_path": "/art/catalogue-v2/5ae9e6e35d33519a8419a31c31d0aef8222dffc94c47c06c87ce4e36a104d9a2.jpg",
+        "sha256": "b98ffbf8e1a86d34293d2924ff6cc40edba502093b39b248a907c6d425eaf059",
+        "byte_size": 29858,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:803f0be3bbc00a5dde49",
+        "public_path": "/art/catalogue-v2/c260e5525e7a278ca7ddffcc9ec7d443e1ab6ec027bf6d2d7780b7b29caa35db.jpg",
+        "sha256": "678b8330ccc21714b2dc28a7c7e3264beba31bb8fc8d2992eef256b9c7929391",
+        "byte_size": 25811,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:809603d2b246371197f4",
+        "public_path": "/art/catalogue-v2/78f85c897707e1c7cdff493286b16cfcd827833483385c44144be3a59a300892.jpg",
+        "sha256": "bf2d820cdad06b42d923c5729d70105cda7269ea2c7b12306445308134774fc3",
+        "byte_size": 32854,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:80f1921ace1f6156152b",
+        "public_path": "/art/catalogue-v2/8b9956e96d441395c181ecee418e82a5598940d19641243263351f9424057cd6.jpg",
+        "sha256": "3c3a4ad41eec2ddc96feb065dc03be7f6ca05f5c8d5bc21d0315d96761480ac9",
+        "byte_size": 35820,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:81e6bc3aa66471056b73",
+        "public_path": "/art/catalogue-v2/9ca3068edd16046bba3e850a59746ec52bffb5e31db923de31a7e661ea048858.jpg",
+        "sha256": "5f67d64846011c1fefde2c589f12044de62f954440f624bcdf2104767bbf5d25",
+        "byte_size": 59698,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:82fda5cc41a3a8d61beb",
+        "public_path": "/art/catalogue-v2/e6df45e099462682945133c9f4400593445aaaa3fac2cd5b314b15702bdfb495.jpg",
+        "sha256": "3330d4420da7c7fcba17f0c69152c7cc9cb605f7b41f717836df1f8cf6fd5da9",
+        "byte_size": 45565,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:836b90c8d4c516f58606",
+        "public_path": "/art/catalogue-v2/f4f1e7b6685a638196573a7237cc3aa7d859f5a429d1f50c7e9fa1e449fbeb7c.jpg",
+        "sha256": "d66a1dcbb366fab9f500e510ed880454353977ca5337d217e7c426e8bacde90d",
+        "byte_size": 30796,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:84596295884ae2c9933d",
+        "public_path": "/art/catalogue-v2/1be992feef99173f4454679884c51f19d0da56d7812b011f1be7824356b8cbc7.jpg",
+        "sha256": "0922be7a0d2402ba554daadd9a771a7a85ff873f308c11421eb66c308612e827",
+        "byte_size": 63466,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:8498bb236c2618b0fb07",
+        "public_path": "/art/catalogue-v2/8c9ade75957d4e247dcf346edf7526321588e05729e0c47b171dd54f98124aa4.jpg",
+        "sha256": "89f654a646e43920c79df43d819cbf01e6f12453baffe4b5fad9665568d78546",
+        "byte_size": 32932,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:85e760b3391dc236bfd3",
+        "public_path": "/art/catalogue-v2/2ae211d4163e1976e47a9e9f2bca1e07a1af0102047414292ba31458356ae204.jpg",
+        "sha256": "3af20196edad3a8b6848f8fd80812c68182c65d907e714433a3383242b614700",
+        "byte_size": 52181,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:8b346dff151b9d4ef201",
+        "public_path": "/art/catalogue-v2/edacc6024143266d77eef9246d36db66b32a1f8fee90e357a731fff6c2c37689.jpg",
+        "sha256": "2f9773ea8376ac4f8530c8da05d4dcaef4c3183dc3eaae52458ae9ae666d98dc",
+        "byte_size": 46183,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:8ba1fa1a41d403180097",
+        "public_path": "/art/catalogue-v2/bccba188186ac4affc0e741d020e1a59875d9b37c8e43c9105a9a0ab27f0bd89.jpg",
+        "sha256": "8a5b5b824f7000e44706b7e5d70c5ee8a1aa51966b960e08f0a26bad5072e1b7",
+        "byte_size": 22326,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:8f39233ad1ff0531cb67",
+        "public_path": "/art/catalogue-v2/3b80de609d224bff0a8c77129837f942fab8ad2b8df34110c11168659ec63bf8.jpg",
+        "sha256": "19aa06b6f74d6f9e96bc2ae9ff2bbf57c5c8cac0665b21e94a5e10c6f1951b79",
+        "byte_size": 36833,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:901186b857a778e54399",
+        "public_path": "/art/catalogue-v2/0f8dea76c0e786fa5d993034481b3227c5dbc374b5a0b2cf01c6e507b00b90d6.jpg",
+        "sha256": "1b0c39eca9791bca4b6612c0bfb61154e1bc5ec24100da19c476190daca9cfb1",
+        "byte_size": 34896,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:91f4a633658f505a98ce",
+        "public_path": "/art/catalogue-v2/c167c1bb73d46be11dfed23e920f664e38b32cdda92aa02014bdf262a60a4904.jpg",
+        "sha256": "bd3bf6b666f39dad2e4e050901e926a6bae912fc17d1d09ed2f5d59899876000",
+        "byte_size": 21637,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:9242e05245504c2a2ff8",
+        "public_path": "/art/catalogue-v2/999dc60fbca27c5b431b8e41b29234cd4d031c52c3adc69fe704f3f64af86405.jpg",
+        "sha256": "c68ec9597296d67d4737fe5f3c2af3f9963a442fa389869de6e7c69bbfc0830b",
+        "byte_size": 19107,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:94acb48448a8e7204aaf",
+        "public_path": "/art/catalogue-v2/8b9e4ef2eb440db9bf3c8dedcf2d5e8053faa9007082a619be668330b44697e5.jpg",
+        "sha256": "484630b0ab4ccbb40c86939827dce8ca025bbe6dbf9a060814d1f0262f123a1c",
+        "byte_size": 47303,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:98dae60025c06e201812",
+        "public_path": "/art/catalogue-v2/5052e6f805cc56e56aa1299ddb598d53af8bd440a12e11500ccdd68af549f7fa.jpg",
+        "sha256": "f14703cc6e30e31587cde12e7ad1e92e129744a6f2d99d399cb482ecd613a21b",
+        "byte_size": 38796,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:9ad526cd5de2cd2126a2",
+        "public_path": "/art/catalogue-v2/7a8d296c2709cb469486e18c9448c3b3820b4c37c6178e3ea0caa3a2b5344f09.jpg",
+        "sha256": "3ed0117ab23701072365ac41652fcfb822b64b10b014e06cfe872e5c32059025",
+        "byte_size": 39455,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:9ca16eb3f00befa8af41",
+        "public_path": "/art/catalogue-v2/72c311c51f2bac5b94b40dabaf90cf6d70b6408ed0ca054a8d523b8577010c36.jpg",
+        "sha256": "6e52c7ab574232de5466397daf20b42f45f48972958f0d7812f1e34961127661",
+        "byte_size": 38726,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:9d29f5eb359668f4aae5",
+        "public_path": "/art/catalogue-v2/e0588d8c6d75a687255fe029fb477f9356196f796b36aa6ca4f2b298f9546195.jpg",
+        "sha256": "f94c77b40f4537e7f6a91e19d512088329f9750a383a44cb5d0eaa8461dc3ee8",
+        "byte_size": 21296,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:9da6e4f77c2d66ee699b",
+        "public_path": "/art/catalogue-v2/3f3616ca06f66ac6715fecc91351d90b5b45b2b1c5a618f3ec6d6235e6477cc5.jpg",
+        "sha256": "e37a19d49b96d1576236f808bb7f16252eb16ad2562390330ddedc12ed3dcae8",
+        "byte_size": 57270,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:a038cf73ce31fa86f768",
+        "public_path": "/art/catalogue-v2/3698907b6ef0557198441deefe99a4394ec1f1afc0978c1c55e1545a3ce4d8d0.jpg",
+        "sha256": "371318add7225f6f572f97cc2cb51272660d851221ec7c317c28932badb12378",
+        "byte_size": 40977,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:a248e441c4c2aadb6fbe",
+        "public_path": "/art/catalogue-v2/4ede3427f3d90cc99ae6df9d601f93b5ea1592b5f475b153bebd2e473701c713.jpg",
+        "sha256": "962f6fe0ba28a1ed2b36ae20a8840fcc3b9274d41b145fe918ae025faeed11b4",
+        "byte_size": 32012,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:a3d6d9489ce93a68853a",
+        "public_path": "/art/catalogue-v2/efc2e787b94aa0d3e48c7a1a8d0379d0915cd0c20933109a6913b4910368fec7.jpg",
+        "sha256": "d52e88e36f662a65ad59a9bee4bc346282a589b6828be29ee8846f583ce27ad5",
+        "byte_size": 70315,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:a93c4d582304f6ccf48e",
+        "public_path": "/art/catalogue-v2/39924ed82a8885d15332aafcfaa7e2802b48c4b03d8a43f5269526433b4bf8f1.jpg",
+        "sha256": "ad5a4e3a9e66f243af3e2dd738f2b34c26c7af770656233feecd1a09972aeb29",
+        "byte_size": 41306,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:ac33dd2c00a66809378a",
+        "public_path": "/art/catalogue-v2/a189aad5b09397df211082399b22234c66ee19ab704e4d65b963ae9484e249d7.jpg",
+        "sha256": "85713045e167cefcf157974bec17bb11e36bff3f0ff0bca861c7a7aea8099392",
+        "byte_size": 44024,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:b4be1506a99f46659abf",
+        "public_path": "/art/catalogue-v2/80e8a2841b258c198d7b92a60ef50f48f1de142b38496f58cff630910b4430b3.jpg",
+        "sha256": "def3f5732e479d95d1c2ec2428816bd05de2232b10bca8d3839e76f1969bb7a3",
+        "byte_size": 57644,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:b4cd2766d7c88c492ce6",
+        "public_path": "/art/catalogue-v2/ae1731bd1e843a72c291639bf01d025a644a9783b33d3fb7c7d64d58c88c1d45.jpg",
+        "sha256": "d6f0d950fa01d1882b056a5ccd22c9b613a5c1ec9af4dfaaa8897e10c8fa1cb2",
+        "byte_size": 44933,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:b4fe60617191792d82e3",
+        "public_path": "/art/catalogue-v2/feb7faf01612980222a89cf14b77222525ef92cd6d9e705ce1af09465c9bf5f6.jpg",
+        "sha256": "ea3fdd89f3e50140376eaf82fe9a240648e9bb12dc903ad577e65a045c99044d",
+        "byte_size": 50592,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:b6104184295e919db99a",
+        "public_path": "/art/catalogue-v2/3b21d2e4a694ad531cc954372405fa27c3b5bb8874a9be958c752882717612a5.jpg",
+        "sha256": "44b0de637fda393e7b721ddf2120b9f0850cf10d03ede9c866d808cc3d01d090",
+        "byte_size": 47973,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:b70bea5217be72d07b74",
+        "public_path": "/art/catalogue-v2/6db4f9e6ca4ca3c7cf5d0c764b5bb1bc7d9e2e08d42228baf749474b5a9702a0.jpg",
+        "sha256": "e73b6947d38b0b643ddf6b4f561d7cb5d3ff766cb1a0837e095dbb5449745410",
+        "byte_size": 50544,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:b744ee6f97142e18ac73",
+        "public_path": "/art/catalogue-v2/59c540e364de509d8efa68aededb44ba33e63db39c07f14675c5aa4799441881.jpg",
+        "sha256": "863c56812bd45b7f908f020a6b25acadf70edf3fc160d822e5ed56ceabe74c59",
+        "byte_size": 23990,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:c1d7e67f4a5521599ba3",
+        "public_path": "/art/catalogue-v2/7afff37fe3204f0769b4336f5861ef0d5a22a8d22b51c32c7321e06621c789c8.jpg",
+        "sha256": "53419a1018f10d140ae70ed88df34b2c2e6d466fab8755a12c9ad6143002be52",
+        "byte_size": 50203,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:c2e76d76447027acfb73",
+        "public_path": "/art/catalogue-v2/d0293360925daff6f7d8ffae7200ea4973de3d8819d8a78257bdc5377ac59c24.jpg",
+        "sha256": "17d49daebff3e49862a5ca51136e1d8792702541855324c8d2e950a0a0151d19",
+        "byte_size": 43315,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:c386a5d3c40fddd88800",
+        "public_path": "/art/catalogue-v2/49f1d804272de51d1ad2e8efe937b8f29d5943e2577e6b679d7053ce7cd9d155.jpg",
+        "sha256": "007931d7788b6bbd571d306ee5859c5a11d69296b2a213515d6677966d82ca1d",
+        "byte_size": 34269,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:c5270780e0c7983895a2",
+        "public_path": "/art/catalogue-v2/04219999808fc42da44e3f0bc6b0c9cf66c331ceb8f62c2d83e8f8369a55ea44.jpg",
+        "sha256": "48b789c948143f165eba737b02a7b5b1a7b02bf84defdea3c76b54fbf9355ada",
+        "byte_size": 42612,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:c5a4c6f1c0136620586c",
+        "public_path": "/art/catalogue-v2/71e029529e72864090e636e3bb3653d945e5e2c6c23237d69245f65e17709f5a.jpg",
+        "sha256": "12f6dceb71674f7921707226c75d69d72697b344ae92a20a41e77b69dd3964b6",
+        "byte_size": 10355,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:c8af107383abb9a8b91a",
+        "public_path": "/art/catalogue-v2/73d3d10ad42fe9a47650c221533fe0f3adec51e5f2bc1995c3d6f0441d5b1dee.jpg",
+        "sha256": "7393811024eea45493d5a3250465daf47662e8b8f268e08dffb3a9afd1d60502",
+        "byte_size": 44398,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:ca50d94639ac7387db2d",
+        "public_path": "/art/catalogue-v2/e7e72b38bc711899d6908f3d532e9afe5c95336fdb84aa0a71743653599f350a.jpg",
+        "sha256": "363057e8713cc2470a3ff262e565ca7edb2e88ae0e9ff010c8dc094f07f55c30",
+        "byte_size": 55385,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:ceae568210de12206b8b",
+        "public_path": "/art/catalogue-v2/68c19c46dff571f5ddba32ecf59366dd12f55f69db63202f7d08f96cc2681bbc.jpg",
+        "sha256": "22cc304668bdc180173eb893fba0c82283c8068608813425def8f4e1f5477e43",
+        "byte_size": 57885,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:d112ebb85d5f52ac552b",
+        "public_path": "/art/catalogue-v2/2c555e94d528f5b616bec91548cb4f850084cc7f30b8bc2f691381e5e8de8578.jpg",
+        "sha256": "fcab3fdd09aea3872fbc6c87a2a95f6bfd5284eb911ecc2e4d654e3b7b0b8201",
+        "byte_size": 12560,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:d488157adba7fd366e97",
+        "public_path": "/art/catalogue-v2/a8267d8b1c9855c76f2dbbd35f9cb15c5a3d8018876d54913aaca713607dad41.jpg",
+        "sha256": "385b8130d714845e7b5150ed7bf56a8d9bd03e78fb8770a29b802d0e9c93e23b",
+        "byte_size": 18741,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:d4a5ac448862e5c796be",
+        "public_path": "/art/catalogue-v2/11c5d899e2372f261a6988d55c42e8e8c220c8be0882f858a8afb1f99e25db9b.jpg",
+        "sha256": "4e2251c9b0699759115749aea8786a4a1300c17896e61cd143a62343dd61582b",
+        "byte_size": 51147,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:d89837e19373594442da",
+        "public_path": "/art/catalogue-v2/994a54338cf7d2782ab854f69a44022e58796d910c00f2fd931bf10580d89143.jpg",
+        "sha256": "c9220affa910198b5c502c87d3cdb1870f345b095a46b8d51afe01cba5ad74ba",
+        "byte_size": 22119,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:db79888d1c005289c57a",
+        "public_path": "/art/catalogue-v2/2debb395c9552afd4c72f752b8d9e56b12453f97e785c032bf216777329b0093.jpg",
+        "sha256": "fc34c66b6bc6b65369906dc8e5f3df4dfefc84584c940f633ad3574e3ab14b72",
+        "byte_size": 42344,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:e1a3675f80f7764db2c8",
+        "public_path": "/art/catalogue-v2/0bfdb62786c289db0e488b17423d48c067739262414ca019dc1bab94d6b76050.jpg",
+        "sha256": "287c54a11e5dc618a85e25cc54bf6038ea73ad548c9302f57e7542f7beb4cf9a",
+        "byte_size": 8598,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:e40330628c06987ae7b9",
+        "public_path": "/art/catalogue-v2/d09745a0e5b208dd84aafb1ea057112d0ed5f082220d30a6e714692318b415ea.jpg",
+        "sha256": "ea90dde65e54d618ae7719af22679556e958867463a3f7ce84d5b87847372e7b",
+        "byte_size": 27594,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:e44715da95c311e7171c",
+        "public_path": "/art/catalogue-v2/4eddf9d54fbaaac233f4b47e6590238e0ec4530c6d5d4256a36c45fb49358de3.jpg",
+        "sha256": "bb2c050ff3ada64d98710a5f7de627671d6b11667676caceafa0adf6ba6bfecf",
+        "byte_size": 36727,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:e8f8f0cf032d0cacec32",
+        "public_path": "/art/catalogue-v2/819a57924b48ad89a310874103067e246df62c7604d81b89a470f1d6133d24cc.jpg",
+        "sha256": "721fed52417bed01cfd78a1eb6a69ae74c7c1d17e82bc62293b925eb4aec331d",
+        "byte_size": 48311,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:ea3e35e62daa626c57ea",
+        "public_path": "/art/catalogue-v2/ea1cb8b51fe3c7e68015b59205d740d7071ebb3075f3465e5975a4f5df464d08.jpg",
+        "sha256": "703d8999063e1b68419f86a24d3555b57b5441e51bebcde48698016d3e20dd5d",
+        "byte_size": 29072,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:ecee0fc1f209378e50f7",
+        "public_path": "/art/catalogue-v2/9228db8d7f7165e558c7a2681e5023ceccc3c7a7e163b66d2508dfcffd8eb97d.jpg",
+        "sha256": "1d5315600311a57f3f9119a7446904322807b1f0298d4d06dcb4ffc333a7bdb2",
+        "byte_size": 62852,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:ed6bb4d00690c974a0a1",
+        "public_path": "/art/catalogue-v2/182db0117c46f06823ec52df26ac612155790a3c28b84c43832fd30b336a5b31.jpg",
+        "sha256": "185f1e2f58c548ad06dcf2ae402310b6a3dc5968cf33590584cc2e2a6f9934df",
+        "byte_size": 67969,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:ee08a004d0f2f228b0c3",
+        "public_path": "/art/catalogue-v2/4e1f3cc52ca2df0ff751692ddfc056a12c6f066ca5c1eb17da58664c53ae9f2b.jpg",
+        "sha256": "309ee9ad5babaa67debebccb4cd9575891e4394b6c97d7806568eaccf3209c46",
+        "byte_size": 43011,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:ef666be6a54dae4fabd7",
+        "public_path": "/art/catalogue-v2/1b06efc9a4463d926b14f570fe1bbad0129894795cdce68834a34412c948d7af.jpg",
+        "sha256": "19335e61fc6707b028c62fce0a9e567ba35a7edbfc528c45ea1c04ab38f5bd63",
+        "byte_size": 41262,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:f87be4bfa621246f60c5",
+        "public_path": "/art/catalogue-v2/4023f3664e58ce4d0e642908e3524cea574663cdce9a7f3d6ce6809d931b17dd.jpg",
+        "sha256": "bb2c050ff3ada64d98710a5f7de627671d6b11667676caceafa0adf6ba6bfecf",
+        "byte_size": 36727,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:fa2a7ca80c2426afdd49",
+        "public_path": "/art/catalogue-v2/3edc70e8d950992edf2f72d79807421ee7433b395137d96400ba83fb48eefaaa.jpg",
+        "sha256": "ab2267d381b70f6f9552e6a9e7a6bf054262abfd5d1e5d443706c3ed72511366",
+        "byte_size": 54089,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:faa00aae84f46fcd97a8",
+        "public_path": "/art/catalogue-v2/7fd98716112960c4e2a9cd356e6afec7cc66f642cb9b6797f1c2bb1f30520f0c.jpg",
+        "sha256": "b790d90e179dba390a488172f14989452fccc0dfa0e1aa7c333b382fa473114a",
+        "byte_size": 56135,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:fb34187efc2e78d3b144",
+        "public_path": "/art/catalogue-v2/cec5333d267dc1c819fdae009daa0a738667f91b40c69785a254331c700d7cb0.jpg",
+        "sha256": "922ef829a6f57e32f5447bdf1236fdc9805565d8844ab0dc7aba123e24f4fd79",
+        "byte_size": 26271,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:cover:fbb54624f90d5c61c985",
+        "public_path": "/art/catalogue-v2/43b2d66757aca0c6d623f1c31cbcee0fe20fa073ba17d251cea754dd087e67d3.jpg",
+        "sha256": "2c1203e654bce56e402556d11f50c2d1dd334fb8160dec39d93e300947ad9660",
+        "byte_size": 80042,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:02b1aeba561a2ba20518",
+        "public_path": "/art/catalogue-v2/85819c8cd344ddc03abe0da1e72c1b3b039c2d07434bd5a48fbec6692a48107a.jpg",
+        "sha256": "b671bce9107b2f3214e4fbcb846e809d068fc25421126c8399cbe26b74a15b25",
+        "byte_size": 48210,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:03d8f67e80330306d17f",
+        "public_path": "/art/catalogue-v2/762dff25aefe3c29f7adf6cb8cd12bcc3b6c5243596e6bbb29242c137b8f3729.jpg",
+        "sha256": "5ce03a45a9f919bdc2668f706f4b180b391a4b7028e4cbc5eef5a03d1aa03512",
+        "byte_size": 61662,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:05c2fa29e7815763f631",
+        "public_path": "/art/catalogue-v2/b9e67188a88604151ee70355f6d1ab767cdba727b04e461641baef743d062743.jpg",
+        "sha256": "0f1e8bf35b29aed4ffebe3dea5bd269fa4805f17e047aef5342147fc443879de",
+        "byte_size": 71684,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:0b9c4a5ada90a26ac836",
+        "public_path": "/art/catalogue-v2/d9c6e863fb505e4dccd0da29912776ded976037cc6145c0a4b8bd9abee75e956.jpg",
+        "sha256": "afdb4b1b83df2920448815bcf29e282e3ecca4116ca3c7366aa8c4c9849ad2b6",
+        "byte_size": 82734,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:1018aa7a990c14b58cdb",
+        "public_path": "/art/catalogue-v2/08456585be5b6f201600493a7f475f0cf0f0c7bf306758842e6ea50608fd3d6b.jpg",
+        "sha256": "ed2eac1763c35709804bbeca8d194bc1815d353eba7cf655c6dc3d9e13e3477b",
+        "byte_size": 73774,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:1136359996ed91486000",
+        "public_path": "/art/catalogue-v2/cad64158180a2d2222ef56056367917553076c8e3a1f6f3701e1ed11598fd02c.jpg",
+        "sha256": "ee742fbf4910cba0c1403bbb5e4c53adbdec473dbce470cdb54602087dbf39ac",
+        "byte_size": 99455,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:16b6202803baf08f1838",
+        "public_path": "/art/catalogue-v2/a2607a2b6b9f95a173e9d7dabf6084634abe36d6af05fe498ba81f88e7da7405.jpg",
+        "sha256": "51c0f27ec92afdf657e1fafeaf215b365a64a825f58b9183b47b81592a5d124e",
+        "byte_size": 67222,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:17430867b63369159804",
+        "public_path": "/art/catalogue-v2/13bd19c4a70ae6d5022b3017dab747dd77c20313979e4a7771bb77b383294278.jpg",
+        "sha256": "326e6080e88581f30ce4f7db6b51890f384a4a88abbf93330b83eeffd9441519",
+        "byte_size": 73385,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:175785da475c4526e1a0",
+        "public_path": "/art/catalogue-v2/22de86fba807959120fd2896250b6ae4e0f6af66e32e479e56145493127063cb.jpg",
+        "sha256": "b3ada0d0eac70928cfb6e96ff8a1deed49e81ae0fc2170455541c066fdceb8df",
+        "byte_size": 115257,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:1ca41bbd2db01f6077bd",
+        "public_path": "/art/catalogue-v2/7a64713beee4b0076a9c21cfb771d6697f29928b61d7b6f6d366abe5682569db.jpg",
+        "sha256": "4bbd284802530361099570080ee5f338a2323b411fb97f8bf60808608b9c9c13",
+        "byte_size": 72924,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:1db37469639e0e15e85c",
+        "public_path": "/art/catalogue-v2/3a134623cbdca0f2d1c3ce33dcd1fdc29ae1bdd774b250cd0d786cc5ca46a8d6.jpg",
+        "sha256": "bcd1049d27386180b98a5debb580e2fcda6aa601530878629c862f4d6c20b7ba",
+        "byte_size": 47019,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:21efac60fa613549f533",
+        "public_path": "/art/catalogue-v2/b8c0be0d3f5ad4160d6e4b55ec7325347fdb5d24c9015817c548b90ae5f97443.jpg",
+        "sha256": "4d11df7082f0eccc025b17e2f9c1f62ac06da6a9ff4a885e0e02fab1581f3f19",
+        "byte_size": 23372,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:235f03ec45bf3b67d6c1",
+        "public_path": "/art/catalogue-v2/93f61602fcc38075f3307508f8195bf4c32337b45f0a24c5c29492fd236e0d97.jpg",
+        "sha256": "2b5bfbd0ff7ce50b3a2b4a13ce7c133999a4ecb6aae2d6a31f83a4866ed2b1ce",
+        "byte_size": 108890,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:2a014c8cdc6d6dc93621",
+        "public_path": "/art/catalogue-v2/ce0aba89582c42b0fa3fd6014d7ff53955bcce6d1f92a056f615346d5d477494.jpg",
+        "sha256": "c70fc25c92da6143e9df44a0ca86ba825cee135c56bd993b51572d7ed5fb3f03",
+        "byte_size": 106108,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:2b6ed59c3c7f86a88bc0",
+        "public_path": "/art/catalogue-v2/9476b6c8a56eab5fab80f65c91d985b0646096255e7384fe80cfab5298077503.jpg",
+        "sha256": "6d611fdb1a579426bd6c82d6e3780a338639c49b88ab7073cf91287f775fec5a",
+        "byte_size": 75395,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:2e4f2d91f3b6772c6fca",
+        "public_path": "/art/catalogue-v2/4ba8bc2d28ba9c8316fd3f8868288b52d07f82952918b29f841c871fb853371a.jpg",
+        "sha256": "9ade3b99f80fc5e180e0a4e9de97d529d99619a0f20907fec5a51bc7c2af4fad",
+        "byte_size": 112158,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:2f0f55edca187a93159e",
+        "public_path": "/art/catalogue-v2/fa7a6cf44adde158f1abad226b386f4d47069e94766036a62c0807045b9d864f.jpg",
+        "sha256": "fa6aaf739ece328b492614ff1358bb72c70321fd22fad7b67dd3e405555f80dc",
+        "byte_size": 95370,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:2f85f2af62a6e7b6b0e3",
+        "public_path": "/art/catalogue-v2/f97c25967797ac8b62153d9f6d53fb93e645d490dc4cc831ce55cbccb9a8cc04.jpg",
+        "sha256": "f83a59f926d6d4ced2427602e003dc1f0907d724efcc5e98f75fc7efb9d6bc7e",
+        "byte_size": 41389,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:2fbbc15d1cce1bf519a8",
+        "public_path": "/art/catalogue-v2/bc3ea868773381e5df973213b522b1491612e21077592d39a29e045a4425bafd.jpg",
+        "sha256": "fef73b5a88b98409c06c73803580cbba58b513e12a74115adeffa6f6a47ad591",
+        "byte_size": 92328,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:3e5beef9cec60d2bfc9f",
+        "public_path": "/art/catalogue-v2/cba4832fe5360c6f79fb797d7786ecf83189ef4d7f65147c7c6f6d274307c2db.jpg",
+        "sha256": "996a9877b5755e8274e02677500fcbed73204524e46d2b7997793c4b4049bd4f",
+        "byte_size": 89623,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:465e902addd56c0d2a3d",
+        "public_path": "/art/catalogue-v2/6460264531a3bdb8b6e1ea594f815f157a161eeda3329da6b899d376f5b6bc08.jpg",
+        "sha256": "954cc434ce9b25b111e41b1b54eaf8296d5cb3dfa944c5dae9385caab23d589f",
+        "byte_size": 47438,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:476a0451ab56a2ffa416",
+        "public_path": "/art/catalogue-v2/3bcad3d9f4b17dffabb227ebc09d377c3bf6567b49c5d0030d2ae016b65608c0.jpg",
+        "sha256": "2d07b3749f6e8383c4a8bedb32c98985888486c44401efb5b2cef7ae8d961f06",
+        "byte_size": 104816,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:478871ef4e4dd90e8453",
+        "public_path": "/art/catalogue-v2/3b5ffa562c0b584659e610fd31466e981bc60649efc374d05d17a04c121967a1.jpg",
+        "sha256": "87136682fc6581f03c1fce684ef5c941080335862f73a3bc3b5dc93554147ef0",
+        "byte_size": 48518,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:4d2501ee037588145ddf",
+        "public_path": "/art/catalogue-v2/b28c898a01559604ace9f5e2305636918b1d9f0d6efe198ed6fe7c01be3cc266.jpg",
+        "sha256": "91c8e20d1072a8f287c56babf00fd6b657e7406825999663e977a60ac4d1482a",
+        "byte_size": 71630,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:50a7c81c988492383853",
+        "public_path": "/art/catalogue-v2/6b198ca3b3f7ef80daf46e4c2a111aeedaa8fe093c9b6cd01b4ff6d3ce98d3f8.jpg",
+        "sha256": "5aa95fae82f4369ccce26a7af51b4a92cb9e2ab07603831644f3ad02da49bbe3",
+        "byte_size": 153248,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:566f8f9aad91de8129ec",
+        "public_path": "/art/catalogue-v2/7a8b1b5d9f2fc56504eaac40b9ac246b0e56ac8102a8196d3569e7db91e72ccb.jpg",
+        "sha256": "65dfde4d0ba3c7985defa54176d82b194aaf93b98ce45948e3d743c726e78a68",
+        "byte_size": 59759,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:577b85eadd98437262d2",
+        "public_path": "/art/catalogue-v2/b0f850d518352eb0e2b1d322ed6491eddd9bfae175f6459c8f2cd28fae307a40.jpg",
+        "sha256": "0beadf318c622963ce48b9d3c3f2f24e1cb52d9332317759e6f6f7aec8078883",
+        "byte_size": 41916,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:5d52b500c275d8c88148",
+        "public_path": "/art/catalogue-v2/a67feb2b73338436eb777ea171ef4e728627f654bd17a72affe20da7f86e015c.jpg",
+        "sha256": "54b467538ed9ef0d5f944ecbc9224d6f68c8443db4d03edf25c6fb6d32aa7238",
+        "byte_size": 117433,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:5f9ffe0c13cf83099d92",
+        "public_path": "/art/catalogue-v2/ed2ef155c3261aaee71c7f2c8564f9b519d9f6862ffd4830683c8b5accb7f04d.jpg",
+        "sha256": "3633de2e259aca37bd2906e15b3aa7a28ef26636ae3803b9e082b7893315867c",
+        "byte_size": 78579,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:6025fee7ec12ccac464b",
+        "public_path": "/art/catalogue-v2/fe8b6db8c36eecc98a1b8dc5ee1f98ce5eeb381bfbf481f162a473707a910dd6.jpg",
+        "sha256": "36eeed06d76f959f8786c0d48422b677b2659d703962940fcf1c5a7987b02be9",
+        "byte_size": 66174,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:61152626d4189fd7d448",
+        "public_path": "/art/catalogue-v2/2279cd8a90a985edacd4665020a0896d1cd8e11585f8d051963af56040ab0278.jpg",
+        "sha256": "de3e1e015f5ec1e1799c715c21094d6e6e8054723485ebabf6650ce3669452ff",
+        "byte_size": 94105,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:651ea66a74d20c590e3d",
+        "public_path": "/art/catalogue-v2/b7e9da1c9ae61c2cc57a5db7a4a34263594c1b6b361cb3d043f3d89eec80f403.jpg",
+        "sha256": "7691546082dad740b321269d3eef55189cfecdfbaa7e9b36d1c607a0682018ed",
+        "byte_size": 55781,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:6576bf74b7bbb2fdbebf",
+        "public_path": "/art/catalogue-v2/a149b810893cb9c83b8dfb6ad6a731daa5839e8b046c45d99adf6633fcc2a4db.jpg",
+        "sha256": "e777e89d6877b3e504609d8b0e999d90d05c046b79e5fc175178a654e2e70c13",
+        "byte_size": 69442,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:6d06731a09329507dbde",
+        "public_path": "/art/catalogue-v2/d515c4179adb86ffe5eac8437e2ce3a5ec5fe42713e4aa61fd29b51f9fa2c699.jpg",
+        "sha256": "2db9bb8a23412f86a3e2ec1dc87ea505e2dbdd544bd4703182885e6190506ef5",
+        "byte_size": 89159,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:7008df9bb57b215c3b98",
+        "public_path": "/art/catalogue-v2/1e8ba24d8c9e914ddc97ab82f180e8cdb9906760e3d4b26a6b9eb873aae1b7bb.jpg",
+        "sha256": "7d4e1c9003389bbfe0ab442fe7cca49923afd12f4137a938556fec3dbc62a01e",
+        "byte_size": 45107,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:7106fd02aceb3ad94fca",
+        "public_path": "/art/catalogue-v2/93a16730a77bb4e299c820ceb65176595ad374ee269ec932bbfc4893053c008f.jpg",
+        "sha256": "9a7938b8c87d2b172cef0f545df2b3fa88fa688afcc800a094ead6912f720423",
+        "byte_size": 41197,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:731be87ee1fcadb83893",
+        "public_path": "/art/catalogue-v2/3470466ea10bdabca494c5d5fe1905140db3f9e0826b2b2c73ff6241987ecbf9.jpg",
+        "sha256": "b3919e276ac189a4ae15557f176588d6b993e21708ee9899014e6256a612f61e",
+        "byte_size": 86869,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:742813e1cbd4e3be06b6",
+        "public_path": "/art/catalogue-v2/0d0c254dcb4c16cf181fd8320db782308f51092dfb3ecafe63b7471959af036a.jpg",
+        "sha256": "eda187a8a10ea462b4800bd9e7aeb677ec4340126e422a2643aac2df0a19ad0d",
+        "byte_size": 76894,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:758e6cf58420bccfa246",
+        "public_path": "/art/catalogue-v2/c5665fd1159c550255a67d3e7265e5ac32a206558209dfa9e0b0eef226e603a5.jpg",
+        "sha256": "0a5797483604a6d0ea0b3e9f2f3a0773da1fe2854cd21f32292e02de68550867",
+        "byte_size": 98766,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:7b878e3c38cd9370e953",
+        "public_path": "/art/catalogue-v2/587c6d62d89593aff2275c7c53512fc00a03cc748e08e603f460711a4fe5e972.jpg",
+        "sha256": "0105e5068a3c9f74a119744fc20fa592cbdc7a6252e504797b53f2847cb0b3c8",
+        "byte_size": 112363,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:7d07f4cea31c021131ce",
+        "public_path": "/art/catalogue-v2/009e618e75cedcbf9a24fa185e14b32cd3b96b3b4cfd294bcdc2128332db1f76.jpg",
+        "sha256": "5c8e2e7ec5905cb40064fe0cf17b463487fd0051d6a44455e79542e1f5d39c32",
+        "byte_size": 47049,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:7ea533dcf2709dd663f0",
+        "public_path": "/art/catalogue-v2/1d03e55c3ef6a74d6a1c3ee6ba1ffde82b7a7f85811680447384eced75091b7f.jpg",
+        "sha256": "12798023ee3ada9c816baf04bc165891e1507ca1990a513495d5f6925df5578c",
+        "byte_size": 74137,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:7f5cf040b7de2350e9c3",
+        "public_path": "/art/catalogue-v2/bf9f3a3123ada9529fd04a5fe2fb175277a8cfb57daa94e4467a91b0d2bf9aa5.jpg",
+        "sha256": "7c9ea7a851d21a39cd34b5a4eaf6553ea0245bb23d929fce75a00dafc767a931",
+        "byte_size": 47769,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:7f5f0edccf640456c763",
+        "public_path": "/art/catalogue-v2/bf6675d644a4d969cef8f4262325add3fbe4f4bcf3e2538941dadbe63cb009ca.jpg",
+        "sha256": "550465db152dfff6a0ec1661b1983991b8d025b6a7497673f027dfe64427514e",
+        "byte_size": 119891,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:8c60a92b5699de152b6e",
+        "public_path": "/art/catalogue-v2/a568c60fc1228737986917bf210225738a9e28db5f651fd50bebd306635c61d5.jpg",
+        "sha256": "bfd0a515b301f46978b3c5efc54b723ff41f4d6da46b7f27073fe2fc48cfe66a",
+        "byte_size": 85731,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:913c27c00a6c92eb0659",
+        "public_path": "/art/catalogue-v2/69ce62385f7dcbb6367fbc97d6027f133cea8fe9d44fead13367b3947a133624.jpg",
+        "sha256": "ccc689c0efbadf8dad7a834e2760b771572fdeaa42993d5e4f413843f7b7e0b8",
+        "byte_size": 87017,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:9ccb8b7bf336f2976a65",
+        "public_path": "/art/catalogue-v2/5193c4e56c1cb61abc2cb5dee8a656fc0ca6f96971d05a075adc282795659800.jpg",
+        "sha256": "bdbd7324915ce751f704ac8ffdcb6defb1945956a7f3d90463b8aa0e4032677d",
+        "byte_size": 73714,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:9f71aa8d9442cba82d9e",
+        "public_path": "/art/catalogue-v2/c46ca2e5f52ab0f4db1f7bf5548c6986dbda8fa0cf42b9b87d823bb22c96ab5d.jpg",
+        "sha256": "89c562f65b943427b62f5a1565bebff58de4661c1b72b80fa56014a4591585fc",
+        "byte_size": 66307,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:a1ee3bc191062406d5f2",
+        "public_path": "/art/catalogue-v2/bb3492311b8562d75f7cdc0c9889b4d578b8e75c2323f537b1444fe14b888b3f.jpg",
+        "sha256": "988e801cbe21dabdd4f7397678371e9c3e0a16142a1e16bc762c9243e0d912d6",
+        "byte_size": 129834,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:a36244240d198e00d5d6",
+        "public_path": "/art/catalogue-v2/9f2004b1871748bbc22bcade98958fbf10f5a1a315ee85554adfe956a4452532.jpg",
+        "sha256": "bb83218ce12a49bfb8f08a976fc2a6d05410d9e017814cf47fd6e54f28dcbd0f",
+        "byte_size": 78444,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:a3bd5ec0df0398da964d",
+        "public_path": "/art/catalogue-v2/efdc88ce632ee22e96c4c9401a51008675f6cf524334852934c9f6c8f6cb1ab8.jpg",
+        "sha256": "4d7926d6aef75f601057c2085be535b12c822cd18ce2b04b5059d5a10598770b",
+        "byte_size": 72829,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:a4ce611c47e43a7d82eb",
+        "public_path": "/art/catalogue-v2/40e7c50e08d9493ffdd55afa8b082325c1aaff94d8db779560614d9f2fe2b9f7.jpg",
+        "sha256": "4aea4240aad84f69d4ca0fdddebc2e60ee07fe2d484cddab6fa92652fde9483e",
+        "byte_size": 102984,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:a4e8deb7a8f2c8f44c80",
+        "public_path": "/art/catalogue-v2/6ee49d9664b61e4f525642dd0e67a9466fb48eca6213f450a9c1dfbc11f30d99.jpg",
+        "sha256": "6935294282633be61279568ab708f89884719ff232ed46f62fdc8f64c1b21128",
+        "byte_size": 71646,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:a9874c22c676ac7ea306",
+        "public_path": "/art/catalogue-v2/62af1ea25cab608c118d70c132f35b51878b4cf0b776114cf4ab32ddf6ef675a.jpg",
+        "sha256": "18a5f973868de5c9c604b723a99dc4d8c0c0e022b4f80245ab94422e863954f8",
+        "byte_size": 75597,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:aec7c6213a017bc492b7",
+        "public_path": "/art/catalogue-v2/cd05ae1dee37f23f4c967c9dbf6ae1bf6f5eef6147f6df91857bb166388f4658.jpg",
+        "sha256": "73b039ddbd82d99cc5c0c1d88542bfcfa099921ec93fed951026ed956470d39c",
+        "byte_size": 75702,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:b1b19ba1f322838827c3",
+        "public_path": "/art/catalogue-v2/b48816f1b42e193f73269e06b53cf9e63880704431bdf5d26e99bc8d696a3b89.jpg",
+        "sha256": "d6e0decfa1ff98750914a3a8c17ea2daf8783078edba5532995dfad22111821f",
+        "byte_size": 104016,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:b3bb95b53f3d1576524d",
+        "public_path": "/art/catalogue-v2/c742adaa6f2ccf62c3c423439549f5cafaa63a6bf381102626deac4b7e0b27e6.jpg",
+        "sha256": "dc0777a5543235c1e2c23056fdb27fa829a68e993cfb497fe4a9633d8a9c7ec2",
+        "byte_size": 42310,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:b5f29af79716773e604f",
+        "public_path": "/art/catalogue-v2/e210b9626c0d40b9575653741624d6e923c08e527a6c581a7a8cfc88d880c6cd.jpg",
+        "sha256": "4f584cee9faf9071cc552bd26da56ede549f7a81ceb02dd665711e4b4d8ce357",
+        "byte_size": 84557,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:b661a1ff1233f3669b13",
+        "public_path": "/art/catalogue-v2/e18daff5082b4735c18dfb316f24606a3682a5849044fd978157025df14a2026.jpg",
+        "sha256": "9cc1687c54c59a21898688cb18833e3ae4cdf9fef2fc14c6769288f3efd5fb63",
+        "byte_size": 47171,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:bd7be017b88214ac2893",
+        "public_path": "/art/catalogue-v2/cc59b6b5d754fa9b56b6b330b7ccac743d9f4d51f73de2455d97d7c10e531063.jpg",
+        "sha256": "a1a1eaaade404f9f9045948e35407c882fb583bb669f340c699c933a201a7f7d",
+        "byte_size": 100519,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:c556fc60bc934c5adc6f",
+        "public_path": "/art/catalogue-v2/a5f60ea8118f96563a5362e617fa5ae53d30bce0c11454d4dd0c57d9c7effc18.jpg",
+        "sha256": "0477779343f2f78bd2e2a1bf89e18aab32c882992780da80e8a9f30749d35d7a",
+        "byte_size": 43806,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:c939116aa7dbae1f3ecc",
+        "public_path": "/art/catalogue-v2/bde8426ed3223a28204870cf499a7a0f1816dd16a358978c469098ee612478c7.jpg",
+        "sha256": "e2f091894534f953fda6f0d742185fd33f674bc6fbcf109a2bb3c54cdcbcb5f9",
+        "byte_size": 70629,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:ca12a4b8cfbe14eee2bd",
+        "public_path": "/art/catalogue-v2/6be461827afacab9f4f8cd6196143caded67c0c51fce8fbfea4f0f93118042df.jpg",
+        "sha256": "ec11aa6e024d7308c1bb3d85543f4432dc02efa874370dfa36973431b667fa61",
+        "byte_size": 84839,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:cbd3881c1dc466b6f605",
+        "public_path": "/art/catalogue-v2/c0f70605b2a35eee1f0dd1a66ebc7173f4afdd2d9593bfc199e65b740c67474d.jpg",
+        "sha256": "b1bc4038cb6a08d20abe4a13b506874a77b2f60597193f0d5848f0b8ed63fbbd",
+        "byte_size": 84243,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:cc192149b96d8a6dbac8",
+        "public_path": "/art/catalogue-v2/fd8402b4078c7db9d5739c777c6936b47821a59921c697bd1575b5ca3826c372.jpg",
+        "sha256": "a3acd11cf01318650a26686cd5ebd767c6e57b3565b59b4d67d6dbfa2b53e3e3",
+        "byte_size": 100634,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:cd1778494dcb8baa0e12",
+        "public_path": "/art/catalogue-v2/f5dc92ab366970f24b74de54df98879561c05a51e824eb3e5d66ddb6586e2b46.jpg",
+        "sha256": "eebbf5e49cdfa81c85da855756c8efd783806d0dcc4ff84adb1e04f60a4999a4",
+        "byte_size": 97287,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:d024db1896d2673b6c33",
+        "public_path": "/art/catalogue-v2/c7d3c977f3ca63523d44c91e97d08d3be3aed7be8be6c697e54a98be06589610.jpg",
+        "sha256": "ba6bfc5c023669f9b0fce8f4b21eab41b9e817eeda0cc3fa4275efe39f852004",
+        "byte_size": 60921,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:d13f484bb979c0aee336",
+        "public_path": "/art/catalogue-v2/8c52fd99c89f5eeef32788c7d63e91bb65341fa44f5c69dfd188d58f44f19d6d.jpg",
+        "sha256": "e113cdd4c210ce7032e9797b7f9353e9b438dbc01e35fadc69ba93c5a2f52fde",
+        "byte_size": 48418,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:d25c9db07f0ab50faade",
+        "public_path": "/art/catalogue-v2/e28521da608ee911261ac7a735629b29da105e215bb8f73f12a2b7d72090072e.jpg",
+        "sha256": "f08e3fcd2bb12500f7df98674c61bcab170fc7e30603f0e0bc374a3bdaa1ca6b",
+        "byte_size": 56915,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:d29f74d7f74dadab2276",
+        "public_path": "/art/catalogue-v2/d26408ce43a415276bf1335c7e2d21a652f387eac6a7bfe3611cf4657a578df1.jpg",
+        "sha256": "e23dadd1899cd8cb0987aa4ea231a523ca7438faeb8d77b74d3b92211f4c949a",
+        "byte_size": 65994,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:d8df0402523d4e78a216",
+        "public_path": "/art/catalogue-v2/c65ca1d021e4a7e79d67363ce82140b25bb2daee1dc15210895cd12da0a747c3.jpg",
+        "sha256": "bf3dde4aed6bcd777a1fc345ce94ae5f817c79e7a6604672f8bc7515a68bc2ac",
+        "byte_size": 46326,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:d94567cb8a52d2624b08",
+        "public_path": "/art/catalogue-v2/d19058a28e9eac2fb5c768f7daa7532b85097bd01e3dd92f5486492161e40e36.jpg",
+        "sha256": "8239d4627eb131ce675e927eb1b14d9444e42037fe42f16e1c0b9a3036ffacc5",
+        "byte_size": 32621,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:dbb37a615f4e3a0dd580",
+        "public_path": "/art/catalogue-v2/677ca735154989f32bd9f702b52ee669dad45616f967565916a11d9348cd49af.jpg",
+        "sha256": "9fc269a1b0d7f8e82ea5e5429e84fcd9fd39607a05da0749c7cf799bc2f56455",
+        "byte_size": 74512,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:dbef69b4fc5b76cb9c1c",
+        "public_path": "/art/catalogue-v2/e8cddb9ccc9f5275c20277039ba0e1433965b6a7b2b85f23b8b5df427380e3cc.jpg",
+        "sha256": "39a3a1fd54d1c6814184187c240fedb27752298de0e68bfa7ddf0039a96f26bb",
+        "byte_size": 62463,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:de8ece22ce6bf6862076",
+        "public_path": "/art/catalogue-v2/0bcdef29971f85a628c784f2de80ddea40b9cc5c139a3e06aaf87b196a064478.jpg",
+        "sha256": "2b140f93810f3038e809ccf6ed620f862510cd8ba2145baed06c49661138e0e5",
+        "byte_size": 124757,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:dea9fe84711536fba492",
+        "public_path": "/art/catalogue-v2/cfcda1975a4d2a7723ac4e44a95ff41edd2cfe2f9da3a30e2ad99d4f930e6788.jpg",
+        "sha256": "026f0f02ef0a15f781d4b38fd13844e01e30afbe75ab9449f71659f14dd083f2",
+        "byte_size": 45970,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:ea0fe0aea702405e920f",
+        "public_path": "/art/catalogue-v2/faaf7eb92121ffbdd65d902051f41fba58ba4bc16b5d36d453cffb3b663ce037.jpg",
+        "sha256": "5514d2239ad67a353d6d27ce886542eb486b23835276a307d60068804f79bef3",
+        "byte_size": 80499,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:ef28f0bd78f9b5aae357",
+        "public_path": "/art/catalogue-v2/8ad2a99ee9089b105c0d1679334d1ecf979bf37a235f493af3c1a8ad22585b9e.jpg",
+        "sha256": "890c623531c63d6feb01674592359e8c37284e6f1f9a92257b5684ec38652e90",
+        "byte_size": 100701,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:efff1048091e9f87dead",
+        "public_path": "/art/catalogue-v2/9098bf854a34859ad8f92bbd1c0cd2e9187bc090c5688e003ca7ef1a4dba6a33.jpg",
+        "sha256": "62177446dcb8948c6ec088a0d305eba4c5ee90f2f9bf068f03f8fb15fc83b08d",
+        "byte_size": 47185,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:f028d62249eb8fe2cb0e",
+        "public_path": "/art/catalogue-v2/d5af9a92e7117a5596c1b932f605c6470f1fae174389af49c3bc6c096699080c.jpg",
+        "sha256": "9c5325669ef8fef755e364da22a3863f8a4d9276578a065f8541a00d4a184e8e",
+        "byte_size": 167456,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:f8e071ff57e052c630af",
+        "public_path": "/art/catalogue-v2/e580821d13c0f8d6328c0f6e7c1b9f3afd6b1a1c5a23eb3e257cd3f2e41225e1.jpg",
+        "sha256": "d3e83da96799421219cd517794b66492047f74cf8cf377d94c65aabce355743d",
+        "byte_size": 47292,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:f900cdc10d5f6c67abd0",
+        "public_path": "/art/catalogue-v2/e91d9ed0c49a47862cf4382ba6cd91386239224257c011a13e2b8d5ccdbf1b92.jpg",
+        "sha256": "f7930afcfbfab6019b4ecd427ac2156128863061aee560192805345d1e947c38",
+        "byte_size": 120016,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      },
+      {
+        "asset_id": "media:poster:fb84ffdcc14807c3d4b4",
+        "public_path": "/art/catalogue-v2/3fdfeb64d26a19fe5d134f3bae418f58c8a540a0e1ea7457e56b865607e5bafd.jpg",
+        "sha256": "d259f4ac009255a05d02f7b49908ae38bd05cf1be3b4ab137d14ece2effaf689",
+        "byte_size": 71286,
+        "content_type": "image/jpeg",
+        "fetched_on": "2026-11-14"
+      }
+    ]
+  }
+}

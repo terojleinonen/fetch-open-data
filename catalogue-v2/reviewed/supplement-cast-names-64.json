@@ -1,0 +1,433 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-27",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:charles-boone",
+        "kind": "character",
+        "label": "Charles Boone",
+        "slug": "charles-boone"
+      },
+      {
+        "id": "character:calvin-mccann",
+        "kind": "character",
+        "label": "Calvin McCann",
+        "slug": "calvin-mccann"
+      },
+      {
+        "id": "character:bones-jerusalems-lot",
+        "kind": "character",
+        "label": "Bones (Jerusalem’s Lot)",
+        "slug": "bones-jerusalems-lot"
+      },
+      {
+        "id": "character:bernie-night-surf",
+        "kind": "character",
+        "label": "Bernie (Night Surf)",
+        "slug": "bernie-night-surf"
+      },
+      {
+        "id": "character:susie-night-surf",
+        "kind": "character",
+        "label": "Susie (Night Surf)",
+        "slug": "susie-night-surf"
+      },
+      {
+        "id": "character:kelly-night-surf",
+        "kind": "character",
+        "label": "Kelly (Night Surf)",
+        "slug": "kelly-night-surf"
+      },
+      {
+        "id": "character:joan-night-surf",
+        "kind": "character",
+        "label": "Joan (Night Surf)",
+        "slug": "joan-night-surf"
+      },
+      {
+        "id": "character:corey-night-surf",
+        "kind": "character",
+        "label": "Corey (Night Surf)",
+        "slug": "corey-night-surf"
+      },
+      {
+        "id": "character:needles-night-surf",
+        "kind": "character",
+        "label": "Needles (Night Surf)",
+        "slug": "needles-night-surf"
+      },
+      {
+        "id": "character:alvin-sackheim-night-surf",
+        "kind": "character",
+        "label": "Alvin Sackheim",
+        "slug": "alvin-sackheim-night-surf"
+      },
+      {
+        "id": "character:maureen-night-surf",
+        "kind": "character",
+        "label": "Maureen (Night Surf)",
+        "slug": "maureen-night-surf"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:charles-boone",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:calvin-mccann",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bones-jerusalems-lot",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bernie-night-surf",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:susie-night-surf",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:kelly-night-surf",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:joan-night-surf",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:corey-night-surf",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:needles-night-surf",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:alvin-sackheim-night-surf",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:maureen-night-surf",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast64:jerusalems-lot:charles-boone",
+        "subject_id": "character:charles-boone",
+        "predicate": "appearance",
+        "object_id": "work:short-story:jerusalems-lot",
+        "context_work_id": "work:short-story:jerusalems-lot",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast64:jerusalems-lot:calvin-mccann",
+        "subject_id": "character:calvin-mccann",
+        "predicate": "appearance",
+        "object_id": "work:short-story:jerusalems-lot",
+        "context_work_id": "work:short-story:jerusalems-lot",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast64:jerusalems-lot:bones-jerusalems-lot",
+        "subject_id": "character:bones-jerusalems-lot",
+        "predicate": "appearance",
+        "object_id": "work:short-story:jerusalems-lot",
+        "context_work_id": "work:short-story:jerusalems-lot",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast64:night-surf:bernie-night-surf",
+        "subject_id": "character:bernie-night-surf",
+        "predicate": "appearance",
+        "object_id": "work:short-story:night-surf",
+        "context_work_id": "work:short-story:night-surf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast64:night-surf:susie-night-surf",
+        "subject_id": "character:susie-night-surf",
+        "predicate": "appearance",
+        "object_id": "work:short-story:night-surf",
+        "context_work_id": "work:short-story:night-surf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast64:night-surf:kelly-night-surf",
+        "subject_id": "character:kelly-night-surf",
+        "predicate": "appearance",
+        "object_id": "work:short-story:night-surf",
+        "context_work_id": "work:short-story:night-surf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast64:night-surf:joan-night-surf",
+        "subject_id": "character:joan-night-surf",
+        "predicate": "appearance",
+        "object_id": "work:short-story:night-surf",
+        "context_work_id": "work:short-story:night-surf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast64:night-surf:corey-night-surf",
+        "subject_id": "character:corey-night-surf",
+        "predicate": "appearance",
+        "object_id": "work:short-story:night-surf",
+        "context_work_id": "work:short-story:night-surf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast64:night-surf:needles-night-surf",
+        "subject_id": "character:needles-night-surf",
+        "predicate": "appearance",
+        "object_id": "work:short-story:night-surf",
+        "context_work_id": "work:short-story:night-surf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast64:night-surf:alvin-sackheim-night-surf",
+        "subject_id": "character:alvin-sackheim-night-surf",
+        "predicate": "appearance",
+        "object_id": "work:short-story:night-surf",
+        "context_work_id": "work:short-story:night-surf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast64:night-surf:maureen-night-surf",
+        "subject_id": "character:maureen-night-surf",
+        "predicate": "appearance",
+        "object_id": "work:short-story:night-surf",
+        "context_work_id": "work:short-story:night-surf",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast64:jerusalems-lot:charles-boone",
+        "source_id": "source:cast64:night-shift-analysis",
+        "locator": "Story 1: letter writer Charles Boone",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast64:jerusalems-lot:calvin-mccann",
+        "source_id": "source:cast64:night-shift-analysis",
+        "locator": "Story 1: attendant Calvin McCann",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast64:jerusalems-lot:bones-jerusalems-lot",
+        "source_id": "source:cast64:night-shift-analysis",
+        "locator": "Story 1: correspondent Bones",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast64:night-surf:bernie-night-surf",
+        "source_id": "source:cast64:night-shift-analysis",
+        "locator": "Story 3 summary: Bernie",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast64:night-surf:susie-night-surf",
+        "source_id": "source:cast64:night-shift-analysis",
+        "locator": "Story 3 summary: Susie",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast64:night-surf:kelly-night-surf",
+        "source_id": "source:cast64:night-shift-analysis",
+        "locator": "Story 3 summary: Kelly",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast64:night-surf:joan-night-surf",
+        "source_id": "source:cast64:night-shift-analysis",
+        "locator": "Story 3 summary: Joan",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast64:night-surf:corey-night-surf",
+        "source_id": "source:cast64:night-shift-analysis",
+        "locator": "Story 3 summary: Corey",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast64:night-surf:needles-night-surf",
+        "source_id": "source:cast64:night-shift-analysis",
+        "locator": "Story 3 summary: Needles",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast64:night-surf:alvin-sackheim-night-surf",
+        "source_id": "source:cast64:night-shift-analysis",
+        "locator": "Story 3 summary: Alvin Sackheim",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast64:night-surf:maureen-night-surf",
+        "source_id": "source:cast64:night-shift-analysis",
+        "locator": "Story 3 summary: Maureen",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast64:jerusalems-lot:charles-boone",
+        "character_id": "character:charles-boone",
+        "work_id": "work:short-story:jerusalems-lot",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast64:jerusalems-lot:calvin-mccann",
+        "character_id": "character:calvin-mccann",
+        "work_id": "work:short-story:jerusalems-lot",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast64:jerusalems-lot:bones-jerusalems-lot",
+        "character_id": "character:bones-jerusalems-lot",
+        "work_id": "work:short-story:jerusalems-lot",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast64:night-surf:bernie-night-surf",
+        "character_id": "character:bernie-night-surf",
+        "work_id": "work:short-story:night-surf",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast64:night-surf:susie-night-surf",
+        "character_id": "character:susie-night-surf",
+        "work_id": "work:short-story:night-surf",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast64:night-surf:kelly-night-surf",
+        "character_id": "character:kelly-night-surf",
+        "work_id": "work:short-story:night-surf",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast64:night-surf:joan-night-surf",
+        "character_id": "character:joan-night-surf",
+        "work_id": "work:short-story:night-surf",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast64:night-surf:corey-night-surf",
+        "character_id": "character:corey-night-surf",
+        "work_id": "work:short-story:night-surf",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast64:night-surf:needles-night-surf",
+        "character_id": "character:needles-night-surf",
+        "work_id": "work:short-story:night-surf",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast64:night-surf:alvin-sackheim-night-surf",
+        "character_id": "character:alvin-sackheim-night-surf",
+        "work_id": "work:short-story:night-surf",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast64:night-surf:maureen-night-surf",
+        "character_id": "character:maureen-night-surf",
+        "work_id": "work:short-story:night-surf",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast64:night-shift-analysis",
+        "url": "https://www.supersummary.com/night-shift/stories-1-4-summary/",
+        "title": "SuperSummary — Night Shift, Stories 1–4 literary summaries",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

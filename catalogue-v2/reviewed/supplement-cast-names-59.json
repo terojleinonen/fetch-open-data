@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:larry-last-rung",
+        "kind": "character",
+        "label": "Larry (The Last Rung on the Ladder)",
+        "slug": "larry-last-rung"
+      },
+      {
+        "id": "character:kitty-last-rung",
+        "kind": "character",
+        "label": "Kitty (The Last Rung on the Ladder)",
+        "slug": "kitty-last-rung"
+      },
+      {
+        "id": "character:dick-morrison",
+        "kind": "character",
+        "label": "Dick Morrison",
+        "slug": "dick-morrison"
+      },
+      {
+        "id": "character:donatti-quitters",
+        "kind": "character",
+        "label": "Donatti (Quitters, Inc.)",
+        "slug": "donatti-quitters"
+      },
+      {
+        "id": "character:jimmy-mccann",
+        "kind": "character",
+        "label": "Jimmy McCann",
+        "slug": "jimmy-mccann"
+      },
+      {
+        "id": "character:cindy-quitters",
+        "kind": "character",
+        "label": "Cindy (Quitters, Inc.)",
+        "slug": "cindy-quitters"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:larry-last-rung",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:kitty-last-rung",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dick-morrison",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:donatti-quitters",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jimmy-mccann",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:cindy-quitters",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast59:last-rung-on-the-ladder:larry-last-rung",
+        "subject_id": "character:larry-last-rung",
+        "predicate": "appearance",
+        "object_id": "work:short-story:last-rung-on-the-ladder",
+        "context_work_id": "work:short-story:last-rung-on-the-ladder",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast59:last-rung-on-the-ladder:kitty-last-rung",
+        "subject_id": "character:kitty-last-rung",
+        "predicate": "appearance",
+        "object_id": "work:short-story:last-rung-on-the-ladder",
+        "context_work_id": "work:short-story:last-rung-on-the-ladder",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast59:quitters-inc:dick-morrison",
+        "subject_id": "character:dick-morrison",
+        "predicate": "appearance",
+        "object_id": "work:short-story:quitters-inc",
+        "context_work_id": "work:short-story:quitters-inc",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast59:quitters-inc:donatti-quitters",
+        "subject_id": "character:donatti-quitters",
+        "predicate": "appearance",
+        "object_id": "work:short-story:quitters-inc",
+        "context_work_id": "work:short-story:quitters-inc",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast59:quitters-inc:jimmy-mccann",
+        "subject_id": "character:jimmy-mccann",
+        "predicate": "appearance",
+        "object_id": "work:short-story:quitters-inc",
+        "context_work_id": "work:short-story:quitters-inc",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast59:quitters-inc:cindy-quitters",
+        "subject_id": "character:cindy-quitters",
+        "predicate": "appearance",
+        "object_id": "work:short-story:quitters-inc",
+        "context_work_id": "work:short-story:quitters-inc",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast59:last-rung-on-the-ladder:larry-last-rung",
+        "source_id": "source:cast59:ladder",
+        "locator": "Literary summary: narrator Larry",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast59:last-rung-on-the-ladder:kitty-last-rung",
+        "source_id": "source:cast59:ladder",
+        "locator": "Literary summary: Larry’s sister Kitty",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast59:quitters-inc:dick-morrison",
+        "source_id": "source:cast59:quitters",
+        "locator": "Literary plot: Dick Morrison",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast59:quitters-inc:donatti-quitters",
+        "source_id": "source:cast59:quitters",
+        "locator": "Literary plot: Donatti",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast59:quitters-inc:jimmy-mccann",
+        "source_id": "source:cast59:quitters",
+        "locator": "Literary plot: Jimmy McCann",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast59:quitters-inc:cindy-quitters",
+        "source_id": "source:cast59:quitters",
+        "locator": "Literary plot: Morrison’s wife Cindy",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast59:last-rung-on-the-ladder:larry-last-rung",
+        "character_id": "character:larry-last-rung",
+        "work_id": "work:short-story:last-rung-on-the-ladder",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast59:last-rung-on-the-ladder:kitty-last-rung",
+        "character_id": "character:kitty-last-rung",
+        "work_id": "work:short-story:last-rung-on-the-ladder",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast59:quitters-inc:dick-morrison",
+        "character_id": "character:dick-morrison",
+        "work_id": "work:short-story:quitters-inc",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast59:quitters-inc:donatti-quitters",
+        "character_id": "character:donatti-quitters",
+        "work_id": "work:short-story:quitters-inc",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast59:quitters-inc:jimmy-mccann",
+        "character_id": "character:jimmy-mccann",
+        "work_id": "work:short-story:quitters-inc",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast59:quitters-inc:cindy-quitters",
+        "character_id": "character:cindy-quitters",
+        "work_id": "work:short-story:quitters-inc",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast59:ladder",
+        "url": "https://www.supersummary.com/the-last-rung-on-the-ladder/summary/",
+        "title": "SuperSummary — The Last Rung on the Ladder, literary summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast59:quitters",
+        "url": "https://en.wikipedia.org/wiki/Quitters%2C_Inc.",
+        "title": "Wikipedia — Quitters, Inc., literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

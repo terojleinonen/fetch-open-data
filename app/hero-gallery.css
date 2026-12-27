@@ -1,0 +1,61 @@
+/* A single active CSS image-set avoids downloading the hidden reality. */
+body:has(.sk-world-hero){position:relative;isolation:isolate;--hero-height:740px;--hero-ink:#f0ecdf;--hero-muted:#d2d2c5;--hero-accent:#e3c39b}
+.sk-world-hero{position:absolute;inset:0 0 auto;height:var(--hero-height);z-index:-1;pointer-events:none;background-image:var(--hero-dark-desktop);background-size:cover;background-position:center 48%;background-color:#111a17}
+.sk-world-hero:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,15,12,.90),rgba(7,15,12,.65) 35%,rgba(7,15,12,.08) 80%),linear-gradient(0deg,#101211,transparent 22%)}
+html[data-theme=ivory] body:has(.sk-world-hero){--hero-ink:#202b22;--hero-muted:#3f4d40;--hero-accent:#8d362b}
+html[data-theme=ivory] .sk-world-hero{background-image:var(--hero-light-desktop);background-color:#e6e2d6}
+html[data-theme=ivory] .sk-world-hero:after{background:linear-gradient(90deg,rgba(239,235,221,.94),rgba(239,235,221,.76) 35%,rgba(239,235,221,.02) 80%),linear-gradient(0deg,#ece9df,transparent 20%)}
+body:has(.sk-world-hero) .sk-header{background:transparent;color:var(--hero-ink);border-color:color-mix(in srgb,var(--hero-ink) 20%,transparent)}
+body:has(.sk-world-hero) .sk-header .sk-primary a,body:has(.sk-world-hero) .sk-header .sk-brand small{color:var(--hero-muted)}
+body:has(.sk-world-hero) .sk-header .sk-primary a[aria-current]{color:var(--hero-ink)}
+body:has(.sk-world-hero) .sk-header .sk-brand-mark{color:var(--hero-accent)}
+body:has(.sk-world-hero)>main{max-width:none}
+body:has(.sk-world-hero) .sk-breadcrumb{color:var(--hero-muted);border-color:color-mix(in srgb,var(--hero-ink) 20%,transparent)}
+body:has(.sk-world-hero) .sk-page-heading{min-height:calc(var(--hero-height) - 155px);display:flex;align-items:center;padding:45px 0 65px;border:0;position:relative}
+body:has(.sk-world-hero) .sk-page-heading>div:first-child{max-width:700px}
+body:has(.sk-world-hero) .sk-page-heading h1{color:var(--hero-ink)}
+body:has(.sk-world-hero) .sk-page-heading h1 em{color:var(--hero-accent)}
+body:has(.sk-world-hero) .sk-page-heading .sk-eyebrow,body:has(.sk-world-hero) .sk-page-heading p{color:var(--hero-muted)}
+body:has(.sk-world-hero) .sk-page-heading .sk-text-link{color:var(--hero-ink);border-color:var(--hero-accent)}
+body:has(.sk-world-hero) .sk-heading-image{display:none}
+body:has(.sk-world-hero) .sk-home{background:transparent}
+body:has(.sk-world-hero) .sk-home-hero{background:transparent;min-height:calc(var(--hero-height) - 90px);height:auto;isolation:auto;color:var(--hero-ink)}
+.sk-library-entrance .sk-home-hero-copy{padding-top:45px;padding-bottom:100px;max-width:820px}
+.sk-library-entrance .sk-home-hero-copy h1 em{color:var(--hero-accent)}
+.sk-library-entrance .sk-home-hero-copy>p,.sk-library-entrance .sk-eyebrow{color:var(--hero-muted)}
+.sk-hero-reality{display:flex;flex-wrap:wrap;gap:15px 25px;align-items:center;margin-top:30px;font:9px/1.8 var(--font-mono),monospace;letter-spacing:1.8px;color:var(--hero-accent)}
+.sk-hero-reality small{font-size:7px;color:var(--hero-muted)}
+.sk-reality-light{display:none}html[data-theme=ivory] .sk-reality-light{display:block}html[data-theme=ivory] .sk-reality-dark{display:none}
+body:has(.sk-world-hero[data-hero-scene=desk]) .sk-desk-intro{display:flex;align-items:center;min-height:calc(var(--hero-height) - 90px);padding:45px 0 65px;max-width:750px}
+body:has(.sk-world-hero[data-hero-scene=desk]) .sk-desk-intro h1{color:var(--hero-ink)}
+body:has(.sk-world-hero[data-hero-scene=desk]) .sk-desk-intro h1 em{color:var(--hero-accent)}
+body:has(.sk-world-hero[data-hero-scene=desk]) .sk-desk-intro p,body:has(.sk-world-hero[data-hero-scene=desk]) .sk-desk-intro .sk-eyebrow{color:var(--hero-muted)}
+body:has(.sk-world-hero[data-hero-scene=desk]) .sk-desk-jumps a{color:var(--hero-ink);border-color:var(--hero-accent)}
+body:has(.sk-world-hero[data-hero-scene=trails]) .sk-guided-intro{min-height:calc(var(--hero-height) - 155px);display:flex;flex-direction:column;justify-content:center;max-width:750px;padding:45px 0 65px}
+body:has(.sk-world-hero[data-hero-scene=trails]) .sk-guided-intro h1{color:var(--hero-ink)}
+body:has(.sk-world-hero[data-hero-scene=trails]) .sk-guided-intro p,body:has(.sk-world-hero[data-hero-scene=trails]) .sk-guided-intro .sk-eyebrow,body:has(.sk-world-hero[data-hero-scene=trails]) .sk-guided-intro>small{color:var(--hero-muted)}
+body:has(.sk-world-hero[data-hero-scene=multiverse]){background:#0a1012}
+body:has(.sk-world-hero[data-hero-scene=multiverse]) .mv{background:transparent}
+body:has(.sk-world-hero[data-hero-scene=multiverse]) .mv-header{background:transparent;color:var(--hero-ink)}
+body:has(.sk-world-hero[data-hero-scene=multiverse]) .mv-header nav a,body:has(.sk-world-hero[data-hero-scene=multiverse]) .mv-archive{color:var(--hero-muted)}
+body:has(.sk-world-hero[data-hero-scene=multiverse]) .mv-intro{min-height:calc(var(--hero-height) - 94px);padding:65px 0 35px}
+body:has(.sk-world-hero[data-hero-scene=multiverse]) .mv-intro h1{color:var(--hero-ink)}
+body:has(.sk-world-hero[data-hero-scene=multiverse]) .mv-intro h1 em{color:var(--hero-accent)}
+body:has(.sk-world-hero[data-hero-scene=multiverse]) .mv-intro p,body:has(.sk-world-hero[data-hero-scene=multiverse]) .mv-intro .mv-kicker,body:has(.sk-world-hero[data-hero-scene=multiverse]) .mv-intro-foot{color:var(--hero-muted)}
+body:has(.sk-world-hero[data-hero-scene=multiverse]) .sk-world-hero:after{background:linear-gradient(90deg,#0a1012e8,#0a101299 40%,#0a101211 80%),linear-gradient(0deg,#0a1012,transparent 22%)}
+html[data-theme=ivory] body:has(.sk-world-hero[data-hero-scene=multiverse]) .sk-world-hero:after{background:linear-gradient(90deg,#efeaddf5,#efeaddbb 40%,#efeadd05 80%),linear-gradient(0deg,#0a1012,transparent 18%)}
+@media(min-width:1500px){body:has(.sk-world-hero) .sk-page-heading,body:has(.sk-world-hero) .sk-desk-intro,body:has(.sk-world-hero) .sk-guided-intro{padding-left:max(0px,calc((100vw - 1500px)/2))}}
+@media(max-width:700px){body:has(.sk-world-hero){--hero-height:790px}.sk-world-hero{background-image:var(--hero-dark-mobile);background-position:62% center}html[data-theme=ivory] .sk-world-hero{background-image:var(--hero-light-mobile)}.sk-world-hero:after{background:linear-gradient(90deg,#07100de8,#07100d88),linear-gradient(0deg,#101211,transparent 25%)}html[data-theme=ivory] .sk-world-hero:after{background:linear-gradient(90deg,#efeaddf5,#efeaddb8),linear-gradient(0deg,#ece9df,transparent 20%)}body:has(.sk-world-hero) .sk-page-heading{min-height:calc(var(--hero-height) - 140px)}body:has(.sk-world-hero) .sk-home-hero{min-height:calc(var(--hero-height) - 75px)}.sk-library-entrance .sk-home-hero-copy{padding-top:40px;padding-bottom:100px}.sk-library-entrance .sk-home-hero-copy h1{font-size:clamp(48px,13vw,72px);letter-spacing:-1.8px}body:has(.sk-world-hero[data-hero-scene=desk]) .sk-desk-intro{min-height:calc(var(--hero-height) - 75px)}body:has(.sk-world-hero[data-hero-scene=trails]) .sk-guided-intro p{font-size:16px}.sk-hero-reality{letter-spacing:1px;gap:8px 20px}}
+
+body:has(.sk-world-hero[data-hero-scene=sources]) .sk-page-heading{min-height:calc(var(--hero-height) - 90px)}
+.mv-header .theme-toggle{color:inherit;background:transparent;border:1px solid #9d9c8255;padding:10px;min-height:44px;font-size:8px;flex:none}.mv-header .theme-toggle span{display:none}
+/* The entrance previously fixed its heading to ivory; both realities need contrast. */
+.sk-library-entrance .sk-home-hero-copy h1{color:var(--hero-ink)}
+.sk-library-entrance .sk-home-hero-bottom{color:var(--hero-muted);border-color:color-mix(in srgb,var(--hero-ink) 24%,transparent)}
+html[data-theme=ivory] .sk-library-entrance .sk-button-glass{background:#f5f2e3d9;color:var(--hero-ink)!important;border-color:#414f4380}
+body:has(.sk-world-hero[data-hero-scene=multiverse]) .mv-intro{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:0}
+body:has(.sk-world-hero[data-hero-scene=multiverse]) .mv-intro h1{font-size:clamp(43px,5.4vw,79px);margin:25px 0}
+body:has(.sk-world-hero[data-hero-scene=multiverse]) .mv-intro>p{align-self:flex-start;max-width:520px;margin:0;font-size:16px}
+body:has(.sk-world-hero[data-hero-scene=multiverse]) .mv-intro-foot{width:100%}
+body:has(.sk-world-hero[data-hero-scene=desk]) .sk-desk-intro p{max-width:550px}
+body:has(.sk-world-hero[data-hero-scene=trails]) .sk-guided-intro p{max-width:620px}

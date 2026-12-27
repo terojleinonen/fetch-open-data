@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-15",
+  "scope": "Paul Bunyan cultural background and IT statue context; separate mention-only Gerald’s Game link. No physical evidence or primary/supporting role inferred.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:paul-bunyan",
+        "kind": "character",
+        "label": "Paul Bunyan",
+        "slug": "paul-bunyan"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:paul-bunyan",
+        "character_kind": "unknown"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:context23:mnhs",
+        "url": "https://www.mnhs.org/mnopedia/search/index/person/paul-bunyan",
+        "title": "Minnesota Historical Society / MNopedia — Paul Bunyan (folklore character)",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-15",
+        "license_notice": "Short original factual paraphrases only. Source prose and artwork are not redistributed."
+      },
+      {
+        "id": "source:context23:fhs",
+        "url": "https://foresthistory.org/research-explore/archives-library/fhs-archival-collections/inventory-william-b-laughead-papers-1897-1958/",
+        "title": "Forest History Society — William B. Laughead Papers and Paul Bunyan history",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-15",
+        "license_notice": "Short original factual paraphrases only. Source prose and artwork are not redistributed."
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:context23:it:appearance",
+        "subject_id": "character:paul-bunyan",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:it",
+        "story_stage": "Cultural reference and representation; no later plot events disclosed.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:it"
+      },
+      {
+        "id": "assertion:context23:origin",
+        "subject_id": "character:paul-bunyan",
+        "predicate": "cultural-context",
+        "context_work_id": "work:novel:it",
+        "story_stage": "Cultural reference and representation; no later plot events disclosed.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Paul Bunyan is a fictional giant lumberjack from North American folklore, not a documented historical person and not a character invented by Stephen King. In the tall tales, he and his companion Babe, a giant blue ox, perform impossibly large feats of logging and landscape-making."
+      },
+      {
+        "id": "assertion:context23:history",
+        "subject_id": "character:paul-bunyan",
+        "predicate": "cultural-context",
+        "context_work_id": "work:novel:it",
+        "story_stage": "Cultural reference and representation; no later plot events disclosed.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Stories associated with logging camps were developed in print and advertising. In 1914, William B. Laughead used Bunyan in promotional material for the Red River Lumber Company; his later illustrated pamphlets helped make the figure widely known. Bunyan therefore has a history of many tellings, rather than one single original adventure."
+      },
+      {
+        "id": "assertion:context23:it:representation",
+        "subject_id": "character:paul-bunyan",
+        "predicate": "cultural-context",
+        "context_work_id": "work:novel:it",
+        "story_stage": "Cultural reference and representation; no later plot events disclosed.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "In IT, Bunyan is represented by a statue at Derry’s Civic Center. The official novel index describes him as a patron figure of the town. The folklore hero, the statue depicting him and any events involving that statue are different things; this entry explains the reference without revealing those events."
+      },
+      {
+        "id": "assertion:context23:geralds-game:mention",
+        "subject_id": "character:paul-bunyan",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Cultural reference and representation; no later plot events disclosed.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:geralds-game"
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:context23:it:appearance",
+        "source_id": "source:bibliography:8a4fed47b9f48ab8053f4934",
+        "locator": "Characters → Bunyan, Paul",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "The source indexes the folklore figure through a statue at Derry Civic Center. This is not evidence of a historical man or an independently embodied supporting character; later manifestations are outside this review."
+      },
+      {
+        "assertion_id": "assertion:context23:origin",
+        "source_id": "source:context23:mnhs",
+        "locator": "Paul Bunyan (folklore character), opening overview and account of the tales",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Folklore background only. These story motifs do not assert that Babe or every Bunyan adventure appears in IT; no folklore appearance is imported as an IT physical description."
+      },
+      {
+        "assertion_id": "assertion:context23:history",
+        "source_id": "source:context23:fhs",
+        "locator": "Biographical Sketch; Paul Bunyan section, Laughead’s 1914 and 1922 pamphlets",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "History of the cultural figure, not King’s fictional town. Conflicting claims about the earliest printed story and speculative real-life models are not promoted to settled facts."
+      },
+      {
+        "assertion_id": "assertion:context23:it:representation",
+        "source_id": "source:bibliography:8a4fed47b9f48ab8053f4934",
+        "locator": "Characters → Bunyan, Paul",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Spoiler-free explanation of the official entry. No claim about the statue’s animation or the identity behind any manifestation is made."
+      },
+      {
+        "assertion_id": "assertion:context23:geralds-game:mention",
+        "source_id": "source:bibliography:f2a072a854e35a431dfc6db4",
+        "locator": "Characters → Bunyan, Paul",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Explicit folk-hero mention by Jessie; not a physically present person in the summer house."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:context23:it:appearance",
+        "character_id": "character:paul-bunyan",
+        "work_id": "work:novel:it",
+        "role": "unclassified",
+        "narrative_layer": "unclassified",
+        "editorial_note": "Cultural reference represented by a statue. Included in the IT character index, but not classified as a conventional primary or supporting person. Folklore figure and statue are distinct concepts.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:context23:geralds-game:mention",
+        "character_id": "character:paul-bunyan",
+        "work_id": "work:novel:geralds-game",
+        "role": "unclassified",
+        "narrative_layer": "mention-only",
+        "editorial_note": "Cultural reference mentioned by Jessie; not an additional primary or supporting actor.",
+        "reviewed_on": "2026-11-15"
+      }
+    ]
+  }
+}

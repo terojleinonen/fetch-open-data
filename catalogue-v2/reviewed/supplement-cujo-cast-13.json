@@ -1,0 +1,657 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "scope": "Partial cast: thirteen outer-story characters including Cujo, plus one embedded advertising persona. Thirteen new identities, two single-category physical descriptions and two places.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:donna-trenton",
+        "kind": "character",
+        "label": "Donna Trenton",
+        "slug": "donna-trenton"
+      },
+      {
+        "id": "character:vic-trenton",
+        "kind": "character",
+        "label": "Vic Trenton",
+        "slug": "vic-trenton"
+      },
+      {
+        "id": "character:tad-trenton",
+        "kind": "character",
+        "label": "Tad Trenton",
+        "slug": "tad-trenton"
+      },
+      {
+        "id": "character:joe-camber",
+        "kind": "character",
+        "label": "Joe Camber",
+        "slug": "joe-camber"
+      },
+      {
+        "id": "character:charity-camber",
+        "kind": "character",
+        "label": "Charity Camber",
+        "slug": "charity-camber"
+      },
+      {
+        "id": "character:brett-camber",
+        "kind": "character",
+        "label": "Brett Camber",
+        "slug": "brett-camber"
+      },
+      {
+        "id": "character:steve-kemp",
+        "kind": "character",
+        "label": "Steve Kemp",
+        "slug": "steve-kemp"
+      },
+      {
+        "id": "character:roger-breakstone",
+        "kind": "character",
+        "label": "Roger Breakstone",
+        "slug": "roger-breakstone"
+      },
+      {
+        "id": "character:gary-pervier",
+        "kind": "character",
+        "label": "Gary Pervier",
+        "slug": "gary-pervier"
+      },
+      {
+        "id": "character:george-bannerman",
+        "kind": "character",
+        "label": "George Bannerman",
+        "slug": "george-bannerman"
+      },
+      {
+        "id": "character:ray-crowell",
+        "kind": "character",
+        "label": "Ray Crowell",
+        "slug": "ray-crowell"
+      },
+      {
+        "id": "character:yancey-harrington",
+        "kind": "character",
+        "label": "Yancey Harrington",
+        "slug": "yancey-harrington"
+      },
+      {
+        "id": "character:sharp-cereal-professor",
+        "kind": "character",
+        "label": "Sharp Cereal Professor",
+        "slug": "sharp-cereal-professor"
+      },
+      {
+        "id": "place:seven-oaks-farm",
+        "kind": "place",
+        "label": "Seven Oaks Farm",
+        "slug": "seven-oaks-farm"
+      },
+      {
+        "id": "place:cujo-bat-cave",
+        "kind": "place",
+        "label": "Bat cave (Cujo)",
+        "slug": "cujo-bat-cave"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:donna-trenton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:vic-trenton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tad-trenton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:joe-camber",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:charity-camber",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:brett-camber",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:steve-kemp",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:roger-breakstone",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gary-pervier",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-bannerman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ray-crowell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:yancey-harrington",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sharp-cereal-professor",
+        "character_kind": "human"
+      }
+    ],
+    "place": [
+      {
+        "id": "place:seven-oaks-farm",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:cujo-bat-cave",
+        "place_kind": "fictional"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast13:cujo-publisher",
+        "url": "https://www.simonandschuster.com/books/Cujo/Stephen-King/9781668075777",
+        "title": "Cujo — Simon & Schuster, book description",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-14",
+        "license_notice": "All rights reserved. Short original factual paraphrases only; no source prose or images redistributed."
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast13:donna-trenton",
+        "subject_id": "character:donna-trenton",
+        "predicate": "appearance",
+        "object_id": "work:cujo",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel-level participation; individual scene and plot outcomes not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast13:vic-trenton",
+        "subject_id": "character:vic-trenton",
+        "predicate": "appearance",
+        "object_id": "work:cujo",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel-level participation; individual scene and plot outcomes not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast13:tad-trenton",
+        "subject_id": "character:tad-trenton",
+        "predicate": "appearance",
+        "object_id": "work:cujo",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel-level participation; individual scene and plot outcomes not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast13:joe-camber",
+        "subject_id": "character:joe-camber",
+        "predicate": "appearance",
+        "object_id": "work:cujo",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel-level participation; individual scene and plot outcomes not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast13:charity-camber",
+        "subject_id": "character:charity-camber",
+        "predicate": "appearance",
+        "object_id": "work:cujo",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel-level participation; individual scene and plot outcomes not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast13:brett-camber",
+        "subject_id": "character:brett-camber",
+        "predicate": "appearance",
+        "object_id": "work:cujo",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel-level participation; individual scene and plot outcomes not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast13:steve-kemp",
+        "subject_id": "character:steve-kemp",
+        "predicate": "appearance",
+        "object_id": "work:cujo",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel-level participation; individual scene and plot outcomes not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast13:roger-breakstone",
+        "subject_id": "character:roger-breakstone",
+        "predicate": "appearance",
+        "object_id": "work:cujo",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel-level participation; individual scene and plot outcomes not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast13:gary-pervier",
+        "subject_id": "character:gary-pervier",
+        "predicate": "appearance",
+        "object_id": "work:cujo",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel-level participation; individual scene and plot outcomes not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast13:george-bannerman",
+        "subject_id": "character:george-bannerman",
+        "predicate": "appearance",
+        "object_id": "work:cujo",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel-level participation; individual scene and plot outcomes not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast13:ray-crowell",
+        "subject_id": "character:ray-crowell",
+        "predicate": "appearance",
+        "object_id": "work:cujo",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel-level participation; individual scene and plot outcomes not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast13:yancey-harrington",
+        "subject_id": "character:yancey-harrington",
+        "predicate": "appearance",
+        "object_id": "work:cujo",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel-level participation; individual scene and plot outcomes not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast13:sharp-cereal-professor",
+        "subject_id": "character:sharp-cereal-professor",
+        "predicate": "appearance",
+        "object_id": "work:cujo",
+        "context_work_id": "work:cujo",
+        "story_stage": "Advertising persona within the novel.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast13:physical:roger-breakstone",
+        "subject_id": "character:roger-breakstone",
+        "predicate": "physical-feature",
+        "value_text": "A heavy build.",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel-index description; individual scene unverified.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast13:physical:ray-crowell",
+        "subject_id": "character:ray-crowell",
+        "predicate": "physical-feature",
+        "value_text": "Has one eye.",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel-index description; individual scene unverified.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast13:seven-oaks-farm:place-appearance",
+        "subject_id": "place:seven-oaks-farm",
+        "predicate": "place-appearance",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel setting described in the public reference; later outcomes excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:cujo"
+      },
+      {
+        "id": "assertion:cast13:seven-oaks-farm:environment-description",
+        "subject_id": "place:seven-oaks-farm",
+        "predicate": "environment-description",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel setting described in the public reference; later outcomes excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Joe Camber’s farm and vehicle-repair premises on the outskirts of Castle Rock."
+      },
+      {
+        "id": "assertion:cast13:cujo-bat-cave:place-appearance",
+        "subject_id": "place:cujo-bat-cave",
+        "predicate": "place-appearance",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel setting described in the public reference; later outcomes excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:cujo"
+      },
+      {
+        "id": "assertion:cast13:cujo-bat-cave:environment-description",
+        "subject_id": "place:cujo-bat-cave",
+        "predicate": "environment-description",
+        "context_work_id": "work:cujo",
+        "story_stage": "Novel setting described in the public reference; later outcomes excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A concealed underground cave into which Cujo follows a rabbit."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast13:donna-trenton",
+        "source_id": "source:cujo",
+        "locator": "Characters → Trenton, Donna",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only. The in-story actor and his advertising persona are separate identities; no adaptation actor likeness or unverified cross-book appearance imported."
+      },
+      {
+        "assertion_id": "assertion:cast13:vic-trenton",
+        "source_id": "source:cujo",
+        "locator": "Characters → Trenton, Vic",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only. The in-story actor and his advertising persona are separate identities; no adaptation actor likeness or unverified cross-book appearance imported."
+      },
+      {
+        "assertion_id": "assertion:cast13:tad-trenton",
+        "source_id": "source:cujo",
+        "locator": "Characters → Trenton, Theodore (Tad)",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only. The in-story actor and his advertising persona are separate identities; no adaptation actor likeness or unverified cross-book appearance imported."
+      },
+      {
+        "assertion_id": "assertion:cast13:joe-camber",
+        "source_id": "source:cujo",
+        "locator": "Characters → Camber, Joe",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only. The in-story actor and his advertising persona are separate identities; no adaptation actor likeness or unverified cross-book appearance imported."
+      },
+      {
+        "assertion_id": "assertion:cast13:charity-camber",
+        "source_id": "source:cujo",
+        "locator": "Characters → Camber, Charity",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only. The in-story actor and his advertising persona are separate identities; no adaptation actor likeness or unverified cross-book appearance imported."
+      },
+      {
+        "assertion_id": "assertion:cast13:brett-camber",
+        "source_id": "source:cujo",
+        "locator": "Characters → Camber, Brett",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only. The in-story actor and his advertising persona are separate identities; no adaptation actor likeness or unverified cross-book appearance imported."
+      },
+      {
+        "assertion_id": "assertion:cast13:steve-kemp",
+        "source_id": "source:cujo",
+        "locator": "Characters → Kemp, Steve",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only. The in-story actor and his advertising persona are separate identities; no adaptation actor likeness or unverified cross-book appearance imported."
+      },
+      {
+        "assertion_id": "assertion:cast13:roger-breakstone",
+        "source_id": "source:cujo",
+        "locator": "Characters → Breakstone, Roger",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only. The in-story actor and his advertising persona are separate identities; no adaptation actor likeness or unverified cross-book appearance imported."
+      },
+      {
+        "assertion_id": "assertion:cast13:gary-pervier",
+        "source_id": "source:cujo",
+        "locator": "Characters → Pervier, Gary",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only. The in-story actor and his advertising persona are separate identities; no adaptation actor likeness or unverified cross-book appearance imported."
+      },
+      {
+        "assertion_id": "assertion:cast13:george-bannerman",
+        "source_id": "source:cujo",
+        "locator": "Characters → Bannerman, George",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only. The in-story actor and his advertising persona are separate identities; no adaptation actor likeness or unverified cross-book appearance imported."
+      },
+      {
+        "assertion_id": "assertion:cast13:ray-crowell",
+        "source_id": "source:cujo",
+        "locator": "Characters → Crowell, Ray",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only. The in-story actor and his advertising persona are separate identities; no adaptation actor likeness or unverified cross-book appearance imported."
+      },
+      {
+        "assertion_id": "assertion:cast13:yancey-harrington",
+        "source_id": "source:cujo",
+        "locator": "Characters → Harrington, Yancey",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only. The in-story actor and his advertising persona are separate identities; no adaptation actor likeness or unverified cross-book appearance imported."
+      },
+      {
+        "assertion_id": "assertion:cast13:sharp-cereal-professor",
+        "source_id": "source:cujo",
+        "locator": "Characters → Sharp Cereal Professor",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity only. The in-story actor and his advertising persona are separate identities; no adaptation actor likeness or unverified cross-book appearance imported."
+      },
+      {
+        "assertion_id": "assertion:cast13:physical:roger-breakstone",
+        "source_id": "source:cujo",
+        "locator": "Characters → Breakstone, Roger",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "One explicit visible trait in neutral wording. No eye side, injury cause, prosthesis, height or later state inferred."
+      },
+      {
+        "assertion_id": "assertion:cast13:physical:ray-crowell",
+        "source_id": "source:cujo",
+        "locator": "Characters → Crowell, Ray",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "One explicit visible trait in neutral wording. No eye side, injury cause, prosthesis, height or later state inferred."
+      },
+      {
+        "assertion_id": "assertion:cast13:seven-oaks-farm:place-appearance",
+        "source_id": "source:cujo",
+        "locator": "Characters → Camber, Joe; Mousam, John",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited literary setting orientation. Cave label is descriptive, not an official proper name. No exact address, dimensions, architecture or real-life inspiration substituted for the fictional place."
+      },
+      {
+        "assertion_id": "assertion:cast13:seven-oaks-farm:environment-description",
+        "source_id": "source:cujo",
+        "locator": "Characters → Camber, Joe; Mousam, John",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited literary setting orientation. Cave label is descriptive, not an official proper name. No exact address, dimensions, architecture or real-life inspiration substituted for the fictional place."
+      },
+      {
+        "assertion_id": "assertion:cast13:cujo-bat-cave:place-appearance",
+        "source_id": "source:cast13:cujo-publisher",
+        "locator": "About the Book: Cujo follows a rabbit underground.",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited literary setting orientation. Cave label is descriptive, not an official proper name. No exact address, dimensions, architecture or real-life inspiration substituted for the fictional place."
+      },
+      {
+        "assertion_id": "assertion:cast13:cujo-bat-cave:environment-description",
+        "source_id": "source:cast13:cujo-publisher",
+        "locator": "About the Book: Cujo follows a rabbit underground.",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited literary setting orientation. Cave label is descriptive, not an official proper name. No exact address, dimensions, architecture or real-life inspiration substituted for the fictional place."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:cast13:physical:roger-breakstone",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:cast13:physical:ray-crowell",
+        "category": "eyes"
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast13:donna-trenton",
+        "character_id": "character:donna-trenton",
+        "work_id": "work:cujo",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary cast, not a source ranking. Embedded advertising is not a real-world King screen production.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast13:vic-trenton",
+        "character_id": "character:vic-trenton",
+        "work_id": "work:cujo",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary cast, not a source ranking. Embedded advertising is not a real-world King screen production.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast13:tad-trenton",
+        "character_id": "character:tad-trenton",
+        "work_id": "work:cujo",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary cast, not a source ranking. Embedded advertising is not a real-world King screen production.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast13:joe-camber",
+        "character_id": "character:joe-camber",
+        "work_id": "work:cujo",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary cast, not a source ranking. Embedded advertising is not a real-world King screen production.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast13:charity-camber",
+        "character_id": "character:charity-camber",
+        "work_id": "work:cujo",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary cast, not a source ranking. Embedded advertising is not a real-world King screen production.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast13:brett-camber",
+        "character_id": "character:brett-camber",
+        "work_id": "work:cujo",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary cast, not a source ranking. Embedded advertising is not a real-world King screen production.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast13:steve-kemp",
+        "character_id": "character:steve-kemp",
+        "work_id": "work:cujo",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary cast, not a source ranking. Embedded advertising is not a real-world King screen production.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast13:roger-breakstone",
+        "character_id": "character:roger-breakstone",
+        "work_id": "work:cujo",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary cast, not a source ranking. Embedded advertising is not a real-world King screen production.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast13:gary-pervier",
+        "character_id": "character:gary-pervier",
+        "work_id": "work:cujo",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary cast, not a source ranking. Embedded advertising is not a real-world King screen production.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast13:george-bannerman",
+        "character_id": "character:george-bannerman",
+        "work_id": "work:cujo",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary cast, not a source ranking. Embedded advertising is not a real-world King screen production.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast13:ray-crowell",
+        "character_id": "character:ray-crowell",
+        "work_id": "work:cujo",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary cast, not a source ranking. Embedded advertising is not a real-world King screen production.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast13:yancey-harrington",
+        "character_id": "character:yancey-harrington",
+        "work_id": "work:cujo",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary cast, not a source ranking. Embedded advertising is not a real-world King screen production.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast13:sharp-cereal-professor",
+        "character_id": "character:sharp-cereal-professor",
+        "work_id": "work:cujo",
+        "role": "unclassified",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Editorial prominence in a partial literary cast, not a source ranking. Embedded advertising is not a real-world King screen production.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:appearance:cujo",
+        "character_id": "character:cujo",
+        "work_id": "work:cujo",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial classification in a partial cast. Cujo remains an animal character.",
+        "reviewed_on": "2026-11-14"
+      }
+    ]
+  }
+}

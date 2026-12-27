@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:ollie-franklin",
+        "kind": "character",
+        "label": "Ollie Franklin",
+        "slug": "ollie-franklin"
+      },
+      {
+        "id": "character:dave-calhoun",
+        "kind": "character",
+        "label": "Dave Calhoun",
+        "slug": "dave-calhoun"
+      },
+      {
+        "id": "character:dougie-sanderson",
+        "kind": "character",
+        "label": "Dougie Sanderson",
+        "slug": "dougie-sanderson"
+      },
+      {
+        "id": "character:pop-sanderson",
+        "kind": "character",
+        "label": "Pop (Batman and Robin Have an Altercation)",
+        "slug": "pop-sanderson"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:ollie-franklin",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dave-calhoun",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dougie-sanderson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:pop-sanderson",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast57:mister-yummy:ollie-franklin",
+        "subject_id": "character:ollie-franklin",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mister-yummy",
+        "context_work_id": "work:short-story:mister-yummy",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast57:mister-yummy:dave-calhoun",
+        "subject_id": "character:dave-calhoun",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mister-yummy",
+        "context_work_id": "work:short-story:mister-yummy",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast57:batman-and-robin-have-an-altercation:dougie-sanderson",
+        "subject_id": "character:dougie-sanderson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:batman-and-robin-have-an-altercation",
+        "context_work_id": "work:short-story:batman-and-robin-have-an-altercation",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast57:batman-and-robin-have-an-altercation:pop-sanderson",
+        "subject_id": "character:pop-sanderson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:batman-and-robin-have-an-altercation",
+        "context_work_id": "work:short-story:batman-and-robin-have-an-altercation",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast57:mister-yummy:ollie-franklin",
+        "source_id": "source:cast57:yummy",
+        "locator": "Plot: Ollie Franklin",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast57:mister-yummy:dave-calhoun",
+        "source_id": "source:cast57:yummy",
+        "locator": "Plot: Dave Calhoun",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast57:batman-and-robin-have-an-altercation:dougie-sanderson",
+        "source_id": "source:cast57:harpers",
+        "locator": "Narration and childhood recollection: Sanderson / Dougie Sanderson",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast57:batman-and-robin-have-an-altercation:pop-sanderson",
+        "source_id": "source:cast57:harpers",
+        "locator": "Lunch and childhood recollection: Pop, Sanderson’s father",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast57:mister-yummy:ollie-franklin",
+        "character_id": "character:ollie-franklin",
+        "work_id": "work:short-story:mister-yummy",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast57:mister-yummy:dave-calhoun",
+        "character_id": "character:dave-calhoun",
+        "work_id": "work:short-story:mister-yummy",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast57:batman-and-robin-have-an-altercation:dougie-sanderson",
+        "character_id": "character:dougie-sanderson",
+        "work_id": "work:short-story:batman-and-robin-have-an-altercation",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast57:batman-and-robin-have-an-altercation:pop-sanderson",
+        "character_id": "character:pop-sanderson",
+        "work_id": "work:short-story:batman-and-robin-have-an-altercation",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast57:yummy",
+        "url": "https://en.wikipedia.org/wiki/Mister_Yummy",
+        "title": "Wikipedia — Mister Yummy, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast57:harpers",
+        "url": "https://harpers.org/archive/2012/09/batman-and-robin-have-an-altercation/",
+        "title": "Stephen King — Batman and Robin Have an Altercation, Harper’s Magazine",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

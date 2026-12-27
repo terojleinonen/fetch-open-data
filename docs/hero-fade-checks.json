@@ -1,0 +1,209 @@
+[
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 200px), rgba(0, 0, 0, 0.6) calc(100% - 100px), rgba(0, 0, 0, 0.2) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/",
+    "theme": "ivory",
+    "width": 390
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 200px), rgba(0, 0, 0, 0.6) calc(100% - 100px), rgba(0, 0, 0, 0.2) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/works",
+    "theme": "ivory",
+    "width": 390
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 200px), rgba(0, 0, 0, 0.6) calc(100% - 100px), rgba(0, 0, 0, 0.2) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/adaptations",
+    "theme": "ivory",
+    "width": 390
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 200px), rgba(0, 0, 0, 0.6) calc(100% - 100px), rgba(0, 0, 0, 0.2) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/characters",
+    "theme": "ivory",
+    "width": 390
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 200px), rgba(0, 0, 0, 0.6) calc(100% - 100px), rgba(0, 0, 0, 0.2) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/places",
+    "theme": "ivory",
+    "width": 390
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 200px), rgba(0, 0, 0, 0.6) calc(100% - 100px), rgba(0, 0, 0, 0.2) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/timeline",
+    "theme": "ivory",
+    "width": 390
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 200px), rgba(0, 0, 0, 0.6) calc(100% - 100px), rgba(0, 0, 0, 0.2) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/antagonists",
+    "theme": "ivory",
+    "width": 390
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 200px), rgba(0, 0, 0, 0.6) calc(100% - 100px), rgba(0, 0, 0, 0.2) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/library",
+    "theme": "ivory",
+    "width": 390
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 200px), rgba(0, 0, 0, 0.6) calc(100% - 100px), rgba(0, 0, 0, 0.2) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/library/trails",
+    "theme": "ivory",
+    "width": 390
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 200px), rgba(0, 0, 0, 0.6) calc(100% - 100px), rgba(0, 0, 0, 0.2) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/multiverse",
+    "theme": "ivory",
+    "width": 390
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 200px), rgba(0, 0, 0, 0.6) calc(100% - 100px), rgba(0, 0, 0, 0.2) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/sources",
+    "theme": "ivory",
+    "width": 390
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/",
+    "theme": "noir",
+    "width": 1650
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/works",
+    "theme": "noir",
+    "width": 1650
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/adaptations",
+    "theme": "noir",
+    "width": 1650
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/characters",
+    "theme": "noir",
+    "width": 1650
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/places",
+    "theme": "noir",
+    "width": 1650
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/timeline",
+    "theme": "noir",
+    "width": 1650
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/antagonists",
+    "theme": "noir",
+    "width": 1650
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/library",
+    "theme": "noir",
+    "width": 1650
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/library/trails",
+    "theme": "noir",
+    "width": 1650
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/multiverse",
+    "theme": "noir",
+    "width": 1650
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/sources",
+    "theme": "noir",
+    "width": 1650
+  },
+  {
+    "copyMask": "none",
+    "copyOpacity": "1",
+    "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 200px), rgba(0, 0, 0, 0.6) calc(100% - 100px), rgba(0, 0, 0, 0.2) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+    "overflow": false,
+    "path": "/works",
+    "theme": "noir",
+    "width": 390
+  }
+]

@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:ayana-ayana",
+        "kind": "character",
+        "label": "Ayana",
+        "slug": "ayana-ayana"
+      },
+      {
+        "id": "character:narrator-ayana",
+        "kind": "character",
+        "label": "The Narrator (Ayana)",
+        "slug": "narrator-ayana"
+      },
+      {
+        "id": "character:don-gentry",
+        "kind": "character",
+        "label": "Don “Doc” Gentry",
+        "slug": "don-gentry"
+      },
+      {
+        "id": "character:bernadette-ayana",
+        "kind": "character",
+        "label": "Bernadette (Ayana)",
+        "slug": "bernadette-ayana"
+      },
+      {
+        "id": "character:ruth-ayana",
+        "kind": "character",
+        "label": "Ruth (Ayana)",
+        "slug": "ruth-ayana"
+      },
+      {
+        "id": "character:ralph-ayana",
+        "kind": "character",
+        "label": "Ralph (Ayana)",
+        "slug": "ralph-ayana"
+      },
+      {
+        "id": "character:trudy-ayana",
+        "kind": "character",
+        "label": "Trudy (Ayana)",
+        "slug": "trudy-ayana"
+      },
+      {
+        "id": "character:monette-mute",
+        "kind": "character",
+        "label": "Monette (Mute)",
+        "slug": "monette-mute"
+      },
+      {
+        "id": "character:robert-yandowsky",
+        "kind": "character",
+        "label": "Robert Yandowsky",
+        "slug": "robert-yandowsky"
+      },
+      {
+        "id": "character:janice-graduation",
+        "kind": "character",
+        "label": "Janice (Graduation Afternoon)",
+        "slug": "janice-graduation"
+      },
+      {
+        "id": "character:buddy-graduation",
+        "kind": "character",
+        "label": "Buddy (Graduation Afternoon)",
+        "slug": "buddy-graduation"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:ayana-ayana",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:narrator-ayana",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:don-gentry",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bernadette-ayana",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ruth-ayana",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ralph-ayana",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:trudy-ayana",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:monette-mute",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:robert-yandowsky",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:janice-graduation",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:buddy-graduation",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast52:ayana:ayana-ayana",
+        "subject_id": "character:ayana-ayana",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ayana",
+        "context_work_id": "work:short-story:ayana",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast52:ayana:narrator-ayana",
+        "subject_id": "character:narrator-ayana",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ayana",
+        "context_work_id": "work:short-story:ayana",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast52:ayana:don-gentry",
+        "subject_id": "character:don-gentry",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ayana",
+        "context_work_id": "work:short-story:ayana",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast52:ayana:bernadette-ayana",
+        "subject_id": "character:bernadette-ayana",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ayana",
+        "context_work_id": "work:short-story:ayana",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast52:ayana:ruth-ayana",
+        "subject_id": "character:ruth-ayana",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ayana",
+        "context_work_id": "work:short-story:ayana",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast52:ayana:ralph-ayana",
+        "subject_id": "character:ralph-ayana",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ayana",
+        "context_work_id": "work:short-story:ayana",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast52:ayana:trudy-ayana",
+        "subject_id": "character:trudy-ayana",
+        "predicate": "appearance",
+        "object_id": "work:short-story:ayana",
+        "context_work_id": "work:short-story:ayana",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast52:mute:monette-mute",
+        "subject_id": "character:monette-mute",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mute",
+        "context_work_id": "work:short-story:mute",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast52:mute:robert-yandowsky",
+        "subject_id": "character:robert-yandowsky",
+        "predicate": "appearance",
+        "object_id": "work:short-story:mute",
+        "context_work_id": "work:short-story:mute",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast52:graduation-afternoon:janice-graduation",
+        "subject_id": "character:janice-graduation",
+        "predicate": "appearance",
+        "object_id": "work:short-story:graduation-afternoon",
+        "context_work_id": "work:short-story:graduation-afternoon",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast52:graduation-afternoon:buddy-graduation",
+        "subject_id": "character:buddy-graduation",
+        "predicate": "appearance",
+        "object_id": "work:short-story:graduation-afternoon",
+        "context_work_id": "work:short-story:graduation-afternoon",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast52:ayana:ayana-ayana",
+        "source_id": "source:cast52:ayana",
+        "locator": "Hospital encounter: Ayana",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast52:ayana:narrator-ayana",
+        "source_id": "source:cast52:ayana",
+        "locator": "Opening: first-person narrator",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast52:ayana:don-gentry",
+        "source_id": "source:cast52:ayana",
+        "locator": "Family history: Don Gentry",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast52:ayana:bernadette-ayana",
+        "source_id": "source:cast52:ayana",
+        "locator": "Family history: Bernadette",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast52:ayana:ruth-ayana",
+        "source_id": "source:cast52:ayana",
+        "locator": "Opening: the narrator’s wife Ruth",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast52:ayana:ralph-ayana",
+        "source_id": "source:cast52:ayana",
+        "locator": "Opening: the narrator’s brother Ralph",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast52:ayana:trudy-ayana",
+        "source_id": "source:cast52:ayana",
+        "locator": "Opening: Trudy",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast52:mute:monette-mute",
+        "source_id": "source:cast52:mute",
+        "locator": "Literary plot summary: Monette",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast52:mute:robert-yandowsky",
+        "source_id": "source:cast52:yandowsky",
+        "locator": "Character entry: Robert Yandowsky",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast52:graduation-afternoon:janice-graduation",
+        "source_id": "source:cast52:graduation",
+        "locator": "Literary analysis: Janice",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast52:graduation-afternoon:buddy-graduation",
+        "source_id": "source:cast52:graduation",
+        "locator": "Literary analysis: Buddy",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast52:ayana:ayana-ayana",
+        "character_id": "character:ayana-ayana",
+        "work_id": "work:short-story:ayana",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast52:ayana:narrator-ayana",
+        "character_id": "character:narrator-ayana",
+        "work_id": "work:short-story:ayana",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast52:ayana:don-gentry",
+        "character_id": "character:don-gentry",
+        "work_id": "work:short-story:ayana",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast52:ayana:bernadette-ayana",
+        "character_id": "character:bernadette-ayana",
+        "work_id": "work:short-story:ayana",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast52:ayana:ruth-ayana",
+        "character_id": "character:ruth-ayana",
+        "work_id": "work:short-story:ayana",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast52:ayana:ralph-ayana",
+        "character_id": "character:ralph-ayana",
+        "work_id": "work:short-story:ayana",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast52:ayana:trudy-ayana",
+        "character_id": "character:trudy-ayana",
+        "work_id": "work:short-story:ayana",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast52:mute:monette-mute",
+        "character_id": "character:monette-mute",
+        "work_id": "work:short-story:mute",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast52:mute:robert-yandowsky",
+        "character_id": "character:robert-yandowsky",
+        "work_id": "work:short-story:mute",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast52:graduation-afternoon:janice-graduation",
+        "character_id": "character:janice-graduation",
+        "work_id": "work:short-story:graduation-afternoon",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast52:graduation-afternoon:buddy-graduation",
+        "character_id": "character:buddy-graduation",
+        "work_id": "work:short-story:graduation-afternoon",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast52:ayana",
+        "url": "https://www.theparisreview.org/fiction/5795/ayana-stephen-king",
+        "title": "Stephen King — Ayana, The Paris Review",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast52:mute",
+        "url": "https://en.wikipedia.org/wiki/Mute_(short_story)",
+        "title": "Wikipedia — Mute, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast52:yandowsky",
+        "url": "https://thekingatlas.com/single-book-characters/story-mute/",
+        "title": "The King Atlas — Mute, literary character index",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast52:graduation",
+        "url": "https://www.slaphappylarry.com/graduation-afternoon-stephen-king-short-story-analysis/",
+        "title": "Slap Happy Larry — Graduation Afternoon, literary analysis",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

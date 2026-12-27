@@ -1,181 +1,21 @@
-import Link from "next/link";
-import { notFound } from "next/navigation";
-import {
-  getWork,
-  officialSource,
-  slugify,
-  workAwards,
-  workCover,
-  workDescription,
-  workEditions,
-  works,
-} from "@/lib/data";
-import { WorkConnections } from "@/components/EntityConnections";
-import { FitTitle } from "@/components/FitTitle";
-import { ReliableCover } from "@/components/ReliableCover";
-import { EditorialWorkPlate } from "@/components/EditorialWorkPlate";
-
-export function generateStaticParams() {
-  return works.map((work) => ({ slug: slugify(work.title) }));
-}
-
-export default async function WorkDetail({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
-  const { slug } = await params;
-  const work = getWork(slug);
-  if (!work) notFound();
-  const editions = workEditions(work.id);
-  const official = officialSource(work);
-  const cover = workCover(work.id);
-  const description = workDescription(work.id);
-  const awards = workAwards(work.title);
-
-  return (
-    <main className="page detail">
-      <Link className="back" href="/works">
-        ← RETURN TO THE ARCHIVE
-      </Link>
-      <div className="detail-heading with-cover">
-        {cover && (
-          <a
-            className="book-cover"
-            href={cover.recordUrl}
-            target="_blank"
-            rel="noreferrer"
-          >
-            <ReliableCover
-              src={cover.imageUrl}
-              alt={`Cover of ${work.title}`}
-              width={460}
-              height={690}
-              sizes="(max-width: 850px) 120px, 230px"
-              sourceSize="L"
-              priority
-              fallback={
-                <EditorialWorkPlate
-                  id={work.id}
-                  title={work.title}
-                  type={work.type}
-                  year={work.year}
-                  compact
-                />
-              }
-            />
-            <span>{cover.attribution} ↗</span>
-          </a>
-        )}
-        {!cover && (
-          <div className="book-cover editorial-plate-detail">
-            <EditorialWorkPlate
-              id={work.id}
-              title={work.title}
-              type={work.type}
-              year={work.year}
-              compact
-            />
-          </div>
-        )}
-        <div>
-          <div className="detail-kicker">
-            {work.type.replace("-", " ")} · {work.year}
-          </div>
-          <FitTitle title={work.title} variant="record" />
-        </div>
-      </div>
-      <div className="detail-grid">
-        <div>
-          {description && (
-            <section className="abstract">
-              <span>RESEARCH ABSTRACT</span>
-              <p>{description.text}</p>
-              <a href={description.sourceUrl} target="_blank" rel="noreferrer">
-                {description.provider} · {description.license} ↗
-              </a>
-            </section>
-          )}
-          <div className="fact-grid">
-            {work.facts?.publisher && (
-              <div className="fact">
-                <span>Publisher</span>
-                <b>{work.facts.publisher}</b>
-              </div>
-            )}
-            {work.facts?.isbn && (
-              <div className="fact">
-                <span>ISBN</span>
-                <b>{work.facts.isbn}</b>
-              </div>
-            )}
-            {work.facts?.pages && (
-              <div className="fact">
-                <span>Length</span>
-                <b>{work.facts.pages} pages</b>
-              </div>
-            )}
-            {work.facts?.originallyPublishedIn && (
-              <div className="fact">
-                <span>First appeared in</span>
-                <b>{work.facts.originallyPublishedIn}</b>
-              </div>
-            )}
-            {work.facts?.collectedIn && (
-              <div className="fact">
-                <span>Collected in</span>
-                <b>{work.facts.collectedIn}</b>
-              </div>
-            )}
-          </div>
-          {work.dataNote && (
-            <p className="source-note">CURATION NOTE — {work.dataNote}</p>
-          )}
-          {official && (
-            <p className="source-note">
-              PRIMARY SOURCE —{" "}
-              <a href={official.url} target="_blank" rel="noreferrer">
-                StephenKing.com ↗
-              </a>
-            </p>
-          )}
-        </div>
-        <aside>
-          {awards.length > 0 && (
-            <div className="relation-block awards-block">
-              <h3>Awards & distinctions</h3>
-              {awards.map((award) => (
-                <a
-                  href={award.sourceUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  key={`${award.award}-${award.year}`}
-                >
-                  <b>
-                    {award.result} · {award.year}
-                  </b>
-                  {award.award}
-                  <small>{award.organization} · StephenKing.com ↗</small>
-                </a>
-              ))}
-            </div>
-          )}
-          <div className="relation-block">
-            <h3>Known editions</h3>
-            {editions.length ? (
-              editions.map((edition) => (
-                <p key={edition.id}>
-                  {edition.publisher || edition.title}
-                  {edition.pageCount ? ` · ${edition.pageCount} pp.` : ""}
-                </p>
-              ))
-            ) : (
-              <p>No edition record.</p>
-            )}
-          </div>
-        </aside>
-      </div>
-      <WorkConnections workId={work.id} title={work.title} />
-    </main>
-  );
+import {WorkCastLinks} from '@/components/redesign/WorkCastLinks';
+import {collectionContents,containingCollections} from '@/lib/collection-membership';
+import {notFound} from 'next/navigation';
+import {works,getWork,slugify,officialSource,workCover,workDescription,workEditions,workAwards,workAdaptations,relatedWorks} from '@/lib/data';
+import {workPlaces} from '@/lib/places';
+import {RecordHeading,RecordSection,RecordLinks,AtlasEvidence,SourceLink} from '@/components/redesign/RecordPage';
+import {bookEditorial} from '@/lib/book-editorial';
+import {BookPublication,BookIntroduction} from '@/components/redesign/BookEditorial';
+import {TowerTrail} from '@/components/TowerTrail';
+export function generateStaticParams(){return works.map(w=>({slug:slugify(w.title)}))}
+export async function generateMetadata({params}:{params:Promise<{slug:string}>}){return {title:getWork((await params).slug)?.title||'Work not found'}}
+export default async function Page({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const w=getWork(slug);if(!w)notFound();const cover=workCover(w.id),description=workDescription(w.id),official=officialSource(w),editions=workEditions(w.id),awards=workAwards(w.title),editorial=bookEditorial(w.id),contents=collectionContents(w.id),containers=containingCollections(w.id);const facts=[['Format',editorial?.form||w.type.replaceAll('-',' ')],...(!editorial?[['Publication year',w.year],['Publisher',w.facts?.publisher],['ISBN',w.facts?.isbn],['Length',w.facts?.pages?`${w.facts.pages} pages`:undefined]]:[]),...(!editorial?[['First appeared in',w.facts?.originallyPublishedIn],['Collected in',w.facts?.collectedIn]]:[])].filter(([,v])=>v!==undefined&&v!=='');
+ return <main className="sk-page sk-record-page"><RecordHeading recordType={w.type} kind="work" slug={slug} title={w.title} eyebrow={`THE LIBRARY / ${editorial?.form||w.type.replaceAll('-',' ')}${w.year?` / ${w.year}`:''}`} description="A story on the shelf. Follow its people, places and lives on screen, then inspect the threads that lead beyond it." image={cover?.imageUrl} display="books" year={w.year} credit={cover?'Cover source: Open Library. An editorial plate is shown if artwork is unavailable.':'Editorial title plate; not a published cover.'}/>
+ {editorial&&<BookIntroduction record={editorial}/>}
+ <RecordSection label="THE BOOK / PUBLICATION RECORD" title="On the page."><dl className="sk-record-facts">{facts.map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>{editorial&&<BookPublication record={editorial}/ >}{description?<details className="sk-disclosure sk-synopsis"><summary>Read the longer sourced synopsis · spoilers</summary><p className="sk-record-prose">{description.text}</p><SourceLink href={description.sourceUrl} label={description.provider} note={`${description.license}${description.revisionId?` · revision ${description.revisionId}`:''}`}/></details>:!editorial&&<p className="sk-record-prose">No citable synopsis is attached to this record yet.</p>}</RecordSection>
+ {contents&&<RecordSection id="collection-contents" label="COLLECTION / CONTENTS" title="Stories on this shelf."><p className="sk-record-prose">{contents.note} Inclusion in a collection is a bibliographic relationship, not a shared-continuity claim. Contents can reveal story titles.</p><RecordLinks title="Open an individual work" items={contents.items.filter(item=>item.work).map(item=>({title:item.title,href:`/works/${slugify(item.work!.title)}`,note:`${bookEditorial(item.work!.id)?.form||item.work!.type.replaceAll('-',' ')} · ${item.reviewed?'first publication and original introduction reviewed':'separate work record; first appearance may still need review'}`}))}/>{contents.items.some(item=>!item.work)&&<details className="sk-disclosure"><summary>Listed works awaiting individual records ({contents.items.filter(item=>!item.work).length})</summary><ul>{contents.items.filter(item=>!item.work).map(item=><li key={item.title}>{item.title}</li>)}</ul></details>}<SourceLink href={contents.sourceUrl} label="Source for this collection’s contents" note="Original collection and later editions may differ."/></RecordSection>}
+ {containers.length>0&&<RecordSection label="BIBLIOGRAPHY / CONTAINING VOLUMES" title="Find it in a collection."><RecordLinks title="Collection records" items={containers}/><p className="sk-record-prose">These links verify inclusion, not the work’s earliest publication. Collection years and first story appearances are different facts.</p></RecordSection>}
+ <RecordSection id="record-connections" label="FOLLOW A THREAD / LIBRARY RECORDS" title="The people. The places."><p className="sk-record-prose">Links come from the new PostgreSQL catalogue. They are separate from the atlas’s canon, reference and theory classifications.</p><div className="sk-connection-columns"><WorkCastLinks workId={w.id}/><RecordLinks title="Places" items={workPlaces(w.title).map(p=>({title:p.name,href:`/places/${p.id}`,note:`${p.kind} / ${p.region}`}))}/><RecordLinks title="On Screen" items={workAdaptations(w.title).map(a=>({title:a.title,href:`/adaptations/${slugify(a.title)}`,note:`${a.type} / ${a.year||'Undated'}`}))}/></div><RecordLinks title="Shared-character research paths" spoilers items={relatedWorks(w.id).slice(0,12).map(({work,shared})=>({title:work.title,href:`/works/${slugify(work.title)}`,note:`Shared collection records: ${shared.map(c=>c.name).join(', ')}`}))}/></RecordSection>
+ <AtlasEvidence kind="work" slug={slug}/>{w.title==='Insomnia'&&<TowerTrail current="insomnia"/>}
+ <RecordSection id="record-sources" label="PROVENANCE / EDITIONS / ATTRIBUTION" title="Behind this record.">{official?.url&&<SourceLink href={official.url} label="StephenKing.com — official work record"/>}{w.sources?.filter(s=>s.url&&s.url!==official?.url).filter((s,i,all)=>all.findIndex(other=>other.url===s.url)===i).map((s,i)=><SourceLink key={i} href={s.url!} label={s.name} note={s.status}/>)}{cover&&<SourceLink href={cover.recordUrl} label="Open Library — cover and edition record" note={cover.attribution}/>}<p className="sk-record-prose">{(editorial?'The first-publication year and editorial introduction above have their own review and source links. Edition records below are inherited catalogue data; their ISBNs, publishers and pagination have not been verified by this review.':w.dataNote)||'Bibliographic fields are retained from the existing collection. A linked catalogue identifies the work; individual editions may have different pagination and publication details.'}</p><details className="sk-disclosure"><summary>Catalogue editions · not first-edition verification ({editions.length})</summary>{editions.length?<ul>{editions.map(e=><li key={e.id}>{e.publisher||e.title}{e.isbn13?` · ISBN ${e.isbn13}`:''}{e.pageCount?` · ${e.pageCount} pages`:''}</li>)}</ul>:<p>No edition records are attached.</p>}</details>{awards.length>0&&<details className="sk-disclosure"><summary>Awards & distinctions ({awards.length})</summary>{awards.map((a,i)=><SourceLink key={i} href={a.sourceUrl} label={`${a.award} / ${a.result} / ${a.year}`} note={a.organization}/>)}</details>}</RecordSection></main>;
 }

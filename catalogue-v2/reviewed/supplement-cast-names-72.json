@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-27",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:dieffenbaker",
+        "kind": "character",
+        "label": "Dieffenbaker",
+        "slug": "dieffenbaker"
+      },
+      {
+        "id": "character:harold-crosby",
+        "kind": "character",
+        "label": "Harold Crosby",
+        "slug": "harold-crosby"
+      },
+      {
+        "id": "character:miss-nelson-thin-scenery",
+        "kind": "character",
+        "label": "Miss Nelson (Thin Scenery)",
+        "slug": "miss-nelson-thin-scenery"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:dieffenbaker",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:harold-crosby",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:miss-nelson-thin-scenery",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast72:other-worlds-than-these:jack-sawyer",
+        "subject_id": "character:jack-sawyer",
+        "predicate": "appearance",
+        "object_id": "work:novel:other-worlds-than-these",
+        "context_work_id": "work:novel:other-worlds-than-these",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast72:heavenly-shades-of-night-are-falling:bobby-garfield",
+        "subject_id": "character:bobby-garfield",
+        "predicate": "appearance",
+        "object_id": "work:novella:heavenly-shades-of-night-are-falling",
+        "context_work_id": "work:novella:heavenly-shades-of-night-are-falling",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast72:why-we-re-in-vietnam:john-sully-sullivan",
+        "subject_id": "character:john-sully-sullivan",
+        "predicate": "appearance",
+        "object_id": "work:novella:why-we-re-in-vietnam",
+        "context_work_id": "work:novella:why-we-re-in-vietnam",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast72:why-we-re-in-vietnam:dieffenbaker",
+        "subject_id": "character:dieffenbaker",
+        "predicate": "appearance",
+        "object_id": "work:novella:why-we-re-in-vietnam",
+        "context_work_id": "work:novella:why-we-re-in-vietnam",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast72:thin-scenery:harold-crosby",
+        "subject_id": "character:harold-crosby",
+        "predicate": "appearance",
+        "object_id": "work:play:thin-scenery",
+        "context_work_id": "work:play:thin-scenery",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast72:thin-scenery:miss-nelson-thin-scenery",
+        "subject_id": "character:miss-nelson-thin-scenery",
+        "predicate": "appearance",
+        "object_id": "work:play:thin-scenery",
+        "context_work_id": "work:play:thin-scenery",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast72:other-worlds-than-these:jack-sawyer",
+        "source_id": "source:cast72:other-worlds-than-these",
+        "locator": "Jack Sawyer",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast72:heavenly-shades-of-night-are-falling:bobby-garfield",
+        "source_id": "source:cast72:heavenly-shades-of-night-are-falling",
+        "locator": "Bobby Garfield",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast72:why-we-re-in-vietnam:john-sully-sullivan",
+        "source_id": "source:cast72:why-we-re-in-vietnam",
+        "locator": "John “Sully” Sullivan",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast72:why-we-re-in-vietnam:dieffenbaker",
+        "source_id": "source:cast72:why-we-re-in-vietnam",
+        "locator": "Dieffenbaker",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:george-frobisher",
+        "source_id": "source:cast72:thin-scenery",
+        "locator": "George Frobisher",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast72:thin-scenery:harold-crosby",
+        "source_id": "source:cast72:thin-scenery",
+        "locator": "Harold Crosby",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast72:thin-scenery:miss-nelson-thin-scenery",
+        "source_id": "source:cast72:thin-scenery",
+        "locator": "Miss Nelson",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast72:other-worlds-than-these:jack-sawyer",
+        "character_id": "character:jack-sawyer",
+        "work_id": "work:novel:other-worlds-than-these",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast72:heavenly-shades-of-night-are-falling:bobby-garfield",
+        "character_id": "character:bobby-garfield",
+        "work_id": "work:novella:heavenly-shades-of-night-are-falling",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast72:why-we-re-in-vietnam:john-sully-sullivan",
+        "character_id": "character:john-sully-sullivan",
+        "work_id": "work:novella:why-we-re-in-vietnam",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast72:why-we-re-in-vietnam:dieffenbaker",
+        "character_id": "character:dieffenbaker",
+        "work_id": "work:novella:why-we-re-in-vietnam",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp:appearance:george-frobisher",
+        "character_id": "character:george-frobisher",
+        "work_id": "work:play:thin-scenery",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast72:thin-scenery:harold-crosby",
+        "character_id": "character:harold-crosby",
+        "work_id": "work:play:thin-scenery",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast72:thin-scenery:miss-nelson-thin-scenery",
+        "character_id": "character:miss-nelson-thin-scenery",
+        "work_id": "work:play:thin-scenery",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast72:other-worlds-than-these",
+        "url": "https://www.simonandschuster.com/p/other-worlds-than-these-excerpt",
+        "title": "Simon & Schuster — Other Worlds Than These excerpt",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast72:heavenly-shades-of-night-are-falling",
+        "url": "https://www.simonandschuster.com/books/Hearts-in-Atlantis/Stephen-King/9781501195976",
+        "title": "Simon & Schuster — Hearts in Atlantis",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast72:why-we-re-in-vietnam",
+        "url": "https://www.supersummary.com/hearts-in-atlantis/summary/",
+        "title": "SuperSummary — Hearts in Atlantis literary summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast72:thin-scenery",
+        "url": "https://www.stephenking1sts.com/new-play-thin-scenery-summer-2017-issue-ploughshares/",
+        "title": "Stephen King Firsts Worldwide — Thin Scenery opening",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      }
+    ]
+  }
+}

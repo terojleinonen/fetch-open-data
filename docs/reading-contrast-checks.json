@@ -1,0 +1,229 @@
+{
+  "scope": "Computed text contrast on reading surfaces; excludes photographs and schematic maps; not a complete WCAG audit",
+  "checks": [
+    {
+      "checked": 79,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/",
+      "theme": "ivory"
+    },
+    {
+      "checked": 147,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/works",
+      "theme": "ivory"
+    },
+    {
+      "checked": 147,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/adaptations",
+      "theme": "ivory"
+    },
+    {
+      "checked": 208,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/characters",
+      "theme": "ivory"
+    },
+    {
+      "checked": 156,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/places",
+      "theme": "ivory"
+    },
+    {
+      "checked": 103,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/timeline",
+      "theme": "ivory"
+    },
+    {
+      "checked": 55,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/sources",
+      "theme": "ivory"
+    },
+    {
+      "checked": 78,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/works/blaze",
+      "theme": "ivory"
+    },
+    {
+      "checked": 120,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/multiverse/graph",
+      "theme": "ivory"
+    },
+    {
+      "checked": 62,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/library",
+      "theme": "ivory"
+    },
+    {
+      "checked": 483,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/characters/the-stand",
+      "theme": "ivory"
+    },
+    {
+      "checked": 194,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/characters/the-institute",
+      "theme": "ivory"
+    },
+    {
+      "checked": 32,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/library/trails",
+      "theme": "ivory"
+    },
+    {
+      "checked": 79,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/",
+      "theme": "noir"
+    },
+    {
+      "checked": 147,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/works",
+      "theme": "noir"
+    },
+    {
+      "checked": 147,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/adaptations",
+      "theme": "noir"
+    },
+    {
+      "checked": 208,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/characters",
+      "theme": "noir"
+    },
+    {
+      "checked": 156,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/places",
+      "theme": "noir"
+    },
+    {
+      "checked": 103,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/timeline",
+      "theme": "noir"
+    },
+    {
+      "checked": 55,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/sources",
+      "theme": "noir"
+    },
+    {
+      "checked": 78,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/works/blaze",
+      "theme": "noir"
+    },
+    {
+      "checked": 120,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/multiverse/graph",
+      "theme": "noir"
+    },
+    {
+      "checked": 62,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/library",
+      "theme": "noir"
+    },
+    {
+      "checked": 483,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/characters/the-stand",
+      "theme": "noir"
+    },
+    {
+      "checked": 194,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/characters/the-institute",
+      "theme": "noir"
+    },
+    {
+      "checked": 32,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/library/trails",
+      "theme": "noir"
+    },
+    {
+      "checked": 82,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/multiverse",
+      "theme": "ivory"
+    },
+    {
+      "checked": 82,
+      "examples": [],
+      "failures": 0,
+      "overflow": false,
+      "path": "/multiverse",
+      "theme": "noir"
+    }
+  ]
+}

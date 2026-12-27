@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-17",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:frank-wilson",
+        "kind": "character",
+        "label": "Frank Wilson",
+        "slug": "frank-wilson"
+      },
+      {
+        "id": "character:sandi-red-screen",
+        "kind": "character",
+        "label": "Sandi (Red Screen)",
+        "slug": "sandi-red-screen"
+      },
+      {
+        "id": "character:leonard-crocker",
+        "kind": "character",
+        "label": "Leonard Crocker",
+        "slug": "leonard-crocker"
+      },
+      {
+        "id": "character:arlene-red-screen",
+        "kind": "character",
+        "label": "Arlene (Red Screen)",
+        "slug": "arlene-red-screen"
+      },
+      {
+        "id": "character:harold-jamieson",
+        "kind": "character",
+        "label": "Harold Jamieson",
+        "slug": "harold-jamieson"
+      },
+      {
+        "id": "character:jack-fifth-step",
+        "kind": "character",
+        "label": "Jack (The Fifth Step)",
+        "slug": "jack-fifth-step"
+      },
+      {
+        "id": "character:willie-fiedler",
+        "kind": "character",
+        "label": "Willie Fiedler",
+        "slug": "willie-fiedler"
+      },
+      {
+        "id": "character:james-willie-weirdo",
+        "kind": "character",
+        "label": "James (Willie the Weirdo)",
+        "slug": "james-willie-weirdo"
+      },
+      {
+        "id": "character:craig-dixon",
+        "kind": "character",
+        "label": "Craig Dixon",
+        "slug": "craig-dixon"
+      },
+      {
+        "id": "character:mary-worth-turbulence",
+        "kind": "character",
+        "label": "Mary Worth (The Turbulence Expert)",
+        "slug": "mary-worth-turbulence"
+      },
+      {
+        "id": "character:frank-freeman",
+        "kind": "character",
+        "label": "Frank Freeman",
+        "slug": "frank-freeman"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:frank-wilson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sandi-red-screen",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:leonard-crocker",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:arlene-red-screen",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:harold-jamieson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jack-fifth-step",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:willie-fiedler",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:james-willie-weirdo",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:craig-dixon",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mary-worth-turbulence",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:frank-freeman",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast41:red-screen:frank-wilson",
+        "subject_id": "character:frank-wilson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:red-screen",
+        "context_work_id": "work:short-story:red-screen",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast41:red-screen:sandi-red-screen",
+        "subject_id": "character:sandi-red-screen",
+        "predicate": "appearance",
+        "object_id": "work:short-story:red-screen",
+        "context_work_id": "work:short-story:red-screen",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast41:red-screen:leonard-crocker",
+        "subject_id": "character:leonard-crocker",
+        "predicate": "appearance",
+        "object_id": "work:short-story:red-screen",
+        "context_work_id": "work:short-story:red-screen",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast41:red-screen:arlene-red-screen",
+        "subject_id": "character:arlene-red-screen",
+        "predicate": "appearance",
+        "object_id": "work:short-story:red-screen",
+        "context_work_id": "work:short-story:red-screen",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast41:fifth-step:harold-jamieson",
+        "subject_id": "character:harold-jamieson",
+        "predicate": "appearance",
+        "object_id": "work:short-story:fifth-step",
+        "context_work_id": "work:short-story:fifth-step",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast41:fifth-step:jack-fifth-step",
+        "subject_id": "character:jack-fifth-step",
+        "predicate": "appearance",
+        "object_id": "work:short-story:fifth-step",
+        "context_work_id": "work:short-story:fifth-step",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast41:willie-the-weirdo:willie-fiedler",
+        "subject_id": "character:willie-fiedler",
+        "predicate": "appearance",
+        "object_id": "work:short-story:willie-the-weirdo",
+        "context_work_id": "work:short-story:willie-the-weirdo",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast41:willie-the-weirdo:james-willie-weirdo",
+        "subject_id": "character:james-willie-weirdo",
+        "predicate": "appearance",
+        "object_id": "work:short-story:willie-the-weirdo",
+        "context_work_id": "work:short-story:willie-the-weirdo",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast41:turbulence-expert:craig-dixon",
+        "subject_id": "character:craig-dixon",
+        "predicate": "appearance",
+        "object_id": "work:short-story:turbulence-expert",
+        "context_work_id": "work:short-story:turbulence-expert",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast41:turbulence-expert:mary-worth-turbulence",
+        "subject_id": "character:mary-worth-turbulence",
+        "predicate": "appearance",
+        "object_id": "work:short-story:turbulence-expert",
+        "context_work_id": "work:short-story:turbulence-expert",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast41:turbulence-expert:frank-freeman",
+        "subject_id": "character:frank-freeman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:turbulence-expert",
+        "context_work_id": "work:short-story:turbulence-expert",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast41:red-screen:frank-wilson",
+        "source_id": "source:cast41:red-screen",
+        "locator": "Literary plot summary: Frank Wilson",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast41:red-screen:sandi-red-screen",
+        "source_id": "source:cast41:red-screen",
+        "locator": "Literary plot summary: Sandi",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast41:red-screen:leonard-crocker",
+        "source_id": "source:cast41:red-screen",
+        "locator": "Literary plot summary: Leonard Crocker",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast41:red-screen:arlene-red-screen",
+        "source_id": "source:cast41:red-screen",
+        "locator": "Literary plot summary: Arlene",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast41:fifth-step:harold-jamieson",
+        "source_id": "source:cast41:fifth-step",
+        "locator": "Literary plot summary: Harold Jamieson",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast41:fifth-step:jack-fifth-step",
+        "source_id": "source:cast41:fifth-step",
+        "locator": "Literary plot summary: man introducing himself as Jack",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast41:willie-the-weirdo:willie-fiedler",
+        "source_id": "source:cast41:willie",
+        "locator": "Literary plot summary: Willie Fiedler",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast41:willie-the-weirdo:james-willie-weirdo",
+        "source_id": "source:cast41:willie",
+        "locator": "Literary plot summary: grandfather James",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast41:turbulence-expert:craig-dixon",
+        "source_id": "source:cast41:turbulence",
+        "locator": "Literary plot summary: Craig Dixon",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast41:turbulence-expert:mary-worth-turbulence",
+        "source_id": "source:cast41:turbulence",
+        "locator": "Literary plot summary: Mary Worth",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast41:turbulence-expert:frank-freeman",
+        "source_id": "source:cast41:turbulence",
+        "locator": "Literary plot summary: Frank Freeman",
+        "stance": "supports",
+        "checked_on": "2026-11-17",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast41:red-screen:frank-wilson",
+        "character_id": "character:frank-wilson",
+        "work_id": "work:short-story:red-screen",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Jack is a story-scoped introduced name, not a verified legal identity or another King character. James is not assigned Willie’s surname. Mary Worth is not merged with the comic-strip character. Remembered or recounted participants do not imply physical co-presence. No physical traits, outcomes, speculative possession identities or screen additions are inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast41:red-screen:sandi-red-screen",
+        "character_id": "character:sandi-red-screen",
+        "work_id": "work:short-story:red-screen",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Jack is a story-scoped introduced name, not a verified legal identity or another King character. James is not assigned Willie’s surname. Mary Worth is not merged with the comic-strip character. Remembered or recounted participants do not imply physical co-presence. No physical traits, outcomes, speculative possession identities or screen additions are inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast41:red-screen:leonard-crocker",
+        "character_id": "character:leonard-crocker",
+        "work_id": "work:short-story:red-screen",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Jack is a story-scoped introduced name, not a verified legal identity or another King character. James is not assigned Willie’s surname. Mary Worth is not merged with the comic-strip character. Remembered or recounted participants do not imply physical co-presence. No physical traits, outcomes, speculative possession identities or screen additions are inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast41:red-screen:arlene-red-screen",
+        "character_id": "character:arlene-red-screen",
+        "work_id": "work:short-story:red-screen",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Jack is a story-scoped introduced name, not a verified legal identity or another King character. James is not assigned Willie’s surname. Mary Worth is not merged with the comic-strip character. Remembered or recounted participants do not imply physical co-presence. No physical traits, outcomes, speculative possession identities or screen additions are inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast41:fifth-step:harold-jamieson",
+        "character_id": "character:harold-jamieson",
+        "work_id": "work:short-story:fifth-step",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Jack is a story-scoped introduced name, not a verified legal identity or another King character. James is not assigned Willie’s surname. Mary Worth is not merged with the comic-strip character. Remembered or recounted participants do not imply physical co-presence. No physical traits, outcomes, speculative possession identities or screen additions are inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast41:fifth-step:jack-fifth-step",
+        "character_id": "character:jack-fifth-step",
+        "work_id": "work:short-story:fifth-step",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Jack is a story-scoped introduced name, not a verified legal identity or another King character. James is not assigned Willie’s surname. Mary Worth is not merged with the comic-strip character. Remembered or recounted participants do not imply physical co-presence. No physical traits, outcomes, speculative possession identities or screen additions are inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast41:willie-the-weirdo:willie-fiedler",
+        "character_id": "character:willie-fiedler",
+        "work_id": "work:short-story:willie-the-weirdo",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Jack is a story-scoped introduced name, not a verified legal identity or another King character. James is not assigned Willie’s surname. Mary Worth is not merged with the comic-strip character. Remembered or recounted participants do not imply physical co-presence. No physical traits, outcomes, speculative possession identities or screen additions are inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast41:willie-the-weirdo:james-willie-weirdo",
+        "character_id": "character:james-willie-weirdo",
+        "work_id": "work:short-story:willie-the-weirdo",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Jack is a story-scoped introduced name, not a verified legal identity or another King character. James is not assigned Willie’s surname. Mary Worth is not merged with the comic-strip character. Remembered or recounted participants do not imply physical co-presence. No physical traits, outcomes, speculative possession identities or screen additions are inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast41:turbulence-expert:craig-dixon",
+        "character_id": "character:craig-dixon",
+        "work_id": "work:short-story:turbulence-expert",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Jack is a story-scoped introduced name, not a verified legal identity or another King character. James is not assigned Willie’s surname. Mary Worth is not merged with the comic-strip character. Remembered or recounted participants do not imply physical co-presence. No physical traits, outcomes, speculative possession identities or screen additions are inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast41:turbulence-expert:mary-worth-turbulence",
+        "character_id": "character:mary-worth-turbulence",
+        "work_id": "work:short-story:turbulence-expert",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Jack is a story-scoped introduced name, not a verified legal identity or another King character. James is not assigned Willie’s surname. Mary Worth is not merged with the comic-strip character. Remembered or recounted participants do not imply physical co-presence. No physical traits, outcomes, speculative possession identities or screen additions are inferred.",
+        "reviewed_on": "2026-11-17"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast41:turbulence-expert:frank-freeman",
+        "character_id": "character:frank-freeman",
+        "work_id": "work:short-story:turbulence-expert",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Jack is a story-scoped introduced name, not a verified legal identity or another King character. James is not assigned Willie’s surname. Mary Worth is not merged with the comic-strip character. Remembered or recounted participants do not imply physical co-presence. No physical traits, outcomes, speculative possession identities or screen additions are inferred.",
+        "reviewed_on": "2026-11-17"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast41:red-screen",
+        "url": "https://en.wikipedia.org/wiki/Red_Screen",
+        "title": "Wikipedia — Red Screen, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast41:fifth-step",
+        "url": "https://en.wikipedia.org/wiki/The_Fifth_Step",
+        "title": "Wikipedia — The Fifth Step, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast41:willie",
+        "url": "https://en.wikipedia.org/wiki/Willie_the_Weirdo",
+        "title": "Wikipedia — Willie the Weirdo, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast41:turbulence",
+        "url": "https://en.wikipedia.org/wiki/The_Turbulence_Expert",
+        "title": "Wikipedia — The Turbulence Expert, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-17",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

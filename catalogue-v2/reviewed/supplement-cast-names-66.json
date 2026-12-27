@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-27",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:narrator-trucks",
+        "kind": "character",
+        "label": "The Narrator (Trucks)",
+        "slug": "narrator-trucks"
+      },
+      {
+        "id": "character:snodgrass-trucks",
+        "kind": "character",
+        "label": "Snodgrass (Trucks)",
+        "slug": "snodgrass-trucks"
+      },
+      {
+        "id": "character:jerry-trucks",
+        "kind": "character",
+        "label": "Jerry (Trucks)",
+        "slug": "jerry-trucks"
+      },
+      {
+        "id": "character:young-man-flowers",
+        "kind": "character",
+        "label": "The Young Man (The Man Who Loved Flowers)",
+        "slug": "young-man-flowers"
+      },
+      {
+        "id": "character:flower-vendor-flowers",
+        "kind": "character",
+        "label": "The Flower Vendor (The Man Who Loved Flowers)",
+        "slug": "flower-vendor-flowers"
+      },
+      {
+        "id": "character:norma-flowers",
+        "kind": "character",
+        "label": "Norma (The Man Who Loved Flowers)",
+        "slug": "norma-flowers"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:narrator-trucks",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:snodgrass-trucks",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jerry-trucks",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:young-man-flowers",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:flower-vendor-flowers",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:norma-flowers",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast66:trucks:narrator-trucks",
+        "subject_id": "character:narrator-trucks",
+        "predicate": "appearance",
+        "object_id": "work:short-story:trucks",
+        "context_work_id": "work:short-story:trucks",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast66:trucks:snodgrass-trucks",
+        "subject_id": "character:snodgrass-trucks",
+        "predicate": "appearance",
+        "object_id": "work:short-story:trucks",
+        "context_work_id": "work:short-story:trucks",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast66:trucks:jerry-trucks",
+        "subject_id": "character:jerry-trucks",
+        "predicate": "appearance",
+        "object_id": "work:short-story:trucks",
+        "context_work_id": "work:short-story:trucks",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast66:man-who-loved-flowers:young-man-flowers",
+        "subject_id": "character:young-man-flowers",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-who-loved-flowers",
+        "context_work_id": "work:short-story:man-who-loved-flowers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast66:man-who-loved-flowers:flower-vendor-flowers",
+        "subject_id": "character:flower-vendor-flowers",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-who-loved-flowers",
+        "context_work_id": "work:short-story:man-who-loved-flowers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast66:man-who-loved-flowers:norma-flowers",
+        "subject_id": "character:norma-flowers",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-who-loved-flowers",
+        "context_work_id": "work:short-story:man-who-loved-flowers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast66:trucks:narrator-trucks",
+        "source_id": "source:cast66:trucks",
+        "locator": "Literary plot: first-person narrator",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast66:trucks:snodgrass-trucks",
+        "source_id": "source:cast66:trucks",
+        "locator": "Literary summary: salesman Snodgrass",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast66:trucks:jerry-trucks",
+        "source_id": "source:cast66:trucks",
+        "locator": "Literary summary: Jerry",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast66:man-who-loved-flowers:young-man-flowers",
+        "source_id": "source:cast66:flowers",
+        "locator": "Literary summary: young man",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast66:man-who-loved-flowers:flower-vendor-flowers",
+        "source_id": "source:cast66:flowers",
+        "locator": "Literary summary: flower vendor",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast66:man-who-loved-flowers:norma-flowers",
+        "source_id": "source:cast66:flowers",
+        "locator": "Literary summary: Norma, the young man’s remembered love",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast66:trucks:narrator-trucks",
+        "character_id": "character:narrator-trucks",
+        "work_id": "work:short-story:trucks",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast66:trucks:snodgrass-trucks",
+        "character_id": "character:snodgrass-trucks",
+        "work_id": "work:short-story:trucks",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast66:trucks:jerry-trucks",
+        "character_id": "character:jerry-trucks",
+        "work_id": "work:short-story:trucks",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast66:man-who-loved-flowers:young-man-flowers",
+        "character_id": "character:young-man-flowers",
+        "work_id": "work:short-story:man-who-loved-flowers",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast66:man-who-loved-flowers:flower-vendor-flowers",
+        "character_id": "character:flower-vendor-flowers",
+        "work_id": "work:short-story:man-who-loved-flowers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast66:man-who-loved-flowers:norma-flowers",
+        "character_id": "character:norma-flowers",
+        "work_id": "work:short-story:man-who-loved-flowers",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-27"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast66:trucks",
+        "url": "https://www.supersummary.com/night-shift/stories-9-12-summary/",
+        "title": "SuperSummary — Trucks, literary summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast66:flowers",
+        "url": "https://www.supersummary.com/the-man-who-loved-flowers/summary/",
+        "title": "SuperSummary — The Man Who Loved Flowers, literary summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

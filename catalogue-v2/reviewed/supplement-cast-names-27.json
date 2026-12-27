@@ -1,0 +1,2616 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-16",
+  "scope": "Names-only review of eight novels: 70 roles, including the recounted Colorado Kid mystery figure separately from its frame. No new physical features, works or screen identities.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:jack-sawyer",
+        "kind": "character",
+        "label": "Jack Sawyer",
+        "slug": "jack-sawyer"
+      },
+      {
+        "id": "character:lily-sawyer",
+        "kind": "character",
+        "label": "Lily Sawyer",
+        "slug": "lily-sawyer"
+      },
+      {
+        "id": "character:richard-sloat",
+        "kind": "character",
+        "label": "Richard Sloat",
+        "slug": "richard-sloat"
+      },
+      {
+        "id": "character:morgan-sloat",
+        "kind": "character",
+        "label": "Morgan Sloat",
+        "slug": "morgan-sloat"
+      },
+      {
+        "id": "character:speedy-parker",
+        "kind": "character",
+        "label": "Speedy Parker",
+        "slug": "speedy-parker"
+      },
+      {
+        "id": "character:wolf-talisman",
+        "kind": "character",
+        "label": "Wolf (The Talisman)",
+        "slug": "wolf-talisman"
+      },
+      {
+        "id": "character:queen-laura-deloessian",
+        "kind": "character",
+        "label": "Queen Laura DeLoessian",
+        "slug": "queen-laura-deloessian"
+      },
+      {
+        "id": "character:morgan-of-orris",
+        "kind": "character",
+        "label": "Morgan of Orris",
+        "slug": "morgan-of-orris"
+      },
+      {
+        "id": "character:osmond-talisman",
+        "kind": "character",
+        "label": "Osmond (The Talisman)",
+        "slug": "osmond-talisman"
+      },
+      {
+        "id": "character:sunlight-gardener",
+        "kind": "character",
+        "label": "Reverend Sunlight Gardener",
+        "slug": "sunlight-gardener"
+      },
+      {
+        "id": "character:smokey-updike",
+        "kind": "character",
+        "label": "Smokey Updike",
+        "slug": "smokey-updike"
+      },
+      {
+        "id": "character:philip-sawyer",
+        "kind": "character",
+        "label": "Philip Sawyer",
+        "slug": "philip-sawyer"
+      },
+      {
+        "id": "character:charlie-decker",
+        "kind": "character",
+        "label": "Charlie Decker",
+        "slug": "charlie-decker"
+      },
+      {
+        "id": "character:ted-jones-rage",
+        "kind": "character",
+        "label": "Ted Jones (Rage)",
+        "slug": "ted-jones-rage"
+      },
+      {
+        "id": "character:sandra-cross",
+        "kind": "character",
+        "label": "Sandra Cross",
+        "slug": "sandra-cross"
+      },
+      {
+        "id": "character:grace-stanner",
+        "kind": "character",
+        "label": "Grace Stanner",
+        "slug": "grace-stanner"
+      },
+      {
+        "id": "character:joe-mckennedy",
+        "kind": "character",
+        "label": "Joe McKennedy",
+        "slug": "joe-mckennedy"
+      },
+      {
+        "id": "character:john-dano",
+        "kind": "character",
+        "label": "John Dano",
+        "slug": "john-dano"
+      },
+      {
+        "id": "character:jean-underwood",
+        "kind": "character",
+        "label": "Jean Underwood",
+        "slug": "jean-underwood"
+      },
+      {
+        "id": "character:thomas-denver",
+        "kind": "character",
+        "label": "Thomas Denver",
+        "slug": "thomas-denver"
+      },
+      {
+        "id": "character:carl-decker",
+        "kind": "character",
+        "label": "Carl Decker",
+        "slug": "carl-decker"
+      },
+      {
+        "id": "character:rita-decker",
+        "kind": "character",
+        "label": "Rita Decker",
+        "slug": "rita-decker"
+      },
+      {
+        "id": "character:bart-dawes",
+        "kind": "character",
+        "label": "Bart Dawes",
+        "slug": "bart-dawes"
+      },
+      {
+        "id": "character:mary-dawes",
+        "kind": "character",
+        "label": "Mary Dawes",
+        "slug": "mary-dawes"
+      },
+      {
+        "id": "character:charles-dawes",
+        "kind": "character",
+        "label": "Charles Dawes",
+        "slug": "charles-dawes"
+      },
+      {
+        "id": "character:salvatore-magliore",
+        "kind": "character",
+        "label": "Salvatore Magliore",
+        "slug": "salvatore-magliore"
+      },
+      {
+        "id": "character:olivia-brenner",
+        "kind": "character",
+        "label": "Olivia Brenner",
+        "slug": "olivia-brenner"
+      },
+      {
+        "id": "character:steve-ordner",
+        "kind": "character",
+        "label": "Steve Ordner",
+        "slug": "steve-ordner"
+      },
+      {
+        "id": "character:phillip-fenner",
+        "kind": "character",
+        "label": "Phillip Fenner",
+        "slug": "phillip-fenner"
+      },
+      {
+        "id": "character:pete-mansey",
+        "kind": "character",
+        "label": "Pete Mansey",
+        "slug": "pete-mansey"
+      },
+      {
+        "id": "character:mike-noonan",
+        "kind": "character",
+        "label": "Mike Noonan",
+        "slug": "mike-noonan"
+      },
+      {
+        "id": "character:jo-noonan",
+        "kind": "character",
+        "label": "Jo Noonan",
+        "slug": "jo-noonan"
+      },
+      {
+        "id": "character:mattie-devore",
+        "kind": "character",
+        "label": "Mattie Devore",
+        "slug": "mattie-devore"
+      },
+      {
+        "id": "character:kyra-devore",
+        "kind": "character",
+        "label": "Kyra Devore",
+        "slug": "kyra-devore"
+      },
+      {
+        "id": "character:max-devore",
+        "kind": "character",
+        "label": "Max Devore",
+        "slug": "max-devore"
+      },
+      {
+        "id": "character:rogette-whitmore",
+        "kind": "character",
+        "label": "Rogette Whitmore",
+        "slug": "rogette-whitmore"
+      },
+      {
+        "id": "character:john-storrow",
+        "kind": "character",
+        "label": "John Storrow",
+        "slug": "john-storrow"
+      },
+      {
+        "id": "character:romeo-bissonette",
+        "kind": "character",
+        "label": "Romeo Bissonette",
+        "slug": "romeo-bissonette"
+      },
+      {
+        "id": "character:bill-dean",
+        "kind": "character",
+        "label": "Bill Dean",
+        "slug": "bill-dean"
+      },
+      {
+        "id": "character:frank-arlen",
+        "kind": "character",
+        "label": "Frank Arlen",
+        "slug": "frank-arlen"
+      },
+      {
+        "id": "character:sara-tidwell",
+        "kind": "character",
+        "label": "Sara Tidwell",
+        "slug": "sara-tidwell"
+      },
+      {
+        "id": "character:kito-tidwell",
+        "kind": "character",
+        "label": "Kito Tidwell",
+        "slug": "kito-tidwell"
+      },
+      {
+        "id": "character:gary-jones",
+        "kind": "character",
+        "label": "Jonesy (Gary Jones)",
+        "slug": "gary-jones"
+      },
+      {
+        "id": "character:henry-devlin",
+        "kind": "character",
+        "label": "Henry Devlin",
+        "slug": "henry-devlin"
+      },
+      {
+        "id": "character:joe-clarendon",
+        "kind": "character",
+        "label": "Joe “Beaver” Clarendon",
+        "slug": "joe-clarendon"
+      },
+      {
+        "id": "character:pete-moore",
+        "kind": "character",
+        "label": "Pete Moore",
+        "slug": "pete-moore"
+      },
+      {
+        "id": "character:douglas-cavell",
+        "kind": "character",
+        "label": "Duddits (Douglas Cavell)",
+        "slug": "douglas-cavell"
+      },
+      {
+        "id": "character:abraham-kurtz",
+        "kind": "character",
+        "label": "Abraham Kurtz",
+        "slug": "abraham-kurtz"
+      },
+      {
+        "id": "character:owen-underhill",
+        "kind": "character",
+        "label": "Owen Underhill",
+        "slug": "owen-underhill"
+      },
+      {
+        "id": "character:rick-mccarthy",
+        "kind": "character",
+        "label": "Rick McCarthy",
+        "slug": "rick-mccarthy"
+      },
+      {
+        "id": "character:mr-gray-dreamcatcher",
+        "kind": "character",
+        "label": "Mr. Gray (Dreamcatcher)",
+        "slug": "mr-gray-dreamcatcher"
+      },
+      {
+        "id": "character:ned-wilcox",
+        "kind": "character",
+        "label": "Ned Wilcox",
+        "slug": "ned-wilcox"
+      },
+      {
+        "id": "character:curtis-wilcox",
+        "kind": "character",
+        "label": "Curtis Wilcox",
+        "slug": "curtis-wilcox"
+      },
+      {
+        "id": "character:sandy-dearborn",
+        "kind": "character",
+        "label": "Sandy Dearborn",
+        "slug": "sandy-dearborn"
+      },
+      {
+        "id": "character:ennis-rafferty",
+        "kind": "character",
+        "label": "Ennis Rafferty",
+        "slug": "ennis-rafferty"
+      },
+      {
+        "id": "character:tony-schoondist",
+        "kind": "character",
+        "label": "Tony Schoondist",
+        "slug": "tony-schoondist"
+      },
+      {
+        "id": "character:arky-arkanian",
+        "kind": "character",
+        "label": "Arky Arkanian",
+        "slug": "arky-arkanian"
+      },
+      {
+        "id": "character:huddie-royer",
+        "kind": "character",
+        "label": "Huddie Royer",
+        "slug": "huddie-royer"
+      },
+      {
+        "id": "character:george-stankowski",
+        "kind": "character",
+        "label": "George Stankowski",
+        "slug": "george-stankowski"
+      },
+      {
+        "id": "character:shirley-pasternak",
+        "kind": "character",
+        "label": "Shirley Pasternak",
+        "slug": "shirley-pasternak"
+      },
+      {
+        "id": "character:eddie-jacubois",
+        "kind": "character",
+        "label": "Eddie Jacubois",
+        "slug": "eddie-jacubois"
+      },
+      {
+        "id": "character:matt-babicki",
+        "kind": "character",
+        "label": "Matt Babicki",
+        "slug": "matt-babicki"
+      },
+      {
+        "id": "character:buick-roadmaster",
+        "kind": "character",
+        "label": "The Buick (From a Buick 8)",
+        "slug": "buick-roadmaster"
+      },
+      {
+        "id": "character:stephanie-mccann",
+        "kind": "character",
+        "label": "Stephanie McCann",
+        "slug": "stephanie-mccann"
+      },
+      {
+        "id": "character:vince-teague",
+        "kind": "character",
+        "label": "Vince Teague",
+        "slug": "vince-teague"
+      },
+      {
+        "id": "character:dave-bowie",
+        "kind": "character",
+        "label": "Dave Bowie",
+        "slug": "dave-bowie"
+      },
+      {
+        "id": "character:colorado-kid",
+        "kind": "character",
+        "label": "The Colorado Kid",
+        "slug": "colorado-kid"
+      },
+      {
+        "id": "character:clayton-blaisdell-jr",
+        "kind": "character",
+        "label": "Blaze (Clayton Blaisdell Jr.)",
+        "slug": "clayton-blaisdell-jr"
+      },
+      {
+        "id": "character:george-rackley",
+        "kind": "character",
+        "label": "George Rackley",
+        "slug": "george-rackley"
+      },
+      {
+        "id": "character:joe-blaze",
+        "kind": "character",
+        "label": "Joe (Blaze)",
+        "slug": "joe-blaze"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:jack-sawyer",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lily-sawyer",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:richard-sloat",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:morgan-sloat",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:speedy-parker",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:wolf-talisman",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:queen-laura-deloessian",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:morgan-of-orris",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:osmond-talisman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sunlight-gardener",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:smokey-updike",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:philip-sawyer",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:charlie-decker",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ted-jones-rage",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sandra-cross",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:grace-stanner",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:joe-mckennedy",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:john-dano",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jean-underwood",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:thomas-denver",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:carl-decker",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rita-decker",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bart-dawes",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mary-dawes",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:charles-dawes",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:salvatore-magliore",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:olivia-brenner",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:steve-ordner",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:phillip-fenner",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:pete-mansey",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mike-noonan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jo-noonan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mattie-devore",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:kyra-devore",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:max-devore",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rogette-whitmore",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:john-storrow",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:romeo-bissonette",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bill-dean",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:frank-arlen",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sara-tidwell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:kito-tidwell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gary-jones",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:henry-devlin",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:joe-clarendon",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:pete-moore",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:douglas-cavell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:abraham-kurtz",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:owen-underhill",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rick-mccarthy",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mr-gray-dreamcatcher",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:ned-wilcox",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:curtis-wilcox",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sandy-dearborn",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ennis-rafferty",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tony-schoondist",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:arky-arkanian",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:huddie-royer",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-stankowski",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:shirley-pasternak",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:eddie-jacubois",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:matt-babicki",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:buick-roadmaster",
+        "character_kind": "object"
+      },
+      {
+        "id": "character:stephanie-mccann",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:vince-teague",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dave-bowie",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:colorado-kid",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:clayton-blaisdell-jr",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-rackley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:joe-blaze",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast27:talisman:jack-sawyer",
+        "subject_id": "character:jack-sawyer",
+        "predicate": "appearance",
+        "object_id": "work:novel:talisman",
+        "context_work_id": "work:novel:talisman",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:talisman:lily-sawyer",
+        "subject_id": "character:lily-sawyer",
+        "predicate": "appearance",
+        "object_id": "work:novel:talisman",
+        "context_work_id": "work:novel:talisman",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:talisman:richard-sloat",
+        "subject_id": "character:richard-sloat",
+        "predicate": "appearance",
+        "object_id": "work:novel:talisman",
+        "context_work_id": "work:novel:talisman",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:talisman:morgan-sloat",
+        "subject_id": "character:morgan-sloat",
+        "predicate": "appearance",
+        "object_id": "work:novel:talisman",
+        "context_work_id": "work:novel:talisman",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:talisman:speedy-parker",
+        "subject_id": "character:speedy-parker",
+        "predicate": "appearance",
+        "object_id": "work:novel:talisman",
+        "context_work_id": "work:novel:talisman",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:talisman:wolf-talisman",
+        "subject_id": "character:wolf-talisman",
+        "predicate": "appearance",
+        "object_id": "work:novel:talisman",
+        "context_work_id": "work:novel:talisman",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:talisman:queen-laura-deloessian",
+        "subject_id": "character:queen-laura-deloessian",
+        "predicate": "appearance",
+        "object_id": "work:novel:talisman",
+        "context_work_id": "work:novel:talisman",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:talisman:morgan-of-orris",
+        "subject_id": "character:morgan-of-orris",
+        "predicate": "appearance",
+        "object_id": "work:novel:talisman",
+        "context_work_id": "work:novel:talisman",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:talisman:osmond-talisman",
+        "subject_id": "character:osmond-talisman",
+        "predicate": "appearance",
+        "object_id": "work:novel:talisman",
+        "context_work_id": "work:novel:talisman",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:talisman:sunlight-gardener",
+        "subject_id": "character:sunlight-gardener",
+        "predicate": "appearance",
+        "object_id": "work:novel:talisman",
+        "context_work_id": "work:novel:talisman",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:talisman:smokey-updike",
+        "subject_id": "character:smokey-updike",
+        "predicate": "appearance",
+        "object_id": "work:novel:talisman",
+        "context_work_id": "work:novel:talisman",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:talisman:philip-sawyer",
+        "subject_id": "character:philip-sawyer",
+        "predicate": "appearance",
+        "object_id": "work:novel:talisman",
+        "context_work_id": "work:novel:talisman",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:rage:charlie-decker",
+        "subject_id": "character:charlie-decker",
+        "predicate": "appearance",
+        "object_id": "work:novel:rage",
+        "context_work_id": "work:novel:rage",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:rage:ted-jones-rage",
+        "subject_id": "character:ted-jones-rage",
+        "predicate": "appearance",
+        "object_id": "work:novel:rage",
+        "context_work_id": "work:novel:rage",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:rage:sandra-cross",
+        "subject_id": "character:sandra-cross",
+        "predicate": "appearance",
+        "object_id": "work:novel:rage",
+        "context_work_id": "work:novel:rage",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:rage:grace-stanner",
+        "subject_id": "character:grace-stanner",
+        "predicate": "appearance",
+        "object_id": "work:novel:rage",
+        "context_work_id": "work:novel:rage",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:rage:joe-mckennedy",
+        "subject_id": "character:joe-mckennedy",
+        "predicate": "appearance",
+        "object_id": "work:novel:rage",
+        "context_work_id": "work:novel:rage",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:rage:john-dano",
+        "subject_id": "character:john-dano",
+        "predicate": "appearance",
+        "object_id": "work:novel:rage",
+        "context_work_id": "work:novel:rage",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:rage:jean-underwood",
+        "subject_id": "character:jean-underwood",
+        "predicate": "appearance",
+        "object_id": "work:novel:rage",
+        "context_work_id": "work:novel:rage",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:rage:thomas-denver",
+        "subject_id": "character:thomas-denver",
+        "predicate": "appearance",
+        "object_id": "work:novel:rage",
+        "context_work_id": "work:novel:rage",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:rage:carl-decker",
+        "subject_id": "character:carl-decker",
+        "predicate": "appearance",
+        "object_id": "work:novel:rage",
+        "context_work_id": "work:novel:rage",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:rage:rita-decker",
+        "subject_id": "character:rita-decker",
+        "predicate": "appearance",
+        "object_id": "work:novel:rage",
+        "context_work_id": "work:novel:rage",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:roadwork:bart-dawes",
+        "subject_id": "character:bart-dawes",
+        "predicate": "appearance",
+        "object_id": "work:novel:roadwork",
+        "context_work_id": "work:novel:roadwork",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:roadwork:mary-dawes",
+        "subject_id": "character:mary-dawes",
+        "predicate": "appearance",
+        "object_id": "work:novel:roadwork",
+        "context_work_id": "work:novel:roadwork",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:roadwork:charles-dawes",
+        "subject_id": "character:charles-dawes",
+        "predicate": "appearance",
+        "object_id": "work:novel:roadwork",
+        "context_work_id": "work:novel:roadwork",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:roadwork:salvatore-magliore",
+        "subject_id": "character:salvatore-magliore",
+        "predicate": "appearance",
+        "object_id": "work:novel:roadwork",
+        "context_work_id": "work:novel:roadwork",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:roadwork:olivia-brenner",
+        "subject_id": "character:olivia-brenner",
+        "predicate": "appearance",
+        "object_id": "work:novel:roadwork",
+        "context_work_id": "work:novel:roadwork",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:roadwork:steve-ordner",
+        "subject_id": "character:steve-ordner",
+        "predicate": "appearance",
+        "object_id": "work:novel:roadwork",
+        "context_work_id": "work:novel:roadwork",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:roadwork:phillip-fenner",
+        "subject_id": "character:phillip-fenner",
+        "predicate": "appearance",
+        "object_id": "work:novel:roadwork",
+        "context_work_id": "work:novel:roadwork",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:roadwork:pete-mansey",
+        "subject_id": "character:pete-mansey",
+        "predicate": "appearance",
+        "object_id": "work:novel:roadwork",
+        "context_work_id": "work:novel:roadwork",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:bag-of-bones:mike-noonan",
+        "subject_id": "character:mike-noonan",
+        "predicate": "appearance",
+        "object_id": "work:novel:bag-of-bones",
+        "context_work_id": "work:novel:bag-of-bones",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:bag-of-bones:jo-noonan",
+        "subject_id": "character:jo-noonan",
+        "predicate": "appearance",
+        "object_id": "work:novel:bag-of-bones",
+        "context_work_id": "work:novel:bag-of-bones",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:bag-of-bones:mattie-devore",
+        "subject_id": "character:mattie-devore",
+        "predicate": "appearance",
+        "object_id": "work:novel:bag-of-bones",
+        "context_work_id": "work:novel:bag-of-bones",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:bag-of-bones:kyra-devore",
+        "subject_id": "character:kyra-devore",
+        "predicate": "appearance",
+        "object_id": "work:novel:bag-of-bones",
+        "context_work_id": "work:novel:bag-of-bones",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:bag-of-bones:max-devore",
+        "subject_id": "character:max-devore",
+        "predicate": "appearance",
+        "object_id": "work:novel:bag-of-bones",
+        "context_work_id": "work:novel:bag-of-bones",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:bag-of-bones:rogette-whitmore",
+        "subject_id": "character:rogette-whitmore",
+        "predicate": "appearance",
+        "object_id": "work:novel:bag-of-bones",
+        "context_work_id": "work:novel:bag-of-bones",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:bag-of-bones:john-storrow",
+        "subject_id": "character:john-storrow",
+        "predicate": "appearance",
+        "object_id": "work:novel:bag-of-bones",
+        "context_work_id": "work:novel:bag-of-bones",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:bag-of-bones:romeo-bissonette",
+        "subject_id": "character:romeo-bissonette",
+        "predicate": "appearance",
+        "object_id": "work:novel:bag-of-bones",
+        "context_work_id": "work:novel:bag-of-bones",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:bag-of-bones:bill-dean",
+        "subject_id": "character:bill-dean",
+        "predicate": "appearance",
+        "object_id": "work:novel:bag-of-bones",
+        "context_work_id": "work:novel:bag-of-bones",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:bag-of-bones:frank-arlen",
+        "subject_id": "character:frank-arlen",
+        "predicate": "appearance",
+        "object_id": "work:novel:bag-of-bones",
+        "context_work_id": "work:novel:bag-of-bones",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:bag-of-bones:sara-tidwell",
+        "subject_id": "character:sara-tidwell",
+        "predicate": "appearance",
+        "object_id": "work:novel:bag-of-bones",
+        "context_work_id": "work:novel:bag-of-bones",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:bag-of-bones:kito-tidwell",
+        "subject_id": "character:kito-tidwell",
+        "predicate": "appearance",
+        "object_id": "work:novel:bag-of-bones",
+        "context_work_id": "work:novel:bag-of-bones",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:dreamcatcher:gary-jones",
+        "subject_id": "character:gary-jones",
+        "predicate": "appearance",
+        "object_id": "work:novel:dreamcatcher",
+        "context_work_id": "work:novel:dreamcatcher",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:dreamcatcher:henry-devlin",
+        "subject_id": "character:henry-devlin",
+        "predicate": "appearance",
+        "object_id": "work:novel:dreamcatcher",
+        "context_work_id": "work:novel:dreamcatcher",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:dreamcatcher:joe-clarendon",
+        "subject_id": "character:joe-clarendon",
+        "predicate": "appearance",
+        "object_id": "work:novel:dreamcatcher",
+        "context_work_id": "work:novel:dreamcatcher",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:dreamcatcher:pete-moore",
+        "subject_id": "character:pete-moore",
+        "predicate": "appearance",
+        "object_id": "work:novel:dreamcatcher",
+        "context_work_id": "work:novel:dreamcatcher",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:dreamcatcher:douglas-cavell",
+        "subject_id": "character:douglas-cavell",
+        "predicate": "appearance",
+        "object_id": "work:novel:dreamcatcher",
+        "context_work_id": "work:novel:dreamcatcher",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:dreamcatcher:abraham-kurtz",
+        "subject_id": "character:abraham-kurtz",
+        "predicate": "appearance",
+        "object_id": "work:novel:dreamcatcher",
+        "context_work_id": "work:novel:dreamcatcher",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:dreamcatcher:owen-underhill",
+        "subject_id": "character:owen-underhill",
+        "predicate": "appearance",
+        "object_id": "work:novel:dreamcatcher",
+        "context_work_id": "work:novel:dreamcatcher",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:dreamcatcher:rick-mccarthy",
+        "subject_id": "character:rick-mccarthy",
+        "predicate": "appearance",
+        "object_id": "work:novel:dreamcatcher",
+        "context_work_id": "work:novel:dreamcatcher",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:dreamcatcher:mr-gray-dreamcatcher",
+        "subject_id": "character:mr-gray-dreamcatcher",
+        "predicate": "appearance",
+        "object_id": "work:novel:dreamcatcher",
+        "context_work_id": "work:novel:dreamcatcher",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:from-a-buick-8:ned-wilcox",
+        "subject_id": "character:ned-wilcox",
+        "predicate": "appearance",
+        "object_id": "work:novel:from-a-buick-8",
+        "context_work_id": "work:novel:from-a-buick-8",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:from-a-buick-8:curtis-wilcox",
+        "subject_id": "character:curtis-wilcox",
+        "predicate": "appearance",
+        "object_id": "work:novel:from-a-buick-8",
+        "context_work_id": "work:novel:from-a-buick-8",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:from-a-buick-8:sandy-dearborn",
+        "subject_id": "character:sandy-dearborn",
+        "predicate": "appearance",
+        "object_id": "work:novel:from-a-buick-8",
+        "context_work_id": "work:novel:from-a-buick-8",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:from-a-buick-8:ennis-rafferty",
+        "subject_id": "character:ennis-rafferty",
+        "predicate": "appearance",
+        "object_id": "work:novel:from-a-buick-8",
+        "context_work_id": "work:novel:from-a-buick-8",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:from-a-buick-8:tony-schoondist",
+        "subject_id": "character:tony-schoondist",
+        "predicate": "appearance",
+        "object_id": "work:novel:from-a-buick-8",
+        "context_work_id": "work:novel:from-a-buick-8",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:from-a-buick-8:arky-arkanian",
+        "subject_id": "character:arky-arkanian",
+        "predicate": "appearance",
+        "object_id": "work:novel:from-a-buick-8",
+        "context_work_id": "work:novel:from-a-buick-8",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:from-a-buick-8:huddie-royer",
+        "subject_id": "character:huddie-royer",
+        "predicate": "appearance",
+        "object_id": "work:novel:from-a-buick-8",
+        "context_work_id": "work:novel:from-a-buick-8",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:from-a-buick-8:george-stankowski",
+        "subject_id": "character:george-stankowski",
+        "predicate": "appearance",
+        "object_id": "work:novel:from-a-buick-8",
+        "context_work_id": "work:novel:from-a-buick-8",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:from-a-buick-8:shirley-pasternak",
+        "subject_id": "character:shirley-pasternak",
+        "predicate": "appearance",
+        "object_id": "work:novel:from-a-buick-8",
+        "context_work_id": "work:novel:from-a-buick-8",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:from-a-buick-8:eddie-jacubois",
+        "subject_id": "character:eddie-jacubois",
+        "predicate": "appearance",
+        "object_id": "work:novel:from-a-buick-8",
+        "context_work_id": "work:novel:from-a-buick-8",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:from-a-buick-8:matt-babicki",
+        "subject_id": "character:matt-babicki",
+        "predicate": "appearance",
+        "object_id": "work:novel:from-a-buick-8",
+        "context_work_id": "work:novel:from-a-buick-8",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:from-a-buick-8:buick-roadmaster",
+        "subject_id": "character:buick-roadmaster",
+        "predicate": "appearance",
+        "object_id": "work:novel:from-a-buick-8",
+        "context_work_id": "work:novel:from-a-buick-8",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:colorado-kid:stephanie-mccann",
+        "subject_id": "character:stephanie-mccann",
+        "predicate": "appearance",
+        "object_id": "work:novel:colorado-kid",
+        "context_work_id": "work:novel:colorado-kid",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:colorado-kid:vince-teague",
+        "subject_id": "character:vince-teague",
+        "predicate": "appearance",
+        "object_id": "work:novel:colorado-kid",
+        "context_work_id": "work:novel:colorado-kid",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:colorado-kid:dave-bowie",
+        "subject_id": "character:dave-bowie",
+        "predicate": "appearance",
+        "object_id": "work:novel:colorado-kid",
+        "context_work_id": "work:novel:colorado-kid",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:colorado-kid:colorado-kid",
+        "subject_id": "character:colorado-kid",
+        "predicate": "appearance",
+        "object_id": "work:novel:colorado-kid",
+        "context_work_id": "work:novel:colorado-kid",
+        "story_stage": "Mystery recounted by the journalists; separate from the interview frame.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:blaze:clayton-blaisdell-jr",
+        "subject_id": "character:clayton-blaisdell-jr",
+        "predicate": "appearance",
+        "object_id": "work:novel:blaze",
+        "context_work_id": "work:novel:blaze",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:blaze:george-rackley",
+        "subject_id": "character:george-rackley",
+        "predicate": "appearance",
+        "object_id": "work:novel:blaze",
+        "context_work_id": "work:novel:blaze",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast27:blaze:joe-blaze",
+        "subject_id": "character:joe-blaze",
+        "predicate": "appearance",
+        "object_id": "work:novel:blaze",
+        "context_work_id": "work:novel:blaze",
+        "story_stage": "Named literary participation across present action and recollection; no outcome or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast27:talisman:jack-sawyer",
+        "source_id": "source:bibliography:8c65f1b7652219e25dc8f2b4",
+        "locator": "Characters → Sawyer, Jack (John Benjamin)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:talisman:lily-sawyer",
+        "source_id": "source:bibliography:8c65f1b7652219e25dc8f2b4",
+        "locator": "Characters → Sawyer, Lily Cavanaugh",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:talisman:richard-sloat",
+        "source_id": "source:bibliography:8c65f1b7652219e25dc8f2b4",
+        "locator": "Characters → Sloat, Richard Llewell",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:talisman:morgan-sloat",
+        "source_id": "source:bibliography:8c65f1b7652219e25dc8f2b4",
+        "locator": "Characters → Sloat, Morgan",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:talisman:speedy-parker",
+        "source_id": "source:bibliography:8c65f1b7652219e25dc8f2b4",
+        "locator": "Characters → Parker, Lester (Speedy)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:talisman:wolf-talisman",
+        "source_id": "source:bibliography:8c65f1b7652219e25dc8f2b4",
+        "locator": "Characters → Wolf",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:talisman:queen-laura-deloessian",
+        "source_id": "source:bibliography:8c65f1b7652219e25dc8f2b4",
+        "locator": "Characters → DeLoessian, Queen Laura",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:talisman:morgan-of-orris",
+        "source_id": "source:bibliography:8c65f1b7652219e25dc8f2b4",
+        "locator": "Characters → Morgan of Orris",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:talisman:osmond-talisman",
+        "source_id": "source:bibliography:8c65f1b7652219e25dc8f2b4",
+        "locator": "Characters → Osmond",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:talisman:sunlight-gardener",
+        "source_id": "source:bibliography:8c65f1b7652219e25dc8f2b4",
+        "locator": "Characters → Gardener, Reverend Sunlight",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:talisman:smokey-updike",
+        "source_id": "source:bibliography:8c65f1b7652219e25dc8f2b4",
+        "locator": "Characters → Updike, Smokey",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:talisman:philip-sawyer",
+        "source_id": "source:bibliography:8c65f1b7652219e25dc8f2b4",
+        "locator": "Characters → Sawyer, Philip",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:rage:charlie-decker",
+        "source_id": "source:bibliography:e8e39f552835658d8398304e",
+        "locator": "Characters → Decker, Charles Everett",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:rage:ted-jones-rage",
+        "source_id": "source:bibliography:e8e39f552835658d8398304e",
+        "locator": "Characters → Jones, Theodore (Ted)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:rage:sandra-cross",
+        "source_id": "source:bibliography:e8e39f552835658d8398304e",
+        "locator": "Characters → Cross, Sandra",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:rage:grace-stanner",
+        "source_id": "source:bibliography:e8e39f552835658d8398304e",
+        "locator": "Characters → Stanner, Grace",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:rage:joe-mckennedy",
+        "source_id": "source:bibliography:e8e39f552835658d8398304e",
+        "locator": "Characters → McKennedy, Joe",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:rage:john-dano",
+        "source_id": "source:bibliography:e8e39f552835658d8398304e",
+        "locator": "Characters → Dano, John (Pig Pen)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:rage:jean-underwood",
+        "source_id": "source:bibliography:e8e39f552835658d8398304e",
+        "locator": "Characters → Underwood, Jean Alice",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:rage:thomas-denver",
+        "source_id": "source:bibliography:e8e39f552835658d8398304e",
+        "locator": "Characters → Denver, Thomas",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:rage:carl-decker",
+        "source_id": "source:bibliography:e8e39f552835658d8398304e",
+        "locator": "Characters → Decker, Carl",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:rage:rita-decker",
+        "source_id": "source:bibliography:e8e39f552835658d8398304e",
+        "locator": "Characters → Decker, Rita",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:roadwork:bart-dawes",
+        "source_id": "source:bibliography:c02f0f53efa2bbb167a057ee",
+        "locator": "Characters → Dawes, Barton George (Bart)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:roadwork:mary-dawes",
+        "source_id": "source:bibliography:c02f0f53efa2bbb167a057ee",
+        "locator": "Characters → Dawes, Mary",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:roadwork:charles-dawes",
+        "source_id": "source:bibliography:c02f0f53efa2bbb167a057ee",
+        "locator": "Characters → Dawes, Charles Frederick",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:roadwork:salvatore-magliore",
+        "source_id": "source:bibliography:c02f0f53efa2bbb167a057ee",
+        "locator": "Characters → Magliore, Salvatore (Sally one-eye)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:roadwork:olivia-brenner",
+        "source_id": "source:bibliography:c02f0f53efa2bbb167a057ee",
+        "locator": "Characters → Brenner, Olivia",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:roadwork:steve-ordner",
+        "source_id": "source:bibliography:c02f0f53efa2bbb167a057ee",
+        "locator": "Characters → Ordner, Stephan (Steve)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:roadwork:phillip-fenner",
+        "source_id": "source:bibliography:c02f0f53efa2bbb167a057ee",
+        "locator": "Characters → Fenner, Phillip T.",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:roadwork:pete-mansey",
+        "source_id": "source:bibliography:c02f0f53efa2bbb167a057ee",
+        "locator": "Characters → Mansey, Pete",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:bag-of-bones:mike-noonan",
+        "source_id": "source:bibliography:c8ef642bdc036fd80b765f95",
+        "locator": "Characters → Noonan, Michael",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:bag-of-bones:jo-noonan",
+        "source_id": "source:bibliography:c8ef642bdc036fd80b765f95",
+        "locator": "Characters → Noonan, Johanna",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:bag-of-bones:mattie-devore",
+        "source_id": "source:bibliography:c8ef642bdc036fd80b765f95",
+        "locator": "Characters → Devore, Mary (Mattie)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:bag-of-bones:kyra-devore",
+        "source_id": "source:bibliography:c8ef642bdc036fd80b765f95",
+        "locator": "Characters → Devore, Kyra Elizabeth",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:bag-of-bones:max-devore",
+        "source_id": "source:bibliography:c8ef642bdc036fd80b765f95",
+        "locator": "Characters → Devore, Maxwell",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:bag-of-bones:rogette-whitmore",
+        "source_id": "source:bibliography:c8ef642bdc036fd80b765f95",
+        "locator": "Characters → Whitmore, Rogette D.",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:bag-of-bones:john-storrow",
+        "source_id": "source:bibliography:c8ef642bdc036fd80b765f95",
+        "locator": "Characters → Storrow, John",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:bag-of-bones:romeo-bissonette",
+        "source_id": "source:bibliography:c8ef642bdc036fd80b765f95",
+        "locator": "Characters → Bissonette, Romeo (Rommie)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:bag-of-bones:bill-dean",
+        "source_id": "source:bibliography:c8ef642bdc036fd80b765f95",
+        "locator": "Characters → Dean, William (Bill)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:bag-of-bones:frank-arlen",
+        "source_id": "source:bibliography:c8ef642bdc036fd80b765f95",
+        "locator": "Characters → Arlen, Frank",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:bag-of-bones:sara-tidwell",
+        "source_id": "source:bibliography:c8ef642bdc036fd80b765f95",
+        "locator": "Characters → Tidwell, Sara",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:bag-of-bones:kito-tidwell",
+        "source_id": "source:bibliography:c8ef642bdc036fd80b765f95",
+        "locator": "Characters → Tidwell, Kito",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:dreamcatcher:gary-jones",
+        "source_id": "source:bibliography:2e54b51c1b4f56ed1fb08a8d",
+        "locator": "Characters → Jones, Gary Ambrose (Jonesy)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:dreamcatcher:henry-devlin",
+        "source_id": "source:bibliography:2e54b51c1b4f56ed1fb08a8d",
+        "locator": "Characters → Devlin, Henry",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:dreamcatcher:joe-clarendon",
+        "source_id": "source:bibliography:2e54b51c1b4f56ed1fb08a8d",
+        "locator": "Characters → Clarendon, Joe (Beaver)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:dreamcatcher:pete-moore",
+        "source_id": "source:bibliography:2e54b51c1b4f56ed1fb08a8d",
+        "locator": "Characters → Moore, Pete",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:dreamcatcher:douglas-cavell",
+        "source_id": "source:bibliography:2e54b51c1b4f56ed1fb08a8d",
+        "locator": "Characters → Cavell, Douglas (Duddits)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:dreamcatcher:abraham-kurtz",
+        "source_id": "source:bibliography:2e54b51c1b4f56ed1fb08a8d",
+        "locator": "Characters → Kurtz, Abraham Peter",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:dreamcatcher:owen-underhill",
+        "source_id": "source:bibliography:2e54b51c1b4f56ed1fb08a8d",
+        "locator": "Characters → Underhill, Owen Phillip",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:dreamcatcher:rick-mccarthy",
+        "source_id": "source:bibliography:2e54b51c1b4f56ed1fb08a8d",
+        "locator": "Characters → McCarthy, Richard (Rick)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:dreamcatcher:mr-gray-dreamcatcher",
+        "source_id": "source:bibliography:2e54b51c1b4f56ed1fb08a8d",
+        "locator": "Characters → Gray, Mr.",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:from-a-buick-8:ned-wilcox",
+        "source_id": "source:bibliography:2bef7811dc053bb6747e9fae",
+        "locator": "Characters → Wilcox, Ned",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:from-a-buick-8:curtis-wilcox",
+        "source_id": "source:bibliography:2bef7811dc053bb6747e9fae",
+        "locator": "Characters → Wilcox, Curtis",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:from-a-buick-8:sandy-dearborn",
+        "source_id": "source:bibliography:2bef7811dc053bb6747e9fae",
+        "locator": "Characters → Dearborn, Sander Freemont (Sandy)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:from-a-buick-8:ennis-rafferty",
+        "source_id": "source:bibliography:2bef7811dc053bb6747e9fae",
+        "locator": "Characters → Rafferty, Ennis",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:from-a-buick-8:tony-schoondist",
+        "source_id": "source:bibliography:2bef7811dc053bb6747e9fae",
+        "locator": "Characters → Schoondist, Tony",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:from-a-buick-8:arky-arkanian",
+        "source_id": "source:bibliography:2bef7811dc053bb6747e9fae",
+        "locator": "Characters → Arkanian, Arky",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:from-a-buick-8:huddie-royer",
+        "source_id": "source:bibliography:2bef7811dc053bb6747e9fae",
+        "locator": "Characters → Royer, Hudson (Huddie)",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:from-a-buick-8:george-stankowski",
+        "source_id": "source:bibliography:2bef7811dc053bb6747e9fae",
+        "locator": "Characters → Stankowski, George",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:from-a-buick-8:shirley-pasternak",
+        "source_id": "source:bibliography:2bef7811dc053bb6747e9fae",
+        "locator": "Characters → Pasternak, Shirley",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:from-a-buick-8:eddie-jacubois",
+        "source_id": "source:bibliography:2bef7811dc053bb6747e9fae",
+        "locator": "Characters → Jacubois, Eddie",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:from-a-buick-8:matt-babicki",
+        "source_id": "source:bibliography:2bef7811dc053bb6747e9fae",
+        "locator": "Characters → Babicki, Matt",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:from-a-buick-8:buick-roadmaster",
+        "source_id": "source:bibliography:2bef7811dc053bb6747e9fae",
+        "locator": "Characters → Buick",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:colorado-kid:stephanie-mccann",
+        "source_id": "source:bibliography:070b3928a39da133040bfaae",
+        "locator": "Synopsis: Stephanie McCann",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:colorado-kid:vince-teague",
+        "source_id": "source:bibliography:070b3928a39da133040bfaae",
+        "locator": "Synopsis: Vince Teague",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:colorado-kid:dave-bowie",
+        "source_id": "source:bibliography:070b3928a39da133040bfaae",
+        "locator": "Synopsis: Dave Bowie",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:colorado-kid:colorado-kid",
+        "source_id": "source:bibliography:070b3928a39da133040bfaae",
+        "locator": "Synopsis and From the Flap: unidentified man and the mystery being recounted",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:blaze:clayton-blaisdell-jr",
+        "source_id": "source:bibliography:31e9c5f88238b53c95d8ccdc",
+        "locator": "Synopsis: Clayton Blaisdell, Jr., a/k/a Blaze",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:blaze:george-rackley",
+        "source_id": "source:bibliography:31e9c5f88238b53c95d8ccdc",
+        "locator": "Synopsis: George Rackley",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      },
+      {
+        "assertion_id": "assertion:cast27:blaze:joe-blaze",
+        "source_id": "source:bibliography:31e9c5f88238b53c95d8ccdc",
+        "locator": "Synopsis: baby Joe",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence. Roles are editorial; no screen identities, physical traits, later fates or missing surnames inferred. Twinners remain separate people. A remembered person is not asserted to be physically present in the frame."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast27:talisman:jack-sawyer",
+        "character_id": "character:jack-sawyer",
+        "work_id": "work:novel:talisman",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:talisman:lily-sawyer",
+        "character_id": "character:lily-sawyer",
+        "work_id": "work:novel:talisman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:talisman:richard-sloat",
+        "character_id": "character:richard-sloat",
+        "work_id": "work:novel:talisman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:talisman:morgan-sloat",
+        "character_id": "character:morgan-sloat",
+        "work_id": "work:novel:talisman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:talisman:speedy-parker",
+        "character_id": "character:speedy-parker",
+        "work_id": "work:novel:talisman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:talisman:wolf-talisman",
+        "character_id": "character:wolf-talisman",
+        "work_id": "work:novel:talisman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:talisman:queen-laura-deloessian",
+        "character_id": "character:queen-laura-deloessian",
+        "work_id": "work:novel:talisman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:talisman:morgan-of-orris",
+        "character_id": "character:morgan-of-orris",
+        "work_id": "work:novel:talisman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:talisman:osmond-talisman",
+        "character_id": "character:osmond-talisman",
+        "work_id": "work:novel:talisman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:talisman:sunlight-gardener",
+        "character_id": "character:sunlight-gardener",
+        "work_id": "work:novel:talisman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:talisman:smokey-updike",
+        "character_id": "character:smokey-updike",
+        "work_id": "work:novel:talisman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:talisman:philip-sawyer",
+        "character_id": "character:philip-sawyer",
+        "work_id": "work:novel:talisman",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:rage:charlie-decker",
+        "character_id": "character:charlie-decker",
+        "work_id": "work:novel:rage",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:rage:ted-jones-rage",
+        "character_id": "character:ted-jones-rage",
+        "work_id": "work:novel:rage",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:rage:sandra-cross",
+        "character_id": "character:sandra-cross",
+        "work_id": "work:novel:rage",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:rage:grace-stanner",
+        "character_id": "character:grace-stanner",
+        "work_id": "work:novel:rage",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:rage:joe-mckennedy",
+        "character_id": "character:joe-mckennedy",
+        "work_id": "work:novel:rage",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:rage:john-dano",
+        "character_id": "character:john-dano",
+        "work_id": "work:novel:rage",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:rage:jean-underwood",
+        "character_id": "character:jean-underwood",
+        "work_id": "work:novel:rage",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:rage:thomas-denver",
+        "character_id": "character:thomas-denver",
+        "work_id": "work:novel:rage",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:rage:carl-decker",
+        "character_id": "character:carl-decker",
+        "work_id": "work:novel:rage",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:rage:rita-decker",
+        "character_id": "character:rita-decker",
+        "work_id": "work:novel:rage",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:roadwork:bart-dawes",
+        "character_id": "character:bart-dawes",
+        "work_id": "work:novel:roadwork",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:roadwork:mary-dawes",
+        "character_id": "character:mary-dawes",
+        "work_id": "work:novel:roadwork",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:roadwork:charles-dawes",
+        "character_id": "character:charles-dawes",
+        "work_id": "work:novel:roadwork",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:roadwork:salvatore-magliore",
+        "character_id": "character:salvatore-magliore",
+        "work_id": "work:novel:roadwork",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:roadwork:olivia-brenner",
+        "character_id": "character:olivia-brenner",
+        "work_id": "work:novel:roadwork",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:roadwork:steve-ordner",
+        "character_id": "character:steve-ordner",
+        "work_id": "work:novel:roadwork",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:roadwork:phillip-fenner",
+        "character_id": "character:phillip-fenner",
+        "work_id": "work:novel:roadwork",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:roadwork:pete-mansey",
+        "character_id": "character:pete-mansey",
+        "work_id": "work:novel:roadwork",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:bag-of-bones:mike-noonan",
+        "character_id": "character:mike-noonan",
+        "work_id": "work:novel:bag-of-bones",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:bag-of-bones:jo-noonan",
+        "character_id": "character:jo-noonan",
+        "work_id": "work:novel:bag-of-bones",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:bag-of-bones:mattie-devore",
+        "character_id": "character:mattie-devore",
+        "work_id": "work:novel:bag-of-bones",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:bag-of-bones:kyra-devore",
+        "character_id": "character:kyra-devore",
+        "work_id": "work:novel:bag-of-bones",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:bag-of-bones:max-devore",
+        "character_id": "character:max-devore",
+        "work_id": "work:novel:bag-of-bones",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:bag-of-bones:rogette-whitmore",
+        "character_id": "character:rogette-whitmore",
+        "work_id": "work:novel:bag-of-bones",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:bag-of-bones:john-storrow",
+        "character_id": "character:john-storrow",
+        "work_id": "work:novel:bag-of-bones",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:bag-of-bones:romeo-bissonette",
+        "character_id": "character:romeo-bissonette",
+        "work_id": "work:novel:bag-of-bones",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:bag-of-bones:bill-dean",
+        "character_id": "character:bill-dean",
+        "work_id": "work:novel:bag-of-bones",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:bag-of-bones:frank-arlen",
+        "character_id": "character:frank-arlen",
+        "work_id": "work:novel:bag-of-bones",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:bag-of-bones:sara-tidwell",
+        "character_id": "character:sara-tidwell",
+        "work_id": "work:novel:bag-of-bones",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:bag-of-bones:kito-tidwell",
+        "character_id": "character:kito-tidwell",
+        "work_id": "work:novel:bag-of-bones",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:dreamcatcher:gary-jones",
+        "character_id": "character:gary-jones",
+        "work_id": "work:novel:dreamcatcher",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:dreamcatcher:henry-devlin",
+        "character_id": "character:henry-devlin",
+        "work_id": "work:novel:dreamcatcher",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:dreamcatcher:joe-clarendon",
+        "character_id": "character:joe-clarendon",
+        "work_id": "work:novel:dreamcatcher",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:dreamcatcher:pete-moore",
+        "character_id": "character:pete-moore",
+        "work_id": "work:novel:dreamcatcher",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:dreamcatcher:douglas-cavell",
+        "character_id": "character:douglas-cavell",
+        "work_id": "work:novel:dreamcatcher",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:dreamcatcher:abraham-kurtz",
+        "character_id": "character:abraham-kurtz",
+        "work_id": "work:novel:dreamcatcher",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:dreamcatcher:owen-underhill",
+        "character_id": "character:owen-underhill",
+        "work_id": "work:novel:dreamcatcher",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:dreamcatcher:rick-mccarthy",
+        "character_id": "character:rick-mccarthy",
+        "work_id": "work:novel:dreamcatcher",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:dreamcatcher:mr-gray-dreamcatcher",
+        "character_id": "character:mr-gray-dreamcatcher",
+        "work_id": "work:novel:dreamcatcher",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:from-a-buick-8:ned-wilcox",
+        "character_id": "character:ned-wilcox",
+        "work_id": "work:novel:from-a-buick-8",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:from-a-buick-8:curtis-wilcox",
+        "character_id": "character:curtis-wilcox",
+        "work_id": "work:novel:from-a-buick-8",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:from-a-buick-8:sandy-dearborn",
+        "character_id": "character:sandy-dearborn",
+        "work_id": "work:novel:from-a-buick-8",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:from-a-buick-8:ennis-rafferty",
+        "character_id": "character:ennis-rafferty",
+        "work_id": "work:novel:from-a-buick-8",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:from-a-buick-8:tony-schoondist",
+        "character_id": "character:tony-schoondist",
+        "work_id": "work:novel:from-a-buick-8",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:from-a-buick-8:arky-arkanian",
+        "character_id": "character:arky-arkanian",
+        "work_id": "work:novel:from-a-buick-8",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:from-a-buick-8:huddie-royer",
+        "character_id": "character:huddie-royer",
+        "work_id": "work:novel:from-a-buick-8",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:from-a-buick-8:george-stankowski",
+        "character_id": "character:george-stankowski",
+        "work_id": "work:novel:from-a-buick-8",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:from-a-buick-8:shirley-pasternak",
+        "character_id": "character:shirley-pasternak",
+        "work_id": "work:novel:from-a-buick-8",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:from-a-buick-8:eddie-jacubois",
+        "character_id": "character:eddie-jacubois",
+        "work_id": "work:novel:from-a-buick-8",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:from-a-buick-8:matt-babicki",
+        "character_id": "character:matt-babicki",
+        "work_id": "work:novel:from-a-buick-8",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:from-a-buick-8:buick-roadmaster",
+        "character_id": "character:buick-roadmaster",
+        "work_id": "work:novel:from-a-buick-8",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:colorado-kid:stephanie-mccann",
+        "character_id": "character:stephanie-mccann",
+        "work_id": "work:novel:colorado-kid",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:colorado-kid:vince-teague",
+        "character_id": "character:vince-teague",
+        "work_id": "work:novel:colorado-kid",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:colorado-kid:dave-bowie",
+        "character_id": "character:dave-bowie",
+        "work_id": "work:novel:colorado-kid",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:colorado-kid:colorado-kid",
+        "character_id": "character:colorado-kid",
+        "work_id": "work:novel:colorado-kid",
+        "role": "unclassified",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:blaze:clayton-blaisdell-jr",
+        "character_id": "character:clayton-blaisdell-jr",
+        "work_id": "work:novel:blaze",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:blaze:george-rackley",
+        "character_id": "character:george-rackley",
+        "work_id": "work:novel:blaze",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast27:blaze:joe-blaze",
+        "character_id": "character:joe-blaze",
+        "work_id": "work:novel:blaze",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection. Talisman twinners are not aliases. Colorado Kid investigation frame and recounted mystery are separate. Blaze’s remembered partner is not split into another ghost identity. Dreamcatcher names are literary, not film character biology.",
+        "reviewed_on": "2026-11-16"
+      }
+    ],
+    "research_task": [
+      {
+        "id": "research:cast27:jo-noonan-given-name",
+        "entity_id": "character:jo-noonan",
+        "source_id": "source:bibliography:c8ef642bdc036fd80b765f95",
+        "reason": "character-name-conflict",
+        "detail": "Official synopsis uses Joanna, while Characters uses Johanna. Display uses the source-supported short form Jo from the flap. Verify a literary edition before adding a full given-name alias; do not create two wives."
+      }
+    ]
+  }
+}

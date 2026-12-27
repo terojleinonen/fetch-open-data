@@ -1,0 +1,2458 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "scope": "First literary people/place expansion. Short original factual paraphrases; source and story-stage boundaries retained. Community-only descriptions remain pending. No legacy catalogue or screen-image import.",
+  "reviewNotes": [
+    "Single-feature records are limited descriptions, not complete portraits.",
+    "Physical injuries and later body changes retain stage and spoiler flags.",
+    "Collectives, animals and object characters are reported separately from humans.",
+    "Parent regions and places within them are distinct catalogue identities, not extra towns.",
+    "Nick Andros, Dud Rogers and the Barrens environment remain research leads.",
+    "Bibliography intake decisions, written work identities and collection links are unaffected."
+  ],
+  "tables": {
+    "entity": [
+      {
+        "id": "character:john-coffey",
+        "kind": "character",
+        "label": "John Coffey",
+        "slug": "john-coffey"
+      },
+      {
+        "id": "character:edgar-freemantle",
+        "kind": "character",
+        "label": "Edgar Freemantle",
+        "slug": "edgar-freemantle"
+      },
+      {
+        "id": "character:paul-sheldon",
+        "kind": "character",
+        "label": "Paul Sheldon",
+        "slug": "paul-sheldon"
+      },
+      {
+        "id": "character:dumpster",
+        "kind": "character",
+        "label": "Dumpster",
+        "slug": "dumpster"
+      },
+      {
+        "id": "character:carrie-white",
+        "kind": "character",
+        "label": "Carrie White",
+        "slug": "carrie-white"
+      },
+      {
+        "id": "character:rita-desjardin",
+        "kind": "character",
+        "label": "Rita L. Desjardin",
+        "slug": "rita-desjardin"
+      },
+      {
+        "id": "character:ben-hanscom",
+        "kind": "character",
+        "label": "Ben Hanscom",
+        "slug": "ben-hanscom"
+      },
+      {
+        "id": "character:randall-flagg",
+        "kind": "character",
+        "label": "Randall Flagg",
+        "slug": "randall-flagg"
+      },
+      {
+        "id": "character:jake-chambers",
+        "kind": "character",
+        "label": "Jake Chambers",
+        "slug": "jake-chambers"
+      },
+      {
+        "id": "character:eldred-jonas",
+        "kind": "character",
+        "label": "Eldred Jonas",
+        "slug": "eldred-jonas"
+      },
+      {
+        "id": "character:susannah-dean",
+        "kind": "character",
+        "label": "Susannah Dean",
+        "slug": "susannah-dean"
+      },
+      {
+        "id": "character:little-sisters-of-eluria",
+        "kind": "character",
+        "label": "Little Sisters of Eluria",
+        "slug": "little-sisters-of-eluria"
+      },
+      {
+        "id": "character:charlie-mcgee",
+        "kind": "character",
+        "label": "Charlie McGee",
+        "slug": "charlie-mcgee"
+      },
+      {
+        "id": "character:necromancer",
+        "kind": "character",
+        "label": "Necromancer",
+        "slug": "necromancer"
+      },
+      {
+        "id": "character:atropos",
+        "kind": "character",
+        "label": "Atropos",
+        "slug": "atropos"
+      },
+      {
+        "id": "character:clotho",
+        "kind": "character",
+        "label": "Clotho",
+        "slug": "clotho"
+      },
+      {
+        "id": "character:lachesis",
+        "kind": "character",
+        "label": "Lachesis",
+        "slug": "lachesis"
+      },
+      {
+        "id": "character:homer-gamache",
+        "kind": "character",
+        "label": "Homer Gamache",
+        "slug": "homer-gamache"
+      },
+      {
+        "id": "character:george-frobisher",
+        "kind": "character",
+        "label": "Dr. George Frobisher",
+        "slug": "george-frobisher"
+      },
+      {
+        "id": "character:arnie-cunningham",
+        "kind": "character",
+        "label": "Arnie Cunningham",
+        "slug": "arnie-cunningham"
+      },
+      {
+        "id": "character:roland-lebay",
+        "kind": "character",
+        "label": "Roland D. LeBay",
+        "slug": "roland-lebay"
+      },
+      {
+        "id": "character:leland-gaunt",
+        "kind": "character",
+        "label": "Leland Gaunt",
+        "slug": "leland-gaunt"
+      },
+      {
+        "id": "character:tom-billingsley",
+        "kind": "character",
+        "label": "Tom Billingsley",
+        "slug": "tom-billingsley"
+      },
+      {
+        "id": "character:nick-andros",
+        "kind": "character",
+        "label": "Nick Andros",
+        "slug": "nick-andros"
+      },
+      {
+        "id": "character:dud-rogers",
+        "kind": "character",
+        "label": "Dud Rogers",
+        "slug": "dud-rogers"
+      },
+      {
+        "id": "place:duma-key",
+        "kind": "place",
+        "label": "Duma Key",
+        "slug": "duma-key"
+      },
+      {
+        "id": "place:cold-mountain-penitentiary",
+        "kind": "place",
+        "label": "Cold Mountain Penitentiary",
+        "slug": "cold-mountain-penitentiary"
+      },
+      {
+        "id": "place:derry",
+        "kind": "place",
+        "label": "Derry",
+        "slug": "derry"
+      },
+      {
+        "id": "place:needful-things-shop",
+        "kind": "place",
+        "label": "Needful Things",
+        "slug": "needful-things-shop"
+      },
+      {
+        "id": "place:castle-rock",
+        "kind": "place",
+        "label": "Castle Rock",
+        "slug": "castle-rock"
+      },
+      {
+        "id": "place:frobisher-office",
+        "kind": "place",
+        "label": "Dr. Frobisher’s consulting office",
+        "slug": "frobisher-office"
+      },
+      {
+        "id": "place:libertyville",
+        "kind": "place",
+        "label": "Libertyville",
+        "slug": "libertyville"
+      },
+      {
+        "id": "place:jerusalems-lot",
+        "kind": "place",
+        "label": "Jerusalem’s Lot",
+        "slug": "jerusalems-lot"
+      },
+      {
+        "id": "place:marsten-house",
+        "kind": "place",
+        "label": "Marsten House",
+        "slug": "marsten-house"
+      },
+      {
+        "id": "place:poplar-street",
+        "kind": "place",
+        "label": "Poplar Street",
+        "slug": "poplar-street"
+      },
+      {
+        "id": "place:mohaine-desert",
+        "kind": "place",
+        "label": "Mohaine Desert",
+        "slug": "mohaine-desert"
+      },
+      {
+        "id": "place:way-station",
+        "kind": "place",
+        "label": "Way Station",
+        "slug": "way-station"
+      },
+      {
+        "id": "place:boston",
+        "kind": "place",
+        "label": "Boston",
+        "slug": "boston"
+      },
+      {
+        "id": "place:ewen-high-school",
+        "kind": "place",
+        "label": "Ewen High School",
+        "slug": "ewen-high-school"
+      },
+      {
+        "id": "place:shop-firestarter-facility",
+        "kind": "place",
+        "label": "The Shop’s facility",
+        "slug": "shop-firestarter-facility"
+      },
+      {
+        "id": "place:the-barrens",
+        "kind": "place",
+        "label": "The Barrens",
+        "slug": "the-barrens"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:john-coffey",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:edgar-freemantle",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:paul-sheldon",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dumpster",
+        "character_kind": "animal"
+      },
+      {
+        "id": "character:carrie-white",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rita-desjardin",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ben-hanscom",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:randall-flagg",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:jake-chambers",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:eldred-jonas",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:susannah-dean",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:little-sisters-of-eluria",
+        "character_kind": "collective"
+      },
+      {
+        "id": "character:charlie-mcgee",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:necromancer",
+        "character_kind": "animal"
+      },
+      {
+        "id": "character:atropos",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:clotho",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:lachesis",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:homer-gamache",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-frobisher",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:arnie-cunningham",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:roland-lebay",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:leland-gaunt",
+        "character_kind": "supernatural"
+      },
+      {
+        "id": "character:tom-billingsley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:nick-andros",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dud-rogers",
+        "character_kind": "human"
+      }
+    ],
+    "place": [
+      {
+        "id": "place:duma-key",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:cold-mountain-penitentiary",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:derry",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:needful-things-shop",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:castle-rock",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:frobisher-office",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:libertyville",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:jerusalems-lot",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:marsten-house",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:poplar-street",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:mohaine-desert",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:way-station",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:boston",
+        "place_kind": "real"
+      },
+      {
+        "id": "place:ewen-high-school",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:shop-firestarter-facility",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:the-barrens",
+        "place_kind": "fictional"
+      }
+    ],
+    "work_version": [
+      {
+        "id": "version:novel:salems-lot:de-heyne-2020",
+        "work_id": "work:novel:salems-lot",
+        "label": "German text in Heyne’s Brennen muss Salem publisher preview, 2020; not collated against the English original",
+        "version_kind": "translation",
+        "assertion_id": "assertion:pp:publication:heyne-salem-preview"
+      }
+    ],
+    "edition": [
+      {
+        "id": "edition:salems-lot:heyne-9783453441088",
+        "version_id": "version:novel:salems-lot:de-heyne-2020",
+        "isbn": "9783453441088",
+        "publisher": "Heyne",
+        "publication_year": 2020,
+        "assertion_id": "assertion:pp:publication:heyne-salem-preview"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:people-places:758ec59e484224928db3",
+        "url": "https://stephenking.com/darktower/misc/dark_tower_characters.html",
+        "title": "Dark Tower Characters — official literary reference",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-14"
+      },
+      {
+        "id": "source:people-places:cbae48f054acd2f26811",
+        "url": "https://www.simonandschuster.com/books/Christine/Stephen-King/9781501144189",
+        "title": "Christine — Simon & Schuster, chapter 1 public excerpt",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-14"
+      },
+      {
+        "id": "source:people-places:a7ccef2f7aab95d9ba1a",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780385086950",
+        "title": "Carrie — Penguin Random House, public opening excerpt, ISBN 9780385086950",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-14"
+      },
+      {
+        "id": "source:people-places:a1ba21ec85ed1bcac5da",
+        "url": "https://iris.unito.it/retrieve/e27ce431-dea0-2581-e053-d805fe0acbaa/Needful%20Things%20final.pdf",
+        "title": "Stephen King’s Needful Things: A Dystopian Vision of Capitalism during Its Triumph — author manuscript",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-14",
+        "attribution": "Mario Cedrini, Joselle Dagnes and Çınla Akdere; DOI 10.1080/01603477.2021.1932525; AperTO, University of Turin"
+      },
+      {
+        "id": "source:people-places:3cb42c499e1c2b6ad0bd",
+        "url": "https://rauli.cbs.dk/index.php/assc/article/download/4422/4862/17055",
+        "title": "Randall Flagg: Stephen King’s Devil or Trickster? — American Studies in Scandinavia 35 (2003)",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-14",
+        "attribution": "Heidi Strengell; journal-hosted article"
+      },
+      {
+        "id": "source:people-places:8e3b76703a321fdc9b6b",
+        "url": "https://psychopomp.com/fantasy/dec-2021-issue-74/all-the-kings-women-the-fats/",
+        "title": "All the King’s Women: the Fats — Fantasy Magazine, 28 December 2021",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-14",
+        "attribution": "Meg Elison; hosted by Psychopomp"
+      },
+      {
+        "id": "source:people-places:e5a5e32aea13f3bd8c59",
+        "url": "https://content.penguinrandomhouse.de/content/edition/excerpts_extended/Leseprobe_978-3-453-44108-8.pdf",
+        "title": "Brennen muss Salem — Heyne, 2020, German publisher preview",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-14"
+      },
+      {
+        "id": "source:people-places:b43466f9e79363a8fbef",
+        "url": "https://en.wikipedia.org/wiki/List_of_The_Stand_characters",
+        "title": "List of The Stand characters — Nick Andros, novel subsection",
+        "source_kind": "community",
+        "retrieved_on": "2026-11-14",
+        "attribution": "Wikipedia contributors",
+        "license_notice": "Wikipedia contributors; CC BY-SA 4.0. Factual lead paraphrases only; no copied article prose or images."
+      },
+      {
+        "id": "source:people-places:b73fe86a860cc8bb8366",
+        "url": "https://en.wikipedia.org/wiki/Kurt_Barlow",
+        "title": "Kurt Barlow — History / Salem’s Lot, novel subsection",
+        "source_kind": "community",
+        "retrieved_on": "2026-11-14",
+        "attribution": "Wikipedia contributors",
+        "license_notice": "Wikipedia contributors; CC BY-SA 4.0. Factual lead paraphrases only; no copied article prose or images."
+      },
+      {
+        "id": "source:people-places:d2f3fa52b37ca25ef0f3",
+        "url": "https://en.wikipedia.org/wiki/It_(novel)",
+        "title": "It (novel) — Plot / 1957–1958",
+        "source_kind": "community",
+        "retrieved_on": "2026-11-14",
+        "attribution": "Wikipedia contributors",
+        "license_notice": "Wikipedia contributors; CC BY-SA 4.0. Factual lead paraphrases only; no copied article prose or images."
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:pp:appearance:john-coffey",
+        "subject_id": "character:john-coffey",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "The 1932 prison narrative."
+      },
+      {
+        "id": "assertion:pp:physical:john-coffey:1",
+        "subject_id": "character:john-coffey",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Height: 6 feet 8 inches.",
+        "story_stage": "The 1932 prison narrative."
+      },
+      {
+        "id": "assertion:pp:appearance:edgar-freemantle",
+        "subject_id": "character:edgar-freemantle",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:duma-key",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:duma-key",
+        "story_stage": "After the construction accident, at the beginning of the novel."
+      },
+      {
+        "id": "assertion:pp:physical:edgar-freemantle:1",
+        "subject_id": "character:edgar-freemantle",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:duma-key",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Right arm absent following the accident.",
+        "story_stage": "After the construction accident, at the beginning of the novel."
+      },
+      {
+        "id": "assertion:pp:appearance:paul-sheldon",
+        "subject_id": "character:paul-sheldon",
+        "predicate": "appearance",
+        "context_work_id": "work:misery",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:misery",
+        "story_stage": "Recovery after the opening car accident; subsequent injuries are not included."
+      },
+      {
+        "id": "assertion:pp:physical:paul-sheldon:1",
+        "subject_id": "character:paul-sheldon",
+        "predicate": "physical-feature",
+        "context_work_id": "work:misery",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Both legs are badly injured; he uses a wheelchair.",
+        "story_stage": "Recovery after the opening car accident; subsequent injuries are not included."
+      },
+      {
+        "id": "assertion:pp:appearance:dumpster",
+        "subject_id": "character:dumpster",
+        "predicate": "appearance",
+        "context_work_id": "work:misery",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:misery",
+        "story_stage": "The novel reference identifies Paul Sheldon’s cat; exact scene placement is unverified."
+      },
+      {
+        "id": "assertion:pp:physical:dumpster:1",
+        "subject_id": "character:dumpster",
+        "predicate": "physical-feature",
+        "context_work_id": "work:misery",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A cat with crossed eyes.",
+        "story_stage": "The novel reference identifies Paul Sheldon’s cat; exact scene placement is unverified."
+      },
+      {
+        "id": "assertion:pp:appearance:carrie-white",
+        "subject_id": "character:carrie-white",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:carrie",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:carrie",
+        "story_stage": "Opening school shower scene, before the prom."
+      },
+      {
+        "id": "assertion:pp:physical:carrie-white:1",
+        "subject_id": "character:carrie-white",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:carrie",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Heavy-set build.",
+        "story_stage": "Opening school shower scene, before the prom."
+      },
+      {
+        "id": "assertion:pp:physical:carrie-white:2",
+        "subject_id": "character:carrie-white",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:carrie",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Pimples on her neck, back and buttocks.",
+        "story_stage": "Opening school shower scene, before the prom."
+      },
+      {
+        "id": "assertion:pp:physical:carrie-white:3",
+        "subject_id": "character:carrie-white",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:carrie",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Her wet hair appears colourless in this scene.",
+        "story_stage": "Opening school shower scene, before the prom."
+      },
+      {
+        "id": "assertion:pp:appearance:rita-desjardin",
+        "subject_id": "character:rita-desjardin",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:carrie",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:carrie",
+        "story_stage": "Opening school locker-room scene."
+      },
+      {
+        "id": "assertion:pp:physical:rita-desjardin:1",
+        "subject_id": "character:rita-desjardin",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:carrie",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Slim, with visibly muscular legs.",
+        "story_stage": "Opening school locker-room scene."
+      },
+      {
+        "id": "assertion:pp:physical:rita-desjardin:2",
+        "subject_id": "character:rita-desjardin",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:carrie",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "White shorts and a silver whistle.",
+        "story_stage": "Opening school locker-room scene."
+      },
+      {
+        "id": "assertion:pp:appearance:ben-hanscom",
+        "subject_id": "character:ben-hanscom",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:it",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:it",
+        "story_stage": "Childhood narrative; the adult body is treated separately below."
+      },
+      {
+        "id": "assertion:pp:physical:ben-hanscom:1",
+        "subject_id": "character:ben-hanscom",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:it",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Heavy-set as a child.",
+        "story_stage": "Childhood narrative; the adult body is treated separately below."
+      },
+      {
+        "id": "assertion:pp:physical:ben-hanscom:adult",
+        "subject_id": "character:ben-hanscom",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:it",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "value_text": "Lean in adulthood.",
+        "story_stage": "Adult narrative, after the childhood period."
+      },
+      {
+        "id": "assertion:pp:appearance:randall-flagg",
+        "subject_id": "character:randall-flagg",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:stand",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:stand",
+        "context_version_id": "version:novel:stand:revised",
+        "story_stage": "First roadside introduction in the novel as discussed in the article’s 1990 text reference."
+      },
+      {
+        "id": "assertion:pp:physical:randall-flagg:1",
+        "subject_id": "character:randall-flagg",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:stand",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Tall.",
+        "context_version_id": "version:novel:stand:revised",
+        "story_stage": "First roadside introduction in the novel as discussed in the article’s 1990 text reference."
+      },
+      {
+        "id": "assertion:pp:physical:randall-flagg:2",
+        "subject_id": "character:randall-flagg",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:stand",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Faded jeans, a denim jacket and pointed cowboy boots.",
+        "context_version_id": "version:novel:stand:revised",
+        "story_stage": "First roadside introduction in the novel as discussed in the article’s 1990 text reference."
+      },
+      {
+        "id": "assertion:pp:appearance:jake-chambers",
+        "subject_id": "character:jake-chambers",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:dark-tower-the-gunslinger",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:dark-tower-the-gunslinger",
+        "story_stage": "Childhood companion in The Gunslinger; exact textual revision unverified."
+      },
+      {
+        "id": "assertion:pp:physical:jake-chambers:1",
+        "subject_id": "character:jake-chambers",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:dark-tower-the-gunslinger",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Blond hair.",
+        "story_stage": "Childhood companion in The Gunslinger; exact textual revision unverified."
+      },
+      {
+        "id": "assertion:pp:physical:jake-chambers:2",
+        "subject_id": "character:jake-chambers",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:dark-tower-the-gunslinger",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Blue eyes.",
+        "story_stage": "Childhood companion in The Gunslinger; exact textual revision unverified."
+      },
+      {
+        "id": "assertion:pp:appearance:eldred-jonas",
+        "subject_id": "character:eldred-jonas",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:dark-tower-wizard-and-glass",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:dark-tower-wizard-and-glass",
+        "story_stage": "The Hambry narrative in Wizard and Glass."
+      },
+      {
+        "id": "assertion:pp:physical:eldred-jonas:1",
+        "subject_id": "character:eldred-jonas",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:dark-tower-wizard-and-glass",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "White hair.",
+        "story_stage": "The Hambry narrative in Wizard and Glass."
+      },
+      {
+        "id": "assertion:pp:appearance:susannah-dean",
+        "subject_id": "character:susannah-dean",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "object_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "story_stage": "By the formation of the Susannah identity in The Drawing of the Three."
+      },
+      {
+        "id": "assertion:pp:physical:susannah-dean:1",
+        "subject_id": "character:susannah-dean",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:dark-tower-the-drawing-of-the-three",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "value_text": "Both legs end above the knees.",
+        "story_stage": "By the formation of the Susannah identity in The Drawing of the Three."
+      },
+      {
+        "id": "assertion:pp:appearance:little-sisters-of-eluria",
+        "subject_id": "character:little-sisters-of-eluria",
+        "predicate": "appearance",
+        "context_work_id": "work:short-story:little-sisters-of-eluria",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:short-story:little-sisters-of-eluria",
+        "story_stage": "Their hospital-order presentation in The Little Sisters of Eluria."
+      },
+      {
+        "id": "assertion:pp:physical:little-sisters-of-eluria:1",
+        "subject_id": "character:little-sisters-of-eluria",
+        "predicate": "physical-feature",
+        "context_work_id": "work:short-story:little-sisters-of-eluria",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Religious habits bearing a red rose emblem.",
+        "story_stage": "Their hospital-order presentation in The Little Sisters of Eluria."
+      },
+      {
+        "id": "assertion:pp:appearance:charlie-mcgee",
+        "subject_id": "character:charlie-mcgee",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:firestarter",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:firestarter",
+        "story_stage": "Childhood pursuit described by the novel’s public jacket reference."
+      },
+      {
+        "id": "assertion:pp:physical:charlie-mcgee:1",
+        "subject_id": "character:charlie-mcgee",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:firestarter",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Hair worn in pigtails.",
+        "story_stage": "Childhood pursuit described by the novel’s public jacket reference."
+      },
+      {
+        "id": "assertion:pp:appearance:necromancer",
+        "subject_id": "character:necromancer",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:firestarter",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:firestarter",
+        "story_stage": "The horse Charlie rides on The Shop’s grounds."
+      },
+      {
+        "id": "assertion:pp:physical:necromancer:1",
+        "subject_id": "character:necromancer",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:firestarter",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A horse.",
+        "story_stage": "The horse Charlie rides on The Shop’s grounds."
+      },
+      {
+        "id": "assertion:pp:physical:necromancer:2",
+        "subject_id": "character:necromancer",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:firestarter",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Black coat.",
+        "story_stage": "The horse Charlie rides on The Shop’s grounds."
+      },
+      {
+        "id": "assertion:pp:appearance:atropos",
+        "subject_id": "character:atropos",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:insomnia",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "object_id": "work:novel:insomnia",
+        "story_stage": "The figure’s bald-doctor presentation; exact chapter placement unverified."
+      },
+      {
+        "id": "assertion:pp:physical:atropos:1",
+        "subject_id": "character:atropos",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:insomnia",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "value_text": "Bald head.",
+        "story_stage": "The figure’s bald-doctor presentation; exact chapter placement unverified."
+      },
+      {
+        "id": "assertion:pp:appearance:clotho",
+        "subject_id": "character:clotho",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:insomnia",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "object_id": "work:novel:insomnia",
+        "story_stage": "The figure’s bald-doctor presentation; exact chapter placement unverified."
+      },
+      {
+        "id": "assertion:pp:physical:clotho:1",
+        "subject_id": "character:clotho",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:insomnia",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "value_text": "Bald head.",
+        "story_stage": "The figure’s bald-doctor presentation; exact chapter placement unverified."
+      },
+      {
+        "id": "assertion:pp:appearance:lachesis",
+        "subject_id": "character:lachesis",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:insomnia",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "object_id": "work:novel:insomnia",
+        "story_stage": "The figure’s bald-doctor presentation; exact chapter placement unverified."
+      },
+      {
+        "id": "assertion:pp:physical:lachesis:1",
+        "subject_id": "character:lachesis",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:insomnia",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "value_text": "Bald head.",
+        "story_stage": "The figure’s bald-doctor presentation; exact chapter placement unverified."
+      },
+      {
+        "id": "assertion:pp:appearance:homer-gamache",
+        "subject_id": "character:homer-gamache",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "object_id": "work:novel:needful-things",
+        "story_stage": "The artificial arm mentioned in the novel’s indexed incident; exact prior appearance unverified."
+      },
+      {
+        "id": "assertion:pp:physical:homer-gamache:1",
+        "subject_id": "character:homer-gamache",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:needful-things",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "value_text": "Has an artificial arm.",
+        "story_stage": "The artificial arm mentioned in the novel’s indexed incident; exact prior appearance unverified."
+      },
+      {
+        "id": "assertion:pp:appearance:george-frobisher",
+        "subject_id": "character:george-frobisher",
+        "predicate": "appearance",
+        "context_work_id": "work:play:thin-scenery",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:play:thin-scenery",
+        "story_stage": "Opening stage direction."
+      },
+      {
+        "id": "assertion:pp:physical:george-frobisher:1",
+        "subject_id": "character:george-frobisher",
+        "predicate": "physical-feature",
+        "context_work_id": "work:play:thin-scenery",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "White hair combed back.",
+        "story_stage": "Opening stage direction."
+      },
+      {
+        "id": "assertion:pp:appearance:arnie-cunningham",
+        "subject_id": "character:arnie-cunningham",
+        "predicate": "appearance",
+        "context_work_id": "work:christine",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:christine",
+        "story_stage": "Opening car-purchase scene, before later changes."
+      },
+      {
+        "id": "assertion:pp:physical:arnie-cunningham:1",
+        "subject_id": "character:arnie-cunningham",
+        "predicate": "physical-feature",
+        "context_work_id": "work:christine",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Steel-rimmed glasses.",
+        "story_stage": "Opening car-purchase scene, before later changes."
+      },
+      {
+        "id": "assertion:pp:physical:arnie-cunningham:2",
+        "subject_id": "character:arnie-cunningham",
+        "predicate": "physical-feature",
+        "context_work_id": "work:christine",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A blemished complexion.",
+        "story_stage": "Opening car-purchase scene, before later changes."
+      },
+      {
+        "id": "assertion:pp:physical:arnie-cunningham:3",
+        "subject_id": "character:arnie-cunningham",
+        "predicate": "physical-feature",
+        "context_work_id": "work:christine",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Gray eyes.",
+        "story_stage": "Opening car-purchase scene, before later changes."
+      },
+      {
+        "id": "assertion:pp:appearance:roland-lebay",
+        "subject_id": "character:roland-lebay",
+        "predicate": "appearance",
+        "context_work_id": "work:christine",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:christine",
+        "story_stage": "His first meeting with Arnie and Dennis."
+      },
+      {
+        "id": "assertion:pp:physical:roland-lebay:1",
+        "subject_id": "character:roland-lebay",
+        "predicate": "physical-feature",
+        "context_work_id": "work:christine",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Sparse, long, untidy hair.",
+        "story_stage": "His first meeting with Arnie and Dennis."
+      },
+      {
+        "id": "assertion:pp:physical:roland-lebay:2",
+        "subject_id": "character:roland-lebay",
+        "predicate": "physical-feature",
+        "context_work_id": "work:christine",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Psoriasis visible on his exposed scalp.",
+        "story_stage": "His first meeting with Arnie and Dennis."
+      },
+      {
+        "id": "assertion:pp:physical:roland-lebay:3",
+        "subject_id": "character:roland-lebay",
+        "predicate": "physical-feature",
+        "context_work_id": "work:christine",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A back brace worn without a shirt.",
+        "story_stage": "His first meeting with Arnie and Dennis."
+      },
+      {
+        "id": "assertion:pp:appearance:leland-gaunt",
+        "subject_id": "character:leland-gaunt",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:needful-things",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things",
+        "story_stage": "Initial shopkeeper presentation; subsequent forms are not inferred."
+      },
+      {
+        "id": "assertion:pp:physical:leland-gaunt:1",
+        "subject_id": "character:leland-gaunt",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:needful-things",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Tall.",
+        "story_stage": "Initial shopkeeper presentation; subsequent forms are not inferred."
+      },
+      {
+        "id": "assertion:pp:physical:leland-gaunt:2",
+        "subject_id": "character:leland-gaunt",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:needful-things",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Long hands.",
+        "story_stage": "Initial shopkeeper presentation; subsequent forms are not inferred."
+      },
+      {
+        "id": "assertion:pp:physical:leland-gaunt:3",
+        "subject_id": "character:leland-gaunt",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:needful-things",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A kindly-looking face.",
+        "story_stage": "Initial shopkeeper presentation; subsequent forms are not inferred."
+      },
+      {
+        "id": "assertion:pp:appearance:tom-billingsley",
+        "subject_id": "character:tom-billingsley",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:regulators",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:regulators",
+        "story_stage": "White-haired presentation in The Regulators; exact scene placement unverified."
+      },
+      {
+        "id": "assertion:pp:physical:tom-billingsley:1",
+        "subject_id": "character:tom-billingsley",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:regulators",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "White hair.",
+        "story_stage": "White-haired presentation in The Regulators; exact scene placement unverified."
+      },
+      {
+        "id": "assertion:pp:appearance:nick-andros",
+        "subject_id": "character:nick-andros",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:stand",
+        "verification": "reference-reviewed",
+        "spoiler": true,
+        "object_id": "work:novel:stand",
+        "context_version_id": "version:novel:stand:revised",
+        "story_stage": "After the Shoyo assault in the 1990 revised text; not the original 1978 sequence."
+      },
+      {
+        "id": "assertion:pp:physical:nick-andros:1",
+        "subject_id": "character:nick-andros",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:stand",
+        "verification": "pending",
+        "spoiler": true,
+        "value_text": "Wears an eye patch after the eye injury.",
+        "context_version_id": "version:novel:stand:revised",
+        "story_stage": "After the Shoyo assault in the 1990 revised text; not the original 1978 sequence."
+      },
+      {
+        "id": "assertion:pp:appearance:dud-rogers",
+        "subject_id": "character:dud-rogers",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:salems-lot",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:salems-lot",
+        "story_stage": "Initial novel description; subsequent events and screen presentations excluded."
+      },
+      {
+        "id": "assertion:pp:physical:dud-rogers:1",
+        "subject_id": "character:dud-rogers",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:salems-lot",
+        "verification": "pending",
+        "spoiler": false,
+        "value_text": "A visibly hunched back.",
+        "story_stage": "Initial novel description; subsequent events and screen presentations excluded."
+      },
+      {
+        "id": "assertion:pp:setting:duma-key",
+        "subject_id": "place:duma-key",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:duma-key",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:duma-key",
+        "story_stage": "Edgar’s arrival and early coastal retreat."
+      },
+      {
+        "id": "assertion:pp:environment:duma-key",
+        "subject_id": "place:duma-key",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:duma-key",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A sparsely developed stretch of the Florida coast, with a Gulf-facing beach where shells move with the tide.",
+        "story_stage": "Edgar’s arrival and early coastal retreat."
+      },
+      {
+        "id": "assertion:pp:setting:cold-mountain-penitentiary",
+        "subject_id": "place:cold-mountain-penitentiary",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "The 1930s prison narrative."
+      },
+      {
+        "id": "assertion:pp:environment:cold-mountain-penitentiary",
+        "subject_id": "place:cold-mountain-penitentiary",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A prison whose death-row unit is known as the Green Mile; the prison narrative takes place in the 1930s.",
+        "story_stage": "The 1930s prison narrative."
+      },
+      {
+        "id": "assertion:pp:setting:derry",
+        "subject_id": "place:derry",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:it",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:it",
+        "story_stage": "The 1958 and 1985 setting described by the novel reference."
+      },
+      {
+        "id": "assertion:pp:environment:derry",
+        "subject_id": "place:derry",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:it",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A fictional Maine city with sewers and drains beneath its streets, connecting the childhood and adult settings.",
+        "story_stage": "The 1958 and 1985 setting described by the novel reference."
+      },
+      {
+        "id": "assertion:pp:setting:needful-things-shop",
+        "subject_id": "place:needful-things-shop",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:needful-things",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things",
+        "story_stage": "The shop’s opening week."
+      },
+      {
+        "id": "assertion:pp:environment:needful-things-shop",
+        "subject_id": "place:needful-things-shop",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:needful-things",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A curio shop in Castle Rock, selling a mixture of small collectable objects and unusual items.",
+        "story_stage": "The shop’s opening week."
+      },
+      {
+        "id": "assertion:pp:setting:castle-rock",
+        "subject_id": "place:castle-rock",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:needful-things",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:needful-things",
+        "story_stage": "The autumn week described by Needful Things."
+      },
+      {
+        "id": "assertion:pp:environment:castle-rock",
+        "subject_id": "place:castle-rock",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:needful-things",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A small Maine town whose shops include Needful Things and Polly Chalmers’s sewing business.",
+        "story_stage": "The autumn week described by Needful Things."
+      },
+      {
+        "id": "assertion:pp:setting:frobisher-office",
+        "subject_id": "place:frobisher-office",
+        "predicate": "place-appearance",
+        "context_work_id": "work:play:thin-scenery",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:play:thin-scenery",
+        "story_stage": "Opening stage direction."
+      },
+      {
+        "id": "assertion:pp:environment:frobisher-office",
+        "subject_id": "place:frobisher-office",
+        "predicate": "environment-description",
+        "context_work_id": "work:play:thin-scenery",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A psychiatrist’s consulting room with comfortable, costly-looking furnishings.",
+        "story_stage": "Opening stage direction."
+      },
+      {
+        "id": "assertion:pp:setting:libertyville",
+        "subject_id": "place:libertyville",
+        "predicate": "place-appearance",
+        "context_work_id": "work:christine",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:christine",
+        "story_stage": "The novel’s 1978 suburban setting."
+      },
+      {
+        "id": "assertion:pp:environment:libertyville",
+        "subject_id": "place:libertyville",
+        "predicate": "environment-description",
+        "context_work_id": "work:christine",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A middle-class Pittsburgh suburb, with residential streets and roads forming the novel’s local setting.",
+        "story_stage": "The novel’s 1978 suburban setting."
+      },
+      {
+        "id": "assertion:pp:setting:jerusalems-lot",
+        "subject_id": "place:jerusalems-lot",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:salems-lot",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:salems-lot",
+        "story_stage": "The summer setting, before later changes to the town."
+      },
+      {
+        "id": "assertion:pp:environment:jerusalems-lot",
+        "subject_id": "place:jerusalems-lot",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:salems-lot",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A small New England town of white timber-sided homes, leafy streets and church spires.",
+        "story_stage": "The summer setting, before later changes to the town."
+      },
+      {
+        "id": "assertion:pp:publication:heyne-salem-preview",
+        "subject_id": "work:novel:salems-lot",
+        "predicate": "publication",
+        "context_work_id": "work:novel:salems-lot",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Brennen muss Salem, Heyne, ISBN 9783453441088, 2020 German publication preview.",
+        "context_version_id": "version:novel:salems-lot:de-heyne-2020"
+      },
+      {
+        "id": "assertion:pp:setting:marsten-house",
+        "subject_id": "place:marsten-house",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:salems-lot",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:salems-lot",
+        "context_version_id": "version:novel:salems-lot:de-heyne-2020",
+        "story_stage": "Ben’s first return in the main narrative."
+      },
+      {
+        "id": "assertion:pp:environment:marsten-house",
+        "subject_id": "place:marsten-house",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:salems-lot",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A large house facing the town from a hill, with boarded windows, a sagging roof and an overgrown approach.",
+        "context_version_id": "version:novel:salems-lot:de-heyne-2020",
+        "story_stage": "Ben’s first return in the main narrative."
+      },
+      {
+        "id": "assertion:pp:setting:poplar-street",
+        "subject_id": "place:poplar-street",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:regulators",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:regulators",
+        "story_stage": "The ordinary summer afternoon before the street’s transformation."
+      },
+      {
+        "id": "assertion:pp:environment:poplar-street",
+        "subject_id": "place:poplar-street",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:regulators",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A residential street in Wentworth, Ohio, with family homes, lawns and a corner convenience store.",
+        "story_stage": "The ordinary summer afternoon before the street’s transformation."
+      },
+      {
+        "id": "assertion:pp:setting:mohaine-desert",
+        "subject_id": "place:mohaine-desert",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:dark-tower-the-gunslinger",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:dark-tower-the-gunslinger",
+        "story_stage": "The Gunslinger journey; exact textual revision unverified."
+      },
+      {
+        "id": "assertion:pp:environment:mohaine-desert",
+        "subject_id": "place:mohaine-desert",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:dark-tower-the-gunslinger",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A desert region containing the Way Station where Roland encounters Jake.",
+        "story_stage": "The Gunslinger journey; exact textual revision unverified."
+      },
+      {
+        "id": "assertion:pp:setting:way-station",
+        "subject_id": "place:way-station",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:dark-tower-the-gunslinger",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:dark-tower-the-gunslinger",
+        "story_stage": "The Gunslinger first meeting; exact textual revision unverified."
+      },
+      {
+        "id": "assertion:pp:environment:way-station",
+        "subject_id": "place:way-station",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:dark-tower-the-gunslinger",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A way station within the Mohaine Desert, used as the setting of Roland’s encounter with Jake.",
+        "story_stage": "The Gunslinger first meeting; exact textual revision unverified."
+      },
+      {
+        "id": "assertion:pp:setting:boston",
+        "subject_id": "place:boston",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:cell",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:cell",
+        "story_stage": "Opening city sequence, before the journey north."
+      },
+      {
+        "id": "assertion:pp:environment:boston",
+        "subject_id": "place:boston",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:cell",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "The real city used as Cell’s opening urban setting, including Clayton’s walk along Boylston Street.",
+        "story_stage": "Opening city sequence, before the journey north."
+      },
+      {
+        "id": "assertion:pp:setting:ewen-high-school",
+        "subject_id": "place:ewen-high-school",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:carrie",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:carrie",
+        "story_stage": "Opening school scene, before the prom."
+      },
+      {
+        "id": "assertion:pp:environment:ewen-high-school",
+        "subject_id": "place:ewen-high-school",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:carrie",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A high school whose opening locker-room scene includes shared showers, tiled surfaces and a whirlpool in a corner.",
+        "story_stage": "Opening school scene, before the prom."
+      },
+      {
+        "id": "assertion:pp:setting:shop-firestarter-facility",
+        "subject_id": "place:shop-firestarter-facility",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:firestarter",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:firestarter",
+        "story_stage": "The Shop facility described in the novel’s character index."
+      },
+      {
+        "id": "assertion:pp:environment:shop-firestarter-facility",
+        "subject_id": "place:shop-firestarter-facility",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:firestarter",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A facility with a front desk and outdoor grounds where horses are walked and Charlie rides.",
+        "story_stage": "The Shop facility described in the novel’s character index."
+      },
+      {
+        "id": "assertion:pp:setting:the-barrens",
+        "subject_id": "place:the-barrens",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:it",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:it",
+        "story_stage": "The childhood narrative."
+      },
+      {
+        "id": "assertion:pp:environment:the-barrens",
+        "subject_id": "place:the-barrens",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:it",
+        "verification": "pending",
+        "spoiler": false,
+        "value_text": "An undeveloped marshy area used by the children as a meeting place.",
+        "story_stage": "The childhood narrative."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:pp:appearance:john-coffey",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Coffey, John; Synopsis",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:john-coffey:1",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Coffey, John; Synopsis",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:edgar-freemantle",
+        "source_id": "source:bibliography:7f8acc0a22f9134cfc6f0f13",
+        "locator": "Synopsis; From the Flap → construction accident",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:edgar-freemantle:1",
+        "source_id": "source:bibliography:7f8acc0a22f9134cfc6f0f13",
+        "locator": "Synopsis; From the Flap → construction accident",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:paul-sheldon",
+        "source_id": "source:misery",
+        "locator": "From the Flap → recovery in the farmhouse",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:paul-sheldon:1",
+        "source_id": "source:misery",
+        "locator": "From the Flap → recovery in the farmhouse",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:dumpster",
+        "source_id": "source:misery",
+        "locator": "Characters → Dumpster",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:dumpster:1",
+        "source_id": "source:misery",
+        "locator": "Characters → Dumpster",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:carrie-white",
+        "source_id": "source:people-places:a7ccef2f7aab95d9ba1a",
+        "locator": "Excerpt → opening Ewen High shower scene",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Publisher’s opening excerpt, not a complete novel collation. The colourless appearance is explicitly limited to wet hair; no permanent hair colour is inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:carrie-white:1",
+        "source_id": "source:people-places:a7ccef2f7aab95d9ba1a",
+        "locator": "Excerpt → opening Ewen High shower scene",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Publisher’s opening excerpt, not a complete novel collation. The colourless appearance is explicitly limited to wet hair; no permanent hair colour is inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:carrie-white:2",
+        "source_id": "source:people-places:a7ccef2f7aab95d9ba1a",
+        "locator": "Excerpt → opening Ewen High shower scene",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Publisher’s opening excerpt, not a complete novel collation. The colourless appearance is explicitly limited to wet hair; no permanent hair colour is inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:carrie-white:3",
+        "source_id": "source:people-places:a7ccef2f7aab95d9ba1a",
+        "locator": "Excerpt → opening Ewen High shower scene",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Publisher’s opening excerpt, not a complete novel collation. The colourless appearance is explicitly limited to wet hair; no permanent hair colour is inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:rita-desjardin",
+        "source_id": "source:bibliography:211d4f2fd19cbf8b66ec74e6",
+        "locator": "Characters → Desjardin, Rita L.",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "The official character entry supplies the name; the publisher excerpt supplies the visible features of Miss Desjardin. No actor’s appearance is used."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:rita-desjardin:1",
+        "source_id": "source:people-places:a7ccef2f7aab95d9ba1a",
+        "locator": "Excerpt → Miss Desjardin enters the locker room",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "The official character entry supplies the name; the publisher excerpt supplies the visible features of Miss Desjardin. No actor’s appearance is used."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:rita-desjardin:2",
+        "source_id": "source:people-places:a7ccef2f7aab95d9ba1a",
+        "locator": "Excerpt → Miss Desjardin enters the locker room",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "The official character entry supplies the name; the publisher excerpt supplies the visible features of Miss Desjardin. No actor’s appearance is used."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:ben-hanscom",
+        "source_id": "source:people-places:8e3b76703a321fdc9b6b",
+        "locator": "Paragraphs beginning “Returning to IT” and “Fat is feminizing”",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Named literary essay about the novel; factual body-description paraphrase only, not the essay’s judgement about character or worth. No numeric weight or film appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:ben-hanscom:1",
+        "source_id": "source:people-places:8e3b76703a321fdc9b6b",
+        "locator": "Paragraphs beginning “Returning to IT” and “Fat is feminizing”",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Named literary essay about the novel; factual body-description paraphrase only, not the essay’s judgement about character or worth. No numeric weight or film appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:ben-hanscom:adult",
+        "source_id": "source:people-places:8e3b76703a321fdc9b6b",
+        "locator": "Paragraph beginning “Fat is feminizing” → Ben’s adulthood",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Secondary literary essay describes the later change. Do not replace the childhood feature; the later-stage description is spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:randall-flagg",
+        "source_id": "source:people-places:3cb42c499e1c2b6ad0bd",
+        "locator": "Printed p. 75 / PDF p. 8, section 4 → The Stand; source edition identified on printed p. 69",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Secondary scholarly reading, citing a 1990 NEL text and novel p. 226. The page has not been checked in that edition directly. Earlier text and screen costumes are not asserted."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:randall-flagg:1",
+        "source_id": "source:people-places:3cb42c499e1c2b6ad0bd",
+        "locator": "Printed p. 75 / PDF p. 8, section 4 → The Stand; source edition identified on printed p. 69",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Secondary scholarly reading, citing a 1990 NEL text and novel p. 226. The page has not been checked in that edition directly. Earlier text and screen costumes are not asserted."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:randall-flagg:2",
+        "source_id": "source:people-places:3cb42c499e1c2b6ad0bd",
+        "locator": "Printed p. 75 / PDF p. 8, section 4 → The Stand; source edition identified on printed p. 69",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Secondary scholarly reading, citing a 1990 NEL text and novel p. 226. The page has not been checked in that edition directly. Earlier text and screen costumes are not asserted."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:jake-chambers",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "JAKE CHAMBERS",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:jake-chambers:1",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "JAKE CHAMBERS",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:jake-chambers:2",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "JAKE CHAMBERS",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:eldred-jonas",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "BIG COFFIN HUNTERS → Jonas, Wizard and Glass",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:eldred-jonas:1",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "BIG COFFIN HUNTERS → Jonas, Wizard and Glass",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:susannah-dean",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "SUSANNAH DEAN → legs and formation of the identity",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary guide explicitly connects the prior injury to this identity. The feature and identity-stage description are protected; no earlier uninjured-stage claim is made."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:susannah-dean:1",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "SUSANNAH DEAN → legs and formation of the identity",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary guide explicitly connects the prior injury to this identity. The feature and identity-stage description are protected; no earlier uninjured-stage claim is made."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:little-sisters-of-eluria",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "LITTLE SISTERS OF ELURIA",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "A collective identity, counted separately from individual human characters. The literary short story is named explicitly; no individual sister’s face or comic artwork is imported."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:little-sisters-of-eluria:1",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "LITTLE SISTERS OF ELURIA",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "A collective identity, counted separately from individual human characters. The literary short story is named explicitly; no individual sister’s face or comic artwork is imported."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:charlie-mcgee",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "From the Flap → description of the child pursued by The Shop",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:charlie-mcgee:1",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "From the Flap → description of the child pursued by The Shop",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:necromancer",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Necromancer",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:necromancer:1",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Necromancer",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:necromancer:2",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Necromancer",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:atropos",
+        "source_id": "source:bibliography:2fa10b639d82d7c114998f59",
+        "locator": "Characters → Atropos, identified as bald doctor #3",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "One limited visible feature, not a complete portrait. The identity and presentation belong to the novel’s revelations and are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:atropos:1",
+        "source_id": "source:bibliography:2fa10b639d82d7c114998f59",
+        "locator": "Characters → Atropos, identified as bald doctor #3",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "One limited visible feature, not a complete portrait. The identity and presentation belong to the novel’s revelations and are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:clotho",
+        "source_id": "source:bibliography:2fa10b639d82d7c114998f59",
+        "locator": "Characters → Clotho, identified as bald doctor #1",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "One limited visible feature, not a complete portrait. The identity and presentation belong to the novel’s revelations and are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:clotho:1",
+        "source_id": "source:bibliography:2fa10b639d82d7c114998f59",
+        "locator": "Characters → Clotho, identified as bald doctor #1",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "One limited visible feature, not a complete portrait. The identity and presentation belong to the novel’s revelations and are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:lachesis",
+        "source_id": "source:bibliography:2fa10b639d82d7c114998f59",
+        "locator": "Characters → Lachesis, identified as bald doctor #2",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "One limited visible feature, not a complete portrait. The identity and presentation belong to the novel’s revelations and are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:lachesis:1",
+        "source_id": "source:bibliography:2fa10b639d82d7c114998f59",
+        "locator": "Characters → Lachesis, identified as bald doctor #2",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "One limited visible feature, not a complete portrait. The identity and presentation belong to the novel’s revelations and are spoiler-protected."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:homer-gamache",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Characters → Gamache, Homer",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "The source supports the visible prosthesis but describes it through a plot event. The incident is omitted from the trait; the record remains protected. No identity merge with a same-named person in The Dark Half."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:homer-gamache:1",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Characters → Gamache, Homer",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "The source supports the visible prosthesis but describes it through a plot event. The incident is omitted from the trait; the record remains protected. No identity merge with a same-named person in The Dark Half."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:george-frobisher",
+        "source_id": "source:short:43f7d6e7d5d597206e4dee44",
+        "locator": "Public opening stage direction, Ploughshares issue 133, Summer 2017",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Only the public opening of the published dramatic text was checked. No inferred costume beyond that visible preview and no claim to full-text verification."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:george-frobisher:1",
+        "source_id": "source:short:43f7d6e7d5d597206e4dee44",
+        "locator": "Public opening stage direction, Ploughshares issue 133, Summer 2017",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Only the public opening of the published dramatic text was checked. No inferred costume beyond that visible preview and no claim to full-text verification."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:arnie-cunningham",
+        "source_id": "source:people-places:cbae48f054acd2f26811",
+        "locator": "Excerpt → chapter 1, First Views; glasses at first sighting, complexion and eye description later in the same scene",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:arnie-cunningham:1",
+        "source_id": "source:people-places:cbae48f054acd2f26811",
+        "locator": "Excerpt → chapter 1, First Views; glasses at first sighting, complexion and eye description later in the same scene",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:arnie-cunningham:2",
+        "source_id": "source:people-places:cbae48f054acd2f26811",
+        "locator": "Excerpt → chapter 1, First Views; glasses at first sighting, complexion and eye description later in the same scene",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:arnie-cunningham:3",
+        "source_id": "source:people-places:cbae48f054acd2f26811",
+        "locator": "Excerpt → chapter 1, First Views; glasses at first sighting, complexion and eye description later in the same scene",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:roland-lebay",
+        "source_id": "source:people-places:cbae48f054acd2f26811",
+        "locator": "Excerpt → chapter 1, First Views; seller’s entrance and self-identification",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:roland-lebay:1",
+        "source_id": "source:people-places:cbae48f054acd2f26811",
+        "locator": "Excerpt → chapter 1, First Views; seller’s entrance and self-identification",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:roland-lebay:2",
+        "source_id": "source:people-places:cbae48f054acd2f26811",
+        "locator": "Excerpt → chapter 1, First Views; seller’s entrance and self-identification",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:roland-lebay:3",
+        "source_id": "source:people-places:cbae48f054acd2f26811",
+        "locator": "Excerpt → chapter 1, First Views; seller’s entrance and self-identification",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:leland-gaunt",
+        "source_id": "source:people-places:a1ba21ec85ed1bcac5da",
+        "locator": "PDF p. 10 / manuscript p. 9 → paragraph beginning “The shop proprietor”",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Scholarly secondary account of the novel; not a direct edition check. Changing eye colours are not collapsed into one permanent eye colour."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:leland-gaunt:1",
+        "source_id": "source:people-places:a1ba21ec85ed1bcac5da",
+        "locator": "PDF p. 10 / manuscript p. 9 → paragraph beginning “The shop proprietor”",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Scholarly secondary account of the novel; not a direct edition check. Changing eye colours are not collapsed into one permanent eye colour."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:leland-gaunt:2",
+        "source_id": "source:people-places:a1ba21ec85ed1bcac5da",
+        "locator": "PDF p. 10 / manuscript p. 9 → paragraph beginning “The shop proprietor”",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Scholarly secondary account of the novel; not a direct edition check. Changing eye colours are not collapsed into one permanent eye colour."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:leland-gaunt:3",
+        "source_id": "source:people-places:a1ba21ec85ed1bcac5da",
+        "locator": "PDF p. 10 / manuscript p. 9 → paragraph beginning “The shop proprietor”",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Scholarly secondary account of the novel; not a direct edition check. Changing eye colours are not collapsed into one permanent eye colour."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:tom-billingsley",
+        "source_id": "source:bibliography:77af7f9874e91dda0919f9be",
+        "locator": "Characters → Billingsley, Tom (Old Doc); Einstein, Albert",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "The character’s own index row spells Billingsley; the Einstein cross-reference spells Billingsly while explicitly describing Tom’s hair. This within-page spelling variation is noted, not a cross-novel identity merge with Desperation."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:tom-billingsley:1",
+        "source_id": "source:bibliography:77af7f9874e91dda0919f9be",
+        "locator": "Characters → Billingsley, Tom (Old Doc); Einstein, Albert",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "The character’s own index row spells Billingsley; the Einstein cross-reference spells Billingsly while explicitly describing Tom’s hair. This within-page spelling variation is noted, not a cross-novel identity merge with Desperation."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:nick-andros",
+        "source_id": "source:bibliography:c855ab5d21639b33c32cee50",
+        "locator": "Characters → Andros, Nick",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "The version-specific physical claim is a community lead only. Verify the 1990 textual sequence independently; no transfer to the original version is accepted."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:nick-andros:1",
+        "source_id": "source:people-places:b43466f9e79363a8fbef",
+        "locator": "Novel characters → Nick Andros; comparison of 1978 and 1990 injury sequences",
+        "stance": "lead",
+        "checked_on": "2026-11-14",
+        "scope_note": "The version-specific physical claim is a community lead only. Verify the 1990 textual sequence independently; no transfer to the original version is accepted."
+      },
+      {
+        "assertion_id": "assertion:pp:appearance:dud-rogers",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Characters → Rogers, Dud",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Only the novel-history subsection supplies this physical lead. The source’s adaptation sections and actors are excluded; independent literary confirmation remains open."
+      },
+      {
+        "assertion_id": "assertion:pp:physical:dud-rogers:1",
+        "source_id": "source:people-places:b73fe86a860cc8bb8366",
+        "locator": "History → Salem’s Lot; novel encounter with Dud Rogers",
+        "stance": "lead",
+        "checked_on": "2026-11-14",
+        "scope_note": "Only the novel-history subsection supplies this physical lead. The source’s adaptation sections and actors are excluded; independent literary confirmation remains open."
+      },
+      {
+        "assertion_id": "assertion:pp:setting:duma-key",
+        "source_id": "source:bibliography:7f8acc0a22f9134cfc6f0f13",
+        "locator": "From the Flap → Edgar’s rented house and coast",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:duma-key",
+        "source_id": "source:bibliography:7f8acc0a22f9134cfc6f0f13",
+        "locator": "From the Flap → Edgar’s rented house and coast",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary public reference, manually checked; not a complete novel or named-edition/page verification. No screen performance, artwork or later life-stage facts inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:setting:cold-mountain-penitentiary",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Synopsis; From the Flap → prison and death-row facility",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "A limited institutional setting description. No state, real prison architecture, filming location or green floor material inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:cold-mountain-penitentiary",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Synopsis; From the Flap → prison and death-row facility",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "A limited institutional setting description. No state, real prison architecture, filming location or green floor material inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:setting:derry",
+        "source_id": "source:bibliography:8a4fed47b9f48ab8053f4934",
+        "locator": "Synopsis; From the Flap → city and underground drains",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "City-level orientation only. Bangor as a source of inspiration does not make Derry a real city or establish a street map."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:derry",
+        "source_id": "source:bibliography:8a4fed47b9f48ab8053f4934",
+        "locator": "Synopsis; From the Flap → city and underground drains",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "City-level orientation only. Bangor as a source of inspiration does not make Derry a real city or establish a street map."
+      },
+      {
+        "assertion_id": "assertion:pp:setting:needful-things-shop",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Synopsis; Inspiration → small-town curio shop",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "The shop is separate from the novel identity. Interior colours, furnishings, lighting and a floor plan are unverified."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:needful-things-shop",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Synopsis; Inspiration → small-town curio shop",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "The shop is separate from the novel identity. Interior colours, furnishings, lighting and a floor plan are unverified."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:needful-things-shop",
+        "source_id": "source:people-places:a1ba21ec85ed1bcac5da",
+        "locator": "PDF p. 10 / manuscript p. 9 → varied merchandise and backroom",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Secondary corroboration of the merchandise-based environment; no inferred architectural details."
+      },
+      {
+        "assertion_id": "assertion:pp:setting:castle-rock",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Synopsis; From the Flap → small Maine town and local businesses",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Town-level orientation, not a complete architectural description. No road layout or real geographical coordinates inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:castle-rock",
+        "source_id": "source:bibliography:e02d3081d1c5b04ff3050351",
+        "locator": "Synopsis; From the Flap → small Maine town and local businesses",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Town-level orientation, not a complete architectural description. No road layout or real geographical coordinates inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:setting:frobisher-office",
+        "source_id": "source:short:43f7d6e7d5d597206e4dee44",
+        "locator": "Public opening stage direction",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Editorial place label, not an asserted proper name. Only the public opening was checked; no colours or individual pieces of furniture inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:frobisher-office",
+        "source_id": "source:short:43f7d6e7d5d597206e4dee44",
+        "locator": "Public opening stage direction",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Editorial place label, not an asserted proper name. Only the public opening was checked; no colours or individual pieces of furniture inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:setting:libertyville",
+        "source_id": "source:christine",
+        "locator": "From the Flap → setting and Libertyville streets",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Fictional community, distinct from real towns with this name and from film locations."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:libertyville",
+        "source_id": "source:christine",
+        "locator": "From the Flap → setting and Libertyville streets",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Fictional community, distinct from real towns with this name and from film locations."
+      },
+      {
+        "assertion_id": "assertion:pp:setting:jerusalems-lot",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Synopsis; From the Flap → town description",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "The town in the novel, not an automatic merge with the earlier historical setting of the short story Jerusalem’s Lot. Architectural details of film sets excluded."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:jerusalems-lot",
+        "source_id": "source:bibliography:5751f6e9efd85b3fd0a47e20",
+        "locator": "Synopsis; From the Flap → town description",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "The town in the novel, not an automatic merge with the earlier historical setting of the short story Jerusalem’s Lot. Architectural details of film sets excluded."
+      },
+      {
+        "assertion_id": "assertion:pp:publication:heyne-salem-preview",
+        "source_id": "source:people-places:e5a5e32aea13f3bd8c59",
+        "locator": "Publisher preview cover, publication panel and German text",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Metadata of this publisher preview only; translator identity and collation against English text remain unverified.",
+        "edition_id": "edition:salems-lot:heyne-9783453441088"
+      },
+      {
+        "assertion_id": "assertion:pp:setting:marsten-house",
+        "source_id": "source:people-places:e5a5e32aea13f3bd8c59",
+        "locator": "Brennen muss Salem, printed pp. 29–30 / PDF pp. 25–26, Ben’s return to the house",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "English factual paraphrase of the named German publisher excerpt. Evidence is limited to this translated text; no English wording, universal edition match or film façade is asserted.",
+        "edition_id": "edition:salems-lot:heyne-9783453441088"
+      },
+      {
+        "assertion_id": "assertion:pp:environment:marsten-house",
+        "source_id": "source:people-places:e5a5e32aea13f3bd8c59",
+        "locator": "Brennen muss Salem, printed pp. 29–30 / PDF pp. 25–26, Ben’s return to the house",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "English factual paraphrase of the named German publisher excerpt. Evidence is limited to this translated text; no English wording, universal edition match or film façade is asserted.",
+        "edition_id": "edition:salems-lot:heyne-9783453441088"
+      },
+      {
+        "assertion_id": "assertion:pp:setting:poplar-street",
+        "source_id": "source:bibliography:77af7f9874e91dda0919f9be",
+        "locator": "Synopsis; From the Flap → ordinary summer afternoon",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Initial environment only. Later transformed buildings are excluded; Desperation’s settings are not merged with it."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:poplar-street",
+        "source_id": "source:bibliography:77af7f9874e91dda0919f9be",
+        "locator": "Synopsis; From the Flap → ordinary summer afternoon",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Initial environment only. Later transformed buildings are excluded; Desperation’s settings are not merged with it."
+      },
+      {
+        "assertion_id": "assertion:pp:setting:mohaine-desert",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "JAKE CHAMBERS → Way Station in the Mohaine Desert",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited geographical orientation. The guide names the desert and station; terrain colours, distances and a map are not established."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:mohaine-desert",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "JAKE CHAMBERS → Way Station in the Mohaine Desert",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited geographical orientation. The guide names the desert and station; terrain colours, distances and a map are not established."
+      },
+      {
+        "assertion_id": "assertion:pp:setting:way-station",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "JAKE CHAMBERS → first meeting in the Way Station",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "A location inside the separately catalogued desert, not a second region. Only desert surroundings are established; station construction and furnishings remain unverified."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:way-station",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "JAKE CHAMBERS → first meeting in the Way Station",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "A location inside the separately catalogued desert, not a second region. Only desert surroundings are established; station construction and furnishings remain unverified."
+      },
+      {
+        "assertion_id": "assertion:pp:setting:boston",
+        "source_id": "source:bibliography:bcf31f91c967f81ce4e5cdf6",
+        "locator": "From the Flap → October 1, Clayton on Boylston Street; Synopsis",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Real geographical identity, fictional events. This is a literary setting description, not current travel information, a filming location or a claim that the events occurred."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:boston",
+        "source_id": "source:bibliography:bcf31f91c967f81ce4e5cdf6",
+        "locator": "From the Flap → October 1, Clayton on Boylston Street; Synopsis",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Real geographical identity, fictional events. This is a literary setting description, not current travel information, a filming location or a claim that the events occurred."
+      },
+      {
+        "assertion_id": "assertion:pp:setting:ewen-high-school",
+        "source_id": "source:people-places:a7ccef2f7aab95d9ba1a",
+        "locator": "Excerpt → opening school locker room and shared showers",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Only the opening publisher excerpt is described. The name is not the name of a film school or a real school being used as its counterpart."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:ewen-high-school",
+        "source_id": "source:people-places:a7ccef2f7aab95d9ba1a",
+        "locator": "Excerpt → opening school locker room and shared showers",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Only the opening publisher excerpt is described. The name is not the name of a film school or a real school being used as its counterpart."
+      },
+      {
+        "assertion_id": "assertion:pp:setting:shop-firestarter-facility",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Necromancer; ?, Henry; ?, Duane; ?, Josie",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Editorial label for the physical facility, distinct from the agency as an organisation. Only the indexed front desk and horse grounds are described; no address or architectural plan inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:shop-firestarter-facility",
+        "source_id": "source:bibliography:19267e0da8ca8706170946ab",
+        "locator": "Characters → Necromancer; ?, Henry; ?, Duane; ?, Josie",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Editorial label for the physical facility, distinct from the agency as an organisation. Only the indexed front desk and horse grounds are described; no address or architectural plan inferred."
+      },
+      {
+        "assertion_id": "assertion:pp:setting:the-barrens",
+        "source_id": "source:bibliography:8a4fed47b9f48ab8053f4934",
+        "locator": "From the Flap → Ben’s escape into the Barrens",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Community environmental lead; the official jacket reference establishes the named location, but not its marshy character. Do not infer real Bangor terrain."
+      },
+      {
+        "assertion_id": "assertion:pp:environment:the-barrens",
+        "source_id": "source:people-places:d2f3fa52b37ca25ef0f3",
+        "locator": "Plot → 1957–1958, Ben’s escape into the Barrens",
+        "stance": "lead",
+        "checked_on": "2026-11-14",
+        "scope_note": "Community environmental lead; the official jacket reference establishes the named location, but not its marshy character. Do not infer real Bangor terrain."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:pp:physical:john-coffey:1",
+        "category": "height"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:edgar-freemantle:1",
+        "category": "other-visible"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:paul-sheldon:1",
+        "category": "other-visible"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:dumpster:1",
+        "category": "eyes"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:carrie-white:1",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:carrie-white:2",
+        "category": "skin"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:carrie-white:3",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:rita-desjardin:1",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:rita-desjardin:2",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:ben-hanscom:1",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:ben-hanscom:adult",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:randall-flagg:1",
+        "category": "height"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:randall-flagg:2",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:jake-chambers:1",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:jake-chambers:2",
+        "category": "eyes"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:eldred-jonas:1",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:susannah-dean:1",
+        "category": "other-visible"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:little-sisters-of-eluria:1",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:charlie-mcgee:1",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:necromancer:1",
+        "category": "species"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:necromancer:2",
+        "category": "other-visible"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:atropos:1",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:clotho:1",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:lachesis:1",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:homer-gamache:1",
+        "category": "other-visible"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:george-frobisher:1",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:arnie-cunningham:1",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:arnie-cunningham:2",
+        "category": "skin"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:arnie-cunningham:3",
+        "category": "eyes"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:roland-lebay:1",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:roland-lebay:2",
+        "category": "skin"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:roland-lebay:3",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:leland-gaunt:1",
+        "category": "height"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:leland-gaunt:2",
+        "category": "other-visible"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:leland-gaunt:3",
+        "category": "face"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:tom-billingsley:1",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:nick-andros:1",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp:physical:dud-rogers:1",
+        "category": "build"
+      }
+    ],
+    "research_task": [
+      {
+        "id": "research:pp:nick-andros",
+        "entity_id": "character:nick-andros",
+        "reason": "literary-physical-evidence",
+        "source_id": "source:people-places:b43466f9e79363a8fbef",
+        "detail": "Community reference gives a scoped physical-description lead. Check a literary excerpt or independent editorial reference before accepting it. The version-specific physical claim is a community lead only. Verify the 1990 textual sequence independently; no transfer to the original version is accepted."
+      },
+      {
+        "id": "research:pp:dud-rogers",
+        "entity_id": "character:dud-rogers",
+        "reason": "literary-physical-evidence",
+        "source_id": "source:people-places:b73fe86a860cc8bb8366",
+        "detail": "Community reference gives a scoped physical-description lead. Check a literary excerpt or independent editorial reference before accepting it. Only the novel-history subsection supplies this physical lead. The source’s adaptation sections and actors are excluded; independent literary confirmation remains open."
+      },
+      {
+        "id": "research:pp:the-barrens",
+        "entity_id": "place:the-barrens",
+        "reason": "literary-environment-evidence",
+        "source_id": "source:people-places:d2f3fa52b37ca25ef0f3",
+        "detail": "Place appearance is supported by the official novel page; the more specific environmental lead still needs a non-community literary reference. No mapping to real terrain is accepted."
+      }
+    ]
+  }
+}

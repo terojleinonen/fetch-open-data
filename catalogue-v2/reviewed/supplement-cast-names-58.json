@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:dean-evers",
+        "kind": "character",
+        "label": "Dean Evers",
+        "slug": "dean-evers"
+      },
+      {
+        "id": "character:ellie-face-in-the-crowd",
+        "kind": "character",
+        "label": "Ellie (A Face in the Crowd)",
+        "slug": "ellie-face-in-the-crowd"
+      },
+      {
+        "id": "character:dr-young-face-in-the-crowd",
+        "kind": "character",
+        "label": "Dr. Young (A Face in the Crowd)",
+        "slug": "dr-young-face-in-the-crowd"
+      },
+      {
+        "id": "character:george-hallas",
+        "kind": "character",
+        "label": "George Hallas",
+        "slug": "george-hallas"
+      },
+      {
+        "id": "character:leonard-bradley",
+        "kind": "character",
+        "label": "Leonard Bradley",
+        "slug": "leonard-bradley"
+      },
+      {
+        "id": "character:boy-bad-little-kid",
+        "kind": "character",
+        "label": "The Boy (Bad Little Kid)",
+        "slug": "boy-bad-little-kid"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:dean-evers",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ellie-face-in-the-crowd",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dr-young-face-in-the-crowd",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-hallas",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:leonard-bradley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:boy-bad-little-kid",
+        "character_kind": "unknown"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast58:a-face-in-the-crowd:dean-evers",
+        "subject_id": "character:dean-evers",
+        "predicate": "appearance",
+        "object_id": "work:short-story:a-face-in-the-crowd",
+        "context_work_id": "work:short-story:a-face-in-the-crowd",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast58:a-face-in-the-crowd:ellie-face-in-the-crowd",
+        "subject_id": "character:ellie-face-in-the-crowd",
+        "predicate": "appearance",
+        "object_id": "work:short-story:a-face-in-the-crowd",
+        "context_work_id": "work:short-story:a-face-in-the-crowd",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast58:a-face-in-the-crowd:dr-young-face-in-the-crowd",
+        "subject_id": "character:dr-young-face-in-the-crowd",
+        "predicate": "appearance",
+        "object_id": "work:short-story:a-face-in-the-crowd",
+        "context_work_id": "work:short-story:a-face-in-the-crowd",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast58:bad-little-kid:george-hallas",
+        "subject_id": "character:george-hallas",
+        "predicate": "appearance",
+        "object_id": "work:short-story:bad-little-kid",
+        "context_work_id": "work:short-story:bad-little-kid",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast58:bad-little-kid:leonard-bradley",
+        "subject_id": "character:leonard-bradley",
+        "predicate": "appearance",
+        "object_id": "work:short-story:bad-little-kid",
+        "context_work_id": "work:short-story:bad-little-kid",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast58:bad-little-kid:boy-bad-little-kid",
+        "subject_id": "character:boy-bad-little-kid",
+        "predicate": "appearance",
+        "object_id": "work:short-story:bad-little-kid",
+        "context_work_id": "work:short-story:bad-little-kid",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast58:a-face-in-the-crowd:dean-evers",
+        "source_id": "source:short:660df966000d08a8e990734a",
+        "locator": "Official synopsis: Dean Evers",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast58:a-face-in-the-crowd:ellie-face-in-the-crowd",
+        "source_id": "source:cast58:atlas",
+        "locator": "Literary character index: Ellie",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast58:a-face-in-the-crowd:dr-young-face-in-the-crowd",
+        "source_id": "source:cast58:atlas",
+        "locator": "Literary character index: Dr. Young",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast58:bad-little-kid:george-hallas",
+        "source_id": "source:short:27f9cab1c242e2237431f308",
+        "locator": "Official synopsis: George Hallas",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast58:bad-little-kid:leonard-bradley",
+        "source_id": "source:short:27f9cab1c242e2237431f308",
+        "locator": "Official synopsis: Leonard Bradley",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast58:bad-little-kid:boy-bad-little-kid",
+        "source_id": "source:short:27f9cab1c242e2237431f308",
+        "locator": "Official synopsis: the mysterious boy in Hallas’s account",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast58:a-face-in-the-crowd:dean-evers",
+        "character_id": "character:dean-evers",
+        "work_id": "work:short-story:a-face-in-the-crowd",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast58:a-face-in-the-crowd:ellie-face-in-the-crowd",
+        "character_id": "character:ellie-face-in-the-crowd",
+        "work_id": "work:short-story:a-face-in-the-crowd",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast58:a-face-in-the-crowd:dr-young-face-in-the-crowd",
+        "character_id": "character:dr-young-face-in-the-crowd",
+        "work_id": "work:short-story:a-face-in-the-crowd",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast58:bad-little-kid:george-hallas",
+        "character_id": "character:george-hallas",
+        "work_id": "work:short-story:bad-little-kid",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast58:bad-little-kid:leonard-bradley",
+        "character_id": "character:leonard-bradley",
+        "work_id": "work:short-story:bad-little-kid",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast58:bad-little-kid:boy-bad-little-kid",
+        "character_id": "character:boy-bad-little-kid",
+        "work_id": "work:short-story:bad-little-kid",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast58:atlas",
+        "url": "https://thekingatlas.com/single-book-characters/story-a-face-in-the-crowd/",
+        "title": "The King Atlas — A Face in the Crowd, literary character index",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "viewport": {
+    "width": 320,
+    "height": 844
+  },
+  "checks": [
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/",
+      "theme": "noir"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/works",
+      "theme": "noir"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/adaptations",
+      "theme": "noir"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/characters",
+      "theme": "noir"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/places",
+      "theme": "noir"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/timeline",
+      "theme": "noir"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/sources",
+      "theme": "noir"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/works/blaze",
+      "theme": "noir"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/multiverse/graph",
+      "theme": "noir"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/multiverse",
+      "theme": "noir"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/library",
+      "theme": "noir"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/characters/the-stand",
+      "theme": "noir"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/characters/the-institute",
+      "theme": "noir"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/library/trails",
+      "theme": "noir"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/",
+      "theme": "ivory"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/works",
+      "theme": "ivory"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/adaptations",
+      "theme": "ivory"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/characters",
+      "theme": "ivory"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/places",
+      "theme": "ivory"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/timeline",
+      "theme": "ivory"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/sources",
+      "theme": "ivory"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/works/blaze",
+      "theme": "ivory"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/multiverse/graph",
+      "theme": "ivory"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/multiverse",
+      "theme": "ivory"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/library",
+      "theme": "ivory"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/characters/the-stand",
+      "theme": "ivory"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/characters/the-institute",
+      "theme": "ivory"
+    },
+    {
+      "mainWidth": 320,
+      "overflow": false,
+      "path": "/library/trails",
+      "theme": "ivory"
+    }
+  ]
+}

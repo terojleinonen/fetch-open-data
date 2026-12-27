@@ -1,0 +1,346 @@
+{
+  "sourceCount": 12,
+  "sourceBytes": 31643610,
+  "outputCount": 48,
+  "outputBytes": 2169518,
+  "largeBudgetBytes": 120000,
+  "smallBudgetBytes": 45000,
+  "files": [
+    {
+      "file": "margaret-white-light-large.avif",
+      "bytes": 52237,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "margaret-white-light-large.webp",
+      "bytes": 66396,
+      "width": 768,
+      "height": 1024,
+      "quality": 78
+    },
+    {
+      "file": "margaret-white-light-small.avif",
+      "bytes": 15726,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "margaret-white-light-small.webp",
+      "bytes": 20764,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "margaret-white-dark-large.avif",
+      "bytes": 34278,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "margaret-white-dark-large.webp",
+      "bytes": 39784,
+      "width": 768,
+      "height": 1024,
+      "quality": 78
+    },
+    {
+      "file": "margaret-white-dark-small.avif",
+      "bytes": 10208,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "margaret-white-dark-small.webp",
+      "bytes": 10812,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "henry-bowers-light-large.avif",
+      "bytes": 73472,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "henry-bowers-light-large.webp",
+      "bytes": 94106,
+      "width": 768,
+      "height": 1024,
+      "quality": 78
+    },
+    {
+      "file": "henry-bowers-light-small.avif",
+      "bytes": 19622,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "henry-bowers-light-small.webp",
+      "bytes": 26232,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "henry-bowers-dark-large.avif",
+      "bytes": 53113,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "henry-bowers-dark-large.webp",
+      "bytes": 59348,
+      "width": 768,
+      "height": 1024,
+      "quality": 78
+    },
+    {
+      "file": "henry-bowers-dark-small.avif",
+      "bytes": 14647,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "henry-bowers-dark-small.webp",
+      "bytes": 16852,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "charlie-mcgee-light-large.avif",
+      "bytes": 64702,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "charlie-mcgee-light-large.webp",
+      "bytes": 82644,
+      "width": 768,
+      "height": 1024,
+      "quality": 78
+    },
+    {
+      "file": "charlie-mcgee-light-small.avif",
+      "bytes": 19473,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "charlie-mcgee-light-small.webp",
+      "bytes": 26648,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "charlie-mcgee-dark-large.avif",
+      "bytes": 55885,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "charlie-mcgee-dark-large.webp",
+      "bytes": 65868,
+      "width": 768,
+      "height": 1024,
+      "quality": 78
+    },
+    {
+      "file": "charlie-mcgee-dark-small.avif",
+      "bytes": 15578,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "charlie-mcgee-dark-small.webp",
+      "bytes": 18568,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "george-stark-light-large.avif",
+      "bytes": 64812,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "george-stark-light-large.webp",
+      "bytes": 81768,
+      "width": 768,
+      "height": 1024,
+      "quality": 78
+    },
+    {
+      "file": "george-stark-light-small.avif",
+      "bytes": 19802,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "george-stark-light-small.webp",
+      "bytes": 27354,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "george-stark-dark-large.avif",
+      "bytes": 55755,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "george-stark-dark-large.webp",
+      "bytes": 62782,
+      "width": 768,
+      "height": 1024,
+      "quality": 78
+    },
+    {
+      "file": "george-stark-dark-small.avif",
+      "bytes": 15739,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "george-stark-dark-small.webp",
+      "bytes": 18354,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "kurt-barlow-light-large.avif",
+      "bytes": 64959,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "kurt-barlow-light-large.webp",
+      "bytes": 82854,
+      "width": 768,
+      "height": 1024,
+      "quality": 78
+    },
+    {
+      "file": "kurt-barlow-light-small.avif",
+      "bytes": 19034,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "kurt-barlow-light-small.webp",
+      "bytes": 25392,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "kurt-barlow-dark-large.avif",
+      "bytes": 43579,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "kurt-barlow-dark-large.webp",
+      "bytes": 44820,
+      "width": 768,
+      "height": 1024,
+      "quality": 78
+    },
+    {
+      "file": "kurt-barlow-dark-small.avif",
+      "bytes": 12658,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "kurt-barlow-dark-small.webp",
+      "bytes": 13262,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "blaine-the-mono-light-large.avif",
+      "bytes": 105661,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "blaine-the-mono-light-large.webp",
+      "bytes": 116030,
+      "width": 768,
+      "height": 1024,
+      "quality": 54
+    },
+    {
+      "file": "blaine-the-mono-light-small.avif",
+      "bytes": 26217,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "blaine-the-mono-light-small.webp",
+      "bytes": 43634,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    },
+    {
+      "file": "blaine-the-mono-dark-large.avif",
+      "bytes": 94389,
+      "width": 768,
+      "height": 1024,
+      "quality": 57
+    },
+    {
+      "file": "blaine-the-mono-dark-large.webp",
+      "bytes": 118044,
+      "width": 768,
+      "height": 1024,
+      "quality": 69
+    },
+    {
+      "file": "blaine-the-mono-dark-small.avif",
+      "bytes": 22170,
+      "width": 384,
+      "height": 512,
+      "quality": 57
+    },
+    {
+      "file": "blaine-the-mono-dark-small.webp",
+      "bytes": 33486,
+      "width": 384,
+      "height": 512,
+      "quality": 78
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "filename": "public/art/backgrounds/reading-dark-v1.avif",
+    "width": 1600,
+    "height": 900,
+    "bytes": 17429
+  },
+  {
+    "filename": "public/art/backgrounds/reading-dark-v1.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 27142
+  },
+  {
+    "filename": "public/art/backgrounds/reading-light-v1.avif",
+    "width": 1600,
+    "height": 900,
+    "bytes": 16186
+  },
+  {
+    "filename": "public/art/backgrounds/reading-light-v1.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 18012
+  }
+]

@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "scope": "Partial cast: ten outer-story humans and one embedded play character. Ten new identities without physical traits; one geographically oriented place. Tony identity held for spoiler-aware review.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:jack-torrance",
+        "kind": "character",
+        "label": "Jack Torrance",
+        "slug": "jack-torrance"
+      },
+      {
+        "id": "character:wendy-torrance",
+        "kind": "character",
+        "label": "Wendy Torrance",
+        "slug": "wendy-torrance"
+      },
+      {
+        "id": "character:danny-torrance",
+        "kind": "character",
+        "label": "Danny Torrance",
+        "slug": "danny-torrance"
+      },
+      {
+        "id": "character:dick-hallorann",
+        "kind": "character",
+        "label": "Dick Hallorann",
+        "slug": "dick-hallorann"
+      },
+      {
+        "id": "character:overlook-maintenance-watson",
+        "kind": "character",
+        "label": "Watson (Overlook maintenance)",
+        "slug": "overlook-maintenance-watson"
+      },
+      {
+        "id": "character:larry-durkin",
+        "kind": "character",
+        "label": "Larry Durkin",
+        "slug": "larry-durkin"
+      },
+      {
+        "id": "character:bill-edmonds",
+        "kind": "character",
+        "label": "Dr. Bill Edmonds",
+        "slug": "bill-edmonds"
+      },
+      {
+        "id": "character:albert-shockley",
+        "kind": "character",
+        "label": "Albert Shockley",
+        "slug": "albert-shockley"
+      },
+      {
+        "id": "character:george-hatfield",
+        "kind": "character",
+        "label": "George Hatfield",
+        "slug": "george-hatfield"
+      },
+      {
+        "id": "character:gary-benson",
+        "kind": "character",
+        "label": "Gary Benson",
+        "slug": "gary-benson"
+      },
+      {
+        "id": "place:sidewinder",
+        "kind": "place",
+        "label": "Sidewinder",
+        "slug": "sidewinder"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:jack-torrance",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:wendy-torrance",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:danny-torrance",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dick-hallorann",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:overlook-maintenance-watson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:larry-durkin",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bill-edmonds",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:albert-shockley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-hatfield",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gary-benson",
+        "character_kind": "human"
+      }
+    ],
+    "place": [
+      {
+        "id": "place:sidewinder",
+        "place_kind": "fictional"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast11:jack-torrance",
+        "subject_id": "character:jack-torrance",
+        "predicate": "appearance",
+        "object_id": "work:the-shining",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Novel-level participation; individual scenes and later forms not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast11:wendy-torrance",
+        "subject_id": "character:wendy-torrance",
+        "predicate": "appearance",
+        "object_id": "work:the-shining",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Novel-level participation; individual scenes and later forms not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast11:danny-torrance",
+        "subject_id": "character:danny-torrance",
+        "predicate": "appearance",
+        "object_id": "work:the-shining",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Novel-level participation; individual scenes and later forms not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast11:dick-hallorann",
+        "subject_id": "character:dick-hallorann",
+        "predicate": "appearance",
+        "object_id": "work:the-shining",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Novel-level participation; individual scenes and later forms not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast11:overlook-maintenance-watson",
+        "subject_id": "character:overlook-maintenance-watson",
+        "predicate": "appearance",
+        "object_id": "work:the-shining",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Novel-level participation; individual scenes and later forms not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast11:larry-durkin",
+        "subject_id": "character:larry-durkin",
+        "predicate": "appearance",
+        "object_id": "work:the-shining",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Novel-level participation; individual scenes and later forms not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast11:bill-edmonds",
+        "subject_id": "character:bill-edmonds",
+        "predicate": "appearance",
+        "object_id": "work:the-shining",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Novel-level participation; individual scenes and later forms not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast11:albert-shockley",
+        "subject_id": "character:albert-shockley",
+        "predicate": "appearance",
+        "object_id": "work:the-shining",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Novel-level participation; individual scenes and later forms not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast11:george-hatfield",
+        "subject_id": "character:george-hatfield",
+        "predicate": "appearance",
+        "object_id": "work:the-shining",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Novel-level participation; individual scenes and later forms not asserted.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast11:gary-benson",
+        "subject_id": "character:gary-benson",
+        "predicate": "appearance",
+        "object_id": "work:the-shining",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Character in Jack’s play within the novel.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast11:sidewinder:place-appearance",
+        "subject_id": "place:sidewinder",
+        "predicate": "place-appearance",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Jack’s job interview.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:the-shining"
+      },
+      {
+        "id": "assertion:cast11:sidewinder:environment-description",
+        "subject_id": "place:sidewinder",
+        "predicate": "environment-description",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Jack’s job interview.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A town east of the Overlook, linked to the hotel by mountain roads that close through the winter."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast11:jack-torrance",
+        "source_id": "source:the-shining",
+        "locator": "Characters → Torrance, John Daniel (Jack)",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. No actor likeness, historical-name mention, occupation-based physical inference or plot outcome imported. Watson’s first name is not supplied; he is not merged with his father or grandfather."
+      },
+      {
+        "assertion_id": "assertion:cast11:wendy-torrance",
+        "source_id": "source:the-shining",
+        "locator": "Characters → Torrance, Winnifred (Wendy)",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. No actor likeness, historical-name mention, occupation-based physical inference or plot outcome imported. Watson’s first name is not supplied; he is not merged with his father or grandfather."
+      },
+      {
+        "assertion_id": "assertion:cast11:danny-torrance",
+        "source_id": "source:the-shining",
+        "locator": "Characters → Torrance, Daniel Anthony (Danny or Doc)",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. No actor likeness, historical-name mention, occupation-based physical inference or plot outcome imported. Watson’s first name is not supplied; he is not merged with his father or grandfather."
+      },
+      {
+        "assertion_id": "assertion:cast11:dick-hallorann",
+        "source_id": "source:the-shining",
+        "locator": "Characters → Hallorann, Dick",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. No actor likeness, historical-name mention, occupation-based physical inference or plot outcome imported. Watson’s first name is not supplied; he is not merged with his father or grandfather."
+      },
+      {
+        "assertion_id": "assertion:cast11:overlook-maintenance-watson",
+        "source_id": "source:the-shining",
+        "locator": "Characters → Watson, ?",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. No actor likeness, historical-name mention, occupation-based physical inference or plot outcome imported. Watson’s first name is not supplied; he is not merged with his father or grandfather."
+      },
+      {
+        "assertion_id": "assertion:cast11:larry-durkin",
+        "source_id": "source:the-shining",
+        "locator": "Characters → Durkin, Larry",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. No actor likeness, historical-name mention, occupation-based physical inference or plot outcome imported. Watson’s first name is not supplied; he is not merged with his father or grandfather."
+      },
+      {
+        "assertion_id": "assertion:cast11:bill-edmonds",
+        "source_id": "source:the-shining",
+        "locator": "Characters → Edmonds, Dr. Bill",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. No actor likeness, historical-name mention, occupation-based physical inference or plot outcome imported. Watson’s first name is not supplied; he is not merged with his father or grandfather."
+      },
+      {
+        "assertion_id": "assertion:cast11:albert-shockley",
+        "source_id": "source:the-shining",
+        "locator": "Characters → Shockley, Albert",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. No actor likeness, historical-name mention, occupation-based physical inference or plot outcome imported. Watson’s first name is not supplied; he is not merged with his father or grandfather."
+      },
+      {
+        "assertion_id": "assertion:cast11:george-hatfield",
+        "source_id": "source:the-shining",
+        "locator": "Characters → Hatfield, George",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. No actor likeness, historical-name mention, occupation-based physical inference or plot outcome imported. Watson’s first name is not supplied; he is not merged with his father or grandfather."
+      },
+      {
+        "assertion_id": "assertion:cast11:gary-benson",
+        "source_id": "source:the-shining",
+        "locator": "Characters → Benson, Gary",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary participation only. No actor likeness, historical-name mention, occupation-based physical inference or plot outcome imported. Watson’s first name is not supplied; he is not merged with his father or grandfather."
+      },
+      {
+        "assertion_id": "assertion:cast11:sidewinder:place-appearance",
+        "source_id": "source:people-places-02:362e94d22d6925ebe1fe",
+        "locator": "Excerpt, chapter 1: Ullman describes the nearest town and seasonal road closures.",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited geographic and seasonal orientation only. No street layout, buildings or film-set features inferred. Public publisher excerpt, not verification of an entire edition."
+      },
+      {
+        "assertion_id": "assertion:cast11:sidewinder:environment-description",
+        "source_id": "source:people-places-02:362e94d22d6925ebe1fe",
+        "locator": "Excerpt, chapter 1: Ullman describes the nearest town and seasonal road closures.",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited geographic and seasonal orientation only. No street layout, buildings or film-set features inferred. Public publisher excerpt, not verification of an entire edition."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast11:jack-torrance",
+        "character_id": "character:jack-torrance",
+        "work_id": "work:the-shining",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection, not a publisher ranking. An embedded play character is not an Overlook participant.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast11:wendy-torrance",
+        "character_id": "character:wendy-torrance",
+        "work_id": "work:the-shining",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection, not a publisher ranking. An embedded play character is not an Overlook participant.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast11:danny-torrance",
+        "character_id": "character:danny-torrance",
+        "work_id": "work:the-shining",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection, not a publisher ranking. An embedded play character is not an Overlook participant.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast11:dick-hallorann",
+        "character_id": "character:dick-hallorann",
+        "work_id": "work:the-shining",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection, not a publisher ranking. An embedded play character is not an Overlook participant.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast11:overlook-maintenance-watson",
+        "character_id": "character:overlook-maintenance-watson",
+        "work_id": "work:the-shining",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection, not a publisher ranking. An embedded play character is not an Overlook participant.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast11:larry-durkin",
+        "character_id": "character:larry-durkin",
+        "work_id": "work:the-shining",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection, not a publisher ranking. An embedded play character is not an Overlook participant.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast11:bill-edmonds",
+        "character_id": "character:bill-edmonds",
+        "work_id": "work:the-shining",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection, not a publisher ranking. An embedded play character is not an Overlook participant.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast11:albert-shockley",
+        "character_id": "character:albert-shockley",
+        "work_id": "work:the-shining",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection, not a publisher ranking. An embedded play character is not an Overlook participant.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast11:george-hatfield",
+        "character_id": "character:george-hatfield",
+        "work_id": "work:the-shining",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial literary selection, not a publisher ranking. An embedded play character is not an Overlook participant.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast11:gary-benson",
+        "character_id": "character:gary-benson",
+        "work_id": "work:the-shining",
+        "role": "unclassified",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Editorial prominence in a partial literary selection, not a publisher ranking. An embedded play character is not an Overlook participant.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:stuart-ullman",
+        "character_id": "character:stuart-ullman",
+        "work_id": "work:the-shining",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial classification in a partial literary cast, independent of physical evidence.",
+        "reviewed_on": "2026-11-14"
+      }
+    ],
+    "research_task": [
+      {
+        "id": "research:shining:tony-identity",
+        "entity_id": "character:danny-torrance",
+        "source_id": "source:the-shining",
+        "reason": "character-identity",
+        "detail": "The official Tony entry connects the identity to Danny. Do not create an independent character from the separate index row. Review edition-specific narrative context and spoiler-safe presentation before adding a name variant or future-stage identity claim."
+      }
+    ]
+  }
+}

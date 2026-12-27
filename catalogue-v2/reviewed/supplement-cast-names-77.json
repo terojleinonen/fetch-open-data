@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-27",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:willie-shearman",
+        "kind": "character",
+        "label": "Willie Shearman",
+        "slug": "willie-shearman"
+      },
+      {
+        "id": "character:soames-extra-hour",
+        "kind": "character",
+        "label": "Soames (The Extra Hour)",
+        "slug": "soames-extra-hour"
+      },
+      {
+        "id": "character:jim-danton",
+        "kind": "character",
+        "label": "Jim Danton",
+        "slug": "jim-danton"
+      },
+      {
+        "id": "character:jeff-davis-jumper",
+        "kind": "character",
+        "label": "Jeff Davis",
+        "slug": "jeff-davis-jumper"
+      },
+      {
+        "id": "character:robert-steppes",
+        "kind": "character",
+        "label": "Robert Steppes",
+        "slug": "robert-steppes"
+      },
+      {
+        "id": "character:dr-thorpe-rush-call",
+        "kind": "character",
+        "label": "Dr. Thorpe (Rush Call)",
+        "slug": "dr-thorpe-rush-call"
+      },
+      {
+        "id": "character:tommy-hill-cannibals",
+        "kind": "character",
+        "label": "Tommy Hill",
+        "slug": "tommy-hill-cannibals"
+      },
+      {
+        "id": "character:rinaldi-cannibals",
+        "kind": "character",
+        "label": "Rinaldi (The Cannibals)",
+        "slug": "rinaldi-cannibals"
+      },
+      {
+        "id": "character:larry-talman",
+        "kind": "character",
+        "label": "Larry Talman",
+        "slug": "larry-talman"
+      },
+      {
+        "id": "character:reina-durrel",
+        "kind": "character",
+        "label": "Reina Durrel",
+        "slug": "reina-durrel"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:willie-shearman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:soames-extra-hour",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jim-danton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jeff-davis-jumper",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:robert-steppes",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dr-thorpe-rush-call",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tommy-hill-cannibals",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:rinaldi-cannibals",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:larry-talman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:reina-durrel",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast77:blind-willie:willie-shearman",
+        "subject_id": "character:willie-shearman",
+        "predicate": "appearance",
+        "object_id": "work:novella:blind-willie",
+        "context_work_id": "work:novella:blind-willie",
+        "story_stage": "1999 Hearts in Atlantis revision",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast77:extra-hour:soames-extra-hour",
+        "subject_id": "character:soames-extra-hour",
+        "predicate": "appearance",
+        "object_id": "work:short-story:extra-hour",
+        "context_work_id": "work:short-story:extra-hour",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast77:extra-hour:jim-danton",
+        "subject_id": "character:jim-danton",
+        "predicate": "appearance",
+        "object_id": "work:short-story:extra-hour",
+        "context_work_id": "work:short-story:extra-hour",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast77:jumper:jeff-davis-jumper",
+        "subject_id": "character:jeff-davis-jumper",
+        "predicate": "appearance",
+        "object_id": "work:short-story:jumper",
+        "context_work_id": "work:short-story:jumper",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast77:jumper:robert-steppes",
+        "subject_id": "character:robert-steppes",
+        "predicate": "appearance",
+        "object_id": "work:short-story:jumper",
+        "context_work_id": "work:short-story:jumper",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast77:rush-call:dr-thorpe-rush-call",
+        "subject_id": "character:dr-thorpe-rush-call",
+        "predicate": "appearance",
+        "object_id": "work:short-story:rush-call",
+        "context_work_id": "work:short-story:rush-call",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast77:cannibals:tommy-hill-cannibals",
+        "subject_id": "character:tommy-hill-cannibals",
+        "predicate": "appearance",
+        "object_id": "work:novel:cannibals",
+        "context_work_id": "work:novel:cannibals",
+        "story_stage": "Manuscript pp. 8–11; opening viewpoint in the published excerpt",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast77:cannibals:rinaldi-cannibals",
+        "subject_id": "character:rinaldi-cannibals",
+        "predicate": "appearance",
+        "object_id": "work:novel:cannibals",
+        "context_work_id": "work:novel:cannibals",
+        "story_stage": "Manuscript p. 7; building superintendent",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast77:aftermath:larry-talman",
+        "subject_id": "character:larry-talman",
+        "predicate": "appearance",
+        "object_id": "work:novella:aftermath",
+        "context_work_id": "work:novella:aftermath",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast77:aftermath:reina-durrel",
+        "subject_id": "character:reina-durrel",
+        "predicate": "appearance",
+        "object_id": "work:novella:aftermath",
+        "context_work_id": "work:novella:aftermath",
+        "story_stage": "Literary participation.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast77:blind-willie:willie-shearman",
+        "source_id": "source:cast77:blind-willie",
+        "locator": "1999 Hearts in Atlantis revision",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast77:extra-hour:soames-extra-hour",
+        "source_id": "source:short:ea9f0264ef1db31079835fa5",
+        "locator": "Soames",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast77:extra-hour:jim-danton",
+        "source_id": "source:short:ea9f0264ef1db31079835fa5",
+        "locator": "Jim Danton",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast77:jumper:jeff-davis-jumper",
+        "source_id": "source:cast77:jumper",
+        "locator": "Jeff Davis",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast77:jumper:robert-steppes",
+        "source_id": "source:cast77:jumper",
+        "locator": "Robert Steppes",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast77:rush-call:dr-thorpe-rush-call",
+        "source_id": "source:cast77:rush-call",
+        "locator": "Dr. Thorpe",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast77:cannibals:tommy-hill-cannibals",
+        "source_id": "source:cast77:cannibals",
+        "locator": "Manuscript pp. 8–11; opening viewpoint in the published excerpt",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast77:cannibals:rinaldi-cannibals",
+        "source_id": "source:cast77:cannibals",
+        "locator": "Manuscript p. 7; building superintendent",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast77:aftermath:larry-talman",
+        "source_id": "source:cast77:aftermath",
+        "locator": "Larry Talman",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      },
+      {
+        "assertion_id": "assertion:cast77:aftermath:reina-durrel",
+        "source_id": "source:cast77:aftermath",
+        "locator": "Reina Durrel",
+        "stance": "supports",
+        "checked_on": "2026-11-27",
+        "scope_note": "Names-only literary evidence; role selection is editorial."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast77:blind-willie:willie-shearman",
+        "character_id": "character:willie-shearman",
+        "work_id": "work:novella:blind-willie",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Scope: 1999 Hearts in Atlantis revision.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast77:extra-hour:soames-extra-hour",
+        "character_id": "character:soames-extra-hour",
+        "work_id": "work:short-story:extra-hour",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast77:extra-hour:jim-danton",
+        "character_id": "character:jim-danton",
+        "work_id": "work:short-story:extra-hour",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast77:jumper:jeff-davis-jumper",
+        "character_id": "character:jeff-davis-jumper",
+        "work_id": "work:short-story:jumper",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast77:jumper:robert-steppes",
+        "character_id": "character:robert-steppes",
+        "work_id": "work:short-story:jumper",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast77:rush-call:dr-thorpe-rush-call",
+        "character_id": "character:dr-thorpe-rush-call",
+        "work_id": "work:short-story:rush-call",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast77:cannibals:tommy-hill-cannibals",
+        "character_id": "character:tommy-hill-cannibals",
+        "work_id": "work:novel:cannibals",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Scope: Manuscript pp. 8–11; opening viewpoint in the published excerpt.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast77:cannibals:rinaldi-cannibals",
+        "character_id": "character:rinaldi-cannibals",
+        "work_id": "work:novel:cannibals",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Scope: Manuscript p. 7; building superintendent.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast77:aftermath:larry-talman",
+        "character_id": "character:larry-talman",
+        "work_id": "work:novella:aftermath",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast77:aftermath:reina-durrel",
+        "character_id": "character:reina-durrel",
+        "work_id": "work:novella:aftermath",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources.",
+        "reviewed_on": "2026-11-27"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast77:blind-willie",
+        "url": "https://www.ebsco.com/research-starters/literature-and-writing/hearts-atlantis-stephen-king/",
+        "title": "EBSCO — Hearts in Atlantis, Blind Willie",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast77:jumper",
+        "url": "https://en.wikipedia.org/wiki/Jumper_(short_story)",
+        "title": "Jumper — literary synopsis",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast77:rush-call",
+        "url": "https://en.wikipedia.org/wiki/Rush_Call",
+        "title": "Rush Call — literary synopsis",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast77:cannibals",
+        "url": "https://stephenking.com/assets/Include/Downloads/TheCannibalsExcerpt.pdf",
+        "title": "StephenKing.com — The Cannibals, manuscript excerpt",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      },
+      {
+        "id": "source:cast77:aftermath",
+        "url": "https://patcoston.com/StephenKing/StephenKing-TheAftermath.aspx",
+        "title": "Patrick Coston — The Aftermath, manuscript plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-27",
+        "license_notice": "Names and original metadata only."
+      }
+    ]
+  }
+}

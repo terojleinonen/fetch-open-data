@@ -1,0 +1,51 @@
+{
+  "mode": "Built-in image_gen",
+  "common": "Use case: photorealistic-natural. Asset: cinematic wide website hero background, landscape 16:9. A real architectural photograph with restrained literary supernatural unease, evergreen, ivory, old brass, tactile wood. Wide establishing view; keep the left third visually quiet for HTML headline; main architecture across center and right, generous space above for navigation. NO text, letters, typography, signs, logos, watermarks, borders or UI. Not a book cover. High-end film still, natural details, minimal grain. ",
+  "scenes": [
+    {
+      "id": "home",
+      "light": "a grand old library seen from its entrance, central aisle, a remote arched door at vanishing point Warm calm early morning daylight, believable welcoming order, pale ivory stone and subdued sage accents. Everything appears safe.",
+      "dark": "Use case: lighting-weather / precise-object-edit. Edit target: the supplied light architectural hero. Create its DARK / THE TRUTH companion. Night reveals the truth. Preserve the exact library, camera, walls, furniture, lens and framing. The remote arched doorway now opens into an impossibly deep corridor, with a tiny distant dark tower silhouette beyond it. Cold moonlight, restrained warm lamps. No creatures in foreground. Keep composition and architecture registered to the original so switching images feels like a revelation. Photorealistic cinema still, evergreen shadows, aged brass and charcoal. Keep left third quiet for readable HTML copy. NO text, letters, logos, watermark, borders or UI. Wide landscape hero."
+    },
+    {
+      "id": "works",
+      "light": "a vast orderly library stacks room with tall bookshelves and a small wooden book trolley, long receding aisle Warm calm early morning daylight, believable welcoming order, pale ivory stone and subdued sage accents. Everything appears safe.",
+      "dark": "Use case: lighting-weather / precise-object-edit. Edit target: the supplied light architectural hero. Create its DARK / THE TRUTH companion. Night reveals the truth. Preserve exact camera, room, trolley and shelves. The main shelf aisle curves subtly into impossible depth; a few narrow gaps between books leak distant amber and cold blue light from other places. All surfaces remain photographic. No floating books. Keep composition and architecture registered to the original so switching images feels like a revelation. Photorealistic cinema still, evergreen shadows, aged brass and charcoal. Keep left third quiet for readable HTML copy. NO text, letters, logos, watermark, borders or UI. Wide landscape hero."
+    },
+    {
+      "id": "characters",
+      "light": "a gallery in an old library with framed anonymous painted portraits along a wall, no identifiable real people, empty foreground Warm calm early morning daylight, believable welcoming order, pale ivory stone and subdued sage accents. Everything appears safe.",
+      "dark": "Use case: lighting-weather / precise-object-edit. Edit target: the supplied light architectural hero. Create its DARK / THE TRUTH companion. Night reveals the truth. Preserve exact camera, room and frame arrangement. A few portrait frames are now empty, their occupants absent; one wall shadow has a subtly different pose from the portrait above it. No famous faces, no gore, restrained psychological horror. Keep composition and architecture registered to the original so switching images feels like a revelation. Photorealistic cinema still, evergreen shadows, aged brass and charcoal. Keep left third quiet for readable HTML copy. NO text, letters, logos, watermark, borders or UI. Wide landscape hero."
+    },
+    {
+      "id": "places",
+      "light": "a library cartography room, a large antique unlabelled map on the far wall with several unlabelled landscape photographs and a globe Warm calm early morning daylight, believable welcoming order, pale ivory stone and subdued sage accents. Everything appears safe.",
+      "dark": "Use case: lighting-weather / precise-object-edit. Edit target: the supplied light architectural hero. Create its DARK / THE TRUTH companion. Night reveals the truth. Preserve exact camera, table and room. The unlabelled map's thin roads extend subtly past its frame onto the wall, and one framed landscape is now a real opening into a misty forest. Keep map text-free. No impossible perspective elsewhere. Keep composition and architecture registered to the original so switching images feels like a revelation. Photorealistic cinema still, evergreen shadows, aged brass and charcoal. Keep left third quiet for readable HTML copy. NO text, letters, logos, watermark, borders or UI. Wide landscape hero."
+    },
+    {
+      "id": "adaptations",
+      "light": "an elegant empty old cinema, rows of seats, a closed velvet curtain over the screen Warm calm early morning daylight, believable welcoming order, pale ivory stone and subdued sage accents. Everything appears safe.",
+      "dark": "Use case: lighting-weather / precise-object-edit. Edit target: the supplied light architectural hero. Create its DARK / THE TRUTH companion. Night reveals the truth. Preserve exact room, camera and cinema seats. The curtain has parted and the movie screen contains a physically open narrow doorway; faint amber light from it falls naturally across the empty seats. No figures, no film imagery. Keep composition and architecture registered to the original so switching images feels like a revelation. Photorealistic cinema still, evergreen shadows, aged brass and charcoal. Keep left third quiet for readable HTML copy. NO text, letters, logos, watermark, borders or UI. Wide landscape hero."
+    },
+    {
+      "id": "desk",
+      "light": "a librarian's broad wooden desk with a green banker lamp, blank borrowing card, closed book, empty wooden chair and shelves Warm calm early morning daylight, believable welcoming order, pale ivory stone and subdued sage accents. Everything appears safe.",
+      "dark": "Use case: lighting-weather / precise-object-edit. Edit target: the supplied light architectural hero. Create its DARK / THE TRUTH companion. Night reveals the truth. Preserve exact camera, table, lamp and chair. Only the green lamp and moonlight illuminate the desk. A faint seated human-shaped shadow falls where the empty chair stands; a small text-free route map replaces the blank card. No visible person. Keep composition and architecture registered to the original so switching images feels like a revelation. Photorealistic cinema still, evergreen shadows, aged brass and charcoal. Keep left third quiet for readable HTML copy. NO text, letters, logos, watermark, borders or UI. Wide landscape hero."
+    },
+    {
+      "id": "trails",
+      "light": "an opened antique book on a reading table, a single plain burgundy ribbon bookmark extending across the table towards a distant doorway Warm calm early morning daylight, believable welcoming order, pale ivory stone and subdued sage accents. Everything appears safe.",
+      "dark": "Use case: lighting-weather / precise-object-edit. Edit target: the supplied light architectural hero. Create its DARK / THE TRUTH companion. Night reveals the truth. Preserve exact camera, room, table and book. The ribbon becomes a thin continuous red thread that leaves the book, crosses the floor and passes through the distant doorway into a barely visible otherworldly landscape. Restrained moonlit atmosphere, readable physical detail. Keep composition and architecture registered to the original so switching images feels like a revelation. Photorealistic cinema still, evergreen shadows, aged brass and charcoal. Keep left third quiet for readable HTML copy. NO text, letters, logos, watermark, borders or UI. Wide landscape hero."
+    },
+    {
+      "id": "multiverse",
+      "light": "a museum-like library observatory containing a beautiful unlabelled celestial atlas and brass armillary sphere, distant arched window Warm calm early morning daylight, believable welcoming order, pale ivory stone and subdued sage accents. Everything appears safe.",
+      "dark": "Use case: lighting-weather / precise-object-edit. Edit target: the supplied light architectural hero. Create its DARK / THE TRUTH companion. Night reveals the truth. Preserve exact camera, room, atlas and armillary sphere. The arched window is now an opening onto a distant dark tower among fractured layers of landscapes under an alien sky. The tower is remote and subtle; the room remains photographic, not a fantasy painting. Keep composition and architecture registered to the original so switching images feels like a revelation. Photorealistic cinema still, evergreen shadows, aged brass and charcoal. Keep left third quiet for readable HTML copy. NO text, letters, logos, watermark, borders or UI. Wide landscape hero."
+    },
+    {
+      "id": "sources",
+      "light": "a library research archive table with blank catalogue cards, reference volumes and a small reading lamp, precise orderly filing drawers Warm calm early morning daylight, believable welcoming order, pale ivory stone and subdued sage accents. Everything appears safe.",
+      "dark": "Use case: lighting-weather / precise-object-edit. Edit target: the supplied light architectural hero. Create its DARK / THE TRUTH companion. Night reveals the truth. Preserve exact camera, archive, drawers and table. The room recedes into deep darkness while a precise warm lamp pool keeps the blank cards, reference books and factual objects sharply visible. An almost imperceptible second doorway appears between filing cabinets. No writing. Keep composition and architecture registered to the original so switching images feels like a revelation. Photorealistic cinema still, evergreen shadows, aged brass and charcoal. Keep left third quiet for readable HTML copy. NO text, letters, logos, watermark, borders or UI. Wide landscape hero."
+    }
+  ]
+}

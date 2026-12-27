@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:john-tell",
+        "kind": "character",
+        "label": "John Tell",
+        "slug": "john-tell"
+      },
+      {
+        "id": "character:paul-jannings",
+        "kind": "character",
+        "label": "Paul Jannings",
+        "slug": "paul-jannings"
+      },
+      {
+        "id": "character:doris-freeman",
+        "kind": "character",
+        "label": "Doris Freeman",
+        "slug": "doris-freeman"
+      },
+      {
+        "id": "character:lonnie-freeman",
+        "kind": "character",
+        "label": "Lonnie Freeman",
+        "slug": "lonnie-freeman"
+      },
+      {
+        "id": "character:ted-vetter",
+        "kind": "character",
+        "label": "Ted Vetter",
+        "slug": "ted-vetter"
+      },
+      {
+        "id": "character:robert-farnham",
+        "kind": "character",
+        "label": "Robert Farnham",
+        "slug": "robert-farnham"
+      },
+      {
+        "id": "character:john-graham-rainy",
+        "kind": "character",
+        "label": "John Graham (Rainy Season)",
+        "slug": "john-graham-rainy"
+      },
+      {
+        "id": "character:elise-graham",
+        "kind": "character",
+        "label": "Elise Graham",
+        "slug": "elise-graham"
+      },
+      {
+        "id": "character:willow-residents-rainy",
+        "kind": "character",
+        "label": "Willow Residents (Rainy Season)",
+        "slug": "willow-residents-rainy"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:john-tell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:paul-jannings",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:doris-freeman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lonnie-freeman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ted-vetter",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:robert-farnham",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:john-graham-rainy",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:elise-graham",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:willow-residents-rainy",
+        "character_kind": "collective"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast44:sneakers:john-tell",
+        "subject_id": "character:john-tell",
+        "predicate": "appearance",
+        "object_id": "work:short-story:sneakers",
+        "context_work_id": "work:short-story:sneakers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast44:sneakers:paul-jannings",
+        "subject_id": "character:paul-jannings",
+        "predicate": "appearance",
+        "object_id": "work:short-story:sneakers",
+        "context_work_id": "work:short-story:sneakers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast44:crouch-end:doris-freeman",
+        "subject_id": "character:doris-freeman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:crouch-end",
+        "context_work_id": "work:short-story:crouch-end",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast44:crouch-end:lonnie-freeman",
+        "subject_id": "character:lonnie-freeman",
+        "predicate": "appearance",
+        "object_id": "work:short-story:crouch-end",
+        "context_work_id": "work:short-story:crouch-end",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast44:crouch-end:ted-vetter",
+        "subject_id": "character:ted-vetter",
+        "predicate": "appearance",
+        "object_id": "work:short-story:crouch-end",
+        "context_work_id": "work:short-story:crouch-end",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast44:crouch-end:robert-farnham",
+        "subject_id": "character:robert-farnham",
+        "predicate": "appearance",
+        "object_id": "work:short-story:crouch-end",
+        "context_work_id": "work:short-story:crouch-end",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast44:rainy-season:john-graham-rainy",
+        "subject_id": "character:john-graham-rainy",
+        "predicate": "appearance",
+        "object_id": "work:short-story:rainy-season",
+        "context_work_id": "work:short-story:rainy-season",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast44:rainy-season:elise-graham",
+        "subject_id": "character:elise-graham",
+        "predicate": "appearance",
+        "object_id": "work:short-story:rainy-season",
+        "context_work_id": "work:short-story:rainy-season",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast44:rainy-season:willow-residents-rainy",
+        "subject_id": "character:willow-residents-rainy",
+        "predicate": "appearance",
+        "object_id": "work:short-story:rainy-season",
+        "context_work_id": "work:short-story:rainy-season",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast44:sneakers:john-tell",
+        "source_id": "source:short:f297eff4d49d034cc0cfa2f3",
+        "locator": "Synopsis: John Tell",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast44:sneakers:paul-jannings",
+        "source_id": "source:short:f297eff4d49d034cc0cfa2f3",
+        "locator": "Synopsis: first mention; literary summary also uses Jannings",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast44:crouch-end:doris-freeman",
+        "source_id": "source:cast44:crouch-end",
+        "locator": "Plot: Doris Freeman reports her husband’s disappearance",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast44:crouch-end:lonnie-freeman",
+        "source_id": "source:cast44:crouch-end",
+        "locator": "Plot: Lonnie Freeman in Doris’s account",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast44:crouch-end:ted-vetter",
+        "source_id": "source:cast44:crouch-end",
+        "locator": "Plot: police constable Ted Vetter",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast44:crouch-end:robert-farnham",
+        "source_id": "source:cast44:crouch-end",
+        "locator": "Plot: police constable Robert Farnham",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast44:rainy-season:john-graham-rainy",
+        "source_id": "source:cast44:rainy-summary",
+        "locator": "Synopsis: John Graham",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast44:rainy-season:elise-graham",
+        "source_id": "source:cast44:rainy-summary",
+        "locator": "Synopsis: Elise Graham",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast44:rainy-season:willow-residents-rainy",
+        "source_id": "source:short:2df8e54af590bbb3938e181d",
+        "locator": "Official synopsis: local residents who warn the couple",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast44:sneakers:john-tell",
+        "character_id": "character:john-tell",
+        "work_id": "work:short-story:sneakers",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary cast. Lonnie appears in Doris’s account. Jannings follows the first official spelling and the literary summary. No screen details or physical traits.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast44:sneakers:paul-jannings",
+        "character_id": "character:paul-jannings",
+        "work_id": "work:short-story:sneakers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary cast. Lonnie appears in Doris’s account. Jannings follows the first official spelling and the literary summary. No screen details or physical traits.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast44:crouch-end:doris-freeman",
+        "character_id": "character:doris-freeman",
+        "work_id": "work:short-story:crouch-end",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary cast. Lonnie appears in Doris’s account. Jannings follows the first official spelling and the literary summary. No screen details or physical traits.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast44:crouch-end:lonnie-freeman",
+        "character_id": "character:lonnie-freeman",
+        "work_id": "work:short-story:crouch-end",
+        "role": "primary",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial literary cast. Lonnie appears in Doris’s account. Jannings follows the first official spelling and the literary summary. No screen details or physical traits.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast44:crouch-end:ted-vetter",
+        "character_id": "character:ted-vetter",
+        "work_id": "work:short-story:crouch-end",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary cast. Lonnie appears in Doris’s account. Jannings follows the first official spelling and the literary summary. No screen details or physical traits.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast44:crouch-end:robert-farnham",
+        "character_id": "character:robert-farnham",
+        "work_id": "work:short-story:crouch-end",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary cast. Lonnie appears in Doris’s account. Jannings follows the first official spelling and the literary summary. No screen details or physical traits.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast44:rainy-season:john-graham-rainy",
+        "character_id": "character:john-graham-rainy",
+        "work_id": "work:short-story:rainy-season",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary cast. Lonnie appears in Doris’s account. Jannings follows the first official spelling and the literary summary. No screen details or physical traits.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast44:rainy-season:elise-graham",
+        "character_id": "character:elise-graham",
+        "work_id": "work:short-story:rainy-season",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary cast. Lonnie appears in Doris’s account. Jannings follows the first official spelling and the literary summary. No screen details or physical traits.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast44:rainy-season:willow-residents-rainy",
+        "character_id": "character:willow-residents-rainy",
+        "work_id": "work:short-story:rainy-season",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial literary cast. Lonnie appears in Doris’s account. Jannings follows the first official spelling and the literary summary. No screen details or physical traits.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast44:crouch-end",
+        "url": "https://en.wikipedia.org/wiki/Crouch_End_(short_story)",
+        "title": "Wikipedia — Crouch End, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast44:rainy-summary",
+        "url": "https://www.bookey.app/book/nightmares-and-dreamscapes",
+        "title": "Bookey — Nightmares and Dreamscapes, Rainy Season summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

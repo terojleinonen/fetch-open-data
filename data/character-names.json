@@ -1148,5 +1148,295 @@
     "confidence": 0.4,
     "continuity": "literary-canon",
     "spoilerLevel": "none"
+  },
+  {
+    "id": "character-name:d407ce7f62f73d72eb866d3a",
+    "characterId": "entity:d407ce7f62f73d72eb866d3a",
+    "name": "Danny Torrance",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.9,
+    "continuity": "literary-canon",
+    "spoilerLevel": "none"
+  },
+  {
+    "id": "character-name:e4e1b13922e210ab4efd356d",
+    "characterId": "entity:e4e1b13922e210ab4efd356d",
+    "name": "Roland Deschain",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.9,
+    "continuity": "literary-canon",
+    "spoilerLevel": "none"
+  },
+  {
+    "id": "character-name:162bf57d544a8b876834bcb2",
+    "characterId": "entity:162bf57d544a8b876834bcb2",
+    "name": "Luke Ellis",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "none"
+  },
+  {
+    "id": "character-name:00ae8030b8861dea95ff2b00",
+    "characterId": "entity:00ae8030b8861dea95ff2b00",
+    "name": "Kalisha Benson",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "none"
+  },
+  {
+    "id": "character-name:e79034a3545688c69ba88d10",
+    "characterId": "entity:e79034a3545688c69ba88d10",
+    "name": "Avery Dixon",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "none"
+  },
+  {
+    "id": "character-name:bbcf017ffe8169950b309805",
+    "characterId": "entity:bbcf017ffe8169950b309805",
+    "name": "Mrs. Sigsby",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "none"
+  },
+  {
+    "id": "character-name:7a8e034632765b973a8352fa",
+    "characterId": "entity:7a8e034632765b973a8352fa",
+    "name": "Tim Jamieson",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "none"
+  },
+  {
+    "id": "character-name:24bd78cddf135a7d80135bb0",
+    "characterId": "entity:84f55b1cb457104aec29bd58",
+    "name": "Bill Denbrough",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:7d7dad66fc058fc5d2d97087",
+    "characterId": "entity:df46dbe1cbaff7f0206b0e06",
+    "name": "Beverly Marsh",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:f36f0545a53427597aa447cb",
+    "characterId": "entity:2b7a5c68262aef5dacf9db99",
+    "name": "Ben Hanscom",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:dba77bf4c5153daf9bd458ea",
+    "characterId": "entity:566acb0a1abf1e61a6176ae7",
+    "name": "Richie Tozier",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:2a7779c9ba600fadb44eeff9",
+    "characterId": "entity:e9330bb7df466ff28ecab0d0",
+    "name": "Eddie Kaspbrak",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:ee7938d56137fb8ffdaf9d29",
+    "characterId": "entity:757571a8a2e7bc311c287939",
+    "name": "Stanley Uris",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:def1bc633a06ec97f3c380a2",
+    "characterId": "entity:fdb38640ad3c61ead814abcf",
+    "name": "Mike Hanlon",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:cbb129071ae9b42687d8193d",
+    "characterId": "entity:3809d06bf83d20f4367f2fb3",
+    "name": "Stu Redman",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:144ee586d9e23fef06ad81a0",
+    "characterId": "entity:3809d06bf83d20f4367f2fb3",
+    "name": "Stuart Redman",
+    "nameType": "alias",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:a58fe1068d603123e0e7fc05",
+    "characterId": "entity:46d52b20a42ddb87eeba262a",
+    "name": "Frannie Goldsmith",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:10ad9e5622f7651c86bd1aed",
+    "characterId": "entity:46d52b20a42ddb87eeba262a",
+    "name": "Frances Goldsmith",
+    "nameType": "alias",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:27c28a30c59a2f5ee1ab89a2",
+    "characterId": "entity:46d52b20a42ddb87eeba262a",
+    "name": "Fran Goldsmith",
+    "nameType": "alias",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:4f9822a619cadb985fe4e6cc",
+    "characterId": "entity:46d52b20a42ddb87eeba262a",
+    "name": "Frances Rebecca Goldsmith",
+    "nameType": "alias",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:811246a2c997d833b3f8f8a7",
+    "characterId": "entity:c1e00cadeeff61037baa958e",
+    "name": "Larry Underwood",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:77493a5f1e5614d7d1f2dc6d",
+    "characterId": "entity:78b8ec4fb72816e51c6f7984",
+    "name": "Nick Andros",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:6382ec9ac2ba18b8b71c0f1f",
+    "characterId": "entity:fd442ebe7f6cc14daaa61d7e",
+    "name": "Mother Abagail",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:13a6522324b41507b9504891",
+    "characterId": "entity:fd442ebe7f6cc14daaa61d7e",
+    "name": "Abagail Freemantle",
+    "nameType": "alias",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:b8ec0bfaf8d9d42a90c0cf71",
+    "characterId": "entity:b3fccb98d8998d6d69ca3c37",
+    "name": "Tom Cullen",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:9830522e646fc6ca28d6bb39",
+    "characterId": "entity:e9376bad54c58f2a655995c8",
+    "name": "Glen Bateman",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:c04b4332598bf285dff50f9d",
+    "characterId": "entity:e9376bad54c58f2a655995c8",
+    "name": "Glendon Pequod Bateman",
+    "nameType": "alias",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:25fcff72e7d6e43e19f4966b",
+    "characterId": "entity:53f82e60a40b695fd1a3704f",
+    "name": "Ralph Brentner",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
+  },
+  {
+    "id": "character-name:270f95398d612f8666cb24a0",
+    "characterId": "entity:cb2749889caa73b5d1f84d7a",
+    "name": "Nadine Cross",
+    "nameType": "canonical",
+    "status": "observed",
+    "confidence": 0.85,
+    "continuity": "literary-canon",
+    "spoilerLevel": "premise"
   }
 ]

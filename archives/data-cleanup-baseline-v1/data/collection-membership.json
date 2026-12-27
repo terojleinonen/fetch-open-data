@@ -1,0 +1,694 @@
+{
+  "editorial:5ccda61706f133d45600fa32": {
+    "sourceUrl": "https://stephenking.com/works/collection/bazaar-of-bad-dreams.html",
+    "note": "Selected works from the collection’s cited contents. Repeated index entries are consolidated; later-edition additions are not inferred.",
+    "items": [
+      {
+        "title": "Mile 81",
+        "workId": "entity:560f10d209d9dcf96280161b"
+      },
+      {
+        "title": "Premium Harmony",
+        "workId": "entity:55917a35f5d945c239ab1518"
+      },
+      {
+        "title": "Batman and Robin Have An Altercation",
+        "workId": "entity:4a8909a2f5bc33142a26ba12"
+      },
+      {
+        "title": "The Dune",
+        "workId": "entity:9a49d700b2988ddf391398ab"
+      },
+      {
+        "title": "A Death",
+        "workId": "entity:3f9b45aba8474241b52eeaac"
+      },
+      {
+        "title": "Morality",
+        "workId": "entity:f64319a15f5658dabc769283"
+      },
+      {
+        "title": "The Bone Church",
+        "workId": "entity:942359e166c92475cb9d1b36"
+      },
+      {
+        "title": "Afterlife",
+        "workId": "entity:5073c99db126ec81ff95c7ba"
+      },
+      {
+        "title": "UR",
+        "workId": "entity:caa64bfc9deec277786406d3"
+      },
+      {
+        "title": "Herman Wouk is Still Alive",
+        "workId": "entity:3abc3a7591015226f25b07e7"
+      },
+      {
+        "title": "Blockade Billy",
+        "workId": "entity:1865c7e2a0ed928bfd9f2a46"
+      },
+      {
+        "title": "Tommy",
+        "workId": "entity:f623d0737a761f9359fcf623"
+      },
+      {
+        "title": "Little Green God of Agony",
+        "workId": "entity:2d6d866b0a0805e05e3db590"
+      },
+      {
+        "title": "That Bus Is Another World",
+        "workId": "entity:0b0021052ca861acb8733155"
+      },
+      {
+        "title": "Drunken Fireworks",
+        "workId": "entity:887baf82654aa88b42c732d0"
+      },
+      {
+        "title": "Bad Little Kid",
+        "workId": "entity:54e95028e2069e7cf14ba40f"
+      },
+      {
+        "title": "Under the Weather",
+        "workId": "entity:5b082e4b9f102bb65bc5b1be"
+      },
+      {
+        "title": "Mister Yummy",
+        "workId": "entity:d690a459b27aa8c76f1a3430"
+      },
+      {
+        "title": "Obits",
+        "workId": "entity:32869593580fb080f921fa42"
+      },
+      {
+        "title": "Summer Thunder",
+        "workId": "entity:5f6afce795b5c957eea37ae0"
+      }
+    ]
+  },
+  "editorial:7f18030d35e671885d911e5a": {
+    "sourceUrl": "https://stephenking.com/works/collection/different-seasons.html",
+    "note": "Selected works from the collection’s cited contents. Repeated index entries are consolidated; later-edition additions are not inferred.",
+    "items": [
+      {
+        "title": "Apt Pupil",
+        "workId": "entity:11e73e679052edc02c320de0"
+      },
+      {
+        "title": "Rita Hayworth and Shawshank Redemption",
+        "workId": "entity:0dfab0d0f1dcc43fb957fd39"
+      },
+      {
+        "title": "The Body",
+        "workId": "entity:0194ce7d888c6109a8573fb7"
+      },
+      {
+        "title": "The Breathing Method",
+        "workId": "entity:2ee68d4ab51536901418dfc7"
+      }
+    ]
+  },
+  "editorial:bf21ef8e0dd8d5657fed00dd": {
+    "sourceUrl": "https://stephenking.com/works/collection/everythings-eventual.html",
+    "note": "Selected works from the collection’s cited contents. Repeated index entries are consolidated; later-edition additions are not inferred.",
+    "items": [
+      {
+        "title": "1408",
+        "workId": "entity:6f3850e9fed4585aafaa03e2"
+      },
+      {
+        "title": "All That You Love Will Be Carried Away",
+        "workId": "entity:cc240f920a745be8d628da2d"
+      },
+      {
+        "title": "Autopsy Room Four",
+        "workId": "entity:92685f661c8a2b6e546f9498"
+      },
+      {
+        "title": "Everything's Eventual",
+        "workId": "entity:b3d717e3f12dd08d0d40f9e9"
+      },
+      {
+        "title": "In the Deathroom",
+        "workId": "entity:1e384e13b5bc270b642a7807"
+      },
+      {
+        "title": "L.T.'s Theory of Pets",
+        "workId": "entity:0a73e17b615dd73de4503d9c"
+      },
+      {
+        "title": "Luckey Quarter",
+        "workId": "entity:33a1313811ebeca86d138a8a"
+      },
+      {
+        "title": "Lunch at the Gotham Cafe",
+        "workId": "entity:feadd355e68012b2ddd56d0a"
+      },
+      {
+        "title": "That Feeling, You Can Only Say What It Is in French",
+        "workId": "entity:2894549d195b5a820c525504"
+      },
+      {
+        "title": "Riding the Bullet",
+        "workId": "entity:e4efaa6b0213ff4c7ef7b44f"
+      },
+      {
+        "title": "The Road Virus Heads North",
+        "workId": "entity:f9367c1364f286e6777182b7"
+      },
+      {
+        "title": "The Little Sisters of Eluria",
+        "workId": "entity:0e849ce60fe48c8b6ade1137"
+      },
+      {
+        "title": "The Man in the Black Suit",
+        "workId": "entity:f85d8cefa8276b7d47c5372d"
+      },
+      {
+        "title": "The Death of Jack Hamilton",
+        "workId": "entity:b2bc56aaad650ed69e5883f0"
+      }
+    ]
+  },
+  "editorial:ea67b029f857b8a9a6fd52de": {
+    "sourceUrl": "https://stephenking.com/works/collection/four-past-midnight.html",
+    "note": "Selected works from the collection’s cited contents. Repeated index entries are consolidated; later-edition additions are not inferred.",
+    "items": [
+      {
+        "title": "Secret Window, Secret Garden",
+        "workId": "entity:b81b787f2f4d9c07a974efa4"
+      },
+      {
+        "title": "The Langoliers",
+        "workId": "entity:3ef87309ee844f37eb6f50f3"
+      },
+      {
+        "title": "The Library Policeman",
+        "workId": "entity:97c61981859be8c5885acbdc"
+      },
+      {
+        "title": "The Sun Dog",
+        "workId": "entity:df14c64beecb6f0c70849652"
+      }
+    ]
+  },
+  "editorial:03e243cfa7da268032e80747": {
+    "sourceUrl": "https://stephenking.com/works/collection/full-dark-no-stars.html",
+    "note": "Selected works from the collection’s cited contents. Repeated index entries are consolidated; later-edition additions are not inferred.",
+    "items": [
+      {
+        "title": "1922",
+        "workId": "entity:d4bb1b97b1b423f9059db3c7"
+      },
+      {
+        "title": "A Good Marriage",
+        "workId": "entity:b5b7ef0c8bcddd504f02e1c9"
+      },
+      {
+        "title": "Big Driver",
+        "workId": "entity:c5dea91578f769407fcd7de5"
+      },
+      {
+        "title": "Fair Extension",
+        "workId": "entity:7e90a3c9fc559bebd619fdb8"
+      }
+    ]
+  },
+  "editorial:951e68078e7e3b1e9b1c2702": {
+    "sourceUrl": "https://stephenking.com/works/collection/hearts-in-atlantis.html",
+    "note": "Selected works from the collection’s cited contents. Repeated index entries are consolidated; later-edition additions are not inferred.",
+    "items": [
+      {
+        "title": "Blind Willie",
+        "workId": "entity:ad81bb1c0f46b58d36c7083d"
+      },
+      {
+        "title": "Hearts in Atlantis",
+        "workId": "entity:d9bc8cb3015873a018e8c8d6"
+      },
+      {
+        "title": "Heavenly Shades of Night Are Falling",
+        "workId": "entity:7039f47fb8ffb87347f0ddc8"
+      },
+      {
+        "title": "Low Men in Yellow Coats",
+        "workId": "entity:59c63d62a990f63bbec98c01"
+      },
+      {
+        "title": "Why We're in Vietnam",
+        "workId": "entity:2cfaeed163a97b85389a2034"
+      }
+    ]
+  },
+  "editorial:c7d5d66c173c4b644629c319": {
+    "sourceUrl": "https://stephenking.com/works/collection/if-it-bleeds.html",
+    "note": "Selected works from the collection’s cited contents. Repeated index entries are consolidated; later-edition additions are not inferred.",
+    "items": [
+      {
+        "title": "Mr. Harrigan's Phone",
+        "workId": "entity:0e1373b48c9363be8dcd5544"
+      },
+      {
+        "title": "The Life of Chuck",
+        "workId": "entity:32bf79d6039471ce2d41651e"
+      },
+      {
+        "title": "Rat",
+        "workId": "entity:54809a167ec671e69b7756d6"
+      },
+      {
+        "title": "If It Bleeds",
+        "workId": "entity:9e8d1440bd902746ac92ca83"
+      }
+    ]
+  },
+  "editorial:ac96eea32b43b69a3303c3fa": {
+    "sourceUrl": "https://stephenking.com/works/collection/just-after-sunset.html",
+    "note": "Selected works from the collection’s cited contents. Repeated index entries are consolidated; later-edition additions are not inferred.",
+    "items": [
+      {
+        "title": "Willa",
+        "workId": "entity:b54ee106bade0c01f5519a1d"
+      },
+      {
+        "title": "The Gingerbread Girl",
+        "workId": "entity:a34163a2432c0051422d86a4"
+      },
+      {
+        "title": "Harvey's Dream",
+        "workId": "entity:9c394fef2fd6b096f4be7916"
+      },
+      {
+        "title": "Rest Stop",
+        "workId": "entity:794b1a9efda25dac3e6692b0"
+      },
+      {
+        "title": "Stationary Bike",
+        "workId": "entity:3b47c9f20b7bfbc1d7a3fd6e"
+      },
+      {
+        "title": "The Things They Left Behind",
+        "workId": "entity:82d5cd95eb6ff440e7c219e3"
+      },
+      {
+        "title": "Graduation Afternoon",
+        "workId": "entity:9e5ae369c9937e43a626ede4"
+      },
+      {
+        "title": "The Cat from Hell",
+        "workId": "entity:4b100e4946dcff1546982d5a"
+      },
+      {
+        "title": "The New York Times at Special Bargain Rates",
+        "workId": "entity:e2370ae834fcaf3523e8b591"
+      },
+      {
+        "title": "Mute",
+        "workId": "entity:7fd562de3120bac66113d7be"
+      },
+      {
+        "title": "Ayana",
+        "workId": "entity:f73b9b293c90a10da0af43ac"
+      },
+      {
+        "title": "N.",
+        "workId": "entity:a993fab32bde775560b45346"
+      },
+      {
+        "title": "A Very Tight Place",
+        "workId": "entity:0dc3c8a33057b449ff263e24"
+      }
+    ]
+  },
+  "editorial:640bcf4cc50c565ebcfe2876": {
+    "sourceUrl": "https://stephenking.com/works/collection/night-shift.html",
+    "note": "Selected works from the collection’s cited contents. Repeated index entries are consolidated; later-edition additions are not inferred.",
+    "items": [
+      {
+        "title": "Battleground",
+        "workId": "entity:037b3046db8987d6ea566ea2"
+      },
+      {
+        "title": "Children of the Corn",
+        "workId": "entity:3f4dd0cf4bb2cd54b68b7de5"
+      },
+      {
+        "title": "Graveyard Shift",
+        "workId": "entity:c0166d395013e77e59e5eae5"
+      },
+      {
+        "title": "I Am the Doorway",
+        "workId": "entity:c64c0475170afa86beeb68b0"
+      },
+      {
+        "title": "I Know What You Need",
+        "workId": "entity:e701e89c63a6219bc778cfcb"
+      },
+      {
+        "title": "Jerusalem's Lot",
+        "workId": "entity:c474f5751aa9cd6a55dd6972"
+      },
+      {
+        "title": "Night Surf",
+        "workId": "entity:7b89f478cd7198308799da2a"
+      },
+      {
+        "title": "One for the Road",
+        "workId": "entity:71d725cbcc196e4e1670a493"
+      },
+      {
+        "title": "Quitters Inc.",
+        "workId": "entity:b5d8a1192f367926b28d764f"
+      },
+      {
+        "title": "Sometimes They Come Back",
+        "workId": "entity:172e414713384d83367aa0a5"
+      },
+      {
+        "title": "Strawberry Spring",
+        "workId": "entity:04a343fe27bfad3242e2a8d2"
+      },
+      {
+        "title": "The Boogeyman",
+        "workId": "entity:20a11e58f6795fb5ce7f95f7"
+      },
+      {
+        "title": "The Last Rung on the Ladder",
+        "workId": "entity:5be74b82e77c30c9628aa737"
+      },
+      {
+        "title": "The Lawnmower Man",
+        "workId": "entity:38e624f8b21d10accebd373b"
+      },
+      {
+        "title": "The Ledge",
+        "workId": "entity:536a1117247a3a41291deba1"
+      },
+      {
+        "title": "The Man Who Loved Flowers",
+        "workId": "entity:7d8851ccf616eb90d9f3ce03"
+      },
+      {
+        "title": "The Mangler",
+        "workId": "entity:cbb3851cfa5f1294bfbee853"
+      },
+      {
+        "title": "The Woman in the Room",
+        "workId": "entity:ec66f07c2b765bdcc8ff6444"
+      },
+      {
+        "title": "Trucks",
+        "workId": "entity:56c685c917d91ce2f2aa0a4c"
+      },
+      {
+        "title": "Grey Matter",
+        "workId": "entity:8edd1f14052edc0dca92d4a4"
+      }
+    ]
+  },
+  "editorial:9c02623251fd253140cc87bc": {
+    "sourceUrl": "https://stephenking.com/works/collection/nightmares-dreamscapes.html",
+    "note": "Selected works from the collection’s cited contents. Repeated index entries are consolidated; later-edition additions are not inferred.",
+    "items": [
+      {
+        "title": "Head Down"
+      },
+      {
+        "title": "Sorry, Right Number",
+        "workId": "entity:3c0ab0bb42750fc44b05277f"
+      },
+      {
+        "title": "Brooklyn August",
+        "workId": "entity:57d47dc688c0723316455a95"
+      },
+      {
+        "title": "You Know They Got a Hell of a Band",
+        "workId": "entity:8a06824f488936b87f30a546"
+      },
+      {
+        "title": "Chattery Teeth",
+        "workId": "entity:c1c06ecf22df3a095475f122"
+      },
+      {
+        "title": "Crouch End",
+        "workId": "entity:99120bab8e650a0cf9387320"
+      },
+      {
+        "title": "Dedication",
+        "workId": "entity:0b8cf368f990c7fa38fd44de"
+      },
+      {
+        "title": "The Doctor's Case",
+        "workId": "entity:837bfc0402066bb52669be42"
+      },
+      {
+        "title": "Dolan's Cadillac",
+        "workId": "entity:f28f012f4444cbfd9b31bbce"
+      },
+      {
+        "title": "The End of the Whole Mess",
+        "workId": "entity:080b7bf1db3890283f98e29d"
+      },
+      {
+        "title": "The Fifth Quarter",
+        "workId": "entity:b86c507c814cbaffa6c2b537"
+      },
+      {
+        "title": "Home Delivery",
+        "workId": "entity:3e88d582d74c5a23c8e4b826"
+      },
+      {
+        "title": "The House on Maple Street",
+        "workId": "entity:fa50c4c59f229ec5473cc3ec"
+      },
+      {
+        "title": "It Grows on You",
+        "workId": "entity:68c12d9331c8be579cecd169"
+      },
+      {
+        "title": "The Moving Finger",
+        "workId": "entity:92a75528ac6a88c5e0b17459"
+      },
+      {
+        "title": "My Pretty Pony",
+        "workId": "entity:8d82ca57c2d53c3643c90a10"
+      },
+      {
+        "title": "The Night Flier",
+        "workId": "entity:c32d3fb77f01d159fd130ab5"
+      },
+      {
+        "title": "Popsy",
+        "workId": "entity:c774d4d387761a34f7211006"
+      },
+      {
+        "title": "Rainy Season",
+        "workId": "entity:2915598af126f40c9bd056b5"
+      },
+      {
+        "title": "Sneakers",
+        "workId": "entity:852dece0466d79bdbcce306f"
+      },
+      {
+        "title": "Suffer the Little Children",
+        "workId": "entity:6d077eb40be3891055d56c3e"
+      },
+      {
+        "title": "The Ten O'Clock People",
+        "workId": "entity:c546d7c94e2b98a60ca667c2"
+      },
+      {
+        "title": "Umney's Last Case",
+        "workId": "entity:a68977442eaa6915f553ba04"
+      }
+    ]
+  },
+  "editorial:5a26548f66a078fcf9697e22": {
+    "sourceUrl": "https://stephenking.com/works/collection/skeleton-crew.html",
+    "note": "Selected works from the collection’s cited contents. Repeated index entries are consolidated; later-edition additions are not inferred.",
+    "items": [
+      {
+        "title": "The Monkey",
+        "workId": "entity:2f819e0ba3bbfa60010fecc4"
+      },
+      {
+        "title": "Beachworld",
+        "workId": "entity:ffff721fa6b021bcb4d0c4ca"
+      },
+      {
+        "title": "Big Wheels: A Tale of the Laundry Game (Milkman #2)",
+        "workId": "entity:67156c0d2cf886b083038fbb"
+      },
+      {
+        "title": "Cain Rose Up",
+        "workId": "entity:ab7543bdbb910919296bdfbd"
+      },
+      {
+        "title": "Gramma",
+        "workId": "entity:833a52d6cd5750643c4c628f"
+      },
+      {
+        "title": "Here There Be Tygers",
+        "workId": "entity:18e4e69ce64a85b2f16b5138"
+      },
+      {
+        "title": "Morning Deliveries (Milkman #1)",
+        "workId": "entity:152102d76247f3b24620b4a7"
+      },
+      {
+        "title": "Mrs. Todd's Shortcut",
+        "workId": "entity:561e4e7f5ece5141c825b29b"
+      },
+      {
+        "title": "Nona",
+        "workId": "entity:53c8ecc0bba38d4c3600f75a"
+      },
+      {
+        "title": "Survivor Type",
+        "workId": "entity:19b72f17b2a98b9593df4603"
+      },
+      {
+        "title": "The Ballad of the Flexible Bullet",
+        "workId": "entity:3b8f0378452bd025b8d27883"
+      },
+      {
+        "title": "The Jaunt",
+        "workId": "entity:30bf0e26b1dd8f082e77acb3"
+      },
+      {
+        "title": "The Man Who Would Not Shake Hands",
+        "workId": "entity:1b8df4acafbbb37212e3249a"
+      },
+      {
+        "title": "The Raft",
+        "workId": "entity:bb67db7ae72aa42496efd59e"
+      },
+      {
+        "title": "The Reach",
+        "workId": "entity:9e67b40485c0274ba37d0ce1"
+      },
+      {
+        "title": "The Reaper's Image",
+        "workId": "entity:d2e55967f7506d37aa33b883"
+      },
+      {
+        "title": "The Wedding Gig",
+        "workId": "entity:437a3353b0585dc9ba2a671c"
+      },
+      {
+        "title": "Uncle Otto's Truck",
+        "workId": "entity:801375366f353dc8ad14229d"
+      },
+      {
+        "title": "Word Processor of the Gods",
+        "workId": "entity:53ca289bf6459ef518a413e1"
+      },
+      {
+        "title": "For Owen",
+        "workId": "entity:e3b205ee3532ce797b6d1e16"
+      },
+      {
+        "title": "Paranoid: A Chant",
+        "workId": "entity:7c2c9d274ce07a2498529b8c"
+      },
+      {
+        "title": "The Mist",
+        "workId": "entity:17f726621b52c5d5e926e0ab"
+      }
+    ]
+  },
+  "editorial:bbec74f00ae214888cadea57": {
+    "sourceUrl": "https://www.hodder.co.uk/titles/stephen-king-3/stephen-king-goes-to-the-movies/9781848942875/",
+    "note": "Selected works from the collection’s cited contents. Repeated index entries are consolidated; later-edition additions are not inferred.",
+    "items": [
+      {
+        "title": "1408",
+        "workId": "entity:6f3850e9fed4585aafaa03e2"
+      },
+      {
+        "title": "The Mangler",
+        "workId": "entity:cbb3851cfa5f1294bfbee853"
+      },
+      {
+        "title": "Low Men in Yellow Coats",
+        "workId": "entity:59c63d62a990f63bbec98c01"
+      },
+      {
+        "title": "Rita Hayworth and Shawshank Redemption",
+        "workId": "entity:0dfab0d0f1dcc43fb957fd39"
+      },
+      {
+        "title": "Children of the Corn",
+        "workId": "entity:3f4dd0cf4bb2cd54b68b7de5"
+      }
+    ]
+  },
+  "editorial:c4322615022fb9e35e1f71fb": {
+    "sourceUrl": "https://stephenking.com/works/collection/you-like-it-darker.html",
+    "note": "Selected works from the collection’s cited contents. Repeated index entries are consolidated; later-edition additions are not inferred.",
+    "items": [
+      {
+        "title": "Two Talented Bastids"
+      },
+      {
+        "title": "The Fifth Step",
+        "workId": "entity:24e63a6ef126861a78bf3092"
+      },
+      {
+        "title": "Willie the Weirdo",
+        "workId": "entity:a65cfe004a986a5f681408a9"
+      },
+      {
+        "title": "Danny Coughlin's Bad Dream"
+      },
+      {
+        "title": "Finn"
+      },
+      {
+        "title": "On Slide Inn Road",
+        "workId": "entity:a2a064a69ed371c4e5ea0894"
+      },
+      {
+        "title": "Red Screen"
+      },
+      {
+        "title": "The Turbulence Expert",
+        "workId": "entity:b43f889feb967ca2df96f5f5"
+      },
+      {
+        "title": "Laurie",
+        "workId": "entity:c1c275469f583e884e4d3750"
+      },
+      {
+        "title": "Rattlesnakes"
+      },
+      {
+        "title": "The Dreamers"
+      },
+      {
+        "title": "The Answer Man"
+      }
+    ]
+  },
+  "editorial:b2518cca5e64e4642c77ae94": {
+    "sourceUrl": "https://stephenking.com/works/novel/bachman-books.html",
+    "note": "Selected works from the collection’s cited contents. Repeated index entries are consolidated; later-edition additions are not inferred.",
+    "items": [
+      {
+        "title": "Rage",
+        "workId": "entity:d0bec9aaa8c85d8e7cb04b0a"
+      },
+      {
+        "title": "The Long Walk",
+        "workId": "entity:9161ba0b6c7b4c3fc685bcc1"
+      },
+      {
+        "title": "Roadwork",
+        "workId": "entity:a40484f1999d0407132a5a0d"
+      },
+      {
+        "title": "The Running Man",
+        "workId": "entity:43333d41545188a3e7642160"
+      }
+    ]
+  }
+}

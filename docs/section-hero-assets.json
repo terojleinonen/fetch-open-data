@@ -1,0 +1,722 @@
+[
+  {
+    "scene": "works",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-works-dark-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 88946
+  },
+  {
+    "scene": "works",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-works-dark-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 133768
+  },
+  {
+    "scene": "works",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-works-dark-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 46192
+  },
+  {
+    "scene": "works",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-works-dark-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 67676
+  },
+  {
+    "scene": "characters",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-characters-dark-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 48474
+  },
+  {
+    "scene": "characters",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-characters-dark-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 64812
+  },
+  {
+    "scene": "characters",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-characters-dark-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 25715
+  },
+  {
+    "scene": "characters",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-characters-dark-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 35254
+  },
+  {
+    "scene": "works",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-works-light-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 148913
+  },
+  {
+    "scene": "works",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-works-light-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 264678
+  },
+  {
+    "scene": "works",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-works-light-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 91381
+  },
+  {
+    "scene": "works",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-works-light-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 166304
+  },
+  {
+    "scene": "characters",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-characters-light-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 129225
+  },
+  {
+    "scene": "characters",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-characters-light-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 231984
+  },
+  {
+    "scene": "characters",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-characters-light-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 78023
+  },
+  {
+    "scene": "characters",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-characters-light-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 138678
+  },
+  {
+    "scene": "adaptations",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-adaptations-dark-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 41025
+  },
+  {
+    "scene": "adaptations",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-adaptations-dark-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 52102
+  },
+  {
+    "scene": "adaptations",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-adaptations-dark-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 24189
+  },
+  {
+    "scene": "adaptations",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-adaptations-dark-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 31136
+  },
+  {
+    "scene": "places",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-places-dark-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 130849
+  },
+  {
+    "scene": "places",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-places-dark-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 204382
+  },
+  {
+    "scene": "places",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-places-dark-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 53642
+  },
+  {
+    "scene": "places",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-places-dark-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 79630
+  },
+  {
+    "scene": "adaptations",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-adaptations-light-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 81492
+  },
+  {
+    "scene": "adaptations",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-adaptations-light-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 135418
+  },
+  {
+    "scene": "adaptations",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-adaptations-light-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 34910
+  },
+  {
+    "scene": "adaptations",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-adaptations-light-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 58294
+  },
+  {
+    "scene": "places",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-places-light-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 218647
+  },
+  {
+    "scene": "places",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-places-light-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 414726
+  },
+  {
+    "scene": "places",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-places-light-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 106996
+  },
+  {
+    "scene": "places",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-places-light-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 207218
+  },
+  {
+    "scene": "antagonists",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-antagonists-light-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 141603
+  },
+  {
+    "scene": "antagonists",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-antagonists-light-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 252900
+  },
+  {
+    "scene": "antagonists",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-antagonists-light-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 66209
+  },
+  {
+    "scene": "antagonists",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-antagonists-light-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 116942
+  },
+  {
+    "scene": "timeline",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-timeline-dark-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 58020
+  },
+  {
+    "scene": "timeline",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-timeline-dark-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 79116
+  },
+  {
+    "scene": "timeline",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-timeline-dark-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 29739
+  },
+  {
+    "scene": "timeline",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-timeline-dark-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 39308
+  },
+  {
+    "scene": "desk",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-desk-dark-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 46331
+  },
+  {
+    "scene": "desk",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-desk-dark-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 60936
+  },
+  {
+    "scene": "desk",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-desk-dark-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 23566
+  },
+  {
+    "scene": "desk",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-desk-dark-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 29916
+  },
+  {
+    "scene": "timeline",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-timeline-light-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 96762
+  },
+  {
+    "scene": "timeline",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-timeline-light-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 166580
+  },
+  {
+    "scene": "timeline",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-timeline-light-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 62216
+  },
+  {
+    "scene": "timeline",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-timeline-light-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 101738
+  },
+  {
+    "scene": "desk",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-desk-light-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 118115
+  },
+  {
+    "scene": "desk",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-desk-light-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 207012
+  },
+  {
+    "scene": "desk",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-desk-light-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 63615
+  },
+  {
+    "scene": "desk",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-desk-light-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 109762
+  },
+  {
+    "scene": "antagonists",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-antagonists-dark-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 82471
+  },
+  {
+    "scene": "antagonists",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-antagonists-dark-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 119416
+  },
+  {
+    "scene": "antagonists",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-antagonists-dark-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 42529
+  },
+  {
+    "scene": "antagonists",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-antagonists-dark-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 60574
+  },
+  {
+    "scene": "trails",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-trails-dark-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 57246
+  },
+  {
+    "scene": "trails",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-trails-dark-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 77234
+  },
+  {
+    "scene": "trails",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-trails-dark-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 32742
+  },
+  {
+    "scene": "trails",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-trails-dark-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 45186
+  },
+  {
+    "scene": "trails",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-trails-light-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 205974
+  },
+  {
+    "scene": "trails",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-trails-light-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 380800
+  },
+  {
+    "scene": "trails",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-trails-light-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 89014
+  },
+  {
+    "scene": "trails",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-trails-light-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 157646
+  },
+  {
+    "scene": "sources",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-sources-dark-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 59088
+  },
+  {
+    "scene": "sources",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-sources-dark-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 90146
+  },
+  {
+    "scene": "sources",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-sources-dark-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 37087
+  },
+  {
+    "scene": "sources",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-sources-dark-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 55724
+  },
+  {
+    "scene": "sources",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-sources-light-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 92392
+  },
+  {
+    "scene": "sources",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-sources-light-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 159868
+  },
+  {
+    "scene": "sources",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-sources-light-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 48029
+  },
+  {
+    "scene": "sources",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-sources-light-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 80660
+  },
+  {
+    "scene": "multiverse",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-multiverse-dark-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 70464
+  },
+  {
+    "scene": "multiverse",
+    "theme": "dark",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-multiverse-dark-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 93998
+  },
+  {
+    "scene": "multiverse",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-multiverse-dark-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 41793
+  },
+  {
+    "scene": "multiverse",
+    "theme": "dark",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-multiverse-dark-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 55506
+  },
+  {
+    "scene": "multiverse",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-multiverse-light-desktop.avif",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 138251
+  },
+  {
+    "scene": "multiverse",
+    "theme": "light",
+    "size": "desktop",
+    "filename": "public/art/heroes/section-v2-multiverse-light-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 247924
+  },
+  {
+    "scene": "multiverse",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-multiverse-light-mobile.avif",
+    "width": 900,
+    "height": 1200,
+    "bytes": 75768
+  },
+  {
+    "scene": "multiverse",
+    "theme": "light",
+    "size": "mobile",
+    "filename": "public/art/heroes/section-v2-multiverse-light-mobile.webp",
+    "width": 900,
+    "height": 1200,
+    "bytes": 134568
+  }
+]

@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-15",
+  "scope": "Partial Green Mile cast: fifteen outer-story characters including the existing John Coffey and the mouse Mr. Jingles. Fourteen new identities, two limited physical descriptions and two places. No new literary work or film cast imported.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:paul-edgecombe",
+        "kind": "character",
+        "label": "Paul Edgecombe",
+        "slug": "paul-edgecombe"
+      },
+      {
+        "id": "character:brutus-howell",
+        "kind": "character",
+        "label": "Brutus Howell",
+        "slug": "brutus-howell"
+      },
+      {
+        "id": "character:percy-wetmore",
+        "kind": "character",
+        "label": "Percy Wetmore",
+        "slug": "percy-wetmore"
+      },
+      {
+        "id": "character:eduard-delacroix",
+        "kind": "character",
+        "label": "Eduard Delacroix",
+        "slug": "eduard-delacroix"
+      },
+      {
+        "id": "character:william-wharton",
+        "kind": "character",
+        "label": "William Wharton",
+        "slug": "william-wharton"
+      },
+      {
+        "id": "character:hal-moores",
+        "kind": "character",
+        "label": "Hal Moores",
+        "slug": "hal-moores"
+      },
+      {
+        "id": "character:melinda-moores",
+        "kind": "character",
+        "label": "Melinda Moores",
+        "slug": "melinda-moores"
+      },
+      {
+        "id": "character:dean-stanton",
+        "kind": "character",
+        "label": "Dean Stanton",
+        "slug": "dean-stanton"
+      },
+      {
+        "id": "character:harry-terwilliger",
+        "kind": "character",
+        "label": "Harry Terwilliger",
+        "slug": "harry-terwilliger"
+      },
+      {
+        "id": "character:elaine-connelly",
+        "kind": "character",
+        "label": "Elaine Connelly",
+        "slug": "elaine-connelly"
+      },
+      {
+        "id": "character:brad-dolan",
+        "kind": "character",
+        "label": "Brad Dolan",
+        "slug": "brad-dolan"
+      },
+      {
+        "id": "character:mr-jingles",
+        "kind": "character",
+        "label": "Mr. Jingles",
+        "slug": "mr-jingles"
+      },
+      {
+        "id": "character:sam-hollis",
+        "kind": "character",
+        "label": "Sam Hollis",
+        "slug": "sam-hollis"
+      },
+      {
+        "id": "character:janice-edgecombe",
+        "kind": "character",
+        "label": "Janice Edgecombe",
+        "slug": "janice-edgecombe"
+      },
+      {
+        "id": "place:green-mile-e-block",
+        "kind": "place",
+        "label": "E Block (the Green Mile)",
+        "slug": "green-mile-e-block"
+      },
+      {
+        "id": "place:georgia-pines",
+        "kind": "place",
+        "label": "Georgia Pines",
+        "slug": "georgia-pines"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:paul-edgecombe",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:brutus-howell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:percy-wetmore",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:eduard-delacroix",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:william-wharton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:hal-moores",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:melinda-moores",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dean-stanton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:harry-terwilliger",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:elaine-connelly",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:brad-dolan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mr-jingles",
+        "character_kind": "animal"
+      },
+      {
+        "id": "character:sam-hollis",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:janice-edgecombe",
+        "character_kind": "human"
+      }
+    ],
+    "place": [
+      {
+        "id": "place:green-mile-e-block",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:georgia-pines",
+        "place_kind": "fictional"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast17:green-mile-hodder",
+        "url": "https://www.hodder.co.uk/titles/stephen-king-3/the-green-mile/9781399762694/",
+        "title": "Hodder & Stoughton — The Green Mile, public book description",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-15",
+        "license_notice": "Short original factual paraphrases only; no source prose or artwork redistributed."
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast17:paul-edgecombe",
+        "subject_id": "character:paul-edgecombe",
+        "predicate": "appearance",
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Novel participation; prison and retirement-home phases not combined into a physical portrait.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:brutus-howell",
+        "subject_id": "character:brutus-howell",
+        "predicate": "appearance",
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Novel participation; prison and retirement-home phases not combined into a physical portrait.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:percy-wetmore",
+        "subject_id": "character:percy-wetmore",
+        "predicate": "appearance",
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Novel participation; prison and retirement-home phases not combined into a physical portrait.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:eduard-delacroix",
+        "subject_id": "character:eduard-delacroix",
+        "predicate": "appearance",
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Novel participation; prison and retirement-home phases not combined into a physical portrait.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:william-wharton",
+        "subject_id": "character:william-wharton",
+        "predicate": "appearance",
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Novel participation; prison and retirement-home phases not combined into a physical portrait.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:hal-moores",
+        "subject_id": "character:hal-moores",
+        "predicate": "appearance",
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Novel participation; prison and retirement-home phases not combined into a physical portrait.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:melinda-moores",
+        "subject_id": "character:melinda-moores",
+        "predicate": "appearance",
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Novel participation; prison and retirement-home phases not combined into a physical portrait.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:dean-stanton",
+        "subject_id": "character:dean-stanton",
+        "predicate": "appearance",
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Novel participation; prison and retirement-home phases not combined into a physical portrait.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:harry-terwilliger",
+        "subject_id": "character:harry-terwilliger",
+        "predicate": "appearance",
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Novel participation; prison and retirement-home phases not combined into a physical portrait.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:elaine-connelly",
+        "subject_id": "character:elaine-connelly",
+        "predicate": "appearance",
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Novel participation; prison and retirement-home phases not combined into a physical portrait.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:brad-dolan",
+        "subject_id": "character:brad-dolan",
+        "predicate": "appearance",
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Novel participation; prison and retirement-home phases not combined into a physical portrait.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:mr-jingles",
+        "subject_id": "character:mr-jingles",
+        "predicate": "appearance",
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Novel participation; prison and retirement-home phases not combined into a physical portrait.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:sam-hollis",
+        "subject_id": "character:sam-hollis",
+        "predicate": "appearance",
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Novel participation; prison and retirement-home phases not combined into a physical portrait.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:janice-edgecombe",
+        "subject_id": "character:janice-edgecombe",
+        "predicate": "appearance",
+        "object_id": "work:novel:green-mile-the-complete-serial-novel",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Novel participation; prison and retirement-home phases not combined into a physical portrait.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:physical:sam-hollis",
+        "subject_id": "character:sam-hollis",
+        "predicate": "physical-feature",
+        "value_text": "A large build.",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "During the search described in the novel index; later events excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:physical:mr-jingles",
+        "subject_id": "character:mr-jingles",
+        "predicate": "physical-feature",
+        "value_text": "A mouse.",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "The mouse associated with Eduard Delacroix; later bodily states excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast17:green-mile-e-block:place-appearance",
+        "subject_id": "place:green-mile-e-block",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "The prison narrative; later changes excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:green-mile-the-complete-serial-novel"
+      },
+      {
+        "id": "assertion:cast17:green-mile-e-block:environment-description",
+        "subject_id": "place:green-mile-e-block",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "The prison narrative; later changes excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "The prison’s death-row block has a broad central corridor with green linoleum flooring."
+      },
+      {
+        "id": "assertion:cast17:georgia-pines:place-appearance",
+        "subject_id": "place:georgia-pines",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Retirement-home framing narrative; not the 1932 prison setting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:green-mile-the-complete-serial-novel"
+      },
+      {
+        "id": "assertion:cast17:georgia-pines:environment-description",
+        "subject_id": "place:georgia-pines",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "story_stage": "Retirement-home framing narrative; not the 1932 prison setting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A retirement home where Paul Edgecombe and Elaine Connelly are residents."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast17:paul-edgecombe",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Edgecombe, Paul",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. No actor likeness, later bodily condition or plot outcome imported. The six serial parts remain publication parts of one novel."
+      },
+      {
+        "assertion_id": "assertion:cast17:brutus-howell",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Howell, Brutus (Brutal)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. No actor likeness, later bodily condition or plot outcome imported. The six serial parts remain publication parts of one novel."
+      },
+      {
+        "assertion_id": "assertion:cast17:percy-wetmore",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Wetmore, Percy",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. No actor likeness, later bodily condition or plot outcome imported. The six serial parts remain publication parts of one novel."
+      },
+      {
+        "assertion_id": "assertion:cast17:eduard-delacroix",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Delacroix, Eduard",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. No actor likeness, later bodily condition or plot outcome imported. The six serial parts remain publication parts of one novel."
+      },
+      {
+        "assertion_id": "assertion:cast17:william-wharton",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Wharton, William (Wild Bill)",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. No actor likeness, later bodily condition or plot outcome imported. The six serial parts remain publication parts of one novel."
+      },
+      {
+        "assertion_id": "assertion:cast17:hal-moores",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Moores, Hal",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. No actor likeness, later bodily condition or plot outcome imported. The six serial parts remain publication parts of one novel."
+      },
+      {
+        "assertion_id": "assertion:cast17:melinda-moores",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Moores, Melinda",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. No actor likeness, later bodily condition or plot outcome imported. The six serial parts remain publication parts of one novel."
+      },
+      {
+        "assertion_id": "assertion:cast17:dean-stanton",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Stanton, Dean",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. No actor likeness, later bodily condition or plot outcome imported. The six serial parts remain publication parts of one novel."
+      },
+      {
+        "assertion_id": "assertion:cast17:harry-terwilliger",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Terwilliger, Harry",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. No actor likeness, later bodily condition or plot outcome imported. The six serial parts remain publication parts of one novel."
+      },
+      {
+        "assertion_id": "assertion:cast17:elaine-connelly",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Connelly, Elaine",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. No actor likeness, later bodily condition or plot outcome imported. The six serial parts remain publication parts of one novel."
+      },
+      {
+        "assertion_id": "assertion:cast17:brad-dolan",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Dolan, Brad",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. No actor likeness, later bodily condition or plot outcome imported. The six serial parts remain publication parts of one novel."
+      },
+      {
+        "assertion_id": "assertion:cast17:mr-jingles",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Mr. Jingles",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. No actor likeness, later bodily condition or plot outcome imported. The six serial parts remain publication parts of one novel."
+      },
+      {
+        "assertion_id": "assertion:cast17:sam-hollis",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Hollis, Sam",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. No actor likeness, later bodily condition or plot outcome imported. The six serial parts remain publication parts of one novel."
+      },
+      {
+        "assertion_id": "assertion:cast17:janice-edgecombe",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Edgecombe, Janice",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity only. No actor likeness, later bodily condition or plot outcome imported. The six serial parts remain publication parts of one novel."
+      },
+      {
+        "assertion_id": "assertion:cast17:physical:sam-hollis",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Hollis, Sam",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "One explicit visible form/build fact only. No precise weight, fur colour, species subtype or actor-derived anatomy inferred."
+      },
+      {
+        "assertion_id": "assertion:cast17:physical:mr-jingles",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Mr. Jingles",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "One explicit visible form/build fact only. No precise weight, fur colour, species subtype or actor-derived anatomy inferred."
+      },
+      {
+        "assertion_id": "assertion:cast17:green-mile-e-block:place-appearance",
+        "source_id": "source:cast17:green-mile-hodder",
+        "locator": "Public book description: E Block corridor and its floor.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary orientation. E Block is a part of the existing Cold Mountain prison, not another prison identity. No film set, real address or unmentioned architecture inferred."
+      },
+      {
+        "assertion_id": "assertion:cast17:green-mile-e-block:environment-description",
+        "source_id": "source:cast17:green-mile-hodder",
+        "locator": "Public book description: E Block corridor and its floor.",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary orientation. E Block is a part of the existing Cold Mountain prison, not another prison identity. No film set, real address or unmentioned architecture inferred."
+      },
+      {
+        "assertion_id": "assertion:cast17:georgia-pines:place-appearance",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Connelly, Elaine; Avery, Kent; Howland, Chuck",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary orientation. E Block is a part of the existing Cold Mountain prison, not another prison identity. No film set, real address or unmentioned architecture inferred."
+      },
+      {
+        "assertion_id": "assertion:cast17:georgia-pines:environment-description",
+        "source_id": "source:bibliography:3d4c62bb38812e64bc6cf95e",
+        "locator": "Characters → Connelly, Elaine; Avery, Kent; Howland, Chuck",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Limited literary orientation. E Block is a part of the existing Cold Mountain prison, not another prison identity. No film set, real address or unmentioned architecture inferred."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:cast17:physical:sam-hollis",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:cast17:physical:mr-jingles",
+        "category": "species"
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast17:paul-edgecombe",
+        "character_id": "character:paul-edgecombe",
+        "work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial selection, not a source-issued ranking. Recollections and the framing narrative belong to the outer story.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast17:brutus-howell",
+        "character_id": "character:brutus-howell",
+        "work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial selection, not a source-issued ranking. Recollections and the framing narrative belong to the outer story.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast17:percy-wetmore",
+        "character_id": "character:percy-wetmore",
+        "work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial selection, not a source-issued ranking. Recollections and the framing narrative belong to the outer story.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast17:eduard-delacroix",
+        "character_id": "character:eduard-delacroix",
+        "work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial selection, not a source-issued ranking. Recollections and the framing narrative belong to the outer story.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast17:william-wharton",
+        "character_id": "character:william-wharton",
+        "work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial selection, not a source-issued ranking. Recollections and the framing narrative belong to the outer story.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast17:hal-moores",
+        "character_id": "character:hal-moores",
+        "work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial selection, not a source-issued ranking. Recollections and the framing narrative belong to the outer story.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast17:melinda-moores",
+        "character_id": "character:melinda-moores",
+        "work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial selection, not a source-issued ranking. Recollections and the framing narrative belong to the outer story.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast17:dean-stanton",
+        "character_id": "character:dean-stanton",
+        "work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial selection, not a source-issued ranking. Recollections and the framing narrative belong to the outer story.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast17:harry-terwilliger",
+        "character_id": "character:harry-terwilliger",
+        "work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial selection, not a source-issued ranking. Recollections and the framing narrative belong to the outer story.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast17:elaine-connelly",
+        "character_id": "character:elaine-connelly",
+        "work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial selection, not a source-issued ranking. Recollections and the framing narrative belong to the outer story.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast17:brad-dolan",
+        "character_id": "character:brad-dolan",
+        "work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial selection, not a source-issued ranking. Recollections and the framing narrative belong to the outer story.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast17:mr-jingles",
+        "character_id": "character:mr-jingles",
+        "work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial selection, not a source-issued ranking. Recollections and the framing narrative belong to the outer story.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast17:sam-hollis",
+        "character_id": "character:sam-hollis",
+        "work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial selection, not a source-issued ranking. Recollections and the framing narrative belong to the outer story.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast17:janice-edgecombe",
+        "character_id": "character:janice-edgecombe",
+        "work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence in a partial selection, not a source-issued ranking. Recollections and the framing narrative belong to the outer story.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp:appearance:john-coffey",
+        "character_id": "character:john-coffey",
+        "work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "John Coffey’s role is editorial; his pre-existing height evidence remains separate.",
+        "reviewed_on": "2026-11-15"
+      }
+    ],
+    "name_variant": [
+      {
+        "entity_id": "character:mr-jingles",
+        "name": "Steamboat Willie",
+        "context_work_id": "work:novel:green-mile-the-complete-serial-novel",
+        "note": "Earlier name explicitly linked to the same mouse by the official index; not an extra animal identity or a franchise character."
+      }
+    ]
+  }
+}

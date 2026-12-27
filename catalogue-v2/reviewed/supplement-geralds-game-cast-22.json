@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-15",
+  "scope": "Partial Gerald’s Game literary cast: ten new human identities, six categories of adult Gerald’s appearance, one childhood hair feature for William and one summer-house setting. No film traits or separate inner-voice identities.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:jessie-burlingame",
+        "kind": "character",
+        "label": "Jessie Burlingame",
+        "slug": "jessie-burlingame"
+      },
+      {
+        "id": "character:gerald-burlingame",
+        "kind": "character",
+        "label": "Gerald Burlingame",
+        "slug": "gerald-burlingame"
+      },
+      {
+        "id": "character:william-mahout",
+        "kind": "character",
+        "label": "William Mahout",
+        "slug": "william-mahout"
+      },
+      {
+        "id": "character:tom-mahout",
+        "kind": "character",
+        "label": "Tom Mahout",
+        "slug": "tom-mahout"
+      },
+      {
+        "id": "character:sally-mahout",
+        "kind": "character",
+        "label": "Sally Mahout",
+        "slug": "sally-mahout"
+      },
+      {
+        "id": "character:maddy-mahout",
+        "kind": "character",
+        "label": "Maddy Mahout",
+        "slug": "maddy-mahout"
+      },
+      {
+        "id": "character:ruth-neary",
+        "kind": "character",
+        "label": "Ruth Neary",
+        "slug": "ruth-neary"
+      },
+      {
+        "id": "character:nora-callighan",
+        "kind": "character",
+        "label": "Nora Callighan",
+        "slug": "nora-callighan"
+      },
+      {
+        "id": "character:megan-landis",
+        "kind": "character",
+        "label": "Megan Landis",
+        "slug": "megan-landis"
+      },
+      {
+        "id": "character:bill-dunn",
+        "kind": "character",
+        "label": "Bill Dunn",
+        "slug": "bill-dunn"
+      },
+      {
+        "id": "place:burlingame-summer-house",
+        "kind": "place",
+        "label": "Burlingame summer house",
+        "slug": "burlingame-summer-house"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:jessie-burlingame",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gerald-burlingame",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:william-mahout",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tom-mahout",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sally-mahout",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:maddy-mahout",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ruth-neary",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:nora-callighan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:megan-landis",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bill-dunn",
+        "character_kind": "human"
+      }
+    ],
+    "place": [
+      {
+        "id": "place:burlingame-summer-house",
+        "place_kind": "fictional"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast22:scribner-geralds-game",
+        "url": "https://www.simonandschuster.com/books/Geralds-Game/Stephen-King/9781501144202",
+        "title": "Gerald’s Game — Simon & Schuster official publisher page, chapter 1 excerpt",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-15",
+        "license_notice": "All rights reserved by author and publisher. Short original factual paraphrases only; no excerpt prose or artwork redistributed."
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast22:jessie-burlingame",
+        "subject_id": "character:jessie-burlingame",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:geralds-game"
+      },
+      {
+        "id": "assertion:cast22:gerald-burlingame",
+        "subject_id": "character:gerald-burlingame",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Adult Gerald in the opening bedroom scene, chapter 1; later events excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:geralds-game"
+      },
+      {
+        "id": "assertion:cast22:william-mahout",
+        "subject_id": "character:william-mahout",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Jessie’s recollection of William’s ninth-birthday party; childhood hair only, not adult appearance.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:geralds-game"
+      },
+      {
+        "id": "assertion:cast22:tom-mahout",
+        "subject_id": "character:tom-mahout",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:geralds-game"
+      },
+      {
+        "id": "assertion:cast22:sally-mahout",
+        "subject_id": "character:sally-mahout",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:geralds-game"
+      },
+      {
+        "id": "assertion:cast22:maddy-mahout",
+        "subject_id": "character:maddy-mahout",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:geralds-game"
+      },
+      {
+        "id": "assertion:cast22:ruth-neary",
+        "subject_id": "character:ruth-neary",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:geralds-game"
+      },
+      {
+        "id": "assertion:cast22:nora-callighan",
+        "subject_id": "character:nora-callighan",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:geralds-game"
+      },
+      {
+        "id": "assertion:cast22:megan-landis",
+        "subject_id": "character:megan-landis",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:geralds-game"
+      },
+      {
+        "id": "assertion:cast22:bill-dunn",
+        "subject_id": "character:bill-dunn",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Novel-index participation; individual scene not specified.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:geralds-game"
+      },
+      {
+        "id": "assertion:cast22:physical:gerald:1",
+        "subject_id": "character:gerald-burlingame",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Adult Gerald in the opening bedroom scene, chapter 1; later events excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A broad, heavy face."
+      },
+      {
+        "id": "assertion:cast22:physical:gerald:2",
+        "subject_id": "character:gerald-burlingame",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Adult Gerald in the opening bedroom scene, chapter 1; later events excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Pink facial skin."
+      },
+      {
+        "id": "assertion:cast22:physical:gerald:3",
+        "subject_id": "character:gerald-burlingame",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Adult Gerald in the opening bedroom scene, chapter 1; later events excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Black hair receding to a narrow widow’s peak."
+      },
+      {
+        "id": "assertion:cast22:physical:gerald:4",
+        "subject_id": "character:gerald-burlingame",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Adult Gerald in the opening bedroom scene, chapter 1; later events excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Blue eyes."
+      },
+      {
+        "id": "assertion:cast22:physical:gerald:5",
+        "subject_id": "character:gerald-burlingame",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Adult Gerald in the opening bedroom scene, chapter 1; later events excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Gold-rimmed spectacles."
+      },
+      {
+        "id": "assertion:cast22:physical:gerald:6",
+        "subject_id": "character:gerald-burlingame",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Adult Gerald in the opening bedroom scene, chapter 1; later events excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Plump calves."
+      },
+      {
+        "id": "assertion:cast22:physical:william:hair",
+        "subject_id": "character:william-mahout",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Jessie’s recollection of William’s ninth-birthday party; childhood hair only, not adult appearance.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Long enough hair to hang down over his face when he bends forward."
+      },
+      {
+        "id": "assertion:cast22:summer-house:appearance",
+        "subject_id": "place:burlingame-summer-house",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Opening chapter bedroom and back-door setting; later damage or events excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:geralds-game"
+      },
+      {
+        "id": "assertion:cast22:summer-house:environment",
+        "subject_id": "place:burlingame-summer-house",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:geralds-game",
+        "story_stage": "Opening chapter bedroom and back-door setting; later damage or events excluded.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A lakeside summer house with a bedroom’s high white ceiling, mahogany bedposts and a dresser beside the bathroom door. Its back-door jamb swells in autumn."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast22:jessie-burlingame",
+        "source_id": "source:bibliography:f2a072a854e35a431dfc6db4",
+        "locator": "Characters → Burlingame, Jessie Angela",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:gerald-burlingame",
+        "source_id": "source:bibliography:f2a072a854e35a431dfc6db4",
+        "locator": "Characters → Burlingame, Gerald",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:william-mahout",
+        "source_id": "source:bibliography:f2a072a854e35a431dfc6db4",
+        "locator": "Characters → Mahout, William",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:tom-mahout",
+        "source_id": "source:bibliography:f2a072a854e35a431dfc6db4",
+        "locator": "Characters → Mahout, Tom",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:sally-mahout",
+        "source_id": "source:bibliography:f2a072a854e35a431dfc6db4",
+        "locator": "Characters → Mahout, Sally",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:maddy-mahout",
+        "source_id": "source:bibliography:f2a072a854e35a431dfc6db4",
+        "locator": "Characters → Mahout, Maddy",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:ruth-neary",
+        "source_id": "source:bibliography:f2a072a854e35a431dfc6db4",
+        "locator": "Characters → Neary, Ruth",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:nora-callighan",
+        "source_id": "source:bibliography:f2a072a854e35a431dfc6db4",
+        "locator": "Characters → Callighan, Nora",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:megan-landis",
+        "source_id": "source:bibliography:f2a072a854e35a431dfc6db4",
+        "locator": "Characters → Landis, Megan",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:bill-dunn",
+        "source_id": "source:bibliography:f2a072a854e35a431dfc6db4",
+        "locator": "Characters → Dunn, Bill",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:physical:gerald:1",
+        "source_id": "source:cast22:scribner-geralds-game",
+        "locator": "Chapter 1 excerpt, first description of Gerald’s grin and the following face description",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:physical:gerald:2",
+        "source_id": "source:cast22:scribner-geralds-game",
+        "locator": "Chapter 1 excerpt, first description of Gerald’s face",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:physical:gerald:3",
+        "source_id": "source:cast22:scribner-geralds-game",
+        "locator": "Chapter 1 excerpt, first hair description and the following paragraph on the narrowing hairline",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:physical:gerald:4",
+        "source_id": "source:cast22:scribner-geralds-game",
+        "locator": "Chapter 1 excerpt, description when Gerald’s eyes open wide",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:physical:gerald:5",
+        "source_id": "source:cast22:scribner-geralds-game",
+        "locator": "Chapter 1 excerpt, description of his eyes behind spectacles",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:physical:gerald:6",
+        "source_id": "source:cast22:scribner-geralds-game",
+        "locator": "Chapter 1 excerpt, description as Gerald rocks backward",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:physical:william:hair",
+        "source_id": "source:cast22:scribner-geralds-game",
+        "locator": "Chapter 1 excerpt, recollection of William laughing at his ninth-birthday party",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:summer-house:appearance",
+        "source_id": "source:cast22:scribner-geralds-game",
+        "locator": "Chapter 1 excerpt, opening back-door paragraphs and bedroom descriptions around the dresser and bathroom door",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      },
+      {
+        "assertion_id": "assertion:cast22:summer-house:environment",
+        "source_id": "source:cast22:scribner-geralds-game",
+        "locator": "Chapter 1 excerpt, opening back-door paragraphs and bedroom descriptions around the dresser and bathroom door",
+        "stance": "supports",
+        "checked_on": "2026-11-15",
+        "scope_note": "Literary identity or visible fact only, scoped to the stated scene. Publisher excerpt reference review, not complete novel or named-edition collation. No film likeness, sexual detail, mental-health diagnosis or derogatory character judgment imported."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:cast22:physical:gerald:1",
+        "category": "face"
+      },
+      {
+        "assertion_id": "assertion:cast22:physical:gerald:2",
+        "category": "skin"
+      },
+      {
+        "assertion_id": "assertion:cast22:physical:gerald:3",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:cast22:physical:gerald:4",
+        "category": "eyes"
+      },
+      {
+        "assertion_id": "assertion:cast22:physical:gerald:5",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:cast22:physical:gerald:6",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:cast22:physical:william:hair",
+        "category": "hair"
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast22:jessie-burlingame",
+        "character_id": "character:jessie-burlingame",
+        "work_id": "work:novel:geralds-game",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. Childhood recollections are part of the outer story; people are not duplicated as voices or younger selves.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast22:gerald-burlingame",
+        "character_id": "character:gerald-burlingame",
+        "work_id": "work:novel:geralds-game",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. Childhood recollections are part of the outer story; people are not duplicated as voices or younger selves.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast22:william-mahout",
+        "character_id": "character:william-mahout",
+        "work_id": "work:novel:geralds-game",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. Childhood recollections are part of the outer story; people are not duplicated as voices or younger selves.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast22:tom-mahout",
+        "character_id": "character:tom-mahout",
+        "work_id": "work:novel:geralds-game",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. Childhood recollections are part of the outer story; people are not duplicated as voices or younger selves.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast22:sally-mahout",
+        "character_id": "character:sally-mahout",
+        "work_id": "work:novel:geralds-game",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. Childhood recollections are part of the outer story; people are not duplicated as voices or younger selves.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast22:maddy-mahout",
+        "character_id": "character:maddy-mahout",
+        "work_id": "work:novel:geralds-game",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. Childhood recollections are part of the outer story; people are not duplicated as voices or younger selves.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast22:ruth-neary",
+        "character_id": "character:ruth-neary",
+        "work_id": "work:novel:geralds-game",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. Childhood recollections are part of the outer story; people are not duplicated as voices or younger selves.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast22:nora-callighan",
+        "character_id": "character:nora-callighan",
+        "work_id": "work:novel:geralds-game",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. Childhood recollections are part of the outer story; people are not duplicated as voices or younger selves.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast22:megan-landis",
+        "character_id": "character:megan-landis",
+        "work_id": "work:novel:geralds-game",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. Childhood recollections are part of the outer story; people are not duplicated as voices or younger selves.",
+        "reviewed_on": "2026-11-15"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast22:bill-dunn",
+        "character_id": "character:bill-dunn",
+        "work_id": "work:novel:geralds-game",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial selection in a partial literary cast. Childhood recollections are part of the outer story; people are not duplicated as voices or younger selves.",
+        "reviewed_on": "2026-11-15"
+      }
+    ],
+    "name_variant": [
+      {
+        "entity_id": "character:jessie-burlingame",
+        "name": "Jessie Angela Burlingame",
+        "context_work_id": "work:novel:geralds-game",
+        "note": "Official index explicitly identifies the full or maiden name; the younger Jessie is the same person."
+      },
+      {
+        "entity_id": "character:jessie-burlingame",
+        "name": "Jessie Mahout",
+        "context_work_id": "work:novel:geralds-game",
+        "note": "Official index explicitly identifies the full or maiden name; the younger Jessie is the same person."
+      },
+      {
+        "entity_id": "character:william-mahout",
+        "name": "Will Mahout",
+        "context_work_id": "work:novel:geralds-game",
+        "note": "Chapter 1 uses Will and William for Jessie’s brother in the same childhood recollection."
+      }
+    ]
+  }
+}

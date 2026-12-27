@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "scope": "Partial cast: nine identities including the object character; six new human identities and one place, no invented physical traits.",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:dennis-guilder",
+        "kind": "character",
+        "label": "Dennis Guilder",
+        "slug": "dennis-guilder"
+      },
+      {
+        "id": "character:leigh-cabot",
+        "kind": "character",
+        "label": "Leigh Cabot",
+        "slug": "leigh-cabot"
+      },
+      {
+        "id": "character:will-darnell",
+        "kind": "character",
+        "label": "Will Darnell",
+        "slug": "will-darnell"
+      },
+      {
+        "id": "character:buddy-repperton",
+        "kind": "character",
+        "label": "Buddy Repperton",
+        "slug": "buddy-repperton"
+      },
+      {
+        "id": "character:michael-cunningham",
+        "kind": "character",
+        "label": "Michael Cunningham",
+        "slug": "michael-cunningham"
+      },
+      {
+        "id": "character:regina-cunningham",
+        "kind": "character",
+        "label": "Regina Cunningham",
+        "slug": "regina-cunningham"
+      },
+      {
+        "id": "place:darnells-used-auto-parts",
+        "kind": "place",
+        "label": "Darnell’s Used Auto Parts",
+        "slug": "darnells-used-auto-parts"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:dennis-guilder",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:leigh-cabot",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:will-darnell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:buddy-repperton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:michael-cunningham",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:regina-cunningham",
+        "character_kind": "human"
+      }
+    ],
+    "place": [
+      {
+        "id": "place:darnells-used-auto-parts",
+        "place_kind": "fictional"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast09:dennis-guilder",
+        "subject_id": "character:dennis-guilder",
+        "predicate": "appearance",
+        "object_id": "work:christine",
+        "context_work_id": "work:christine",
+        "story_stage": "Novel-level participation; individual scene unverified.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast09:leigh-cabot",
+        "subject_id": "character:leigh-cabot",
+        "predicate": "appearance",
+        "object_id": "work:christine",
+        "context_work_id": "work:christine",
+        "story_stage": "Novel-level participation; individual scene unverified.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast09:will-darnell",
+        "subject_id": "character:will-darnell",
+        "predicate": "appearance",
+        "object_id": "work:christine",
+        "context_work_id": "work:christine",
+        "story_stage": "Novel-level participation; individual scene unverified.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast09:buddy-repperton",
+        "subject_id": "character:buddy-repperton",
+        "predicate": "appearance",
+        "object_id": "work:christine",
+        "context_work_id": "work:christine",
+        "story_stage": "Novel-level participation; individual scene unverified.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast09:michael-cunningham",
+        "subject_id": "character:michael-cunningham",
+        "predicate": "appearance",
+        "object_id": "work:christine",
+        "context_work_id": "work:christine",
+        "story_stage": "Novel-level participation; individual scene unverified.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast09:regina-cunningham",
+        "subject_id": "character:regina-cunningham",
+        "predicate": "appearance",
+        "object_id": "work:christine",
+        "context_work_id": "work:christine",
+        "story_stage": "Novel-level participation; individual scene unverified.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast09:darnells:place-appearance",
+        "subject_id": "place:darnells-used-auto-parts",
+        "predicate": "place-appearance",
+        "context_work_id": "work:christine",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "story_stage": "Arnie’s restoration work described by the novel index.",
+        "object_id": "work:christine"
+      },
+      {
+        "id": "assertion:cast09:darnells:environment-description",
+        "subject_id": "place:darnells-used-auto-parts",
+        "predicate": "environment-description",
+        "context_work_id": "work:christine",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "story_stage": "Arnie’s restoration work described by the novel index.",
+        "value_text": "Vehicle-parts premises where Arnie stores Christine and works on the car."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast09:dennis-guilder",
+        "source_id": "source:christine",
+        "locator": "Characters → Guilder, Dennis",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity and participation only. Plot outcomes, later surnames, actor appearance and inferred physical traits excluded."
+      },
+      {
+        "assertion_id": "assertion:cast09:leigh-cabot",
+        "source_id": "source:christine",
+        "locator": "Characters → Cabot, Leigh",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity and participation only. Plot outcomes, later surnames, actor appearance and inferred physical traits excluded."
+      },
+      {
+        "assertion_id": "assertion:cast09:will-darnell",
+        "source_id": "source:christine",
+        "locator": "Characters → Darnell, Will",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity and participation only. Plot outcomes, later surnames, actor appearance and inferred physical traits excluded."
+      },
+      {
+        "assertion_id": "assertion:cast09:buddy-repperton",
+        "source_id": "source:christine",
+        "locator": "Characters → Repperton, Clarence (Buddy)",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity and participation only. Plot outcomes, later surnames, actor appearance and inferred physical traits excluded."
+      },
+      {
+        "assertion_id": "assertion:cast09:michael-cunningham",
+        "source_id": "source:christine",
+        "locator": "Characters → Cunningham, Michael",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity and participation only. Plot outcomes, later surnames, actor appearance and inferred physical traits excluded."
+      },
+      {
+        "assertion_id": "assertion:cast09:regina-cunningham",
+        "source_id": "source:christine",
+        "locator": "Characters → Cunningham, Regina",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Literary identity and participation only. Plot outcomes, later surnames, actor appearance and inferred physical traits excluded."
+      },
+      {
+        "assertion_id": "assertion:cast09:darnells:place-appearance",
+        "source_id": "source:christine",
+        "locator": "Characters → Darnell, Will",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited functional orientation of the literary premises. No building materials, street address, real scrapyard or film set inferred."
+      },
+      {
+        "assertion_id": "assertion:cast09:darnells:environment-description",
+        "source_id": "source:christine",
+        "locator": "Characters → Darnell, Will",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Limited functional orientation of the literary premises. No building materials, street address, real scrapyard or film set inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast09:dennis-guilder",
+        "character_id": "character:dennis-guilder",
+        "work_id": "work:christine",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial classification of this partial literary cast, not a publisher ranking or complete cast certification.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast09:leigh-cabot",
+        "character_id": "character:leigh-cabot",
+        "work_id": "work:christine",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial classification of this partial literary cast, not a publisher ranking or complete cast certification.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast09:will-darnell",
+        "character_id": "character:will-darnell",
+        "work_id": "work:christine",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial classification of this partial literary cast, not a publisher ranking or complete cast certification.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast09:buddy-repperton",
+        "character_id": "character:buddy-repperton",
+        "work_id": "work:christine",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial classification of this partial literary cast, not a publisher ranking or complete cast certification.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast09:michael-cunningham",
+        "character_id": "character:michael-cunningham",
+        "work_id": "work:christine",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial classification of this partial literary cast, not a publisher ranking or complete cast certification.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast09:regina-cunningham",
+        "character_id": "character:regina-cunningham",
+        "work_id": "work:christine",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial classification of this partial literary cast, not a publisher ranking or complete cast certification.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:appearance:christine",
+        "character_id": "character:christine",
+        "work_id": "work:christine",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence classification. Christine remains an object character, not a human or a separate adaptation identity.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp:appearance:arnie-cunningham",
+        "character_id": "character:arnie-cunningham",
+        "work_id": "work:christine",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence classification. Christine remains an object character, not a human or a separate adaptation identity.",
+        "reviewed_on": "2026-11-14"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp:appearance:roland-lebay",
+        "character_id": "character:roland-lebay",
+        "work_id": "work:christine",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Editorial prominence classification. Christine remains an object character, not a human or a separate adaptation identity.",
+        "reviewed_on": "2026-11-14"
+      }
+    ]
+  }
+}

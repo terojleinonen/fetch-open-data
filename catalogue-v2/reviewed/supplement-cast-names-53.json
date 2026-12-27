@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:halston-cat-from-hell",
+        "kind": "character",
+        "label": "Halston (The Cat from Hell)",
+        "slug": "halston-cat-from-hell"
+      },
+      {
+        "id": "character:drogan-cat-from-hell",
+        "kind": "character",
+        "label": "Drogan (The Cat from Hell)",
+        "slug": "drogan-cat-from-hell"
+      },
+      {
+        "id": "character:cat-from-hell",
+        "kind": "character",
+        "label": "The Cat (The Cat from Hell)",
+        "slug": "cat-from-hell"
+      },
+      {
+        "id": "character:annie-special-bargain-rates",
+        "kind": "character",
+        "label": "Annie (Special Bargain Rates)",
+        "slug": "annie-special-bargain-rates"
+      },
+      {
+        "id": "character:james-special-bargain-rates",
+        "kind": "character",
+        "label": "James (Special Bargain Rates)",
+        "slug": "james-special-bargain-rates"
+      },
+      {
+        "id": "character:brad-under-the-weather",
+        "kind": "character",
+        "label": "Brad (Under the Weather)",
+        "slug": "brad-under-the-weather"
+      },
+      {
+        "id": "character:ellen-under-the-weather",
+        "kind": "character",
+        "label": "Ellen (Under the Weather)",
+        "slug": "ellen-under-the-weather"
+      },
+      {
+        "id": "character:lady-under-the-weather",
+        "kind": "character",
+        "label": "Lady (Under the Weather)",
+        "slug": "lady-under-the-weather"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:halston-cat-from-hell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:drogan-cat-from-hell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:cat-from-hell",
+        "character_kind": "animal"
+      },
+      {
+        "id": "character:annie-special-bargain-rates",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:james-special-bargain-rates",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:brad-under-the-weather",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:ellen-under-the-weather",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lady-under-the-weather",
+        "character_kind": "animal"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast53:cat-from-hell:halston-cat-from-hell",
+        "subject_id": "character:halston-cat-from-hell",
+        "predicate": "appearance",
+        "object_id": "work:short-story:cat-from-hell",
+        "context_work_id": "work:short-story:cat-from-hell",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast53:cat-from-hell:drogan-cat-from-hell",
+        "subject_id": "character:drogan-cat-from-hell",
+        "predicate": "appearance",
+        "object_id": "work:short-story:cat-from-hell",
+        "context_work_id": "work:short-story:cat-from-hell",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast53:cat-from-hell:cat-from-hell",
+        "subject_id": "character:cat-from-hell",
+        "predicate": "appearance",
+        "object_id": "work:short-story:cat-from-hell",
+        "context_work_id": "work:short-story:cat-from-hell",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast53:new-york-times-at-special-bargain-rates:annie-special-bargain-rates",
+        "subject_id": "character:annie-special-bargain-rates",
+        "predicate": "appearance",
+        "object_id": "work:short-story:new-york-times-at-special-bargain-rates",
+        "context_work_id": "work:short-story:new-york-times-at-special-bargain-rates",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast53:new-york-times-at-special-bargain-rates:james-special-bargain-rates",
+        "subject_id": "character:james-special-bargain-rates",
+        "predicate": "appearance",
+        "object_id": "work:short-story:new-york-times-at-special-bargain-rates",
+        "context_work_id": "work:short-story:new-york-times-at-special-bargain-rates",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast53:under-the-weather:brad-under-the-weather",
+        "subject_id": "character:brad-under-the-weather",
+        "predicate": "appearance",
+        "object_id": "work:short-story:under-the-weather",
+        "context_work_id": "work:short-story:under-the-weather",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast53:under-the-weather:ellen-under-the-weather",
+        "subject_id": "character:ellen-under-the-weather",
+        "predicate": "appearance",
+        "object_id": "work:short-story:under-the-weather",
+        "context_work_id": "work:short-story:under-the-weather",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast53:under-the-weather:lady-under-the-weather",
+        "subject_id": "character:lady-under-the-weather",
+        "predicate": "appearance",
+        "object_id": "work:short-story:under-the-weather",
+        "context_work_id": "work:short-story:under-the-weather",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast53:cat-from-hell:halston-cat-from-hell",
+        "source_id": "source:cast53:cat",
+        "locator": "Plot summary: Halston",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast53:cat-from-hell:drogan-cat-from-hell",
+        "source_id": "source:cast53:cat",
+        "locator": "Plot summary: Drogan",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast53:cat-from-hell:cat-from-hell",
+        "source_id": "source:cast53:cat",
+        "locator": "Plot summary: the cat Halston is asked to kill",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast53:new-york-times-at-special-bargain-rates:annie-special-bargain-rates",
+        "source_id": "source:cast53:rates",
+        "locator": "Literary review: Annie",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast53:new-york-times-at-special-bargain-rates:james-special-bargain-rates",
+        "source_id": "source:cast53:rates",
+        "locator": "Literary review: James",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast53:under-the-weather:brad-under-the-weather",
+        "source_id": "source:cast53:weather",
+        "locator": "Plot summary: Brad",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast53:under-the-weather:ellen-under-the-weather",
+        "source_id": "source:cast53:weather",
+        "locator": "Plot summary: Ellen",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast53:under-the-weather:lady-under-the-weather",
+        "source_id": "source:cast53:weather",
+        "locator": "Plot summary: dog Lady",
+        "stance": "supports",
+        "checked_on": "2026-11-25",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast53:cat-from-hell:halston-cat-from-hell",
+        "character_id": "character:halston-cat-from-hell",
+        "work_id": "work:short-story:cat-from-hell",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast53:cat-from-hell:drogan-cat-from-hell",
+        "character_id": "character:drogan-cat-from-hell",
+        "work_id": "work:short-story:cat-from-hell",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast53:cat-from-hell:cat-from-hell",
+        "character_id": "character:cat-from-hell",
+        "work_id": "work:short-story:cat-from-hell",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast53:new-york-times-at-special-bargain-rates:annie-special-bargain-rates",
+        "character_id": "character:annie-special-bargain-rates",
+        "work_id": "work:short-story:new-york-times-at-special-bargain-rates",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast53:new-york-times-at-special-bargain-rates:james-special-bargain-rates",
+        "character_id": "character:james-special-bargain-rates",
+        "work_id": "work:short-story:new-york-times-at-special-bargain-rates",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast53:under-the-weather:brad-under-the-weather",
+        "character_id": "character:brad-under-the-weather",
+        "work_id": "work:short-story:under-the-weather",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast53:under-the-weather:ellen-under-the-weather",
+        "character_id": "character:ellen-under-the-weather",
+        "work_id": "work:short-story:under-the-weather",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast53:under-the-weather:lady-under-the-weather",
+        "character_id": "character:lady-under-the-weather",
+        "work_id": "work:short-story:under-the-weather",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection based on literary sources. Given names and surnames are retained only where supported.",
+        "reviewed_on": "2026-11-25"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast53:cat",
+        "url": "https://en.wikipedia.org/wiki/The_Cat_from_Hell",
+        "title": "Wikipedia — The Cat from Hell, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast53:rates",
+        "url": "https://liljas-library.com/showreview.php?id=180",
+        "title": "Lilja’s Library — The New York Times at Special Bargain Rates, literary review",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast53:weather",
+        "url": "https://en.wikipedia.org/wiki/Under_the_Weather_(short_story)",
+        "title": "Wikipedia — Under the Weather, literary plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-25",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      }
+    ]
+  }
+}

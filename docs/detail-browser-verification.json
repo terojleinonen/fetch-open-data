@@ -1,0 +1,271 @@
+{
+  "checkedAt": "2026-11-13T02:24:53.611Z",
+  "desktop": [
+    {
+      "brokenAnchors": [],
+      "copyMask": "none",
+      "font": "64px",
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/works/misery",
+      "scene": "book",
+      "title": "Misery"
+    },
+    {
+      "brokenAnchors": [],
+      "copyMask": "none",
+      "font": "64px",
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/works/the-mist",
+      "scene": "manuscript",
+      "title": "The Mist"
+    },
+    {
+      "brokenAnchors": [],
+      "copyMask": "none",
+      "font": "64px",
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/works/different-seasons",
+      "scene": "collection",
+      "title": "Different Seasons"
+    },
+    {
+      "brokenAnchors": [],
+      "copyMask": "none",
+      "font": "64px",
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/adaptations/salem-s-lot-2024-film",
+      "scene": "film",
+      "title": "'Salem's Lot (2024 film)"
+    },
+    {
+      "brokenAnchors": [],
+      "copyMask": "none",
+      "font": "64px",
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/adaptations/11-22-63-miniseries",
+      "scene": "television",
+      "title": "11.22.63 (miniseries)"
+    },
+    {
+      "brokenAnchors": [],
+      "copyMask": "none",
+      "font": "64px",
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/characters/roland-deschain",
+      "scene": "character",
+      "title": "Roland Deschain"
+    },
+    {
+      "brokenAnchors": [],
+      "copyMask": "none",
+      "font": "64px",
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/places/castle-rock",
+      "scene": "place",
+      "title": "Castle Rock"
+    },
+    {
+      "brokenAnchors": [],
+      "copyMask": "none",
+      "font": "64px",
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/multiverse/world/territories",
+      "scene": "world",
+      "title": "Territories"
+    },
+    {
+      "brokenAnchors": [],
+      "copyMask": "none",
+      "font": "64px",
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/library/trails/insomnia-to-the-tower",
+      "scene": "route",
+      "title": "From a sleepless town\nto the Tower."
+    },
+    {
+      "brokenAnchors": [],
+      "copyMask": "none",
+      "font": "50px",
+      "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 280px), rgba(0, 0, 0, 0.6) calc(100% - 140px), rgba(0, 0, 0, 0.2) calc(100% - 56px), rgba(0, 0, 0, 0) 100%)",
+      "overflow": false,
+      "path": "/works/that-feeling-you-can-only-say-what-it-is-in-french",
+      "scene": "manuscript",
+      "title": "That Feeling, You Can Only Say What It Is in French"
+    }
+  ],
+  "mobileLight390": [
+    {
+      "font": "37.44px",
+      "mask": true,
+      "overflow": false,
+      "path": "/works/misery",
+      "scene": "book",
+      "title": "Misery"
+    },
+    {
+      "font": "37.44px",
+      "mask": true,
+      "overflow": false,
+      "path": "/works/the-mist",
+      "scene": "manuscript",
+      "title": "The Mist"
+    },
+    {
+      "font": "37.44px",
+      "mask": true,
+      "overflow": false,
+      "path": "/works/different-seasons",
+      "scene": "collection",
+      "title": "Different Seasons"
+    },
+    {
+      "font": "37.44px",
+      "mask": true,
+      "overflow": false,
+      "path": "/adaptations/salem-s-lot-2024-film",
+      "scene": "film",
+      "title": "'Salem's Lot (2024 film)"
+    },
+    {
+      "font": "37.44px",
+      "mask": true,
+      "overflow": false,
+      "path": "/adaptations/11-22-63-miniseries",
+      "scene": "television",
+      "title": "11.22.63 (miniseries)"
+    },
+    {
+      "font": "37.44px",
+      "mask": true,
+      "overflow": false,
+      "path": "/characters/roland-deschain",
+      "scene": "character",
+      "title": "Roland Deschain"
+    },
+    {
+      "font": "37.44px",
+      "mask": true,
+      "overflow": false,
+      "path": "/places/castle-rock",
+      "scene": "place",
+      "title": "Castle Rock"
+    },
+    {
+      "font": "37.44px",
+      "mask": true,
+      "overflow": false,
+      "path": "/multiverse/world/territories",
+      "scene": "world",
+      "title": "Territories"
+    },
+    {
+      "font": "37.44px",
+      "mask": true,
+      "overflow": false,
+      "path": "/library/trails/insomnia-to-the-tower",
+      "scene": "route",
+      "title": "Insomnia → Derry → the Tower"
+    },
+    {
+      "font": "33.93px",
+      "mask": true,
+      "overflow": false,
+      "path": "/works/that-feeling-you-can-only-say-what-it-is-in-french",
+      "scene": "manuscript",
+      "title": "That Feeling, You Can Only Say What It Is in French"
+    }
+  ],
+  "mobileDark320": [
+    {
+      "background": true,
+      "overflow": false,
+      "path": "/works/misery",
+      "theme": "noir"
+    },
+    {
+      "background": true,
+      "overflow": false,
+      "path": "/works/the-mist",
+      "theme": "noir"
+    },
+    {
+      "background": true,
+      "overflow": false,
+      "path": "/works/different-seasons",
+      "theme": "noir"
+    },
+    {
+      "background": true,
+      "overflow": false,
+      "path": "/adaptations/salem-s-lot-2024-film",
+      "theme": "noir"
+    },
+    {
+      "background": true,
+      "overflow": false,
+      "path": "/adaptations/11-22-63-miniseries",
+      "theme": "noir"
+    },
+    {
+      "background": true,
+      "overflow": false,
+      "path": "/characters/roland-deschain",
+      "theme": "noir"
+    },
+    {
+      "background": true,
+      "overflow": false,
+      "path": "/places/castle-rock",
+      "theme": "noir"
+    },
+    {
+      "background": true,
+      "overflow": false,
+      "path": "/multiverse/world/territories",
+      "theme": "noir"
+    },
+    {
+      "background": true,
+      "overflow": false,
+      "path": "/library/trails/insomnia-to-the-tower",
+      "theme": "noir"
+    },
+    {
+      "background": true,
+      "overflow": false,
+      "path": "/works/that-feeling-you-can-only-say-what-it-is-in-french",
+      "theme": "noir"
+    }
+  ],
+  "additionalMobile": [
+    {
+      "overflow": false,
+      "path": "/",
+      "title": "TheStephen KingUniverse"
+    },
+    {
+      "overflow": false,
+      "path": "/works",
+      "title": "Open the file.The story is still alive.Your next favourite storyis already waiting."
+    },
+    {
+      "overflow": false,
+      "path": "/adaptations",
+      "title": "The lights go out.The story changes shape.Some stories deservea standing ovation."
+    },
+    {
+      "overflow": false,
+      "path": "/library/henry-bowers",
+      "title": "Some namescan wait."
+    }
+  ]
+}

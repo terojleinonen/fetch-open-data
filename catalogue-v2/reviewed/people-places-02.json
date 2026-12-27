@@ -1,0 +1,2635 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "scope": "Second manually reviewed literary-description batch; 22 new human characters, eight new fictional places and new English evidence for two existing places. No legacy data or screen imagery imported.",
+  "summary": {
+    "newCharacters": 22,
+    "newPlaces": 8,
+    "existingPlacesEnriched": 2,
+    "additionalLiteraryAppearances": 2,
+    "startingReadyCharacters": 26,
+    "startingReadyPlaces": 17
+  },
+  "reviewNotes": [
+    "Limited clothing-only entries remain limited; no complete-portrait claim.",
+    "Temporary eye redness is not iris colour. A jacket photograph does not establish Ben Mears’s iris colour.",
+    "Novel clothes, skin and hair are not taken from adaptation actors or illustrations.",
+    "Morris Bellamy’s 1978 appearance is not assigned to the later post-prison phase.",
+    "Apt Pupil characters link to the novella; no new work is created for a standalone edition.",
+    "Scribd excerpt is publisher-uploaded and linked by the author’s official promotion; unrelated user uploads are not accepted by association.",
+    "Earlier community-only leads remain pending."
+  ],
+  "tables": {
+    "entity": [
+      {
+        "id": "character:frank-macintosh",
+        "kind": "character",
+        "label": "Frank Macintosh",
+        "slug": "frank-macintosh"
+      },
+      {
+        "id": "character:paulie-logan",
+        "kind": "character",
+        "label": "Paulie Logan",
+        "slug": "paulie-logan"
+      },
+      {
+        "id": "character:nick-majarian",
+        "kind": "character",
+        "label": "Nick Majarian",
+        "slug": "nick-majarian"
+      },
+      {
+        "id": "character:tim-jamieson",
+        "kind": "character",
+        "label": "Tim Jamieson",
+        "slug": "tim-jamieson"
+      },
+      {
+        "id": "character:tag-faraday",
+        "kind": "character",
+        "label": "Tag Faraday",
+        "slug": "tag-faraday"
+      },
+      {
+        "id": "character:john-ashworth",
+        "kind": "character",
+        "label": "John Ashworth",
+        "slug": "john-ashworth"
+      },
+      {
+        "id": "character:norbert-hollister",
+        "kind": "character",
+        "label": "Norbert Hollister",
+        "slug": "norbert-hollister"
+      },
+      {
+        "id": "character:wendy-gullickson",
+        "kind": "character",
+        "label": "Wendy Gullickson",
+        "slug": "wendy-gullickson"
+      },
+      {
+        "id": "character:annie-ledoux",
+        "kind": "character",
+        "label": "Annie Ledoux",
+        "slug": "annie-ledoux"
+      },
+      {
+        "id": "character:corbett-denton",
+        "kind": "character",
+        "label": "Corbett Denton",
+        "slug": "corbett-denton"
+      },
+      {
+        "id": "character:stuart-ullman",
+        "kind": "character",
+        "label": "Stuart Ullman",
+        "slug": "stuart-ullman"
+      },
+      {
+        "id": "character:john-rothstein",
+        "kind": "character",
+        "label": "John Rothstein",
+        "slug": "john-rothstein"
+      },
+      {
+        "id": "character:morris-bellamy",
+        "kind": "character",
+        "label": "Morris Bellamy",
+        "slug": "morris-bellamy"
+      },
+      {
+        "id": "character:eileen-creed",
+        "kind": "character",
+        "label": "Eileen Creed",
+        "slug": "eileen-creed"
+      },
+      {
+        "id": "character:susan-norton",
+        "kind": "character",
+        "label": "Susan Norton",
+        "slug": "susan-norton"
+      },
+      {
+        "id": "character:charles-jacobs",
+        "kind": "character",
+        "label": "Charles Jacobs",
+        "slug": "charles-jacobs"
+      },
+      {
+        "id": "character:jamie-morton",
+        "kind": "character",
+        "label": "Jamie Morton",
+        "slug": "jamie-morton"
+      },
+      {
+        "id": "character:bill-hodges",
+        "kind": "character",
+        "label": "Bill Hodges",
+        "slug": "bill-hodges"
+      },
+      {
+        "id": "character:olivia-trelawney",
+        "kind": "character",
+        "label": "Olivia Trelawney",
+        "slug": "olivia-trelawney"
+      },
+      {
+        "id": "character:harry-dunning",
+        "kind": "character",
+        "label": "Harry Dunning",
+        "slug": "harry-dunning"
+      },
+      {
+        "id": "character:todd-bowden",
+        "kind": "character",
+        "label": "Todd Bowden",
+        "slug": "todd-bowden"
+      },
+      {
+        "id": "character:kurt-dussander",
+        "kind": "character",
+        "label": "Kurt Dussander",
+        "slug": "kurt-dussander"
+      },
+      {
+        "id": "place:midwood",
+        "kind": "place",
+        "label": "Midwood",
+        "slug": "midwood"
+      },
+      {
+        "id": "place:dupray",
+        "kind": "place",
+        "label": "DuPray",
+        "slug": "dupray"
+      },
+      {
+        "id": "place:creed-family-house",
+        "kind": "place",
+        "label": "The Creed family’s house",
+        "slug": "creed-family-house"
+      },
+      {
+        "id": "place:pet-sematary",
+        "kind": "place",
+        "label": "Pet Sematary",
+        "slug": "pet-sematary"
+      },
+      {
+        "id": "place:heaven-beach",
+        "kind": "place",
+        "label": "Heaven Beach",
+        "slug": "heaven-beach"
+      },
+      {
+        "id": "place:shoplaw-accommodations",
+        "kind": "place",
+        "label": "Mrs. Shoplaw’s Beachside Accommodations",
+        "slug": "shoplaw-accommodations"
+      },
+      {
+        "id": "place:harlow",
+        "kind": "place",
+        "label": "Harlow",
+        "slug": "harlow"
+      },
+      {
+        "id": "place:harlow-parsonage",
+        "kind": "place",
+        "label": "Harlow Methodist parsonage",
+        "slug": "harlow-parsonage"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:frank-macintosh",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:paulie-logan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:nick-majarian",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tim-jamieson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tag-faraday",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:john-ashworth",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:norbert-hollister",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:wendy-gullickson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:annie-ledoux",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:corbett-denton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:stuart-ullman",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:john-rothstein",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:morris-bellamy",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:eileen-creed",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:susan-norton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:charles-jacobs",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jamie-morton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bill-hodges",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:olivia-trelawney",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:harry-dunning",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:todd-bowden",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:kurt-dussander",
+        "character_kind": "human"
+      }
+    ],
+    "place": [
+      {
+        "id": "place:midwood",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:dupray",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:creed-family-house",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:pet-sematary",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:heaven-beach",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:shoplaw-accommodations",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:harlow",
+        "place_kind": "fictional"
+      },
+      {
+        "id": "place:harlow-parsonage",
+        "place_kind": "fictional"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:people-places-02:904c2edaa620383568c4",
+        "url": "https://www.simonandschuster.com/books/Billy-Summers/Stephen-King/9781982173616",
+        "title": "Billy Summers — Simon & Schuster, chapter 1 excerpt",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-14",
+        "license_notice": "All rights reserved by the source. Short original factual paraphrases only; no excerpt text or images redistributed."
+      },
+      {
+        "id": "source:people-places-02:7252be8c312986f40bd3",
+        "url": "https://www.simonandschuster.com/books/The-Institute/Stephen-King/9781982110567",
+        "title": "The Institute — Simon & Schuster, The Night Knocker excerpt",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-14",
+        "license_notice": "All rights reserved by the source. Short original factual paraphrases only; no excerpt text or images redistributed."
+      },
+      {
+        "id": "source:people-places-02:362e94d22d6925ebe1fe",
+        "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780345806789",
+        "title": "The Shining — Penguin Random House, chapter 1 excerpt",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-14",
+        "license_notice": "All rights reserved by the source. Short original factual paraphrases only; no excerpt text or images redistributed."
+      },
+      {
+        "id": "source:people-places-02:b89a9834fd2cd75f534e",
+        "url": "https://parents.simonandschuster.com/9780743412285",
+        "title": "Pet Sematary — Simon & Schuster, chapter 1 excerpt",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-14",
+        "license_notice": "All rights reserved by the source. Short original factual paraphrases only; no excerpt text or images redistributed."
+      },
+      {
+        "id": "source:people-places-02:a0bf750eb114a09075e6",
+        "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780385528221",
+        "title": "Salem’s Lot — Penguin Random House Library Marketing, chapters 1–2 excerpt",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-14",
+        "license_notice": "All rights reserved by the source. Short original factual paraphrases only; no excerpt text or images redistributed."
+      },
+      {
+        "id": "source:people-places-02:efdd91228918b5e06402",
+        "url": "https://parents.simonandschuster.com/9781982115449",
+        "title": "Apt Pupil — Simon & Schuster, opening excerpt",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-14",
+        "license_notice": "All rights reserved by the source. Short original factual paraphrases only; no excerpt text or images redistributed."
+      },
+      {
+        "id": "source:people-places-02:8dca15fe638e553b526e",
+        "url": "https://stephenking.com/promo/finders-keepers/finders_keepers_excerpt.pdf",
+        "title": "Finders Keepers — official chapter 1 excerpt, printed pp. 3–14",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-14",
+        "license_notice": "All rights reserved by the source. Short original factual paraphrases only; no excerpt text or images redistributed."
+      },
+      {
+        "id": "source:people-places-02:361747148960d54985bf",
+        "url": "https://www.scribd.com/doc/243138064/Revival-A-Novel-By-Stephen-King",
+        "title": "Revival — Simon and Schuster public excerpt on Scribd",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-14",
+        "attribution": "Uploaded by Simon and Schuster; linked as Launch Excerpt by the official StephenKing.com Revival promotion.",
+        "license_notice": "All rights reserved by the source. Short original factual paraphrases only; no excerpt text or images redistributed."
+      },
+      {
+        "id": "source:people-places-02:3ba5fcee3b3f2f20410c",
+        "url": "https://stephenking.com/promo/revival/",
+        "title": "Revival — official promotion identifying the publisher excerpt",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-14",
+        "license_notice": "All rights reserved by the source. Short original factual paraphrases only; no excerpt text or images redistributed."
+      },
+      {
+        "id": "source:people-places-02:9fb526226b11aa69066c",
+        "url": "https://stephenking.com/promo/mr_mercedes/mr-mercedes-excerpt.html",
+        "title": "Mr. Mercedes — official extended excerpt, sections 13–19",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-14",
+        "license_notice": "All rights reserved by the source. Short original factual paraphrases only; no excerpt text or images redistributed."
+      },
+      {
+        "id": "source:people-places-02:2d0b0dbe20bf6c8454e5",
+        "url": "https://www.simonandschuster.com/books/Mr-Mercedes/Stephen-King/The-Bill-Hodges-Trilogy/9781476754451",
+        "title": "Mr. Mercedes — Simon & Schuster, novel synopsis",
+        "source_kind": "publisher",
+        "retrieved_on": "2026-11-14",
+        "license_notice": "All rights reserved by the source. Short original factual paraphrases only; no excerpt text or images redistributed."
+      },
+      {
+        "id": "source:people-places-02:6553bec6a3ca18bf6850",
+        "url": "https://stephenking.com/promo/joyland/excerpt.html",
+        "title": "Joyland — official opening excerpt",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-14",
+        "license_notice": "All rights reserved by the source. Short original factual paraphrases only; no excerpt text or images redistributed."
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:pp02:appearance:frank-macintosh",
+        "subject_id": "character:frank-macintosh",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "Opening hotel meeting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:billy-summers"
+      },
+      {
+        "id": "assertion:pp02:physical:frank-macintosh:1",
+        "subject_id": "character:frank-macintosh",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "Opening hotel meeting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Tall."
+      },
+      {
+        "id": "assertion:pp02:physical:frank-macintosh:2",
+        "subject_id": "character:frank-macintosh",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "Opening hotel meeting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Black pompadour with a small bald patch at the back."
+      },
+      {
+        "id": "assertion:pp02:physical:frank-macintosh:3",
+        "subject_id": "character:frank-macintosh",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "Opening hotel meeting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Wears a suit."
+      },
+      {
+        "id": "assertion:pp02:appearance:paulie-logan",
+        "subject_id": "character:paulie-logan",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "Opening hotel meeting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:billy-summers"
+      },
+      {
+        "id": "assertion:pp02:physical:paulie-logan:1",
+        "subject_id": "character:paulie-logan",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "Opening hotel meeting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Short."
+      },
+      {
+        "id": "assertion:pp02:physical:paulie-logan:2",
+        "subject_id": "character:paulie-logan",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "Opening hotel meeting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Glasses and a suit."
+      },
+      {
+        "id": "assertion:pp02:appearance:nick-majarian",
+        "subject_id": "character:nick-majarian",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "First house meeting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:billy-summers"
+      },
+      {
+        "id": "assertion:pp02:physical:nick-majarian:1",
+        "subject_id": "character:nick-majarian",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "First house meeting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Heavy-set, with a prominent belly."
+      },
+      {
+        "id": "assertion:pp02:physical:nick-majarian:2",
+        "subject_id": "character:nick-majarian",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "First house meeting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Thinning hair combed flat."
+      },
+      {
+        "id": "assertion:pp02:physical:nick-majarian:3",
+        "subject_id": "character:nick-majarian",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "First house meeting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Round, tanned face."
+      },
+      {
+        "id": "assertion:pp02:physical:nick-majarian:4",
+        "subject_id": "character:nick-majarian",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "First house meeting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "An expensive suit."
+      },
+      {
+        "id": "assertion:pp02:appearance:tim-jamieson",
+        "subject_id": "character:tim-jamieson",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Opening journey and arrival in DuPray.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:institute"
+      },
+      {
+        "id": "assertion:pp02:physical:tim-jamieson:1",
+        "subject_id": "character:tim-jamieson",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Opening journey and arrival in DuPray.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A little over 5 feet 10 inches tall."
+      },
+      {
+        "id": "assertion:pp02:physical:tim-jamieson:2",
+        "subject_id": "character:tim-jamieson",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Opening journey and arrival in DuPray.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Muscular rather than large."
+      },
+      {
+        "id": "assertion:pp02:physical:tim-jamieson:3",
+        "subject_id": "character:tim-jamieson",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Opening journey and arrival in DuPray.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Glasses, work boots, dusty jeans and a blue work shirt."
+      },
+      {
+        "id": "assertion:pp02:appearance:tag-faraday",
+        "subject_id": "character:tag-faraday",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s first visit to the sheriff’s office.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:institute"
+      },
+      {
+        "id": "assertion:pp02:physical:tag-faraday:1",
+        "subject_id": "character:tag-faraday",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s first visit to the sheriff’s office.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Lanky."
+      },
+      {
+        "id": "assertion:pp02:physical:tag-faraday:2",
+        "subject_id": "character:tag-faraday",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s first visit to the sheriff’s office.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Red hair."
+      },
+      {
+        "id": "assertion:pp02:appearance:john-ashworth",
+        "subject_id": "character:john-ashworth",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "First interview with Tim.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:institute"
+      },
+      {
+        "id": "assertion:pp02:physical:john-ashworth:1",
+        "subject_id": "character:john-ashworth",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "First interview with Tim.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A large belly."
+      },
+      {
+        "id": "assertion:pp02:physical:john-ashworth:2",
+        "subject_id": "character:john-ashworth",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "First interview with Tim.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Abundant white hair."
+      },
+      {
+        "id": "assertion:pp02:physical:john-ashworth:3",
+        "subject_id": "character:john-ashworth",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "First interview with Tim.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Heavy jowls."
+      },
+      {
+        "id": "assertion:pp02:physical:john-ashworth:4",
+        "subject_id": "character:john-ashworth",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "First interview with Tim.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Uniform shirt and a ruby pinkie ring."
+      },
+      {
+        "id": "assertion:pp02:appearance:norbert-hollister",
+        "subject_id": "character:norbert-hollister",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s first night at the motel.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:institute"
+      },
+      {
+        "id": "assertion:pp02:physical:norbert-hollister:1",
+        "subject_id": "character:norbert-hollister",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s first night at the motel.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Very thin."
+      },
+      {
+        "id": "assertion:pp02:physical:norbert-hollister:2",
+        "subject_id": "character:norbert-hollister",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s first night at the motel.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A Beatles-style haircut."
+      },
+      {
+        "id": "assertion:pp02:physical:norbert-hollister:3",
+        "subject_id": "character:norbert-hollister",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s first night at the motel.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Paisley waistcoat, short khaki trousers, white socks and old trainers."
+      },
+      {
+        "id": "assertion:pp02:appearance:wendy-gullickson",
+        "subject_id": "character:wendy-gullickson",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s initial job briefing.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:institute"
+      },
+      {
+        "id": "assertion:pp02:physical:wendy-gullickson:1",
+        "subject_id": "character:wendy-gullickson",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s initial job briefing.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Blond hair in a tight bun."
+      },
+      {
+        "id": "assertion:pp02:physical:wendy-gullickson:2",
+        "subject_id": "character:wendy-gullickson",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s initial job briefing.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Very fair complexion."
+      },
+      {
+        "id": "assertion:pp02:appearance:annie-ledoux",
+        "subject_id": "character:annie-ledoux",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s early visits to Annie in DuPray.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:institute"
+      },
+      {
+        "id": "assertion:pp02:physical:annie-ledoux:1",
+        "subject_id": "character:annie-ledoux",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s early visits to Annie in DuPray.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Extremely thin."
+      },
+      {
+        "id": "assertion:pp02:physical:annie-ledoux:2",
+        "subject_id": "character:annie-ledoux",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s early visits to Annie in DuPray.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Fingers visibly twisted by arthritis."
+      },
+      {
+        "id": "assertion:pp02:physical:annie-ledoux:3",
+        "subject_id": "character:annie-ledoux",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s early visits to Annie in DuPray.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Few teeth remaining."
+      },
+      {
+        "id": "assertion:pp02:appearance:corbett-denton",
+        "subject_id": "character:corbett-denton",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s early night rounds.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:institute"
+      },
+      {
+        "id": "assertion:pp02:physical:corbett-denton:1",
+        "subject_id": "character:corbett-denton",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s early night rounds.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Overweight."
+      },
+      {
+        "id": "assertion:pp02:physical:corbett-denton:2",
+        "subject_id": "character:corbett-denton",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s early night rounds.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Balding."
+      },
+      {
+        "id": "assertion:pp02:appearance:stuart-ullman",
+        "subject_id": "character:stuart-ullman",
+        "predicate": "appearance",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Jack’s job interview.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:the-shining"
+      },
+      {
+        "id": "assertion:pp02:physical:stuart-ullman:1",
+        "subject_id": "character:stuart-ullman",
+        "predicate": "physical-feature",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Jack’s job interview.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "5 feet 5 inches tall."
+      },
+      {
+        "id": "assertion:pp02:physical:stuart-ullman:2",
+        "subject_id": "character:stuart-ullman",
+        "predicate": "physical-feature",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Jack’s job interview.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Plump."
+      },
+      {
+        "id": "assertion:pp02:physical:stuart-ullman:3",
+        "subject_id": "character:stuart-ullman",
+        "predicate": "physical-feature",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Jack’s job interview.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Balding, with a precise parting."
+      },
+      {
+        "id": "assertion:pp02:physical:stuart-ullman:4",
+        "subject_id": "character:stuart-ullman",
+        "predicate": "physical-feature",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Jack’s job interview.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Dark suit, gray tie and a flower in the lapel."
+      },
+      {
+        "id": "assertion:pp02:appearance:john-rothstein",
+        "subject_id": "character:john-rothstein",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:finders-keepers",
+        "story_stage": "The 1978 home-invasion scene.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:finders-keepers"
+      },
+      {
+        "id": "assertion:pp02:physical:john-rothstein:1",
+        "subject_id": "character:john-rothstein",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:finders-keepers",
+        "story_stage": "The 1978 home-invasion scene.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Only white tufts remain above his ears."
+      },
+      {
+        "id": "assertion:pp02:physical:john-rothstein:2",
+        "subject_id": "character:john-rothstein",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:finders-keepers",
+        "story_stage": "The 1978 home-invasion scene.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Loose blue pyjamas."
+      },
+      {
+        "id": "assertion:pp02:physical:john-rothstein:3",
+        "subject_id": "character:john-rothstein",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:finders-keepers",
+        "story_stage": "The 1978 home-invasion scene.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Arthritic, knotted fingers."
+      },
+      {
+        "id": "assertion:pp02:appearance:morris-bellamy",
+        "subject_id": "character:morris-bellamy",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:finders-keepers",
+        "story_stage": "The 1978 intrusion, after he removes the balaclava.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:finders-keepers"
+      },
+      {
+        "id": "assertion:pp02:physical:morris-bellamy:1",
+        "subject_id": "character:morris-bellamy",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:finders-keepers",
+        "story_stage": "The 1978 intrusion, after he removes the balaclava.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Red hair."
+      },
+      {
+        "id": "assertion:pp02:physical:morris-bellamy:2",
+        "subject_id": "character:morris-bellamy",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:finders-keepers",
+        "story_stage": "The 1978 intrusion, after he removes the balaclava.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Green-gray eyes."
+      },
+      {
+        "id": "assertion:pp02:physical:morris-bellamy:3",
+        "subject_id": "character:morris-bellamy",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:finders-keepers",
+        "story_stage": "The 1978 intrusion, after he removes the balaclava.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Very pale skin."
+      },
+      {
+        "id": "assertion:pp02:physical:morris-bellamy:4",
+        "subject_id": "character:morris-bellamy",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:finders-keepers",
+        "story_stage": "The 1978 intrusion, after he removes the balaclava.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Conspicuously red lips."
+      },
+      {
+        "id": "assertion:pp02:physical:morris-bellamy:5",
+        "subject_id": "character:morris-bellamy",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:finders-keepers",
+        "story_stage": "The 1978 intrusion, after he removes the balaclava.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A checked jacket."
+      },
+      {
+        "id": "assertion:pp02:appearance:eileen-creed",
+        "subject_id": "character:eileen-creed",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "The family’s arrival in Ludlow.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:pet-sematary"
+      },
+      {
+        "id": "assertion:pp02:physical:eileen-creed:1",
+        "subject_id": "character:eileen-creed",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "The family’s arrival in Ludlow.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Dark blond hair."
+      },
+      {
+        "id": "assertion:pp02:physical:eileen-creed:2",
+        "subject_id": "character:eileen-creed",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "The family’s arrival in Ludlow.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Brown eyes."
+      },
+      {
+        "id": "assertion:pp02:appearance:susan-norton",
+        "subject_id": "character:susan-norton",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "First park meeting with Ben.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:salems-lot"
+      },
+      {
+        "id": "assertion:pp02:physical:susan-norton:1",
+        "subject_id": "character:susan-norton",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "First park meeting with Ben.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Light blond hair."
+      },
+      {
+        "id": "assertion:pp02:physical:susan-norton:2",
+        "subject_id": "character:susan-norton",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "First park meeting with Ben.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A silk scarf tied over her hair."
+      },
+      {
+        "id": "assertion:pp02:appearance:charles-jacobs",
+        "subject_id": "character:charles-jacobs",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:revival",
+        "story_stage": "Jamie’s childhood, October 1962.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:revival"
+      },
+      {
+        "id": "assertion:pp02:physical:charles-jacobs:1",
+        "subject_id": "character:charles-jacobs",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:revival",
+        "story_stage": "Jamie’s childhood, October 1962.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Black clerical jacket and shirt with a clerical collar, blue jeans and worn loafers."
+      },
+      {
+        "id": "assertion:pp02:appearance:jamie-morton",
+        "subject_id": "character:jamie-morton",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:revival",
+        "story_stage": "First school year following his sixth birthday.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:revival"
+      },
+      {
+        "id": "assertion:pp02:physical:jamie-morton:1",
+        "subject_id": "character:jamie-morton",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:revival",
+        "story_stage": "First school year following his sixth birthday.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A brown sweater with yellow stripes."
+      },
+      {
+        "id": "assertion:pp02:appearance:bill-hodges",
+        "subject_id": "character:bill-hodges",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:mr-mercedes",
+        "story_stage": "Retirement-period restaurant scene, distinct from the earlier interview flashback.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:mr-mercedes"
+      },
+      {
+        "id": "assertion:pp02:physical:bill-hodges:1",
+        "subject_id": "character:bill-hodges",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:mr-mercedes",
+        "story_stage": "Retirement-period restaurant scene, distinct from the earlier interview flashback.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Overweight."
+      },
+      {
+        "id": "assertion:pp02:appearance:bill-hodges:finders-keepers",
+        "subject_id": "character:bill-hodges",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:finders-keepers",
+        "story_stage": "The novel’s investigation narrative; a narrower scene has not been checked.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:finders-keepers"
+      },
+      {
+        "id": "assertion:pp02:appearance:bill-hodges:end-of-watch",
+        "subject_id": "character:bill-hodges",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:end-of-watch",
+        "story_stage": "The novel’s investigation narrative; a narrower scene has not been checked.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:end-of-watch"
+      },
+      {
+        "id": "assertion:pp02:appearance:olivia-trelawney",
+        "subject_id": "character:olivia-trelawney",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:mr-mercedes",
+        "story_stage": "Interview flashback immediately after the car attack.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:mr-mercedes"
+      },
+      {
+        "id": "assertion:pp02:physical:olivia-trelawney:1",
+        "subject_id": "character:olivia-trelawney",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:mr-mercedes",
+        "story_stage": "Interview flashback immediately after the car attack.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Bloodshot eyes with reddened rims during this interview."
+      },
+      {
+        "id": "assertion:pp02:physical:olivia-trelawney:2",
+        "subject_id": "character:olivia-trelawney",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:mr-mercedes",
+        "story_stage": "Interview flashback immediately after the car attack.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A dress with a boat neckline."
+      },
+      {
+        "id": "assertion:pp02:appearance:harry-dunning",
+        "subject_id": "character:harry-dunning",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:11-22-63",
+        "story_stage": "Adult Harry in the opening GED-class account, before intervention in the past.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:11-22-63"
+      },
+      {
+        "id": "assertion:pp02:physical:harry-dunning:1",
+        "subject_id": "character:harry-dunning",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novel:11-22-63",
+        "story_stage": "Adult Harry in the opening GED-class account, before intervention in the past.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "An uneven gait following an old leg injury."
+      },
+      {
+        "id": "assertion:pp02:appearance:todd-bowden",
+        "subject_id": "character:todd-bowden",
+        "predicate": "appearance",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Opening 1974 childhood description.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novella:apt-pupil"
+      },
+      {
+        "id": "assertion:pp02:physical:todd-bowden:1",
+        "subject_id": "character:todd-bowden",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Opening 1974 childhood description.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "5 feet 8 inches tall."
+      },
+      {
+        "id": "assertion:pp02:physical:todd-bowden:2",
+        "subject_id": "character:todd-bowden",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Opening 1974 childhood description.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Weighs 140 pounds."
+      },
+      {
+        "id": "assertion:pp02:physical:todd-bowden:3",
+        "subject_id": "character:todd-bowden",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Opening 1974 childhood description.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Golden-blond hair."
+      },
+      {
+        "id": "assertion:pp02:physical:todd-bowden:4",
+        "subject_id": "character:todd-bowden",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Opening 1974 childhood description.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Blue eyes."
+      },
+      {
+        "id": "assertion:pp02:physical:todd-bowden:5",
+        "subject_id": "character:todd-bowden",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Opening 1974 childhood description.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Light tan, without visible acne."
+      },
+      {
+        "id": "assertion:pp02:physical:todd-bowden:6",
+        "subject_id": "character:todd-bowden",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Opening 1974 childhood description.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Even, white teeth."
+      },
+      {
+        "id": "assertion:pp02:appearance:kurt-dussander",
+        "subject_id": "character:kurt-dussander",
+        "predicate": "appearance",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Opening 1974 morning visit at home.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novella:apt-pupil"
+      },
+      {
+        "id": "assertion:pp02:physical:kurt-dussander:1",
+        "subject_id": "character:kurt-dussander",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Opening 1974 morning visit at home.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Long white hair with yellowing areas and unshaven stubble."
+      },
+      {
+        "id": "assertion:pp02:physical:kurt-dussander:2",
+        "subject_id": "character:kurt-dussander",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Opening 1974 morning visit at home.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Wrinkled, pouchy face, still puffy from sleep."
+      },
+      {
+        "id": "assertion:pp02:physical:kurt-dussander:3",
+        "subject_id": "character:kurt-dussander",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Opening 1974 morning visit at home.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Deep-set, bloodshot eyes."
+      },
+      {
+        "id": "assertion:pp02:physical:kurt-dussander:4",
+        "subject_id": "character:kurt-dussander",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Opening 1974 morning visit at home.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A faded bathrobe and slippers."
+      },
+      {
+        "id": "assertion:pp02:physical:kurt-dussander:5",
+        "subject_id": "character:kurt-dussander",
+        "predicate": "physical-feature",
+        "context_work_id": "work:novella:apt-pupil",
+        "story_stage": "Opening 1974 morning visit at home.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Arthritic fingers with long, yellowed nails."
+      },
+      {
+        "id": "assertion:pp02:setting:midwood",
+        "subject_id": "place:midwood",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "Opening drive to the house meeting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:billy-summers"
+      },
+      {
+        "id": "assertion:pp02:environment:midwood",
+        "subject_id": "place:midwood",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "Opening drive to the house meeting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A residential district with small, mostly single-storey houses and modest lawns; some homes need repairs."
+      },
+      {
+        "id": "assertion:pp02:setting:dupray",
+        "subject_id": "place:dupray",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s first weeks in town.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:institute"
+      },
+      {
+        "id": "assertion:pp02:environment:dupray",
+        "subject_id": "place:dupray",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:institute",
+        "story_stage": "Tim’s first weeks in town.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A small South Carolina town with a short business street, a rail depot and warehouses beside wooded, boggy ground."
+      },
+      {
+        "id": "assertion:pp02:setting:creed-family-house",
+        "subject_id": "place:creed-family-house",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "The family’s first arrival.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:pet-sematary"
+      },
+      {
+        "id": "assertion:pp02:environment:creed-family-house",
+        "subject_id": "place:creed-family-house",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "The family’s first arrival.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A white colonial house with a long shed, broad lawn and a field leading back to woodland."
+      },
+      {
+        "id": "assertion:pp02:setting:pet-sematary",
+        "subject_id": "place:pet-sematary",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "Public premise of the novel.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:pet-sematary"
+      },
+      {
+        "id": "assertion:pp02:environment:pet-sematary",
+        "subject_id": "place:pet-sematary",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:pet-sematary",
+        "story_stage": "Public premise of the novel.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A makeshift woodland cemetery where generations of local children have buried pets."
+      },
+      {
+        "id": "assertion:pp02:setting:heaven-beach",
+        "subject_id": "place:heaven-beach",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:joyland",
+        "story_stage": "Autumn 1973.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:joyland"
+      },
+      {
+        "id": "assertion:pp02:environment:heaven-beach",
+        "subject_id": "place:heaven-beach",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:joyland",
+        "story_stage": "Autumn 1973.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A North Carolina shore with pale sand, seagrass and summer houses, largely quiet after the holiday season."
+      },
+      {
+        "id": "assertion:pp02:setting:shoplaw-accommodations",
+        "subject_id": "place:shoplaw-accommodations",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:joyland",
+        "story_stage": "Autumn 1973.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:joyland"
+      },
+      {
+        "id": "assertion:pp02:environment:shoplaw-accommodations",
+        "subject_id": "place:shoplaw-accommodations",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:joyland",
+        "story_stage": "Autumn 1973.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "Lodgings in Heaven’s Bay, where Devin’s second-floor apartment is reached by outside stairs."
+      },
+      {
+        "id": "assertion:pp02:setting:harlow",
+        "subject_id": "place:harlow",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:revival",
+        "story_stage": "Jamie’s childhood in 1962.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:revival"
+      },
+      {
+        "id": "assertion:pp02:environment:harlow",
+        "subject_id": "place:harlow",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:revival",
+        "story_stage": "Jamie’s childhood in 1962.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A rural town with mostly dirt roads in the childhood account, including Methodist Road near the Morton home."
+      },
+      {
+        "id": "assertion:pp02:setting:harlow-parsonage",
+        "subject_id": "place:harlow-parsonage",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:revival",
+        "story_stage": "Jamie’s first childhood visit.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:revival"
+      },
+      {
+        "id": "assertion:pp02:environment:harlow-parsonage",
+        "subject_id": "place:harlow-parsonage",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:revival",
+        "story_stage": "Jamie’s first childhood visit.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "A white house with black shutters and a dirt driveway, standing near the Methodist church."
+      },
+      {
+        "id": "assertion:pp02:setting:marsten-house",
+        "subject_id": "place:marsten-house",
+        "predicate": "place-appearance",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Ben’s first return in the main narrative.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:salems-lot"
+      },
+      {
+        "id": "assertion:pp02:environment:marsten-house",
+        "subject_id": "place:marsten-house",
+        "predicate": "environment-description",
+        "context_work_id": "work:novel:salems-lot",
+        "story_stage": "Ben’s first return in the main narrative.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "An expansive hilltop house with boarded windows, weathered gray walls, roof damage and an overgrown path."
+      },
+      {
+        "id": "assertion:pp02:setting:overlook-hotel",
+        "subject_id": "place:overlook-hotel",
+        "predicate": "place-appearance",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Caretaker job interview, before the winter closure.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:the-shining"
+      },
+      {
+        "id": "assertion:pp02:environment:overlook-hotel",
+        "subject_id": "place:overlook-hotel",
+        "predicate": "environment-description",
+        "context_work_id": "work:the-shining",
+        "story_stage": "Caretaker job interview, before the winter closure.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "value_text": "The lobby has a central reception desk; the wings contain dining, lounge and banquet spaces, while unwanted furnishings are stored in the attic."
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:pp02:appearance:frank-macintosh",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Excerpt, chapter 1, section 1 → arrival in the hotel lobby",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:frank-macintosh:1",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Excerpt, chapter 1, section 1 → arrival in the hotel lobby",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:frank-macintosh:2",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Excerpt, chapter 1, section 1 → arrival in the hotel lobby",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:frank-macintosh:3",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Excerpt, chapter 1, section 1 → arrival in the hotel lobby",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:paulie-logan",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Excerpt, chapter 1, section 1 → second visitor, identified as Paulie Logan",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:paulie-logan:1",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Excerpt, chapter 1, section 1 → second visitor, identified as Paulie Logan",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:paulie-logan:2",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Excerpt, chapter 1, section 1 → second visitor, identified as Paulie Logan",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:nick-majarian",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Excerpt, chapter 1, section 2 → Nick in the house hallway",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:nick-majarian:1",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Excerpt, chapter 1, section 2 → Nick in the house hallway",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:nick-majarian:2",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Excerpt, chapter 1, section 2 → Nick in the house hallway",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:nick-majarian:3",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Excerpt, chapter 1, section 2 → Nick in the house hallway",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:nick-majarian:4",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Excerpt, chapter 1, section 2 → Nick in the house hallway",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:tim-jamieson",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, sections 1, 3 and 5 → plane, librarian’s observation, arrival in DuPray",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:tim-jamieson:1",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, sections 1, 3 and 5 → plane, librarian’s observation, arrival in DuPray",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:tim-jamieson:2",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, sections 1, 3 and 5 → plane, librarian’s observation, arrival in DuPray",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:tim-jamieson:3",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, sections 1, 3 and 5 → plane, librarian’s observation, arrival in DuPray",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:tag-faraday",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 5 → red-haired deputy introduces himself",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:tag-faraday:1",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 5 → red-haired deputy introduces himself",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:tag-faraday:2",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 5 → red-haired deputy introduces himself",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:john-ashworth",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 6 → Sheriff Ashworth’s entrance",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:john-ashworth:1",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 6 → Sheriff Ashworth’s entrance",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:john-ashworth:2",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 6 → Sheriff Ashworth’s entrance",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:john-ashworth:3",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 6 → Sheriff Ashworth’s entrance",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:john-ashworth:4",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 6 → Sheriff Ashworth’s entrance",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:norbert-hollister",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, sections 7 and 11 → motel owner, later identified by full name",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. The later naming confirms the motel proprietor’s identity. The animal comparison for his face is not converted into an anatomical claim."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:norbert-hollister:1",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, sections 7 and 11 → motel owner, later identified by full name",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. The later naming confirms the motel proprietor’s identity. The animal comparison for his face is not converted into an anatomical claim."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:norbert-hollister:2",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, sections 7 and 11 → motel owner, later identified by full name",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. The later naming confirms the motel proprietor’s identity. The animal comparison for his face is not converted into an anatomical claim."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:norbert-hollister:3",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, sections 7 and 11 → motel owner, later identified by full name",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. The later naming confirms the motel proprietor’s identity. The animal comparison for his face is not converted into an anatomical claim."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:wendy-gullickson",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 9 → deputy’s briefing and flushed cheeks",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:wendy-gullickson:1",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 9 → deputy’s briefing and flushed cheeks",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:wendy-gullickson:2",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 9 → deputy’s briefing and flushed cheeks",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:annie-ledoux",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 12 → Annie’s appearance, hands and smile",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Separate identity from Annie Wilkes. Uncertain age estimates and assumptions about mental health are excluded."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:annie-ledoux:1",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 12 → Annie’s appearance, hands and smile",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Separate identity from Annie Wilkes. Uncertain age estimates and assumptions about mental health are excluded."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:annie-ledoux:2",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 12 → Annie’s appearance, hands and smile",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Separate identity from Annie Wilkes. Uncertain age estimates and assumptions about mental health are excluded."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:annie-ledoux:3",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 12 → Annie’s appearance, hands and smile",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Separate identity from Annie Wilkes. Uncertain age estimates and assumptions about mental health are excluded."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:corbett-denton",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 12 → the barber on his shop’s stoop",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:corbett-denton:1",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 12 → the barber on his shop’s stoop",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:corbett-denton:2",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "Excerpt, The Night Knocker, section 12 → the barber on his shop’s stoop",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:stuart-ullman",
+        "source_id": "source:people-places-02:362e94d22d6925ebe1fe",
+        "locator": "Excerpt, chapter 1 → opening description and interview at the desk",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:stuart-ullman:1",
+        "source_id": "source:people-places-02:362e94d22d6925ebe1fe",
+        "locator": "Excerpt, chapter 1 → opening description and interview at the desk",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:stuart-ullman:2",
+        "source_id": "source:people-places-02:362e94d22d6925ebe1fe",
+        "locator": "Excerpt, chapter 1 → opening description and interview at the desk",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:stuart-ullman:3",
+        "source_id": "source:people-places-02:362e94d22d6925ebe1fe",
+        "locator": "Excerpt, chapter 1 → opening description and interview at the desk",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:stuart-ullman:4",
+        "source_id": "source:people-places-02:362e94d22d6925ebe1fe",
+        "locator": "Excerpt, chapter 1 → opening description and interview at the desk",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:john-rothstein",
+        "source_id": "source:people-places-02:8dca15fe638e553b526e",
+        "locator": "Chapter 1, 1978; printed p. 5 / PDF p. 3, and printed p. 12 / PDF p. 10",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:john-rothstein:1",
+        "source_id": "source:people-places-02:8dca15fe638e553b526e",
+        "locator": "Chapter 1, 1978; printed p. 5 / PDF p. 3, and printed p. 12 / PDF p. 10",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:john-rothstein:2",
+        "source_id": "source:people-places-02:8dca15fe638e553b526e",
+        "locator": "Chapter 1, 1978; printed p. 5 / PDF p. 3, and printed p. 12 / PDF p. 10",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:john-rothstein:3",
+        "source_id": "source:people-places-02:8dca15fe638e553b526e",
+        "locator": "Chapter 1, 1978; printed p. 5 / PDF p. 3, and printed p. 12 / PDF p. 10",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:morris-bellamy",
+        "source_id": "source:people-places-02:8dca15fe638e553b526e",
+        "locator": "Chapter 1, 1978; printed pp. 10–12 / PDF pp. 8–10 → Morrie removes his mask; full name at end of excerpt",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. These are the young man’s 1978 features. Do not transfer them to his later post-prison appearance."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:morris-bellamy:1",
+        "source_id": "source:people-places-02:8dca15fe638e553b526e",
+        "locator": "Chapter 1, 1978; printed pp. 10–12 / PDF pp. 8–10 → Morrie removes his mask; full name at end of excerpt",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. These are the young man’s 1978 features. Do not transfer them to his later post-prison appearance."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:morris-bellamy:2",
+        "source_id": "source:people-places-02:8dca15fe638e553b526e",
+        "locator": "Chapter 1, 1978; printed pp. 10–12 / PDF pp. 8–10 → Morrie removes his mask; full name at end of excerpt",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. These are the young man’s 1978 features. Do not transfer them to his later post-prison appearance."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:morris-bellamy:3",
+        "source_id": "source:people-places-02:8dca15fe638e553b526e",
+        "locator": "Chapter 1, 1978; printed pp. 10–12 / PDF pp. 8–10 → Morrie removes his mask; full name at end of excerpt",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. These are the young man’s 1978 features. Do not transfer them to his later post-prison appearance."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:morris-bellamy:4",
+        "source_id": "source:people-places-02:8dca15fe638e553b526e",
+        "locator": "Chapter 1, 1978; printed pp. 10–12 / PDF pp. 8–10 → Morrie removes his mask; full name at end of excerpt",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. These are the young man’s 1978 features. Do not transfer them to his later post-prison appearance."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:morris-bellamy:5",
+        "source_id": "source:people-places-02:8dca15fe638e553b526e",
+        "locator": "Chapter 1, 1978; printed pp. 10–12 / PDF pp. 8–10 → Morrie removes his mask; full name at end of excerpt",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. These are the young man’s 1978 features. Do not transfer them to his later post-prison appearance."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:eileen-creed",
+        "source_id": "source:people-places-02:b89a9834fd2cd75f534e",
+        "locator": "Chapter 1 → Ellie in the rear-view mirror as the family reaches the house",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:eileen-creed:1",
+        "source_id": "source:people-places-02:b89a9834fd2cd75f534e",
+        "locator": "Chapter 1 → Ellie in the rear-view mirror as the family reaches the house",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:eileen-creed:2",
+        "source_id": "source:people-places-02:b89a9834fd2cd75f534e",
+        "locator": "Chapter 1 → Ellie in the rear-view mirror as the family reaches the house",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:susan-norton",
+        "source_id": "source:people-places-02:a0bf750eb114a09075e6",
+        "locator": "Chapter 2, Susan (I) → first park meeting and introduction",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:susan-norton:1",
+        "source_id": "source:people-places-02:a0bf750eb114a09075e6",
+        "locator": "Chapter 2, Susan (I) → first park meeting and introduction",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:susan-norton:2",
+        "source_id": "source:people-places-02:a0bf750eb114a09075e6",
+        "locator": "Chapter 2, Susan (I) → first park meeting and introduction",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:charles-jacobs",
+        "source_id": "source:people-places-02:361747148960d54985bf",
+        "locator": "Chapter I, section 3 → first meeting with Jamie and self-introduction",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. A limited clothing-only description. Later facial ageing, hair and body are not established by this excerpt."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:charles-jacobs:1",
+        "source_id": "source:people-places-02:361747148960d54985bf",
+        "locator": "Chapter I, section 3 → first meeting with Jamie and self-introduction",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. A limited clothing-only description. Later facial ageing, hair and body are not established by this excerpt."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:charles-jacobs",
+        "source_id": "source:people-places-02:3ba5fcee3b3f2f20410c",
+        "locator": "Synopsis names Charles Jacobs; Excerpts Now Available → Launch Excerpt",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official promotion corroborates literary identity and the publisher-uploaded excerpt’s provenance; it does not independently verify the clothing."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:jamie-morton",
+        "source_id": "source:people-places-02:361747148960d54985bf",
+        "locator": "Chapter I, section 2 → birthday clothing remembered by the narrator",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. One particular childhood garment, not a claim about habitual clothing or adult appearance. Narrator’s age is context, not a counted physical trait."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:jamie-morton:1",
+        "source_id": "source:people-places-02:361747148960d54985bf",
+        "locator": "Chapter I, section 2 → birthday clothing remembered by the narrator",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. One particular childhood garment, not a claim about habitual clothing or adult appearance. Narrator’s age is context, not a counted physical trait."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:bill-hodges",
+        "source_id": "source:people-places-02:9fb526226b11aa69066c",
+        "locator": "Section 18 → the retired investigator sitting in DeMasio’s",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. One limited build description. Nothing about later novels or screen casting is inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:bill-hodges:1",
+        "source_id": "source:people-places-02:9fb526226b11aa69066c",
+        "locator": "Section 18 → the retired investigator sitting in DeMasio’s",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. One limited build description. Nothing about later novels or screen casting is inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:bill-hodges",
+        "source_id": "source:people-places-02:2d0b0dbe20bf6c8454e5",
+        "locator": "About the Book → ex-cop Bill Hodges",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "The publisher synopsis supplies the full name and retired investigator identity. The extended excerpt supplies the visible build."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:bill-hodges:finders-keepers",
+        "source_id": "source:bibliography:c4cef4db3aaef3e0e2b19575",
+        "locator": "Synopsis → Bill Hodges named in the investigation",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official public novel reference confirms this recurring character. No Mr. Mercedes physical features are carried into this work."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:bill-hodges:end-of-watch",
+        "source_id": "source:bibliography:5754f2a76001ec45aac0fb1b",
+        "locator": "Synopsis → Bill Hodges named in the investigation",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official public novel reference confirms this recurring character. No Mr. Mercedes physical features are carried into this work."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:olivia-trelawney",
+        "source_id": "source:people-places-02:9fb526226b11aa69066c",
+        "locator": "Sections 16–17 → the detectives recall questioning her at her mother’s apartment",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. The eye redness is a temporary scene observation, not an iris colour or permanent condition."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:olivia-trelawney:1",
+        "source_id": "source:people-places-02:9fb526226b11aa69066c",
+        "locator": "Sections 16–17 → the detectives recall questioning her at her mother’s apartment",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. The eye redness is a temporary scene observation, not an iris colour or permanent condition."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:olivia-trelawney:2",
+        "source_id": "source:people-places-02:9fb526226b11aa69066c",
+        "locator": "Sections 16–17 → the detectives recall questioning her at her mother’s apartment",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. The eye redness is a temporary scene observation, not an iris colour or permanent condition."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:harry-dunning",
+        "source_id": "source:bibliography:c03159d63f173ced67b76280",
+        "locator": "Synopsis → Harry’s essay and the visible effect of his old leg injury",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official novel synopsis; reference-reviewed rather than edition/page verified. This is the opening timeline’s adult gait, not a universal claim across altered timelines."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:harry-dunning:1",
+        "source_id": "source:bibliography:c03159d63f173ced67b76280",
+        "locator": "Synopsis → Harry’s essay and the visible effect of his old leg injury",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Official novel synopsis; reference-reviewed rather than edition/page verified. This is the opening timeline’s adult gait, not a universal claim across altered timelines."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:todd-bowden",
+        "source_id": "source:people-places-02:efdd91228918b5e06402",
+        "locator": "Section 1 → opening physical description on the bicycle",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Physical description belongs to the novella, not the entire Different Seasons collection. Moral labels in the narration are excluded."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:todd-bowden:1",
+        "source_id": "source:people-places-02:efdd91228918b5e06402",
+        "locator": "Section 1 → opening physical description on the bicycle",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Physical description belongs to the novella, not the entire Different Seasons collection. Moral labels in the narration are excluded."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:todd-bowden:2",
+        "source_id": "source:people-places-02:efdd91228918b5e06402",
+        "locator": "Section 1 → opening physical description on the bicycle",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Physical description belongs to the novella, not the entire Different Seasons collection. Moral labels in the narration are excluded."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:todd-bowden:3",
+        "source_id": "source:people-places-02:efdd91228918b5e06402",
+        "locator": "Section 1 → opening physical description on the bicycle",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Physical description belongs to the novella, not the entire Different Seasons collection. Moral labels in the narration are excluded."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:todd-bowden:4",
+        "source_id": "source:people-places-02:efdd91228918b5e06402",
+        "locator": "Section 1 → opening physical description on the bicycle",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Physical description belongs to the novella, not the entire Different Seasons collection. Moral labels in the narration are excluded."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:todd-bowden:5",
+        "source_id": "source:people-places-02:efdd91228918b5e06402",
+        "locator": "Section 1 → opening physical description on the bicycle",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Physical description belongs to the novella, not the entire Different Seasons collection. Moral labels in the narration are excluded."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:todd-bowden:6",
+        "source_id": "source:people-places-02:efdd91228918b5e06402",
+        "locator": "Section 1 → opening physical description on the bicycle",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Physical description belongs to the novella, not the entire Different Seasons collection. Moral labels in the narration are excluded."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:kurt-dussander",
+        "source_id": "source:people-places-02:efdd91228918b5e06402",
+        "locator": "Section 1 → answering the door, before changing into street clothes",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Scene observations are not an actor likeness or historical biography. Later, neatly dressed street presentation is kept separate."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:kurt-dussander:1",
+        "source_id": "source:people-places-02:efdd91228918b5e06402",
+        "locator": "Section 1 → answering the door, before changing into street clothes",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Scene observations are not an actor likeness or historical biography. Later, neatly dressed street presentation is kept separate."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:kurt-dussander:2",
+        "source_id": "source:people-places-02:efdd91228918b5e06402",
+        "locator": "Section 1 → answering the door, before changing into street clothes",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Scene observations are not an actor likeness or historical biography. Later, neatly dressed street presentation is kept separate."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:kurt-dussander:3",
+        "source_id": "source:people-places-02:efdd91228918b5e06402",
+        "locator": "Section 1 → answering the door, before changing into street clothes",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Scene observations are not an actor likeness or historical biography. Later, neatly dressed street presentation is kept separate."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:kurt-dussander:4",
+        "source_id": "source:people-places-02:efdd91228918b5e06402",
+        "locator": "Section 1 → answering the door, before changing into street clothes",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Scene observations are not an actor likeness or historical biography. Later, neatly dressed street presentation is kept separate."
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:kurt-dussander:5",
+        "source_id": "source:people-places-02:efdd91228918b5e06402",
+        "locator": "Section 1 → answering the door, before changing into street clothes",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Scene observations are not an actor likeness or historical biography. Later, neatly dressed street presentation is kept separate."
+      },
+      {
+        "assertion_id": "assertion:pp02:setting:midwood",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Chapter 1, section 2 → journey from downtown; section 3 → neighbourhood named",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. No real Midwood neighbourhood, city coordinates or state is equated with this fictional district."
+      },
+      {
+        "assertion_id": "assertion:pp02:environment:midwood",
+        "source_id": "source:people-places-02:904c2edaa620383568c4",
+        "locator": "Chapter 1, section 2 → journey from downtown; section 3 → neighbourhood named",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. No real Midwood neighbourhood, city coordinates or state is equated with this fictional district."
+      },
+      {
+        "assertion_id": "assertion:pp02:setting:dupray",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "The Night Knocker, sections 5, 9 and 12 → Main Street, depot and edge of town",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:environment:dupray",
+        "source_id": "source:people-places-02:7252be8c312986f40bd3",
+        "locator": "The Night Knocker, sections 5, 9 and 12 → Main Street, depot and edge of town",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:setting:creed-family-house",
+        "source_id": "source:people-places-02:b89a9834fd2cd75f534e",
+        "locator": "Chapter 1 → the house and property seen on arrival",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Editorial label for the novel’s house. No real address, film house or floor plan from an adaptation is used."
+      },
+      {
+        "assertion_id": "assertion:pp02:environment:creed-family-house",
+        "source_id": "source:people-places-02:b89a9834fd2cd75f534e",
+        "locator": "Chapter 1 → the house and property seen on arrival",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Editorial label for the novel’s house. No real address, film house or floor plan from an adaptation is used."
+      },
+      {
+        "assertion_id": "assertion:pp02:setting:pet-sematary",
+        "source_id": "source:people-places-02:b89a9834fd2cd75f534e",
+        "locator": "About the Book → the children’s burial ground in the woods",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Publisher’s novel synopsis. This is the pet cemetery, not the separate burial ground beyond it; no later supernatural claims or screen layout inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:environment:pet-sematary",
+        "source_id": "source:people-places-02:b89a9834fd2cd75f534e",
+        "locator": "About the Book → the children’s burial ground in the woods",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Publisher’s novel synopsis. This is the pet cemetery, not the separate burial ground beyond it; no later supernatural claims or screen layout inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:setting:heaven-beach",
+        "source_id": "source:people-places-02:6553bec6a3ca18bf6850",
+        "locator": "Opening paragraphs → autumn walk along the shore and seasonal homes",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Describes the fictional story setting. No real beach, tourist route or filming location is identified."
+      },
+      {
+        "assertion_id": "assertion:pp02:environment:heaven-beach",
+        "source_id": "source:people-places-02:6553bec6a3ca18bf6850",
+        "locator": "Opening paragraphs → autumn walk along the shore and seasonal homes",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Describes the fictional story setting. No real beach, tourist route or filming location is identified."
+      },
+      {
+        "assertion_id": "assertion:pp02:setting:shoplaw-accommodations",
+        "source_id": "source:people-places-02:6553bec6a3ca18bf6850",
+        "locator": "Opening paragraphs → Devin’s departure from his second-floor apartment",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. No architectural details beyond the stated upper-floor accommodation and outside access are inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:environment:shoplaw-accommodations",
+        "source_id": "source:people-places-02:6553bec6a3ca18bf6850",
+        "locator": "Opening paragraphs → Devin’s departure from his second-floor apartment",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. No architectural details beyond the stated upper-floor accommodation and outside access are inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:setting:harlow",
+        "source_id": "source:people-places-02:361747148960d54985bf",
+        "locator": "Chapter I, sections 2–3 → childhood roads and Methodist Road",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. The road surfaces are limited to the 1962 memory, not asserted for the town in later decades."
+      },
+      {
+        "assertion_id": "assertion:pp02:environment:harlow",
+        "source_id": "source:people-places-02:361747148960d54985bf",
+        "locator": "Chapter I, sections 2–3 → childhood roads and Methodist Road",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. The road surfaces are limited to the 1962 memory, not asserted for the town in later decades."
+      },
+      {
+        "assertion_id": "assertion:pp02:setting:harlow-parsonage",
+        "source_id": "source:people-places-02:361747148960d54985bf",
+        "locator": "Chapter I, section 5 → walk to the parsonage and neighbouring church",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Editorial location label. Peaceable Lake in this excerpt is a tabletop model in the garage, not a geographical lake being catalogued here."
+      },
+      {
+        "assertion_id": "assertion:pp02:environment:harlow-parsonage",
+        "source_id": "source:people-places-02:361747148960d54985bf",
+        "locator": "Chapter I, section 5 → walk to the parsonage and neighbouring church",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Editorial location label. Peaceable Lake in this excerpt is a tabletop model in the garage, not a geographical lake being catalogued here."
+      },
+      {
+        "assertion_id": "assertion:pp02:setting:marsten-house",
+        "source_id": "source:people-places-02:a0bf750eb114a09075e6",
+        "locator": "Chapter 1, Ben (I), section 2 → exterior on Ben’s return",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. New English excerpt evidence alongside the earlier German-scoped description. No text-version collation or correspondence across every edition is asserted."
+      },
+      {
+        "assertion_id": "assertion:pp02:environment:marsten-house",
+        "source_id": "source:people-places-02:a0bf750eb114a09075e6",
+        "locator": "Chapter 1, Ben (I), section 2 → exterior on Ben’s return",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. New English excerpt evidence alongside the earlier German-scoped description. No text-version collation or correspondence across every edition is asserted."
+      },
+      {
+        "assertion_id": "assertion:pp02:setting:overlook-hotel",
+        "source_id": "source:people-places-02:362e94d22d6925ebe1fe",
+        "locator": "Chapter 1 → Ullman explains the floor plans during the interview",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Details stated in the literary interview, not the architecture of a real hotel or film set."
+      },
+      {
+        "assertion_id": "assertion:pp02:environment:overlook-hotel",
+        "source_id": "source:people-places-02:362e94d22d6925ebe1fe",
+        "locator": "Chapter 1 → Ullman explains the floor plans during the interview",
+        "stance": "supports",
+        "checked_on": "2026-11-14",
+        "scope_note": "Manually checked public literary excerpt; reference-reviewed, not a complete novel collation or named-edition/page verification. Visible details belong to the specified scene. No screen appearance inferred. Details stated in the literary interview, not the architecture of a real hotel or film set."
+      }
+    ],
+    "physical_feature": [
+      {
+        "assertion_id": "assertion:pp02:physical:frank-macintosh:1",
+        "category": "height"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:frank-macintosh:2",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:frank-macintosh:3",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:paulie-logan:1",
+        "category": "height"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:paulie-logan:2",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:nick-majarian:1",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:nick-majarian:2",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:nick-majarian:3",
+        "category": "face"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:nick-majarian:4",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:tim-jamieson:1",
+        "category": "height"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:tim-jamieson:2",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:tim-jamieson:3",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:tag-faraday:1",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:tag-faraday:2",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:john-ashworth:1",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:john-ashworth:2",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:john-ashworth:3",
+        "category": "face"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:john-ashworth:4",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:norbert-hollister:1",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:norbert-hollister:2",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:norbert-hollister:3",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:wendy-gullickson:1",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:wendy-gullickson:2",
+        "category": "skin"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:annie-ledoux:1",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:annie-ledoux:2",
+        "category": "other-visible"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:annie-ledoux:3",
+        "category": "face"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:corbett-denton:1",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:corbett-denton:2",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:stuart-ullman:1",
+        "category": "height"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:stuart-ullman:2",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:stuart-ullman:3",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:stuart-ullman:4",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:john-rothstein:1",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:john-rothstein:2",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:john-rothstein:3",
+        "category": "other-visible"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:morris-bellamy:1",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:morris-bellamy:2",
+        "category": "eyes"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:morris-bellamy:3",
+        "category": "skin"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:morris-bellamy:4",
+        "category": "face"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:morris-bellamy:5",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:eileen-creed:1",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:eileen-creed:2",
+        "category": "eyes"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:susan-norton:1",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:susan-norton:2",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:charles-jacobs:1",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:jamie-morton:1",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:bill-hodges:1",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:olivia-trelawney:1",
+        "category": "eyes"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:olivia-trelawney:2",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:harry-dunning:1",
+        "category": "other-visible"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:todd-bowden:1",
+        "category": "height"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:todd-bowden:2",
+        "category": "build"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:todd-bowden:3",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:todd-bowden:4",
+        "category": "eyes"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:todd-bowden:5",
+        "category": "skin"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:todd-bowden:6",
+        "category": "face"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:kurt-dussander:1",
+        "category": "hair"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:kurt-dussander:2",
+        "category": "face"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:kurt-dussander:3",
+        "category": "eyes"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:kurt-dussander:4",
+        "category": "clothing"
+      },
+      {
+        "assertion_id": "assertion:pp02:physical:kurt-dussander:5",
+        "category": "other-visible"
+      }
+    ],
+    "name_variant": [
+      {
+        "entity_id": "character:frank-macintosh",
+        "name": "Frankie Elvis",
+        "context_work_id": "work:novel:billy-summers",
+        "note": "Explicit name used for this person in the cited literary excerpt: Excerpt, chapter 1, section 1 → arrival in the hotel lobby"
+      },
+      {
+        "entity_id": "character:frank-macintosh",
+        "name": "Solar Elvis",
+        "context_work_id": "work:novel:billy-summers",
+        "note": "Explicit name used for this person in the cited literary excerpt: Excerpt, chapter 1, section 1 → arrival in the hotel lobby"
+      },
+      {
+        "entity_id": "character:john-ashworth",
+        "name": "Sheriff John",
+        "context_work_id": "work:novel:institute",
+        "note": "Explicit name used for this person in the cited literary excerpt: Excerpt, The Night Knocker, section 6 → Sheriff Ashworth’s entrance"
+      },
+      {
+        "entity_id": "character:annie-ledoux",
+        "name": "Orphan Annie",
+        "context_work_id": "work:novel:institute",
+        "note": "Explicit name used for this person in the cited literary excerpt: Excerpt, The Night Knocker, section 12 → Annie’s appearance, hands and smile"
+      },
+      {
+        "entity_id": "character:corbett-denton",
+        "name": "Drummer",
+        "context_work_id": "work:novel:institute",
+        "note": "Explicit name used for this person in the cited literary excerpt: Excerpt, The Night Knocker, section 12 → the barber on his shop’s stoop"
+      },
+      {
+        "entity_id": "character:morris-bellamy",
+        "name": "Morrie",
+        "context_work_id": "work:novel:finders-keepers",
+        "note": "Explicit name used for this person in the cited literary excerpt: Chapter 1, 1978; printed pp. 10–12 / PDF pp. 8–10 → Morrie removes his mask; full name at end of excerpt"
+      },
+      {
+        "entity_id": "character:eileen-creed",
+        "name": "Ellie",
+        "context_work_id": "work:novel:pet-sematary",
+        "note": "Explicit name used for this person in the cited literary excerpt: Chapter 1 → Ellie in the rear-view mirror as the family reaches the house"
+      },
+      {
+        "entity_id": "character:kurt-dussander",
+        "name": "Arthur Denker",
+        "context_work_id": "work:novella:apt-pupil",
+        "note": "Explicit name used for this person in the cited literary excerpt: Section 1 → answering the door, before changing into street clothes"
+      }
+    ]
+  }
+}

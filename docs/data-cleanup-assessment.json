@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-11-13T20:41:28.269420+00:00",
+  "scope": "Read-only structural cleanup assessment. No production content or website behavior changed. A structural audit does not verify story facts.",
+  "observations": {
+    "writtenRows": 294,
+    "uniqueWrittenTitles": 291,
+    "duplicateTitleGroups": {
+      "Cycle of the Werewolf": [
+        {
+          "id": "entity:4fa5338eac3c8eb485c84041",
+          "type": "book",
+          "status": "approved"
+        },
+        {
+          "id": "entity:3270e1eaa91592e2c35a6786",
+          "type": "novella",
+          "status": "ready"
+        }
+      ],
+      "Elevation": [
+        {
+          "id": "entity:0482b43732a50c83066cc998",
+          "type": "book",
+          "status": "ready"
+        },
+        {
+          "id": "entity:b5dfafd4d928f9790ea6ea26",
+          "type": "novella",
+          "status": "approved"
+        }
+      ],
+      "Gwendy's Button Box": [
+        {
+          "id": "entity:2f178a63b2c324e4dbfd1d8d",
+          "type": "book",
+          "status": "ready"
+        },
+        {
+          "id": "entity:774e19cbe3adb80b77b91b24",
+          "type": "novella",
+          "status": "approved"
+        }
+      ]
+    },
+    "editionsUsingRetiredWorkAliases": 3,
+    "characterRows": 138,
+    "unknownCharacterTypes": 115,
+    "characterRootStatuses": {
+      "needs-review": 138
+    },
+    "characterResearchStatuses": {
+      "secondary-verified": 38,
+      "provisional": 100
+    },
+    "appearanceRows": 166,
+    "appearanceOrphans": 0,
+    "appearanceWorkflow": {
+      "proposed": 128,
+      "reviewed-reference": 38
+    },
+    "appearancesWithoutInlineSourceFields": 134,
+    "candidateAntagonistsStoredFalse": 61,
+    "legacyRoleRows": 128,
+    "legacyRoleTypes": {
+      "antagonist": 128
+    },
+    "reviewedPublications": 108,
+    "rawYearsDifferingFromReviewed": 20,
+    "adaptationRows": 96,
+    "episodeRows": 8
+  },
+  "automaticCandidates": [
+    "Apply the existing explicit work-id alias mapping to all foreign-key references before removing duplicate canonical rows.",
+    "Preserve old IDs and URL aliases in a mapping ledger.",
+    "Separate import, publication workflow and claim-level verification vocabularies.",
+    "Validate references, uniqueness, permitted values and required source relationships.",
+    "Move curated text and corrections from code into source-tracked content records."
+  ],
+  "manualReview": [
+    "Do not merge different entities solely by matching name or title.",
+    "Resolve uncertain roles and entity types using scoped evidence.",
+    "Review first-publication versus collection, edition and adaptation dates.",
+    "Distinguish appearances, mentions, adaptations and aliases.",
+    "Keep real-place relationships, fictional geography and map placement separate.",
+    "Preserve source attribution, license, retrieval date and edition/chapter locators."
+  ],
+  "sequence": [
+    "Immutable source snapshot",
+    "Canonical IDs and reference repair",
+    "Unified schema and statuses",
+    "Source-and-claim normalization",
+    "Scoped factual review",
+    "Transactional database import and count/reference regression checks"
+  ]
+}

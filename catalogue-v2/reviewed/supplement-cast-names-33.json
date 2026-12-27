@@ -1,0 +1,1195 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-16",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:billy-summers",
+        "kind": "character",
+        "label": "Billy Summers",
+        "slug": "billy-summers"
+      },
+      {
+        "id": "character:alice-maxwell",
+        "kind": "character",
+        "label": "Alice Maxwell",
+        "slug": "alice-maxwell"
+      },
+      {
+        "id": "character:nick-majarian",
+        "kind": "character",
+        "label": "Nick Majarian",
+        "slug": "nick-majarian"
+      },
+      {
+        "id": "character:clinton-norcross",
+        "kind": "character",
+        "label": "Clinton Norcross",
+        "slug": "clinton-norcross"
+      },
+      {
+        "id": "character:lila-sleeping-beauties",
+        "kind": "character",
+        "label": "Lila (Sleeping Beauties)",
+        "slug": "lila-sleeping-beauties"
+      },
+      {
+        "id": "character:evie-sleeping-beauties",
+        "kind": "character",
+        "label": "Evie (Sleeping Beauties)",
+        "slug": "evie-sleeping-beauties"
+      },
+      {
+        "id": "character:frank-geary",
+        "kind": "character",
+        "label": "Frank Geary",
+        "slug": "frank-geary"
+      },
+      {
+        "id": "character:jamie-conklin",
+        "kind": "character",
+        "label": "Jamie Conklin",
+        "slug": "jamie-conklin"
+      },
+      {
+        "id": "character:tia-later",
+        "kind": "character",
+        "label": "Tia (Later)",
+        "slug": "tia-later"
+      },
+      {
+        "id": "character:liz-dutton",
+        "kind": "character",
+        "label": "Liz Dutton",
+        "slug": "liz-dutton"
+      },
+      {
+        "id": "character:regis-thomas",
+        "kind": "character",
+        "label": "Regis Thomas",
+        "slug": "regis-thomas"
+      },
+      {
+        "id": "character:martin-burkett",
+        "kind": "character",
+        "label": "Martin Burkett",
+        "slug": "martin-burkett"
+      },
+      {
+        "id": "character:mona-later",
+        "kind": "character",
+        "label": "Mona (Later)",
+        "slug": "mona-later"
+      },
+      {
+        "id": "character:harry-later",
+        "kind": "character",
+        "label": "Harry (Later)",
+        "slug": "harry-later"
+      },
+      {
+        "id": "character:kenneth-therriault",
+        "kind": "character",
+        "label": "Kenneth Therriault",
+        "slug": "kenneth-therriault"
+      },
+      {
+        "id": "character:donald-marsden",
+        "kind": "character",
+        "label": "Donald Marsden",
+        "slug": "donald-marsden"
+      },
+      {
+        "id": "character:bill-hodges",
+        "kind": "character",
+        "label": "Bill Hodges",
+        "slug": "bill-hodges"
+      },
+      {
+        "id": "character:brady-hartsfield",
+        "kind": "character",
+        "label": "Brady Hartsfield",
+        "slug": "brady-hartsfield"
+      },
+      {
+        "id": "character:holly-gibney",
+        "kind": "character",
+        "label": "Holly Gibney",
+        "slug": "holly-gibney"
+      },
+      {
+        "id": "character:jerome-robinson",
+        "kind": "character",
+        "label": "Jerome Robinson",
+        "slug": "jerome-robinson"
+      },
+      {
+        "id": "character:olivia-trelawney",
+        "kind": "character",
+        "label": "Olivia Trelawney",
+        "slug": "olivia-trelawney"
+      },
+      {
+        "id": "character:janey-patterson",
+        "kind": "character",
+        "label": "Janey Patterson",
+        "slug": "janey-patterson"
+      },
+      {
+        "id": "character:pete-huntley",
+        "kind": "character",
+        "label": "Pete Huntley",
+        "slug": "pete-huntley"
+      },
+      {
+        "id": "character:deborah-ann-hartsfield",
+        "kind": "character",
+        "label": "Deborah Ann Hartsfield",
+        "slug": "deborah-ann-hartsfield"
+      },
+      {
+        "id": "character:elizabeth-wharton",
+        "kind": "character",
+        "label": "Elizabeth Wharton",
+        "slug": "elizabeth-wharton"
+      },
+      {
+        "id": "character:izzy-jaynes",
+        "kind": "character",
+        "label": "Izzy Jaynes",
+        "slug": "izzy-jaynes"
+      },
+      {
+        "id": "character:kate-mckay",
+        "kind": "character",
+        "label": "Kate McKay",
+        "slug": "kate-mckay"
+      },
+      {
+        "id": "character:sista-bessie",
+        "kind": "character",
+        "label": "Sista Bessie",
+        "slug": "sista-bessie"
+      },
+      {
+        "id": "character:gwendy-peterson",
+        "kind": "character",
+        "label": "Gwendy Peterson",
+        "slug": "gwendy-peterson"
+      },
+      {
+        "id": "character:gareth-winston",
+        "kind": "character",
+        "label": "Gareth Winston",
+        "slug": "gareth-winston"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:billy-summers",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:alice-maxwell",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:nick-majarian",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:clinton-norcross",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lila-sleeping-beauties",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:evie-sleeping-beauties",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:frank-geary",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jamie-conklin",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:tia-later",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:liz-dutton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:regis-thomas",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:martin-burkett",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mona-later",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:harry-later",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:kenneth-therriault",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:donald-marsden",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:bill-hodges",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:brady-hartsfield",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:holly-gibney",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:jerome-robinson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:olivia-trelawney",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:janey-patterson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:pete-huntley",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:deborah-ann-hartsfield",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:elizabeth-wharton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:izzy-jaynes",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:kate-mckay",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sista-bessie",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gwendy-peterson",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gareth-winston",
+        "character_kind": "human"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast33:billy-summers:billy-summers",
+        "subject_id": "character:billy-summers",
+        "predicate": "appearance",
+        "object_id": "work:novel:billy-summers",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:billy-summers:alice-maxwell",
+        "subject_id": "character:alice-maxwell",
+        "predicate": "appearance",
+        "object_id": "work:novel:billy-summers",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:pp02:appearance:nick-majarian",
+        "subject_id": "character:nick-majarian",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:billy-summers",
+        "story_stage": "First house meeting.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:billy-summers"
+      },
+      {
+        "id": "assertion:cast33:sleeping-beauties:clinton-norcross",
+        "subject_id": "character:clinton-norcross",
+        "predicate": "appearance",
+        "object_id": "work:novel:sleeping-beauties",
+        "context_work_id": "work:novel:sleeping-beauties",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:sleeping-beauties:lila-sleeping-beauties",
+        "subject_id": "character:lila-sleeping-beauties",
+        "predicate": "appearance",
+        "object_id": "work:novel:sleeping-beauties",
+        "context_work_id": "work:novel:sleeping-beauties",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:sleeping-beauties:evie-sleeping-beauties",
+        "subject_id": "character:evie-sleeping-beauties",
+        "predicate": "appearance",
+        "object_id": "work:novel:sleeping-beauties",
+        "context_work_id": "work:novel:sleeping-beauties",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:sleeping-beauties:frank-geary",
+        "subject_id": "character:frank-geary",
+        "predicate": "appearance",
+        "object_id": "work:novel:sleeping-beauties",
+        "context_work_id": "work:novel:sleeping-beauties",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:later:jamie-conklin",
+        "subject_id": "character:jamie-conklin",
+        "predicate": "appearance",
+        "object_id": "work:novel:later",
+        "context_work_id": "work:novel:later",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:later:tia-later",
+        "subject_id": "character:tia-later",
+        "predicate": "appearance",
+        "object_id": "work:novel:later",
+        "context_work_id": "work:novel:later",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:later:liz-dutton",
+        "subject_id": "character:liz-dutton",
+        "predicate": "appearance",
+        "object_id": "work:novel:later",
+        "context_work_id": "work:novel:later",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:later:regis-thomas",
+        "subject_id": "character:regis-thomas",
+        "predicate": "appearance",
+        "object_id": "work:novel:later",
+        "context_work_id": "work:novel:later",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:later:martin-burkett",
+        "subject_id": "character:martin-burkett",
+        "predicate": "appearance",
+        "object_id": "work:novel:later",
+        "context_work_id": "work:novel:later",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:later:mona-later",
+        "subject_id": "character:mona-later",
+        "predicate": "appearance",
+        "object_id": "work:novel:later",
+        "context_work_id": "work:novel:later",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:later:harry-later",
+        "subject_id": "character:harry-later",
+        "predicate": "appearance",
+        "object_id": "work:novel:later",
+        "context_work_id": "work:novel:later",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:later:kenneth-therriault",
+        "subject_id": "character:kenneth-therriault",
+        "predicate": "appearance",
+        "object_id": "work:novel:later",
+        "context_work_id": "work:novel:later",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:later:donald-marsden",
+        "subject_id": "character:donald-marsden",
+        "predicate": "appearance",
+        "object_id": "work:novel:later",
+        "context_work_id": "work:novel:later",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:pp02:appearance:bill-hodges",
+        "subject_id": "character:bill-hodges",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:mr-mercedes",
+        "story_stage": "Retirement-period restaurant scene, distinct from the earlier interview flashback.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:mr-mercedes"
+      },
+      {
+        "id": "assertion:cast33:mr-mercedes:brady-hartsfield",
+        "subject_id": "character:brady-hartsfield",
+        "predicate": "appearance",
+        "object_id": "work:novel:mr-mercedes",
+        "context_work_id": "work:novel:mr-mercedes",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:mr-mercedes:holly-gibney",
+        "subject_id": "character:holly-gibney",
+        "predicate": "appearance",
+        "object_id": "work:novel:mr-mercedes",
+        "context_work_id": "work:novel:mr-mercedes",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:mr-mercedes:jerome-robinson",
+        "subject_id": "character:jerome-robinson",
+        "predicate": "appearance",
+        "object_id": "work:novel:mr-mercedes",
+        "context_work_id": "work:novel:mr-mercedes",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:pp02:appearance:olivia-trelawney",
+        "subject_id": "character:olivia-trelawney",
+        "predicate": "appearance",
+        "context_work_id": "work:novel:mr-mercedes",
+        "story_stage": "Interview flashback immediately after the car attack.",
+        "verification": "reference-reviewed",
+        "spoiler": false,
+        "object_id": "work:novel:mr-mercedes"
+      },
+      {
+        "id": "assertion:cast33:mr-mercedes:janey-patterson",
+        "subject_id": "character:janey-patterson",
+        "predicate": "appearance",
+        "object_id": "work:novel:mr-mercedes",
+        "context_work_id": "work:novel:mr-mercedes",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:mr-mercedes:pete-huntley",
+        "subject_id": "character:pete-huntley",
+        "predicate": "appearance",
+        "object_id": "work:novel:mr-mercedes",
+        "context_work_id": "work:novel:mr-mercedes",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:mr-mercedes:deborah-ann-hartsfield",
+        "subject_id": "character:deborah-ann-hartsfield",
+        "predicate": "appearance",
+        "object_id": "work:novel:mr-mercedes",
+        "context_work_id": "work:novel:mr-mercedes",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:mr-mercedes:elizabeth-wharton",
+        "subject_id": "character:elizabeth-wharton",
+        "predicate": "appearance",
+        "object_id": "work:novel:mr-mercedes",
+        "context_work_id": "work:novel:mr-mercedes",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:never-flinch:holly-gibney",
+        "subject_id": "character:holly-gibney",
+        "predicate": "appearance",
+        "object_id": "work:novel:never-flinch",
+        "context_work_id": "work:novel:never-flinch",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:never-flinch:izzy-jaynes",
+        "subject_id": "character:izzy-jaynes",
+        "predicate": "appearance",
+        "object_id": "work:novel:never-flinch",
+        "context_work_id": "work:novel:never-flinch",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:never-flinch:kate-mckay",
+        "subject_id": "character:kate-mckay",
+        "predicate": "appearance",
+        "object_id": "work:novel:never-flinch",
+        "context_work_id": "work:novel:never-flinch",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:never-flinch:sista-bessie",
+        "subject_id": "character:sista-bessie",
+        "predicate": "appearance",
+        "object_id": "work:novel:never-flinch",
+        "context_work_id": "work:novel:never-flinch",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:gwendys-final-task:gwendy-peterson",
+        "subject_id": "character:gwendy-peterson",
+        "predicate": "appearance",
+        "object_id": "work:novel:gwendys-final-task",
+        "context_work_id": "work:novel:gwendys-final-task",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast33:gwendys-final-task:gareth-winston",
+        "subject_id": "character:gareth-winston",
+        "predicate": "appearance",
+        "object_id": "work:novel:gwendys-final-task",
+        "context_work_id": "work:novel:gwendys-final-task",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast33:billy-summers:billy-summers",
+        "source_id": "source:bibliography:7acb196a5506c71d60e7c900",
+        "locator": "From the Flap: Billy Summers",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:billy-summers:alice-maxwell",
+        "source_id": "source:cast33:billy-review",
+        "locator": "Ray Palen review: Alice Maxwell",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:nick-majarian",
+        "source_id": "source:cast33:billy-review",
+        "locator": "Ray Palen review: Nick Majarian",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:sleeping-beauties:clinton-norcross",
+        "source_id": "source:cast33:sleeping-review",
+        "locator": "Ray Palen review: Dr. Clinton Norcross",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:sleeping-beauties:lila-sleeping-beauties",
+        "source_id": "source:cast33:sleeping-review",
+        "locator": "Ray Palen review: sheriff Lila",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:sleeping-beauties:evie-sleeping-beauties",
+        "source_id": "source:bibliography:2d929685b434ba248293e3b2",
+        "locator": "Synopsis: Evie",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:sleeping-beauties:frank-geary",
+        "source_id": "source:cast33:sleeping-review",
+        "locator": "Ray Palen review: Frank Geary",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:later:jamie-conklin",
+        "source_id": "source:bibliography:9d42934382a951451c5ffe91",
+        "locator": "Synopsis: Jamie Conklin",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:later:tia-later",
+        "source_id": "source:cast33:later-overview",
+        "locator": "Story: Tia, Jamie’s mother",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:later:liz-dutton",
+        "source_id": "source:cast33:later-overview",
+        "locator": "Story: Elizabeth Liz Dutton",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:later:regis-thomas",
+        "source_id": "source:cast33:later-overview",
+        "locator": "Story: Regis Thomas",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:later:martin-burkett",
+        "source_id": "source:cast33:later-overview",
+        "locator": "Story: Professor Martin Burkett",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:later:mona-later",
+        "source_id": "source:cast33:later-overview",
+        "locator": "Story: Mona, Burkett’s wife",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:later:harry-later",
+        "source_id": "source:cast33:later-overview",
+        "locator": "Story: Uncle Harry",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:later:kenneth-therriault",
+        "source_id": "source:cast33:later-overview",
+        "locator": "Story: Kenneth Therriault",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:later:donald-marsden",
+        "source_id": "source:cast33:later-overview",
+        "locator": "Story: Donald Marsden",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:bill-hodges",
+        "source_id": "source:cast33:mercedes-characters",
+        "locator": "Main characters: Kermit William Bill Hodges",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:mr-mercedes:brady-hartsfield",
+        "source_id": "source:cast33:mercedes-characters",
+        "locator": "Main characters: Brady Hartsfield",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:mr-mercedes:holly-gibney",
+        "source_id": "source:cast33:mercedes-characters",
+        "locator": "Main characters: Holly Gibney",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:mr-mercedes:jerome-robinson",
+        "source_id": "source:cast33:mercedes-characters",
+        "locator": "Main characters: Jerome Robinson",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:pp02:appearance:olivia-trelawney",
+        "source_id": "source:cast33:mercedes-characters",
+        "locator": "Main characters: Olivia Trelawney",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:mr-mercedes:janey-patterson",
+        "source_id": "source:cast33:mercedes-characters",
+        "locator": "Main characters: Janelle Janey Patterson",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:mr-mercedes:pete-huntley",
+        "source_id": "source:cast33:mercedes-characters",
+        "locator": "Main characters: Peter Pete Huntley",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:mr-mercedes:deborah-ann-hartsfield",
+        "source_id": "source:cast33:mercedes-characters",
+        "locator": "Main characters: Deborah Ann Hartsfield",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:mr-mercedes:elizabeth-wharton",
+        "source_id": "source:cast33:mercedes-characters",
+        "locator": "Main characters: Elizabeth Wharton",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:never-flinch:holly-gibney",
+        "source_id": "source:bibliography:0c0cdcdba6c949d97d46d7ca",
+        "locator": "Synopsis: Holly Gibney",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:never-flinch:izzy-jaynes",
+        "source_id": "source:bibliography:0c0cdcdba6c949d97d46d7ca",
+        "locator": "Synopsis: Detective Izzy Jaynes",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:never-flinch:kate-mckay",
+        "source_id": "source:bibliography:0c0cdcdba6c949d97d46d7ca",
+        "locator": "Synopsis: Kate McKay",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:never-flinch:sista-bessie",
+        "source_id": "source:bibliography:0c0cdcdba6c949d97d46d7ca",
+        "locator": "Synopsis: Sista Bessie",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:gwendys-final-task:gwendy-peterson",
+        "source_id": "source:bibliography:0a6cbf7c09bee2c69da87689",
+        "locator": "Synopsis: Senator Gwendy Peterson",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast33:gwendys-final-task:gareth-winston",
+        "source_id": "source:cast33:gwendy-review",
+        "locator": "Dawn literary review: Gareth Winston",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast33:billy-summers:billy-summers",
+        "character_id": "character:billy-summers",
+        "work_id": "work:novel:billy-summers",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:billy-summers:alice-maxwell",
+        "character_id": "character:alice-maxwell",
+        "work_id": "work:novel:billy-summers",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:nick-majarian",
+        "character_id": "character:nick-majarian",
+        "work_id": "work:novel:billy-summers",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:sleeping-beauties:clinton-norcross",
+        "character_id": "character:clinton-norcross",
+        "work_id": "work:novel:sleeping-beauties",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:sleeping-beauties:lila-sleeping-beauties",
+        "character_id": "character:lila-sleeping-beauties",
+        "work_id": "work:novel:sleeping-beauties",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:sleeping-beauties:evie-sleeping-beauties",
+        "character_id": "character:evie-sleeping-beauties",
+        "work_id": "work:novel:sleeping-beauties",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:sleeping-beauties:frank-geary",
+        "character_id": "character:frank-geary",
+        "work_id": "work:novel:sleeping-beauties",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:later:jamie-conklin",
+        "character_id": "character:jamie-conklin",
+        "work_id": "work:novel:later",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:later:tia-later",
+        "character_id": "character:tia-later",
+        "work_id": "work:novel:later",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:later:liz-dutton",
+        "character_id": "character:liz-dutton",
+        "work_id": "work:novel:later",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:later:regis-thomas",
+        "character_id": "character:regis-thomas",
+        "work_id": "work:novel:later",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:later:martin-burkett",
+        "character_id": "character:martin-burkett",
+        "work_id": "work:novel:later",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:later:mona-later",
+        "character_id": "character:mona-later",
+        "work_id": "work:novel:later",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:later:harry-later",
+        "character_id": "character:harry-later",
+        "work_id": "work:novel:later",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:later:kenneth-therriault",
+        "character_id": "character:kenneth-therriault",
+        "work_id": "work:novel:later",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:later:donald-marsden",
+        "character_id": "character:donald-marsden",
+        "work_id": "work:novel:later",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:bill-hodges",
+        "character_id": "character:bill-hodges",
+        "work_id": "work:novel:mr-mercedes",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:mr-mercedes:brady-hartsfield",
+        "character_id": "character:brady-hartsfield",
+        "work_id": "work:novel:mr-mercedes",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:mr-mercedes:holly-gibney",
+        "character_id": "character:holly-gibney",
+        "work_id": "work:novel:mr-mercedes",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:mr-mercedes:jerome-robinson",
+        "character_id": "character:jerome-robinson",
+        "work_id": "work:novel:mr-mercedes",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:pp02:appearance:olivia-trelawney",
+        "character_id": "character:olivia-trelawney",
+        "work_id": "work:novel:mr-mercedes",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:mr-mercedes:janey-patterson",
+        "character_id": "character:janey-patterson",
+        "work_id": "work:novel:mr-mercedes",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:mr-mercedes:pete-huntley",
+        "character_id": "character:pete-huntley",
+        "work_id": "work:novel:mr-mercedes",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:mr-mercedes:deborah-ann-hartsfield",
+        "character_id": "character:deborah-ann-hartsfield",
+        "work_id": "work:novel:mr-mercedes",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:mr-mercedes:elizabeth-wharton",
+        "character_id": "character:elizabeth-wharton",
+        "work_id": "work:novel:mr-mercedes",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:never-flinch:holly-gibney",
+        "character_id": "character:holly-gibney",
+        "work_id": "work:novel:never-flinch",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:never-flinch:izzy-jaynes",
+        "character_id": "character:izzy-jaynes",
+        "work_id": "work:novel:never-flinch",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:never-flinch:kate-mckay",
+        "character_id": "character:kate-mckay",
+        "work_id": "work:novel:never-flinch",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:never-flinch:sista-bessie",
+        "character_id": "character:sista-bessie",
+        "work_id": "work:novel:never-flinch",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:gwendys-final-task:gwendy-peterson",
+        "character_id": "character:gwendy-peterson",
+        "work_id": "work:novel:gwendys-final-task",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast33:gwendys-final-task:gareth-winston",
+        "character_id": "character:gareth-winston",
+        "work_id": "work:novel:gwendys-final-task",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only selection, not an exhaustive cast. Literary reviews and novel summaries remain distinct from author synopses. Billy’s assumed identities and references to real writers are not extra cast members. Later’s dead and living presentations share one identity. Continuation characters reuse their existing records.",
+        "reviewed_on": "2026-11-16"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast33:billy-review",
+        "url": "https://www.bookreporter.com/reviews/billy-summers",
+        "title": "Ray Palen — Billy Summers review, Bookreporter, 2021-08-06",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no review prose reproduced."
+      },
+      {
+        "id": "source:cast33:sleeping-review",
+        "url": "https://www.bookreporter.com/reviews/sleeping-beauties",
+        "title": "Ray Palen — Sleeping Beauties review, Bookreporter, 2017-10-05",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no review prose reproduced."
+      },
+      {
+        "id": "source:cast33:later-overview",
+        "url": "https://en.wikipedia.org/wiki/Later_(novel)",
+        "title": "Wikipedia — Later, literary novel overview",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no review prose reproduced."
+      },
+      {
+        "id": "source:cast33:mercedes-characters",
+        "url": "https://en.wikipedia.org/wiki/Mr._Mercedes",
+        "title": "Wikipedia — Mr. Mercedes, novel main characters",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no review prose reproduced."
+      },
+      {
+        "id": "source:cast33:gwendy-review",
+        "url": "https://www.dawn.com/news/1735291/fiction-saving-the-earth-from-evil",
+        "title": "Dawn Books & Authors — Gwendy’s Final Task review, 2023-02-05",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no review prose reproduced."
+      }
+    ]
+  }
+}

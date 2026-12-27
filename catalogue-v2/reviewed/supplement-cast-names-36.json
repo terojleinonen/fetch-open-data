@@ -1,0 +1,903 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-16",
+  "tables": {
+    "entity": [
+      {
+        "id": "character:howard-cottrell-autopsy",
+        "kind": "character",
+        "label": "Howard Cottrell (Autopsy Room Four)",
+        "slug": "howard-cottrell-autopsy"
+      },
+      {
+        "id": "character:katie-arlen",
+        "kind": "character",
+        "label": "Katie Arlen",
+        "slug": "katie-arlen"
+      },
+      {
+        "id": "character:dinky-earnshaw",
+        "kind": "character",
+        "label": "Dinky Earnshaw",
+        "slug": "dinky-earnshaw"
+      },
+      {
+        "id": "character:mr-sharpton",
+        "kind": "character",
+        "label": "Mr. Sharpton",
+        "slug": "mr-sharpton"
+      },
+      {
+        "id": "character:skipper-brannigan",
+        "kind": "character",
+        "label": "Skipper Brannigan",
+        "slug": "skipper-brannigan"
+      },
+      {
+        "id": "character:roland-deschain",
+        "kind": "character",
+        "label": "Roland Deschain",
+        "slug": "roland-deschain"
+      },
+      {
+        "id": "character:sister-jenna-eluria",
+        "kind": "character",
+        "label": "Sister Jenna (Eluria)",
+        "slug": "sister-jenna-eluria"
+      },
+      {
+        "id": "character:little-sisters-eluria",
+        "kind": "character",
+        "label": "The Little Sisters of Eluria",
+        "slug": "little-sisters-eluria"
+      },
+      {
+        "id": "character:steve-davis-gotham",
+        "kind": "character",
+        "label": "Steve Davis",
+        "slug": "steve-davis-gotham"
+      },
+      {
+        "id": "character:diane-gotham",
+        "kind": "character",
+        "label": "Diane (Lunch at the Gotham Cafe)",
+        "slug": "diane-gotham"
+      },
+      {
+        "id": "character:william-humboldt",
+        "kind": "character",
+        "label": "William Humboldt",
+        "slug": "william-humboldt"
+      },
+      {
+        "id": "character:guy-gotham",
+        "kind": "character",
+        "label": "Guy (Lunch at the Gotham Cafe)",
+        "slug": "guy-gotham"
+      },
+      {
+        "id": "character:gary-black-suit",
+        "kind": "character",
+        "label": "Gary (The Man in the Black Suit)",
+        "slug": "gary-black-suit"
+      },
+      {
+        "id": "character:dan-black-suit",
+        "kind": "character",
+        "label": "Dan (The Man in the Black Suit)",
+        "slug": "dan-black-suit"
+      },
+      {
+        "id": "character:man-in-black-suit",
+        "kind": "character",
+        "label": "The Man in the Black Suit",
+        "slug": "man-in-black-suit"
+      },
+      {
+        "id": "character:mike-enslin",
+        "kind": "character",
+        "label": "Mike Enslin",
+        "slug": "mike-enslin"
+      },
+      {
+        "id": "character:mr-olin-1408",
+        "kind": "character",
+        "label": "Mr. Olin (1408)",
+        "slug": "mr-olin-1408"
+      },
+      {
+        "id": "character:lt-theory-pets",
+        "kind": "character",
+        "label": "L.T. (Theory of Pets)",
+        "slug": "lt-theory-pets"
+      },
+      {
+        "id": "character:narrator-lt-theory-pets",
+        "kind": "character",
+        "label": "The Narrator (L.T.’s Theory of Pets)",
+        "slug": "narrator-lt-theory-pets"
+      },
+      {
+        "id": "character:cynthia-lt-theory-pets",
+        "kind": "character",
+        "label": "Cynthia (L.T.’s Theory of Pets)",
+        "slug": "cynthia-lt-theory-pets"
+      },
+      {
+        "id": "character:alan-parker",
+        "kind": "character",
+        "label": "Alan Parker",
+        "slug": "alan-parker"
+      },
+      {
+        "id": "character:george-staub",
+        "kind": "character",
+        "label": "George Staub",
+        "slug": "george-staub"
+      }
+    ],
+    "character": [
+      {
+        "id": "character:howard-cottrell-autopsy",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:katie-arlen",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dinky-earnshaw",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mr-sharpton",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:skipper-brannigan",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:roland-deschain",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:sister-jenna-eluria",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:little-sisters-eluria",
+        "character_kind": "collective"
+      },
+      {
+        "id": "character:steve-davis-gotham",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:diane-gotham",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:william-humboldt",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:guy-gotham",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:gary-black-suit",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:dan-black-suit",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:man-in-black-suit",
+        "character_kind": "unknown"
+      },
+      {
+        "id": "character:mike-enslin",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:mr-olin-1408",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:lt-theory-pets",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:narrator-lt-theory-pets",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:cynthia-lt-theory-pets",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:alan-parker",
+        "character_kind": "human"
+      },
+      {
+        "id": "character:george-staub",
+        "character_kind": "unknown"
+      }
+    ],
+    "assertion": [
+      {
+        "id": "assertion:cast36:autopsy-room-four:howard-cottrell-autopsy",
+        "subject_id": "character:howard-cottrell-autopsy",
+        "predicate": "appearance",
+        "object_id": "work:short-story:autopsy-room-four",
+        "context_work_id": "work:short-story:autopsy-room-four",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:autopsy-room-four:katie-arlen",
+        "subject_id": "character:katie-arlen",
+        "predicate": "appearance",
+        "object_id": "work:short-story:autopsy-room-four",
+        "context_work_id": "work:short-story:autopsy-room-four",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:everythings-eventual:dinky-earnshaw",
+        "subject_id": "character:dinky-earnshaw",
+        "predicate": "appearance",
+        "object_id": "work:short-story:everythings-eventual",
+        "context_work_id": "work:short-story:everythings-eventual",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:everythings-eventual:mr-sharpton",
+        "subject_id": "character:mr-sharpton",
+        "predicate": "appearance",
+        "object_id": "work:short-story:everythings-eventual",
+        "context_work_id": "work:short-story:everythings-eventual",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:everythings-eventual:skipper-brannigan",
+        "subject_id": "character:skipper-brannigan",
+        "predicate": "appearance",
+        "object_id": "work:short-story:everythings-eventual",
+        "context_work_id": "work:short-story:everythings-eventual",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:little-sisters-of-eluria:roland-deschain",
+        "subject_id": "character:roland-deschain",
+        "predicate": "appearance",
+        "object_id": "work:short-story:little-sisters-of-eluria",
+        "context_work_id": "work:short-story:little-sisters-of-eluria",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:little-sisters-of-eluria:sister-jenna-eluria",
+        "subject_id": "character:sister-jenna-eluria",
+        "predicate": "appearance",
+        "object_id": "work:short-story:little-sisters-of-eluria",
+        "context_work_id": "work:short-story:little-sisters-of-eluria",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:little-sisters-of-eluria:little-sisters-eluria",
+        "subject_id": "character:little-sisters-eluria",
+        "predicate": "appearance",
+        "object_id": "work:short-story:little-sisters-of-eluria",
+        "context_work_id": "work:short-story:little-sisters-of-eluria",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:lunch-at-the-gotham-cafe:steve-davis-gotham",
+        "subject_id": "character:steve-davis-gotham",
+        "predicate": "appearance",
+        "object_id": "work:short-story:lunch-at-the-gotham-cafe",
+        "context_work_id": "work:short-story:lunch-at-the-gotham-cafe",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:lunch-at-the-gotham-cafe:diane-gotham",
+        "subject_id": "character:diane-gotham",
+        "predicate": "appearance",
+        "object_id": "work:short-story:lunch-at-the-gotham-cafe",
+        "context_work_id": "work:short-story:lunch-at-the-gotham-cafe",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:lunch-at-the-gotham-cafe:william-humboldt",
+        "subject_id": "character:william-humboldt",
+        "predicate": "appearance",
+        "object_id": "work:short-story:lunch-at-the-gotham-cafe",
+        "context_work_id": "work:short-story:lunch-at-the-gotham-cafe",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:lunch-at-the-gotham-cafe:guy-gotham",
+        "subject_id": "character:guy-gotham",
+        "predicate": "appearance",
+        "object_id": "work:short-story:lunch-at-the-gotham-cafe",
+        "context_work_id": "work:short-story:lunch-at-the-gotham-cafe",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:man-in-the-black-suit:gary-black-suit",
+        "subject_id": "character:gary-black-suit",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-in-the-black-suit",
+        "context_work_id": "work:short-story:man-in-the-black-suit",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:man-in-the-black-suit:dan-black-suit",
+        "subject_id": "character:dan-black-suit",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-in-the-black-suit",
+        "context_work_id": "work:short-story:man-in-the-black-suit",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:man-in-the-black-suit:man-in-black-suit",
+        "subject_id": "character:man-in-black-suit",
+        "predicate": "appearance",
+        "object_id": "work:short-story:man-in-the-black-suit",
+        "context_work_id": "work:short-story:man-in-the-black-suit",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:1408:mike-enslin",
+        "subject_id": "character:mike-enslin",
+        "predicate": "appearance",
+        "object_id": "work:short-story:1408",
+        "context_work_id": "work:short-story:1408",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:1408:mr-olin-1408",
+        "subject_id": "character:mr-olin-1408",
+        "predicate": "appearance",
+        "object_id": "work:short-story:1408",
+        "context_work_id": "work:short-story:1408",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:lts-theory-of-pets:lt-theory-pets",
+        "subject_id": "character:lt-theory-pets",
+        "predicate": "appearance",
+        "object_id": "work:short-story:lts-theory-of-pets",
+        "context_work_id": "work:short-story:lts-theory-of-pets",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:lts-theory-of-pets:narrator-lt-theory-pets",
+        "subject_id": "character:narrator-lt-theory-pets",
+        "predicate": "appearance",
+        "object_id": "work:short-story:lts-theory-of-pets",
+        "context_work_id": "work:short-story:lts-theory-of-pets",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:lts-theory-of-pets:cynthia-lt-theory-pets",
+        "subject_id": "character:cynthia-lt-theory-pets",
+        "predicate": "appearance",
+        "object_id": "work:short-story:lts-theory-of-pets",
+        "context_work_id": "work:short-story:lts-theory-of-pets",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:riding-the-bullet:alan-parker",
+        "subject_id": "character:alan-parker",
+        "predicate": "appearance",
+        "object_id": "work:short-story:riding-the-bullet",
+        "context_work_id": "work:short-story:riding-the-bullet",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      },
+      {
+        "id": "assertion:cast36:riding-the-bullet:george-staub",
+        "subject_id": "character:george-staub",
+        "predicate": "appearance",
+        "object_id": "work:short-story:riding-the-bullet",
+        "context_work_id": "work:short-story:riding-the-bullet",
+        "story_stage": "Named literary participation, including recollection; no outcomes or physical co-presence inferred.",
+        "verification": "reference-reviewed",
+        "spoiler": false
+      }
+    ],
+    "evidence": [
+      {
+        "assertion_id": "assertion:cast36:autopsy-room-four:howard-cottrell-autopsy",
+        "source_id": "source:short:560cd11a527c2ed29771489e",
+        "locator": "Synopsis: Howard Cottrell",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:autopsy-room-four:katie-arlen",
+        "source_id": "source:cast36:autopsy-overview",
+        "locator": "Plot summary: doctor Katie Arlen",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:everythings-eventual:dinky-earnshaw",
+        "source_id": "source:short:dad8c344f7a1a0a4d9302fd6",
+        "locator": "Synopsis: Dinky Earnshaw",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:everythings-eventual:mr-sharpton",
+        "source_id": "source:cast34:dt-connections",
+        "locator": "Connections → Everything’s Eventual: Mr. Sharpton is a character in this story",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:everythings-eventual:skipper-brannigan",
+        "source_id": "source:cast34:dt-connections",
+        "locator": "Connections → Everything’s Eventual: Skipper Brannigan torments Dinky",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:little-sisters-of-eluria:roland-deschain",
+        "source_id": "source:short:45087f6ec96e78cb8fde6b59",
+        "locator": "Synopsis: Roland; Inspiration explicitly connects the story to The Dark Tower",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:little-sisters-of-eluria:sister-jenna-eluria",
+        "source_id": "source:people-places:758ec59e484224928db3",
+        "locator": "Characters → LITTLE SISTERS OF ELURIA: Sister Jenna",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:little-sisters-of-eluria:little-sisters-eluria",
+        "source_id": "source:short:45087f6ec96e78cb8fde6b59",
+        "locator": "Synopsis: the Little Sisters",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:lunch-at-the-gotham-cafe:steve-davis-gotham",
+        "source_id": "source:short:0421517e6b728277ef287405",
+        "locator": "Synopsis: Steve Davis",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:lunch-at-the-gotham-cafe:diane-gotham",
+        "source_id": "source:cast36:gotham-overview",
+        "locator": "Plot summary: Diane",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:lunch-at-the-gotham-cafe:william-humboldt",
+        "source_id": "source:cast36:gotham-overview",
+        "locator": "Plot summary: William Humboldt",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:lunch-at-the-gotham-cafe:guy-gotham",
+        "source_id": "source:cast36:gotham-overview",
+        "locator": "Plot summary: maître d’ Guy",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:man-in-the-black-suit:gary-black-suit",
+        "source_id": "source:cast36:black-suit-overview",
+        "locator": "Plot summary: Gary, narrator recalling his childhood",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:man-in-the-black-suit:dan-black-suit",
+        "source_id": "source:cast36:black-suit-new-yorker",
+        "locator": "Opening diary paragraph: narrator’s brother Dan",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:man-in-the-black-suit:man-in-black-suit",
+        "source_id": "source:cast36:black-suit-new-yorker",
+        "locator": "Narrator’s encounter at Castle Stream with the man in the black suit",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:1408:mike-enslin",
+        "source_id": "source:short:b864ff29f44984d56176e9d5",
+        "locator": "Synopsis: Mike Enslin",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:1408:mr-olin-1408",
+        "source_id": "source:cast36:1408-overview",
+        "locator": "Plot: hotel manager Mr. Olin",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:lts-theory-of-pets:lt-theory-pets",
+        "source_id": "source:short:79f6b55f4e3315e3f03d10bc",
+        "locator": "Synopsis: LT",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:lts-theory-of-pets:narrator-lt-theory-pets",
+        "source_id": "source:cast36:pets-overview",
+        "locator": "Plot: first-person working-class co-worker tells L.T.’s story",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:lts-theory-of-pets:cynthia-lt-theory-pets",
+        "source_id": "source:cast36:pets-overview",
+        "locator": "Plot: Cynthia, wife in the story told by L.T.",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:riding-the-bullet:alan-parker",
+        "source_id": "source:short:95f53fb25ccd872543602e6e",
+        "locator": "Synopsis: Alan Parker",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      },
+      {
+        "assertion_id": "assertion:cast36:riding-the-bullet:george-staub",
+        "source_id": "source:cast36:bullet-overview",
+        "locator": "Plot summary: George Staub",
+        "stance": "supports",
+        "checked_on": "2026-11-16",
+        "scope_note": "Names-only literary evidence; main/supporting selection is editorial. No physical traits, screen identities, outcomes or unprovided given names/surnames inferred."
+      }
+    ],
+    "character_role": [
+      {
+        "appearance_assertion_id": "assertion:cast36:autopsy-room-four:howard-cottrell-autopsy",
+        "character_id": "character:howard-cottrell-autopsy",
+        "work_id": "work:short-story:autopsy-room-four",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:autopsy-room-four:katie-arlen",
+        "character_id": "character:katie-arlen",
+        "work_id": "work:short-story:autopsy-room-four",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:everythings-eventual:dinky-earnshaw",
+        "character_id": "character:dinky-earnshaw",
+        "work_id": "work:short-story:everythings-eventual",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:everythings-eventual:mr-sharpton",
+        "character_id": "character:mr-sharpton",
+        "work_id": "work:short-story:everythings-eventual",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:everythings-eventual:skipper-brannigan",
+        "character_id": "character:skipper-brannigan",
+        "work_id": "work:short-story:everythings-eventual",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:little-sisters-of-eluria:roland-deschain",
+        "character_id": "character:roland-deschain",
+        "work_id": "work:short-story:little-sisters-of-eluria",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:little-sisters-of-eluria:sister-jenna-eluria",
+        "character_id": "character:sister-jenna-eluria",
+        "work_id": "work:short-story:little-sisters-of-eluria",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:little-sisters-of-eluria:little-sisters-eluria",
+        "character_id": "character:little-sisters-eluria",
+        "work_id": "work:short-story:little-sisters-of-eluria",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:lunch-at-the-gotham-cafe:steve-davis-gotham",
+        "character_id": "character:steve-davis-gotham",
+        "work_id": "work:short-story:lunch-at-the-gotham-cafe",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:lunch-at-the-gotham-cafe:diane-gotham",
+        "character_id": "character:diane-gotham",
+        "work_id": "work:short-story:lunch-at-the-gotham-cafe",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:lunch-at-the-gotham-cafe:william-humboldt",
+        "character_id": "character:william-humboldt",
+        "work_id": "work:short-story:lunch-at-the-gotham-cafe",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:lunch-at-the-gotham-cafe:guy-gotham",
+        "character_id": "character:guy-gotham",
+        "work_id": "work:short-story:lunch-at-the-gotham-cafe",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:man-in-the-black-suit:gary-black-suit",
+        "character_id": "character:gary-black-suit",
+        "work_id": "work:short-story:man-in-the-black-suit",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:man-in-the-black-suit:dan-black-suit",
+        "character_id": "character:dan-black-suit",
+        "work_id": "work:short-story:man-in-the-black-suit",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:man-in-the-black-suit:man-in-black-suit",
+        "character_id": "character:man-in-black-suit",
+        "work_id": "work:short-story:man-in-the-black-suit",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:1408:mike-enslin",
+        "character_id": "character:mike-enslin",
+        "work_id": "work:short-story:1408",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:1408:mr-olin-1408",
+        "character_id": "character:mr-olin-1408",
+        "work_id": "work:short-story:1408",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:lts-theory-of-pets:lt-theory-pets",
+        "character_id": "character:lt-theory-pets",
+        "work_id": "work:short-story:lts-theory-of-pets",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:lts-theory-of-pets:narrator-lt-theory-pets",
+        "character_id": "character:narrator-lt-theory-pets",
+        "work_id": "work:short-story:lts-theory-of-pets",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:lts-theory-of-pets:cynthia-lt-theory-pets",
+        "character_id": "character:cynthia-lt-theory-pets",
+        "work_id": "work:short-story:lts-theory-of-pets",
+        "role": "supporting",
+        "narrative_layer": "embedded-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:riding-the-bullet:alan-parker",
+        "character_id": "character:alan-parker",
+        "work_id": "work:short-story:riding-the-bullet",
+        "role": "primary",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      },
+      {
+        "appearance_assertion_id": "assertion:cast36:riding-the-bullet:george-staub",
+        "character_id": "character:george-staub",
+        "work_id": "work:short-story:riding-the-bullet",
+        "role": "supporting",
+        "narrative_layer": "outer-story",
+        "editorial_note": "Partial names-only literary selection. Cottrell’s uncertain Shining namesake is not merged. The black-suited figure is not identified as Randall Flagg. Roland and Dinky reuse their established identities. L.T.’s co-worker frame is distinguished from the story about Cynthia. Autobiographical recollection alone does not split the same narrator into multiple people. No screen additions, physical traits or outcomes imported.",
+        "reviewed_on": "2026-11-16"
+      }
+    ],
+    "source_document": [
+      {
+        "id": "source:cast36:autopsy-overview",
+        "url": "https://en.wikipedia.org/wiki/Autopsy_Room_Four",
+        "title": "Wikipedia — Autopsy Room Four, literary summary and identity caution",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast36:gotham-overview",
+        "url": "https://en.wikipedia.org/wiki/Lunch_at_the_Gotham_Caf%C3%A9",
+        "title": "Wikipedia — Lunch at the Gotham Café, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast36:black-suit-overview",
+        "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Black_Suit",
+        "title": "Wikipedia — The Man in the Black Suit, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast36:black-suit-new-yorker",
+        "url": "https://www.newyorker.com/magazine/1994/10/31/the-man-in-the-black-suit",
+        "title": "Stephen King — The Man in the Black Suit, The New Yorker original story",
+        "source_kind": "primary-text",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast36:1408-overview",
+        "url": "https://en.wikipedia.org/wiki/1408_(short_story)",
+        "title": "Wikipedia — 1408, literary short-story plot",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast36:pets-overview",
+        "url": "https://en.wikipedia.org/wiki/L._T.'s_Theory_of_Pets",
+        "title": "Wikipedia — L.T.’s Theory of Pets, narrative frame and story",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:cast36:bullet-overview",
+        "url": "https://en.wikipedia.org/wiki/Riding_the_Bullet",
+        "title": "Wikipedia — Riding the Bullet, literary plot summary",
+        "source_kind": "secondary-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no story or summary prose reproduced."
+      },
+      {
+        "id": "source:people-places:758ec59e484224928db3",
+        "url": "https://stephenking.com/darktower/misc/dark_tower_characters.html",
+        "title": "Dark Tower Characters — official literary reference",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-14"
+      },
+      {
+        "id": "source:cast34:dt-connections",
+        "url": "https://stephenking.com/darktower/connections/",
+        "title": "StephenKing.com — Dark Tower official connections, Flagg identities",
+        "source_kind": "official-reference",
+        "retrieved_on": "2026-11-16",
+        "license_notice": "Names and original metadata only; no source prose reproduced."
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-11-14",
+  "purpose": "Before seven IT appearance source reviews; original cleanup baseline remains untouched.",
+  "files": [
+    {
+      "path": "data/character-appearances.json",
+      "sha256": "1cfa7eb94bbb6d471c7ee249c7182be9e15c1955135cd53cb63a0564c72de8a7"
+    },
+    {
+      "path": "data/character-claims.json",
+      "sha256": "4ba3d5d6dc986ab941f479651c7c2ff6f8fb447a0426511ca3e5f2e3f88696c6"
+    },
+    {
+      "path": "data/sources.json",
+      "sha256": "a5a43090faf2e6585ae754f8b604a36497e439226558cd2d2d0fdbf5c6a3679e"
+    },
+    {
+      "path": "data/review-queue.json",
+      "sha256": "bbd8004fa0f1b8c23cd53f6a77a422931960e61a40539164475d7e12277269eb"
+    }
+  ]
+}
