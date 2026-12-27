@@ -13,11 +13,12 @@
     "test": "pnpm run build && node --test tests/release.test.mjs",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "enrich:google-books": "node --env-file=.env.local scripts/enrich-google-books.mjs",
-    "enrich:tmdb": "node --env-file=.env.local scripts/enrich-screen-tmdb.mjs"
-    ,"research:index": "node scripts/build-research-index.mjs",
+    "enrich:tmdb": "node --env-file=.env.local scripts/enrich-screen-tmdb.mjs",
+    "research:index": "node scripts/build-research-index.mjs",
     "audit:covers": "node scripts/audit-openlibrary-covers.mjs"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "next": "16.3.0",
     "react": "19.2.6",
     "react-dom": "19.2.6"

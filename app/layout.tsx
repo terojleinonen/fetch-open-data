@@ -5,6 +5,7 @@ import {
   Geist_Mono,
   Source_Serif_4,
 } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { Header, Footer } from "@/components/SiteChrome";
 import "./globals.css";
 import "./covers.css";
@@ -62,6 +63,7 @@ export default function RootLayout({
         <span id="primary-content" className="skip-target" tabIndex={-1} />
         {children}
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
